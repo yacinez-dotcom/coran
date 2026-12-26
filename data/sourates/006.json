@@ -1,0 +1,1818 @@
+{
+ "numero": 6,
+ "nom": "Al-An'âm",
+ "sens": "Les Bestiaux",
+ "ordre": 55,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-An'âm occupe la cinquante-cinquième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Hijr. Elle est mecquoise pour la plupart des savants. Certains exceptent quelques versets.\n\n« Al-An'âm » veut dire les bestiaux : les chameaux, les bovins, les moutons et les chèvres. La sourate parle des règles que les polythéistes avaient inventées à leur sujet (6:136-139).\n\nIl est rapporté qu'elle fut révélée en une seule fois, de nuit, entourée de soixante-dix mille anges qui glorifiaient Allah. Ahmad Shâkir juge authentique la chaîne qui remonte à Ibn 'Abbas. La plupart des autres versions de ce récit ont des chaînes faibles.\n\nIbn 'Abbas disait que celui qui veut connaître l'ignorance des Arabes avant l'islam n'a qu'à lire ce qui suit le verset 130 de cette sourate. Il citait le verset sur ceux qui tuaient leurs enfants (6:140).\n\nLa sourate répond aux polythéistes et à ceux qui nient la résurrection. Al-Qurtubi dit qu'elle est une base pour leur répondre. Beaucoup de versets commencent par « Dis » : Allah apprend au Prophète ﷺ quoi leur répondre.\n\nElle s'ouvre sur le Créateur et ceux qui se détournent de Lui (1 à 6). Des Mecquois réclament un livre et un ange (7 à 11). La sourate rappelle à qui tout appartient (12 à 19), puis décrit ceux qui nient (20 à 26) et leur regret devant le Feu (27 à 32). Allah réconforte le Prophète ﷺ (33 à 39).\n\nElle demande qui l'on appelle dans le malheur (40 à 49). Elle défend les croyants que les notables méprisent (50 à 55). Elle rappelle qu'Allah seul connaît l'invisible (56 à 62) et qu'Il sauve des dangers de la terre et de la mer (63 à 67). Elle demande de s'éloigner des moqueurs (68 à 73).\n\nIbrâhîm (Abraham) discute avec son peuple (74 à 83), et une lignée de prophètes est citée (84 à 90). Viennent le Livre de Mûsâ (Moïse) et le Coran (91 à 94), puis des signes dans la création (95 à 99). Allah n'a pas d'enfant (100 à 105). Les croyants ne doivent pas insulter les idoles des autres (106 à 111), et chaque prophète a eu des ennemis (112 à 117).\n\nLa sourate parle de la viande et du nom d'Allah (118 à 121), de la lumière de la foi (122 à 127) et du rassemblement des djinns et des hommes (128 à 135). Elle rejette les règles inventées sur les récoltes et le bétail (136 à 140), et dit ce qui est vraiment interdit (141 à 147).\n\nElle répond à l'excuse des polythéistes (148 à 150), puis donne les commandements d'Allah (151 à 153). Elle cite le Livre de Mûsâ et le Coran (154 à 157), et lance un avertissement (158 à 160). Elle se termine par la religion d'Ibrâhîm (161 à 165).",
+  "sources": "Tafsir al-Qurtubi (6:1) ; Tafsir Ibn Kathir (6:1) ; 'Umdat at-Tafsîr d'Ahmad Shâkir (6:1) ; Sahih al-Bukhari (3524), d'après Ibn 'Abbas ; Coran (6:1-165)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Le Créateur et ceux qui se détournent"
+  },
+  {
+   "debut": 7,
+   "fin": 11,
+   "titre": "Ils réclament un livre et un ange"
+  },
+  {
+   "debut": 12,
+   "fin": 19,
+   "titre": "À qui tout appartient"
+  },
+  {
+   "debut": 20,
+   "fin": 26,
+   "titre": "Ceux qui nient les signes d'Allah"
+  },
+  {
+   "debut": 27,
+   "fin": 32,
+   "titre": "Le regret devant le Feu"
+  },
+  {
+   "debut": 33,
+   "fin": 39,
+   "titre": "Un réconfort pour le Prophète ﷺ"
+  },
+  {
+   "debut": 40,
+   "fin": 49,
+   "titre": "Qui appelez-vous dans le malheur ?"
+  },
+  {
+   "debut": 50,
+   "fin": 55,
+   "titre": "Ne repousse pas ces croyants"
+  },
+  {
+   "debut": 56,
+   "fin": 62,
+   "titre": "Les clés de l'invisible"
+  },
+  {
+   "debut": 63,
+   "fin": 67,
+   "titre": "Qui vous sauve des dangers ?"
+  },
+  {
+   "debut": 68,
+   "fin": 73,
+   "titre": "S'éloigner des moqueurs"
+  },
+  {
+   "debut": 74,
+   "fin": 83,
+   "titre": "Ibrâhîm face à son peuple"
+  },
+  {
+   "debut": 84,
+   "fin": 90,
+   "titre": "Une lignée de prophètes guidés"
+  },
+  {
+   "debut": 91,
+   "fin": 94,
+   "titre": "Le Livre de Mûsâ et le Coran"
+  },
+  {
+   "debut": 95,
+   "fin": 99,
+   "titre": "Des signes dans la création"
+  },
+  {
+   "debut": 100,
+   "fin": 105,
+   "titre": "Allah n'a pas d'enfant"
+  },
+  {
+   "debut": 106,
+   "fin": 111,
+   "titre": "Ne pas insulter leurs idoles"
+  },
+  {
+   "debut": 112,
+   "fin": 117,
+   "titre": "Les ennemis de chaque prophète"
+  },
+  {
+   "debut": 118,
+   "fin": 121,
+   "titre": "La viande et le nom d'Allah"
+  },
+  {
+   "debut": 122,
+   "fin": 127,
+   "titre": "La lumière de la foi"
+  },
+  {
+   "debut": 128,
+   "fin": 135,
+   "titre": "Djinns et hommes rassemblés"
+  },
+  {
+   "debut": 136,
+   "fin": 140,
+   "titre": "Des règles inventées sur les récoltes et le bétail"
+  },
+  {
+   "debut": 141,
+   "fin": 147,
+   "titre": "Ce qui est vraiment interdit"
+  },
+  {
+   "debut": 148,
+   "fin": 150,
+   "titre": "L'excuse des polythéistes"
+  },
+  {
+   "debut": 151,
+   "fin": 153,
+   "titre": "Les commandements d'Allah"
+  },
+  {
+   "debut": 154,
+   "fin": 157,
+   "titre": "Deux Livres pour guider"
+  },
+  {
+   "debut": 158,
+   "fin": 160,
+   "titre": "L'avertissement"
+  },
+  {
+   "debut": 161,
+   "fin": 165,
+   "titre": "La religion d'Ibrâhîm"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 20,
+   "fin": 20,
+   "contexte": "Al-Marâghî le compte parmi les versets révélés à Médine. Mais la plupart des savants disent la sourate mecquoise, et Al-Qurtubi ne cite pas ce verset parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 6) ; Tafsir al-Qurtubi (6:1)"
+  },
+  {
+   "debut": 23,
+   "fin": 23,
+   "contexte": "Al-Marâghî le compte parmi les versets révélés à Médine. Mais la plupart des savants disent la sourate mecquoise, et Al-Qurtubi ne cite pas ce verset parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 6) ; Tafsir al-Qurtubi (6:1)"
+  },
+  {
+   "debut": 91,
+   "fin": 91,
+   "contexte": "Un avis rapporté d'Ibn 'Abbas et de Qatâda dit qu'il fut révélé à Médine, à propos de deux juifs de cette ville. Mais la plupart des savants disent la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (6:1) ; Tafsir al-Marâghî (sourate 6)"
+  },
+  {
+   "debut": 93,
+   "fin": 93,
+   "contexte": "Ath-Tha'labî compte les versets 91 à 93 parmi ceux révélés à Médine. Mais la plupart des savants disent la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (6:1) ; Tafsir al-Marâghî (sourate 6)"
+  },
+  {
+   "debut": 114,
+   "fin": 114,
+   "contexte": "Al-Marâghî le compte parmi les versets révélés à Médine. Mais la plupart des savants disent la sourate mecquoise, et Al-Qurtubi ne cite pas ce verset parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 6) ; Tafsir al-Qurtubi (6:1)"
+  },
+  {
+   "debut": 141,
+   "fin": 141,
+   "contexte": "Un avis rapporté d'Ibn 'Abbas et de Qatâda dit qu'il fut révélé à Médine, à propos d'un compagnon, Thâbit ibn Qays. Mais la plupart des savants disent la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (6:1) ; Tafsir al-Marâghî (sourate 6)"
+  },
+  {
+   "debut": 151,
+   "fin": 153,
+   "contexte": "Ath-Tha'labî compte ces trois versets parmi ceux révélés à Médine. Mais la plupart des savants disent la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (6:1) ; Tafsir al-Marâghî (sourate 6)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des ténèbres, une seule lumière",
+     "texte": "Dans le texte arabe, le mot « ténèbres » est au pluriel et le mot « lumière » est au singulier. Ibn Kathir explique cette différence : la lumière est plus noble.\n\nIl ajoute qu'Allah Se loue Lui-même pour ce qu'Il a créé. Pourtant, certains Lui donnent des égaux.",
+     "source": "Tafsir Ibn Kathir (6:1)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quels sont ces deux termes ?",
+     "texte": "Le mot « ajal » veut dire un terme, une date fixée. Ce verset en cite deux.\n\nPour Sa'îd ibn Jubayr, Al-Hasan, Qatâda et d'autres, le premier terme est la mort et le second est l'au-delà. Un autre avis, rapporté d'Ibn 'Abbas et de Mujâhid, dit que le premier est la durée de ce monde, et le second la vie de chaque personne.\n\nAllah seul connaît le moment de l'Heure (7:187).",
+     "source": "Tafsir Ibn Kathir (6:2) ; Coran (7:187)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire : Allah dans les cieux et sur la terre ?",
+     "texte": "Ibn Kathir retient cette explication : Allah est Celui que l'on adore et que l'on invoque dans les cieux et sur la terre. Un autre verset a le même sens (43:84). Allah connaît aussi tout ce qui s'y passe.\n\nIbn Kathir précise que ce verset ne veut pas dire qu'Allah est présent en tout lieu : les savants sont d'accord pour rejeter cette idée. La même sourate dit qu'Il est au-dessus de Ses serviteurs (6:18).",
+     "source": "Tafsir Ibn Kathir (6:3) ; Coran (6:18 ; 43:84)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Nier ce que l'on touche de ses mains",
+     "texte": "Ibn Kathir explique que ce verset montre leur obstination. Même face à une preuve qu'ils voient et qu'ils touchent, ils la nieraient et l'appelleraient de la magie.\n\nIl cite un exemple semblable à la sourate 15. Même si une porte s'ouvrait dans le ciel et qu'ils y montaient, ils diraient qu'on les a ensorcelés (15:14-15).",
+     "source": "Tafsir Ibn Kathir (6:7) ; Coran (15:14-15)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi un homme, et pas un ange ?",
+     "texte": "Ibn 'Abbas explique qu'un ange ne viendrait à eux que sous la forme d'un homme, car les humains ne peuvent pas regarder les anges, à cause de leur lumière. Ces opposants seraient donc dans la même confusion qu'avec un messager humain.\n\nIbn Kathir y voit une miséricorde d'Allah. Il envoie aux hommes un messager qui leur ressemble, pour qu'ils puissent lui parler et apprendre de lui. Un autre verset dit que, si des anges habitaient la terre, leur messager serait un ange (17:95).",
+     "source": "Tafsir Ibn Kathir (6:9) ; Coran (17:95)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sa miséricorde l'emporte sur Sa colère",
+     "texte": "Ce verset dit qu'Allah S'est prescrit la miséricorde. Personne ne la Lui impose : Il l'a décidée Lui-même. Le Prophète ﷺ a dit qu'après avoir créé la création, Allah écrivit dans un livre, qui est auprès de Lui au-dessus du Trône, que Sa miséricorde l'emporte sur Sa colère.\n\nLe verset parle ensuite du Jour où Il rassemblera tous les hommes.",
+     "source": "Sahih al-Bukhari (3194) et Sahih Muslim (2751), d'après Abû Hurayra ; Tafsir Ibn Kathir (6:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'Allah donne, personne ne le retient",
+     "texte": "Ibn Kathir rapproche ce verset d'une parole du Prophète ﷺ. Il disait à Allah que personne ne peut empêcher ce qu'Il donne, ni donner ce qu'Il refuse. Un autre verset dit la même chose de Sa miséricorde (35:2).\n\nOn peut donc se soigner et compter sur Allah en même temps. Le Prophète ﷺ a dit qu'Allah n'a envoyé aucune maladie sans envoyer aussi son remède.",
+     "source": "Tafsir Ibn Kathir (6:17) ; Sahih al-Bukhari (844) et Sahih Muslim (593), d'après Al-Mughîra ibn Shu'ba ; Sahih al-Bukhari (5678), d'après Abû Hurayra ; Coran (35:2)"
+    }
+   ],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "al-qahir",
+    "al-uluw",
+    "al-hakim",
+    "al-khabir"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un message qui va au-delà de La Mecque",
+     "texte": "Ce verset parle des Mecquois, mais aussi de tous ceux que le Coran atteindra. Muhammad ibn Ka'b, un savant de la génération après les compagnons, l'explique ainsi : celui à qui le Coran parvient est comme quelqu'un qui aurait vu le Prophète ﷺ et lui aurait parlé.\n\nAr-Rabî' ibn Anas en tire une conduite : ceux qui suivent le Prophète ﷺ appellent comme il appelait et avertissent comme il avertissait.",
+     "source": "Tafsir Ibn Kathir (6:19)"
+    }
+   ],
+   "noms": [
+    "ash-shahid",
+    "al-ilah",
+    "al-wahid"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "D'où vient cette connaissance ?",
+     "texte": "Ibn Kathir explique que des gens du Livre de cette époque reconnaissaient ce que le Prophète ﷺ apportait, grâce aux récits qu'ils avaient reçus sur les messagers d'avant.\n\nCes messagers avaient annoncé sa venue, sa description, sa ville et le lieu où il émigrerait. L'image employée est celle d'un père qui reconnaît son enfant.",
+     "source": "Tafsir Ibn Kathir (6:20)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Jurer que l'on n'a rien fait",
+     "texte": "Le mot « fitna » a plusieurs sens en arabe. Ici, Ibn 'Abbas et Qatâda l'expliquent par leur excuse, leur défense.\n\nIbn 'Abbas raconte ce qui se passera ce Jour-là. En voyant que seuls ceux qui priaient entrent au Paradis, ces hommes nieront avoir associé des divinités à Allah. Allah fermera leur bouche, et leurs mains et leurs pieds témoigneront contre eux. La sourate 36 le dit aussi (36:65).",
+     "source": "Tafsir Ibn Kathir (6:23) ; Coran (36:65)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Écouter sans vouloir comprendre",
+     "texte": "Le mot « akinna » désigne des voiles, et le mot « waqr » une surdité. Ibn Kathir explique que ces hommes entendaient la récitation, mais que leur écoute ne leur servait à rien. Ils venaient discuter, en opposant le faux au vrai.\n\nLe Résumé de l'Exégèse précise que ce voile est la conséquence de leur entêtement.\n\nL'expression « légendes des anciens » est expliquée à la sourate 68 (68:15).",
+     "source": "Tafsir Ibn Kathir (6:25) ; Résumé de l'Exégèse (6:25) ; Coran (68:15)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux fautes en une",
+     "texte": "Deux verbes arabes se ressemblent dans ce verset : « yanhawna » (ils empêchent) et « yan'awna » (ils s'éloignent).\n\nIbn 'Abbas, Mujâhid, Qatâda et d'autres expliquent que ces hommes empêchaient les gens de suivre le Prophète ﷺ, et s'éloignaient eux-mêmes de lui. Ibn Kathir et At-Tabari retiennent ce sens.",
+     "source": "Tafsir Ibn Kathir (6:26)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un autre avis : Abû Tâlib",
+     "texte": "Il est rapporté que ce verset parle d'Abû Tâlib, l'oncle du Prophète ﷺ. Il empêchait les gens de faire du mal à son neveu, mais il ne le suivait pas dans sa religion. Ce récit est attribué à Ibn 'Abbas, mais sa chaîne passe par un homme qui n'est pas nommé.\n\nLa mort d'Abû Tâlib est racontée à la sourate 28 (28:56).",
+     "source": "Tafsir Ibn Kathir (6:26) ; Coran (28:56)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qu'ils cachaient ?",
+     "texte": "Ibn Kathir donne deux explications principales. Dans la première, ce qui apparaît est leur refus de croire, qu'ils auront d'abord nié (6:23). Dans la seconde, ils savaient au fond d'eux-mêmes que les messagers disaient vrai, mais ils montraient le contraire. Pharaon en est un exemple (27:14).\n\nPourquoi leur souhait de revenir sur terre n'est-il pas accepté ? Ibn Kathir explique qu'ils ne le font pas par amour de la foi, mais par peur du châtiment qu'ils voient.\n\nUn autre verset appelle les hommes à revenir à Allah avant ce moment (39:54).",
+     "source": "Tafsir Ibn Kathir (6:28) ; Coran (6:23 ; 27:14 ; 39:54)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce n'est pas lui qu'ils refusent",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Au fond, ses opposants ne le prennent pas pour un menteur : c'est la vérité qu'ils refusent, par obstination.\n\nAbû Sâlih et Qatâda disent qu'ils savaient qu'il était le Messager d'Allah, mais qu'ils le niaient. D'autres versets demandent au Prophète ﷺ de ne pas se consumer de tristesse pour eux (18:6 ; 35:8).",
+     "source": "Tafsir Ibn Kathir (6:33) ; Coran (18:6 ; 35:8)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une parole attribuée à Abû Jahl",
+     "texte": "Il est rapporté qu'Abû Jahl, un chef de Quraysh, dit au Prophète ﷺ : nous ne te traitons pas de menteur, nous refusons ce que tu apportes. Ce verset fut alors révélé.\n\nAl-Hâkim juge ce récit authentique. Mais At-Tirmidhi signale un défaut dans sa chaîne, et Adh-Dhahabî conteste le jugement d'Al-Hâkim.",
+     "source": "Sunan at-Tirmidhi (3064), d'après 'Ali ; Tafsir Ibn Kathir (6:33)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un tunnel ou une échelle",
+     "texte": "Le mot « nafaq » désigne un tunnel. Ibn 'Abbas explique que le Prophète ﷺ désirait vivement que tous les hommes croient et le suivent. Ce verset montre combien il tenait à leur foi.\n\nAllah lui apprend que, s'Il le voulait, Il les guiderait tous.\n\nLa sourate 17 explique pourquoi les miracles réclamés ne furent pas envoyés (17:59).",
+     "source": "Tafsir Ibn Kathir (6:35) ; Coran (17:59)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces morts ?",
+     "texte": "Ibn Kathir explique que ce mot est une image. Il désigne ceux dont le cœur est mort : ils n'entendent pas l'appel et n'y répondent pas, comme un corps sans vie.\n\nCeux qui répondent sont ceux qui écoutent et comprennent. La sourate 35 emploie la même image (35:22).",
+     "source": "Tafsir Ibn Kathir (6:36) ; Coran (35:22)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les animaux aussi forment des communautés",
+     "texte": "Le mot « umam » veut dire des communautés. Mujâhid explique que les animaux forment des espèces que l'on connaît par leurs noms. Ibn Kathir ajoute qu'Allah n'en oublie aucune : Il leur donne leur nourriture et connaît leur lieu de vie (11:6).\n\nSur leur rassemblement, il rapporte deux avis. Pour Ibn 'Abbas, il s'agit de leur mort. Pour d'autres, il s'agit de leur retour à la vie le Jour de la Résurrection. La sourate 81 en parle aussi (81:5).",
+     "source": "Tafsir Ibn Kathir (6:38) ; Coran (11:6 ; 81:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dans le danger, ils oublient leurs idoles",
+     "texte": "Ibn Kathir explique que, dans la détresse, les polythéistes de cette époque n'invoquaient plus qu'Allah. Leurs idoles sortaient de leur esprit.\n\nIl cite un verset semblable, qui parle du danger en mer (17:67). L'histoire de 'Ikrima, pris dans une tempête, est racontée à cet endroit de la sourate 17.",
+     "source": "Tafsir Ibn Kathir (6:41) ; Coran (17:67)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand tout s'ouvre devant eux",
+     "texte": "Ces peuples avaient oublié les rappels d'Allah. Pourtant, Il leur donna tout ce qu'ils voulaient. Le Prophète ﷺ a dit que si tu vois Allah donner à quelqu'un ce qu'il aime alors qu'il persiste dans ses péchés, c'est un piège qui avance peu à peu. Il récita ensuite ce verset. Ce piège est expliqué à la sourate 68 (68:44).\n\nLe mot « mublisûn », à la fin du verset, désigne ceux qui ont perdu tout espoir, selon Ibn 'Abbas.\n\nCe hadith parle de celui qui persiste dans ses péchés. Il ne dit pas que toute richesse est une punition.",
+     "source": "Musnad Ahmad (17311, jugé bon par les vérificateurs de l'édition), d'après 'Uqba ibn 'Âmir ; Tafsir Ibn Kathir (6:44) ; Coran (68:44)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que le Prophète ﷺ ne prétend pas",
+     "texte": "Ibn Kathir explique les trois phrases du verset. Le Prophète ﷺ ne dispose pas des trésors d'Allah. Il ne connaît de l'invisible que ce qu'Allah lui en apprend. Il n'est pas un ange : c'est un homme qui reçoit la révélation, et c'est un honneur. Il suit ce qui lui est révélé, sans s'en écarter.\n\nNûh (Noé) avait dit la même chose à son peuple (11:31).",
+     "source": "Tafsir Ibn Kathir (6:50) ; Coran (11:31)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Six compagnons que l'on voulait écarter",
+     "texte": "Sa'd ibn Abî Waqqâs raconte qu'ils étaient six avec le Prophète ﷺ. Il y avait Sa'd lui-même, Ibn Mas'ûd, Bilâl, un homme de la tribu de Hudhayl et deux autres.\n\nDes polythéistes demandèrent au Prophète ﷺ de les éloigner. Ce verset fut révélé : Allah prit la défense de ces croyants.\n\nL'invocation « matin et soir » désigne les prières obligatoires, selon Mujâhid, Al-Hasan et Qatâda.",
+     "source": "Sahih Muslim (2413), d'après Sa'd ibn Abî Waqqâs ; Tafsir Ibn Kathir (6:52)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-wajh"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Juger la vérité au rang de ceux qui la suivent",
+     "texte": "Ibn Kathir explique qu'au début, la plupart de ceux qui suivaient le Prophète ﷺ étaient des gens modestes : hommes, femmes et esclaves. Des notables de Quraysh se moquaient d'eux. Ils disaient que, si cette voie était bonne, Allah n'aurait pas choisi ces gens avant eux.\n\nIbn Kathir répond par une parole du Prophète ﷺ : Allah ne regarde pas l'apparence des gens, mais leurs cœurs et leurs actes.\n\nLe peuple de Nûh (Noé) faisait le même reproche (11:27).",
+     "source": "Tafsir Ibn Kathir (6:53) ; Sahih Muslim (2564), d'après Abû Hurayra ; Coran (11:27)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La porte reste ouverte",
+     "texte": "Le Prophète ﷺ reçoit l'ordre d'accueillir ces croyants avec le salut, pour les honorer.\n\nIbn Kathir explique que le mot « ignorance » ne vise pas un manque d'instruction. D'anciens savants disaient que toute personne qui désobéit à Allah agit en ignorant. La sourate 12 l'explique aussi (12:89).\n\nSe repentir, selon Ibn Kathir, c'est quitter la faute, décider de ne plus y revenir et corriger sa conduite.",
+     "source": "Tafsir Ibn Kathir (6:54) ; Coran (12:89)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même une feuille qui tombe",
+     "texte": "Le Prophète ﷺ a dit que les clés de l'invisible sont cinq, et qu'Allah seul les connaît. Elles sont présentées à la sourate 72 (72:26).\n\nIbn Kathir s'arrête sur l'image de la feuille qui tombe. Si Allah connaît même le mouvement des choses sans vie, Il connaît à plus forte raison celui des êtres vivants et les actes des hommes.",
+     "source": "Sahih al-Bukhari (4627), d'après Ibn 'Umar ; Tafsir Ibn Kathir (6:59) ; Coran (72:26)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le sommeil, une petite mort",
+     "texte": "Le verbe arabe employé pour le sommeil est le même que pour la mort : « yatawaffâ », qui veut dire reprendre. Ibn Kathir parle de « petite mort ».\n\nUn autre verset l'explique : Allah reprend les âmes au moment de la mort, et aussi pendant le sommeil. Il renvoie celles des dormeurs jusqu'au terme fixé pour chacune (39:42).\n\nMujâhid et Qatâda expliquent la suite du verset : Il vous réveille pendant le jour.",
+     "source": "Tafsir Ibn Kathir (6:60) ; Coran (39:42)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des anges qui veillent",
+     "texte": "Ibn Kathir distingue deux tâches pour les anges cités ici. Certains protègent la personne (13:11). D'autres notent ses actes (82:10-12). La sourate 50 en parle aussi (50:18).\n\nQuand le terme d'une personne arrive, d'autres anges reprennent son âme. Ibn 'Abbas explique qu'ils aident l'ange de la mort. Ibn Kathir précise qu'ils prennent soin de cette âme et la portent là où Allah l'a décidé.",
+     "source": "Tafsir Ibn Kathir (6:61) ; Coran (13:11 ; 50:18 ; 82:10-12)"
+    }
+   ],
+   "noms": [
+    "al-qahir",
+    "al-uluw"
+   ]
+  },
+  "62": {
+   "interet": [],
+   "noms": [
+    "al-mawla",
+    "al-haqq"
+   ]
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Perdu dans le désert ou en pleine mer",
+     "texte": "Ibn Kathir explique que les « ténèbres » sont ici les dangers du voyage : se perdre dans le désert, ou être pris en mer quand le vent se lève.\n\nDans ces moments, les polythéistes invoquent Allah à voix haute et en secret, et promettent d'être reconnaissants. Le verset suivant leur rappelle qu'une fois sauvés, ils reviennent à leurs idoles (6:64).",
+     "source": "Tafsir Ibn Kathir (6:63) ; Coran (6:64)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ demande protection",
+     "texte": "Jâbir raconte ce que fit le Prophète ﷺ quand ce verset fut révélé. Pour le châtiment venu d'en haut, puis pour celui venu d'en bas, il demanda la protection d'Allah. Pour la division entre les hommes, il dit que c'était moins dur.\n\nMujâhid et d'autres expliquent ces mots : d'en haut, ce sont des pierres ; d'en bas, c'est la terre qui engloutit.\n\nDans un autre hadith, le Prophète ﷺ dit qu'il a demandé à Allah trois choses pour sa communauté. Allah lui en accorda deux : qu'elle ne soit pas détruite par la famine, ni par la noyade. Il ne lui accorda pas la troisième : qu'il n'y ait pas de violence entre ses membres.",
+     "source": "Sahih al-Bukhari (4628), d'après Jâbir ; Sahih Muslim (2890), d'après Sa'd ibn Abî Waqqâs ; Tafsir Ibn Kathir (6:65)"
+    }
+   ],
+   "noms": [
+    "al-qaadir"
+   ]
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quitter une assemblée qui se moque",
+     "texte": "Ibn Kathir explique que cette règle concerne chaque musulman. Celui qui est assis avec des gens qui se moquent des versets d'Allah se lève et quitte le groupe. Il peut revenir quand ils changent de sujet. S'il a oublié cet ordre, il se lève dès qu'il s'en souvient.\n\nUne sourate révélée plus tard à Médine rappelle cette même règle (4:140).",
+     "source": "Tafsir Ibn Kathir (6:68) ; Coran (4:140)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot aux sens proches",
+     "texte": "Le mot arabe « tubsal » est rare. Ibn 'Abbas, Mujâhid et d'autres l'expliquent par « être livré à sa perte ». Qatâda dit « être retenu ». Ibn Zayd dit « devoir répondre de ses actes ».\n\nIbn Kathir trouve ces sens proches. Il les relie à un verset de la sourate 74 : chacun est retenu par ce qu'il a fait (74:38).",
+     "source": "Tafsir Ibn Kathir (6:70) ; Coran (74:38)"
+    }
+   ],
+   "noms": []
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'image du voyageur perdu",
+     "texte": "As-Suddî raconte que des polythéistes demandaient aux croyants de revenir à leur ancienne religion. Le verset répond par une image. Un homme voyage avec des compagnons, sur le bon chemin. Les démons l'égarent, et il ne sait plus où aller.\n\nSes compagnons l'appellent vers eux, mais il ne les rejoint pas. Celui qui abandonne la vérité après l'avoir connue ressemble à ce voyageur.",
+     "source": "Tafsir Ibn Kathir (6:71)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que la Corne ?",
+     "texte": "Un bédouin, c'est-à-dire un Arabe du désert, demanda au Prophète ﷺ ce qu'est « as-Sûr ». Le Prophète ﷺ répondit que c'est une corne dans laquelle on souffle. Ibn Kathir explique que l'ange Isrâfîl y soufflera quand Allah le lui ordonnera.\n\nIbn Kathir parle aussi d'un long récit qui donne beaucoup de détails sur ce moment. Il le juge très étrange et n'en accepte pas certains passages.\n\nLes deux souffles sont présentés à la sourate 36 (36:49-51).",
+     "source": "Sunan Abî Dâwûd (4742, jugé authentique par Al-Albani), d'après 'Abdullâh ibn 'Amr ; Tafsir Ibn Kathir (6:73) ; Coran (36:49-51)"
+    }
+   ],
+   "noms": [
+    "al-aalim",
+    "al-hakim",
+    "al-khabir"
+   ]
+  },
+  "74": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Âzar, le père d'Ibrâhîm",
+     "texte": "Ce verset donne au père d'Ibrâhîm (Abraham) le nom d'Âzar. Les spécialistes des généalogies l'appellent Târih. At-Tabari retient le nom d'Âzar. Il explique que cet homme pouvait avoir deux noms, ou un nom et un surnom. Ibn Kathir trouve cette explication bonne.\n\nLe Prophète ﷺ l'appelle aussi Âzar dans un hadith, présenté à la sourate 26 (26:87). La douceur d'Ibrâhîm quand il parle à son père est expliquée à la sourate 19 (19:42).",
+     "source": "Tafsir Ibn Kathir (6:74) ; Sahih al-Bukhari (3350), d'après Abû Hurayra ; Coran (19:42 ; 26:87)"
+    }
+   ],
+   "noms": []
+  },
+  "76": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ibrâhîm croyait-il que l'astre était son Seigneur ?",
+     "texte": "Ibn Kathir répond que non. Ibrâhîm discute avec son peuple, qui adorait des astres. Il part de leurs propres paroles pour montrer leur erreur : ce qui disparaît ne peut pas être un dieu.\n\nAllah avait déjà donné à Ibrâhîm la droiture (21:51). Le Coran dit aussi qu'il n'a pas été du nombre des polythéistes (6:161). À la fin de la scène, Ibrâhîm rejette ce que son peuple associe à Allah (6:78).\n\nUn autre avis, rapporté d'Ibn 'Abbas et retenu par At-Tabari, y voit une réflexion d'Ibrâhîm. Ibn Kathir ne le suit pas.",
+     "source": "Tafsir Ibn Kathir (6:79) ; Coran (6:78 ; 6:161 ; 21:51)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui inquiéta les compagnons",
+     "texte": "Quand ce verset fut révélé, les compagnons s'inquiétèrent du mot « zulm », qui veut dire l'injustice. Ils se demandèrent qui n'avait jamais été injuste envers lui-même.\n\nLe Prophète ﷺ leur expliqua qu'il ne s'agissait pas de cela. Dans ce verset, l'injustice est le fait d'associer une divinité à Allah. Il cita la parole de Luqmân à son fils (31:13).",
+     "source": "Sahih al-Bukhari (4629), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (6:82) ; Coran (31:13)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "84": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La descendance de qui ?",
+     "texte": "Ce verset parle de « sa » descendance. S'agit-il de celle de Nûh (Noé) ou de celle d'Ibrâhîm (Abraham) ? Ibn Kathir trouve plus clair le premier sens, retenu par At-Tabari : Nûh est le dernier nom cité avant ce mot.\n\nLe second sens est possible, car tout ce passage parle d'Ibrâhîm. Mais Lût (Loth), cité plus loin (6:86), est son neveu, et non son descendant. Ibn Kathir répond que la langue arabe permet de l'inclure avec les autres.\n\nIl ajoute que 'Îsâ (Jésus), cité au verset 85, se rattache à cette lignée par sa mère Maryam (Marie), car il n'a pas de père.",
+     "source": "Tafsir Ibn Kathir (6:84) ; Coran (6:85-86)"
+    }
+   ],
+   "noms": []
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une supposition, pas un reproche",
+     "texte": "Ce verset parle de ce qui arriverait si ces prophètes associaient des divinités à Allah. Ibn Kathir explique qu'une phrase avec « si » ne veut pas dire que la chose arrive.\n\nElle sert à montrer combien cette faute est grave. Le Coran emploie la même tournure pour le Prophète ﷺ (39:65).",
+     "source": "Tafsir Ibn Kathir (6:88) ; Coran (39:65)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui refuse, et qui accepte ?",
+     "texte": "Le mot « ceux-ci » désigne les Mecquois qui refusaient de croire, selon Ibn 'Abbas, Qatâda et d'autres. Ibn Kathir étend le sens à tous ceux qui refusent ces bienfaits.\n\nLes gens à qui ces bienfaits sont confiés sont, selon lui, les Émigrés (les croyants partis de La Mecque), les Auxiliaires (les croyants de Médine qui les ont accueillis) et tous ceux qui les suivent jusqu'au Jour de la Résurrection.",
+     "source": "Tafsir Ibn Kathir (6:89)"
+    }
+   ],
+   "noms": []
+  },
+  "90": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ suit leur exemple",
+     "texte": "Mujâhid demanda à Ibn 'Abbas s'il faut se prosterner en lisant la sourate 38. Ibn 'Abbas répondit oui.\n\nIl récita ce passage et expliqua que le Prophète ﷺ fait partie de ceux qui ont reçu l'ordre de suivre l'exemple de ces prophètes. Or Dâwûd (David), cité ici, s'était prosterné.\n\nCette prosternation est présentée à la sourate 38 (38:24).",
+     "source": "Sahih al-Bukhari (4632), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (6:90) ; Coran (38:24)"
+    }
+   ],
+   "noms": []
+  },
+  "91": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a dit cela ?",
+     "texte": "Ibn 'Abbas et Mujâhid disent que cette parole vient de Quraysh. D'autres l'attribuent à des juifs de cette époque.\n\nIbn Kathir retient le premier avis, comme At-Tabari. Il donne deux raisons : le verset est mecquois, et les juifs ne niaient pas qu'Allah ait révélé des livres. Les Mecquois, eux, trouvaient étrange qu'un homme soit envoyé comme messager (10:2 ; 17:94).",
+     "source": "Tafsir Ibn Kathir (6:91) ; Coran (10:2 ; 17:94)"
+    }
+   ],
+   "noms": []
+  },
+  "92": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La Mère des cités",
+     "texte": "L'expression « Umm al-Qurâ » veut dire « la Mère des cités ». Elle désigne La Mecque.\n\n« Ceux qui sont autour d'elle » désigne, pour Ibn Kathir, les tribus arabes et tous les autres peuples, arabes ou non. Il cite plusieurs versets qui disent que le message s'adresse à tous (6:19 ; 25:1).\n\nL'envoi du Prophète ﷺ à tous les hommes est expliqué à la sourate 7 (7:158).",
+     "source": "Tafsir Ibn Kathir (6:92) ; Coran (6:19 ; 7:158 ; 25:1)"
+    }
+   ],
+   "noms": []
+  },
+  "93": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un faux prophète : Musaylima",
+     "texte": "Il est rapporté que ce verset fut révélé au sujet de Musaylima, un homme qui se prétendait prophète. C'est l'avis de 'Ikrima et de Qatâda, deux savants venus après les compagnons. Ils n'ont pas assisté à la révélation de ce verset.\n\nLe Résumé de l'Exégèse donne un sens large : le verset vise toute personne qui prétend avoir reçu une révélation alors qu'elle n'a rien reçu.",
+     "source": "Tafsir Ibn Kathir (6:93) ; Résumé de l'Exégèse (6:93)"
+    }
+   ],
+   "noms": []
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Revenir seul, comme au premier jour",
+     "texte": "Ibn Kathir explique que ces polythéistes reviendront sans leurs biens. Leurs idoles, sur lesquelles ils comptaient, ne seront pas avec eux. La sourate 18 emploie une image proche (18:48).\n\nIl cite aussi un hadith sur ce qui reste à l'homme de ses biens. Ce hadith est présenté à la sourate 102 (102:1).",
+     "source": "Tafsir Ibn Kathir (6:94) ; Coran (18:48 ; 102:1)"
+    }
+   ],
+   "noms": []
+  },
+  "95": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le vivant qui sort du mort",
+     "texte": "Le mot « fâliq » veut dire « celui qui fend ». Allah fend la graine et le noyau dans la terre, et la plante en sort. Ibn Kathir explique que la graine ressemble à une chose sans vie, alors que la plante est vivante.\n\nIl rapporte d'autres exemples donnés par des savants : la poule et l'œuf, ou un enfant pieux né d'un parent qui ne l'est pas, et l'inverse. Tous ces exemples vont dans le même sens.",
+     "source": "Tafsir Ibn Kathir (6:95)"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un calcul précis",
+     "texte": "Le mot « husbân » vient de l'idée de compter. Ibn Kathir explique que le soleil et la lune suivent un calcul fixé, qui ne se dérègle pas. De là viennent la longueur des jours et des nuits, et le retour des saisons. La sourate 10 dit que cela permet aux hommes de compter les années (10:5).\n\nIbn Kathir remarque aussi que le Coran termine souvent ce genre de passage par les deux noms d'Allah cités ici : le Tout-Puissant et l'Omniscient.",
+     "source": "Tafsir Ibn Kathir (6:96) ; Coran (10:5)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une demeure et un dépôt",
+     "texte": "Ce verset emploie deux mots : « mustaqarr », un lieu où l'on demeure, et « mustawda' », un lieu où l'on est déposé.\n\nPour Ibn 'Abbas, Mujâhid, Qatâda et beaucoup d'autres, le premier est le ventre de la mère, et le second est le corps du père, avant la conception. Ibn Kathir retient cet avis. D'autres savants ont donné des explications différentes.\n\nCes deux mots se trouvent aussi à la sourate 11, avec un autre sens (11:6).",
+     "source": "Tafsir Ibn Kathir (6:98) ; Coran (11:6)"
+    }
+   ],
+   "noms": []
+  },
+  "99": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Semblables, et pourtant différents",
+     "texte": "Qatâda et d'autres expliquent que ces arbres se ressemblent par leurs feuilles, mais que leurs fruits diffèrent par la forme et le goût.\n\nCe verset invite à regarder le fruit quand il se forme, puis quand il mûrit. Ibn Kathir y voit une invitation à réfléchir : ce qui était du bois devient du raisin ou des dattes. Un verset de la sourate 13 parle aussi de plantes arrosées par la même eau, mais aux goûts différents (13:4).",
+     "source": "Tafsir Ibn Kathir (6:99) ; Coran (13:4)"
+    }
+   ],
+   "noms": []
+  },
+  "100": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Adorer les djinns sans le savoir ?",
+     "texte": "Les polythéistes de cette époque adoraient des idoles. Pourquoi le verset parle-t-il des djinns ? Ibn Kathir répond qu'ils adoraient ces idoles en obéissant aux djinns, qui les y poussaient. Il cite un verset où Allah rappelle aux hommes de ne pas adorer Satan (36:60).\n\nDes polythéistes arabes disaient aussi que les anges étaient les filles d'Allah. Cette croyance est expliquée à la sourate 53 (53:21).",
+     "source": "Tafsir Ibn Kathir (6:100) ; Coran (36:60 ; 53:21)"
+    }
+   ],
+   "noms": []
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Créer sans modèle",
+     "texte": "Le mot « badî' » désigne Celui qui crée sans suivre aucun modèle. C'est l'explication de Mujâhid et d'As-Suddî.\n\nIbn Kathir explique ensuite l'argument du verset. Un enfant vient de deux êtres qui se ressemblent. Or rien ne ressemble à Allah, et tout ce qui existe est Sa création. Il n'a donc ni compagne ni enfant. La sourate 19 répond aussi à cette idée (19:88-93).",
+     "source": "Tafsir Ibn Kathir (6:101) ; Coran (19:88-93)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "102": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ilah",
+    "al-khaliq",
+    "al-wakil"
+   ]
+  },
+  "103": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Voir n'est pas embrasser du regard",
+     "texte": "Le verbe arabe employé ici est « adraka », atteindre ou saisir entièrement. Ibn Kathir explique que ce verset ne nie pas toute vision d'Allah. Personne ne Le voit dans ce monde. Dans l'au-delà, les croyants Le verront (75:22-23), mais aucun regard ne peut saisir toute Sa grandeur.\n\nLa demande de Mûsâ (Moïse) de voir Allah est expliquée à la sourate 7 (7:143).",
+     "source": "Tafsir Ibn Kathir (6:103) ; Coran (7:143 ; 75:22-23)"
+    }
+   ],
+   "noms": [
+    "al-latif",
+    "al-khabir"
+   ]
+  },
+  "105": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tu as étudié, disaient-ils",
+     "texte": "Le mot « darasta » veut dire « tu as étudié ». Ibn 'Abbas, Mujâhid et d'autres expliquent que des opposants accusaient le Prophète ﷺ d'avoir appris ces récits auprès des gens du Livre.\n\nIbn Kathir rapproche ce verset d'une accusation semblable dans la sourate 25 (25:4-5), où la réponse est donnée.",
+     "source": "Tafsir Ibn Kathir (6:105) ; Coran (25:4-5)"
+    }
+   ],
+   "noms": []
+  },
+  "106": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ilah"
+   ]
+  },
+  "108": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Renoncer à une parole qui provoque pire",
+     "texte": "Ibn Kathir tire de ce verset une règle : on renonce à une chose qui a une utilité si elle entraîne un mal plus grand. Dans ce verset, insulter les idoles pousserait leurs adorateurs à insulter Allah.\n\nIl cite un hadith qui suit la même idée. Le Prophète ﷺ a dit que maudire ses parents fait partie des plus grands péchés. On lui demanda comment un homme pourrait maudire ses propres parents. Il répondit : il insulte le père d'un autre, qui insulte alors son père et sa mère.",
+     "source": "Tafsir Ibn Kathir (6:108) ; Sahih al-Bukhari (5973) et Sahih Muslim (90), d'après 'Abdullâh ibn 'Amr"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une réponse à des insultes",
+     "texte": "Il est rapporté que des musulmans insultaient les idoles des polythéistes, et que ceux-ci répondaient en insultant Allah. Ce verset fut alors révélé.\n\nCe récit vient de Qatâda, un savant venu après les compagnons : il n'a pas assisté à cette scène.",
+     "source": "Tafsir Ibn Kathir (6:108)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "109": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Ils promettent de croire",
+     "texte": "Il est rapporté que des Mecquois rappelèrent au Prophète ﷺ les miracles de Mûsâ (Moïse), de 'Îsâ (Jésus) et de Sâlih. Ils lui demandèrent de changer en or la colline d'As-Safâ et jurèrent de le suivre. Ce récit vient de Muhammad ibn Ka'b, un savant venu après les compagnons. Ibn Kathir précise que d'autres récits vont dans le même sens.\n\nUn récit plus sûr sur cette demande, d'après Ibn 'Abbas, est présenté à la sourate 17 (17:59).",
+     "source": "Tafsir Ibn Kathir (6:109) ; Coran (17:59)"
+    }
+   ],
+   "noms": []
+  },
+  "111": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même si tout venait devant eux",
+     "texte": "Le mot « qubulan » a deux explications. Pour Ibn 'Abbas et Qatâda, il veut dire « en face, devant leurs yeux ». Pour Mujâhid, il veut dire « groupe après groupe » : chaque peuple viendrait leur dire que les messagers ont dit vrai.\n\nIbn Kathir explique que ce verset répond à leur serment (6:109). Même devant ces signes, ces opposants ne croiraient pas, sauf si Allah le veut.",
+     "source": "Tafsir Ibn Kathir (6:111) ; Coran (6:109)"
+    }
+   ],
+   "noms": []
+  },
+  "112": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des démons parmi les hommes ?",
+     "texte": "Ibn Kathir explique que le mot « shaytân » s'emploie pour un être qui s'écarte du bien, qu'il soit djinn ou homme. Il cite un hadith : le Prophète ﷺ dit à Abû Dharr de demander protection contre les démons des djinns et des hommes. Abû Dharr demanda s'il y en avait parmi les hommes. Le Prophète ﷺ répondit oui. Des chaînes de ce hadith sont faibles, mais Ibn Kathir juge qu'elles se renforcent entre elles.\n\nL'expression « zukhruf al-qawl » désigne une parole embellie, qui trompe celui qui l'écoute.\n\nLa sourate 114 parle aussi de ce sujet (114:6).",
+     "source": "Tafsir Ibn Kathir (6:112) ; Coran (114:6)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "114": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ a-t-il douté ?",
+     "texte": "Non. Ibn Kathir explique que la fin du verset ne dit pas que le Prophète ﷺ a douté. Il la rapproche d'un verset de la sourate 10, construit avec « si » (10:94) : une telle phrase ne veut pas dire que la chose est arrivée.\n\nLes gens du Livre cités ici sont ceux qui savaient, grâce aux annonces de leurs prophètes, que le Coran vient d'Allah.",
+     "source": "Tafsir Ibn Kathir (6:114) ; Coran (10:94)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hakam"
+   ]
+  },
+  "115": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Vraie et juste",
+     "texte": "Qatâda explique les deux mots du verset : ce qu'Allah dit est vrai, et ce qu'Il juge est juste.\n\nIbn Kathir développe : tout ce qu'Allah annonce est vrai, et tout ce qu'Il ordonne est juste. Ce qu'Il interdit contient un mal. Il cite un verset de la sourate 7 : le Prophète ﷺ permet les bonnes choses et interdit les mauvaises (7:157).",
+     "source": "Tafsir Ibn Kathir (6:115) ; Coran (7:157)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "116": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Estimer sans savoir",
+     "texte": "Le verbe « kharasa » veut dire estimer à vue d'œil. Les Arabes l'employaient pour celui qui regarde un palmier et estime la quantité de dattes. Ibn Kathir explique que les gens dont parle ce verset n'ont pas de certitude : ils suivent des suppositions.\n\nIl cite un verset de la sourate 12 qui dit que la plupart des hommes ne croiront pas, même si le Prophète ﷺ le désire vivement (12:103).",
+     "source": "Tafsir Ibn Kathir (6:116) ; Coran (12:103)"
+    }
+   ],
+   "noms": []
+  },
+  "118": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que mangeaient les polythéistes",
+     "texte": "Ibn Kathir explique que ce verset permet aux croyants de manger les bêtes égorgées au nom d'Allah.\n\nIl l'oppose aux pratiques des polythéistes de cette époque. Ils mangeaient des bêtes trouvées mortes, et d'autres égorgées sur des pierres dressées pour leurs idoles.",
+     "source": "Tafsir Ibn Kathir (6:118)"
+    }
+   ],
+   "noms": []
+  },
+  "120": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "En public comme en secret",
+     "texte": "Mujâhid et Qatâda expliquent que ce verset vise la désobéissance en public et en secret, petite ou grande. D'autres savants citent des fautes précises. Ibn Kathir répond que le verset est général et les comprend toutes.\n\nIl cite un hadith : An-Nawwâs ibn Sam'ân interrogea le Prophète ﷺ sur le péché. Il répondit que le péché est ce qui te gêne dans ton cœur, et que tu n'aimerais pas que les gens découvrent.",
+     "source": "Tafsir Ibn Kathir (6:120) ; Sahih Muslim (2553), d'après An-Nawwâs ibn Sam'ân"
+    }
+   ],
+   "noms": []
+  },
+  "121": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un argument pour semer le doute",
+     "texte": "Ibn 'Abbas raconte que des opposants disaient aux musulmans : vous ne mangez pas ce qu'Allah a tué, c'est-à-dire la bête morte, mais vous mangez ce que vous avez égorgé vous-mêmes. Ce verset fut alors révélé.\n\nIbn Kathir juge cette version authentique. Une autre version dit que cette parole venait de juifs. Il ne la retient pas : la sourate est mecquoise, et les juifs ne permettent pas de manger une bête morte.",
+     "source": "Sunan Abî Dâwûd (2818, jugé authentique par Al-Albani), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (6:121)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'on oublie de dire le nom d'Allah ?",
+     "texte": "Ibn Kathir rapporte trois avis de savants.\n\nPour les uns, la bête n'est pas permise, même en cas d'oubli.\n\nPour Ash-Shâfi'î, dire le nom d'Allah est recommandé : la bête reste permise, sauf si elle a été égorgée au nom d'un autre qu'Allah.\n\nPour Abû Hanîfa, et selon l'avis connu de Mâlik et d'Ahmad, l'oubli est pardonné. Mais si le nom d'Allah n'est pas dit volontairement, la bête n'est pas permise.",
+     "source": "Tafsir Ibn Kathir (6:121)"
+    }
+   ],
+   "noms": []
+  },
+  "122": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui est cet homme revenu à la vie ?",
+     "texte": "Des savants ont cité des noms. L'homme revenu à la vie serait 'Umar ibn al-Khattâb, ou 'Ammâr ibn Yâsir, et l'homme resté dans les ténèbres serait Abû Jahl. Ibn Kathir retient un autre avis : ce verset est général et parle de tout croyant et de tout mécréant.\n\nPour Ibn 'Abbas, la lumière est le Coran. Pour As-Suddî, c'est l'islam. Ibn Kathir juge les deux explications justes.\n\nLa sourate 35 emploie la même image (35:22).",
+     "source": "Tafsir Ibn Kathir (6:122) ; Coran (35:22)"
+    }
+   ],
+   "noms": []
+  },
+  "123": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des chefs contre les messagers",
+     "texte": "Le mot « akâbir » désigne les notables, ceux qui dirigent, selon Mujâhid et Qatâda.\n\nIbn Kathir explique que le Prophète ﷺ n'est pas le seul à avoir eu de tels adversaires. Les messagers d'avant lui ont connu la même épreuve, et la fin leur a été favorable. La sourate 34 parle aussi de gens riches qui rejetaient les messagers (34:34-35).",
+     "source": "Tafsir Ibn Kathir (6:123) ; Coran (34:34-35)"
+    }
+   ],
+   "noms": []
+  },
+  "124": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi lui, et pas un chef ?",
+     "texte": "Des notables voulaient recevoir eux-mêmes ce que les messagers avaient reçu. Ibn Kathir rapproche ce verset d'un autre : ils demandaient pourquoi le Coran n'était pas descendu sur un homme important de La Mecque ou de Tâ'if (43:31). Ils connaissaient pourtant la famille du Prophète ﷺ et son honnêteté.\n\nLe Prophète ﷺ a dit qu'Allah a choisi Kinâna parmi les descendants d'Ismâ'îl (Ismaël), Quraysh parmi Kinâna, les Banû Hâshim parmi Quraysh, et qu'Il l'a choisi parmi les Banû Hâshim.",
+     "source": "Tafsir Ibn Kathir (6:124) ; Sahih Muslim (2276), d'après Wâthila ibn al-Asqa' ; Coran (43:31)"
+    }
+   ],
+   "noms": []
+  },
+  "125": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un arbre que rien n'atteint",
+     "texte": "Le verset emploie le mot « haraj » pour un cœur étroit. Ibn Kathir rapporte que 'Umar ibn al-Khattâb interrogea un bédouin, c'est-à-dire un Arabe du désert, sur un mot de la même famille. Le bédouin répondit que c'est un arbre entouré d'autres arbres, que les troupeaux ne peuvent pas atteindre. 'Umar compara cet arbre au cœur de l'hypocrite : aucun bien n'y arrive.\n\nLe Résumé de l'Exégèse précise que ce cœur est étroit parce qu'il refuse la vérité.\n\nL'expression « ouvrir la poitrine » est expliquée à la sourate 94 (94:1).",
+     "source": "Tafsir Ibn Kathir (6:125) ; Résumé de l'Exégèse (6:125) ; Coran (94:1)"
+    }
+   ],
+   "noms": [
+    "al-hidayah",
+    "al-irada"
+   ]
+  },
+  "127": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-wali"
+   ]
+  },
+  "128": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quel profit entre djinns et hommes ?",
+     "texte": "Ibn Jurayj donne un exemple d'avant l'islam. Un voyageur qui s'arrêtait dans une vallée demandait la protection du chef des djinns de ce lieu. Al-Hasan al-Basrî explique ce profit autrement : les djinns ordonnaient, et les hommes obéissaient.\n\nIbn Kathir ajoute ce que les djinns y gagnaient : les hommes les honoraient en leur demandant de l'aide.\n\nLa coutume du voyageur est expliquée à la sourate 72 (72:6).",
+     "source": "Tafsir Ibn Kathir (6:128) ; Coran (72:6)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "129": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Injustes entre eux",
+     "texte": "Le verbe « nuwallî » a reçu plusieurs explications. Pour Qatâda, Allah rapproche les gens selon leurs actes : le croyant est proche du croyant, et le mécréant du mécréant. At-Tabari retient cet avis.\n\nPour Ibn Zayd, il s'agit des djinns injustes qui ont de l'emprise sur des hommes injustes.",
+     "source": "Tafsir Ibn Kathir (6:129)"
+    }
+   ],
+   "noms": []
+  },
+  "130": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Y a-t-il eu des messagers parmi les djinns ?",
+     "texte": "Pour Mujâhid, Ibn Jurayj et beaucoup d'autres savants, les messagers étaient tous des hommes. Ibn 'Abbas dit que les djinns ont eu des avertisseurs, et non des messagers. Ad-Dahhâk pense le contraire : il s'appuie sur ce verset pour dire que des djinns ont été messagers.\n\nIbn Kathir retient le premier avis. Pour lui, « parmi vous » s'adresse aux deux groupes ensemble, sans dire que chacun a eu les siens. La sourate 46 raconte que des djinns écoutèrent le Coran, puis retournèrent avertir leur peuple (46:29).",
+     "source": "Tafsir Ibn Kathir (6:130) ; Coran (46:29)"
+    }
+   ],
+   "noms": []
+  },
+  "131": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux façons de lire un mot",
+     "texte": "Le mot « bi-zulm », qui veut dire « par injustice », se comprend de deux façons. Dans la première, Allah ne détruit pas une cité pour l'injustice de ses habitants avant de les avoir avertis. Dans la seconde, les détruire sans les avertir serait une injustice, et Allah n'est pas injuste.\n\nIbn Kathir trouve la première explication plus forte, comme At-Tabari. Ce sujet est expliqué à la sourate 17 (17:15).",
+     "source": "Tafsir Ibn Kathir (6:131) ; Coran (17:15)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "133": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ghani"
+   ]
+  },
+  "136": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un partage qui n'était pas égal",
+     "texte": "Ibn 'Abbas décrit cette coutume d'avant l'islam. Des Arabes mettaient de côté une part de leurs récoltes pour Allah et une autre pour leurs idoles. Si un peu de la part d'Allah tombait dans celle des idoles, ils l'y laissaient. Si un peu de la part des idoles tombait dans celle d'Allah, ils la reprenaient pour les idoles.\n\nIbn Kathir relève deux fautes : ce partage est faux dès le départ, car tout appartient à Allah, et ils n'ont même pas été justes dans leur propre partage.",
+     "source": "Tafsir Ibn Kathir (6:136)"
+    }
+   ],
+   "noms": []
+  },
+  "137": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces associés ?",
+     "texte": "Le mot « associés » désigne ici les démons, selon Mujâhid. Ils poussaient des polythéistes d'avant l'islam à tuer leurs enfants. Ibn Kathir cite deux raisons : la peur de la pauvreté et, pour les filles, la peur de la honte. Allah a interdit cet acte.\n\nCette coutume est présentée à la sourate 81, avec l'histoire d'un homme qui sauvait des petites filles (81:8).",
+     "source": "Tafsir Ibn Kathir (6:137) ; Coran (81:8)"
+    }
+   ],
+   "noms": []
+  },
+  "138": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot hijr",
+     "texte": "Le mot « hijr » veut dire « interdit », selon Ibn 'Abbas et d'autres. Ces hommes d'avant l'islam mettaient des bêtes et des récoltes à part, et décidaient qui pouvait en manger. As-Suddî explique que certaines bêtes ne devaient pas être montées. Ibn Kathir précise qu'ils attribuaient ces règles à Allah, alors qu'Il ne les avait pas permises (5:103).\n\nLes noms de ces bêtes sont expliqués à la sourate 10 (10:59).",
+     "source": "Tafsir Ibn Kathir (6:138) ; Coran (5:103 ; 10:59)"
+    }
+   ],
+   "noms": []
+  },
+  "139": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Permis aux hommes, interdit aux femmes",
+     "texte": "Pour Ibn 'Abbas, « ce qui est dans le ventre » de ces bêtes désigne le lait. Dans cette coutume d'avant l'islam, les hommes le buvaient et l'interdisaient aux femmes.\n\nSi la bête mettait bas un mâle, on l'égorgeait pour les hommes seuls. Si le petit était mort, hommes et femmes en mangeaient. Allah condamne cette règle inventée.",
+     "source": "Tafsir Ibn Kathir (6:139)"
+    }
+   ],
+   "noms": [
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "140": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Perdre dans ce monde et dans l'autre",
+     "texte": "Ibn Kathir explique que ces hommes d'avant l'islam ont perdu deux fois. Dans ce monde, ils ont perdu leurs enfants et se sont privés de biens permis. Dans l'au-delà, ils répondront des mensonges qu'ils ont attribués à Allah.\n\nIbn 'Abbas citait ce verset pour montrer l'ignorance des Arabes avant l'islam, comme le dit l'introduction de la sourate.",
+     "source": "Tafsir Ibn Kathir (6:140) ; Sahih al-Bukhari (3524), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "141": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quel est ce droit, le jour de la récolte ?",
+     "texte": "Pour Anas ibn Mâlik, Qatâda et d'autres, il s'agit de la zakât, l'aumône obligatoire. Pour 'Atâ' et d'autres, c'est un don à part : on donne ce que l'on peut à ceux qui sont présents ce jour-là.\n\nIbn Kathir explique que ce droit était obligatoire dès le début, et que ses montants ont été fixés plus tard, la deuxième année de l'Hégire.\n\nL'excès dans la nourriture est expliqué à la sourate 7 (7:31).",
+     "source": "Tafsir Ibn Kathir (6:141) ; Coran (7:31)"
+    }
+   ],
+   "noms": []
+  },
+  "142": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mots pour les bêtes",
+     "texte": "Le mot « hamûla » désigne les bêtes qui portent, comme les chameaux. Le mot « farsh » désigne les plus petites, comme les moutons.\n\nIbn Zayd explique ces deux mots par l'usage des bêtes. Les premières servent de montures. Les secondes donnent leur viande, leur lait et leur laine, dont on fait des couvertures et des tapis. Ibn Kathir trouve cette explication bonne.",
+     "source": "Tafsir Ibn Kathir (6:142)"
+    }
+   ],
+   "noms": []
+  },
+  "143": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a commencé ces interdits ?",
+     "texte": "Les huit bêtes sont quatre couples : moutons, chèvres, chameaux et bovins, un mâle et une femelle à chaque fois. Ibn Kathir explique qu'Allah n'en a interdit aucune, ni leurs petits.\n\nIl rappelle que le premier à avoir inventé ces interdits chez les Arabes fut 'Amr ibn Luhayy, un ancien chef de la tribu de Khuzâ'a. Son histoire est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (6:143) ; Sahih al-Bukhari (3521) et Sahih Muslim (2856), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "145": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une liste complétée plus tard",
+     "texte": "Ce verset répond aux polythéistes qui interdisaient des choses permises. Ibn Kathir explique que d'autres interdits sont venus ensuite, dans la sourate 5 (5:3) et dans des hadiths, comme la viande de l'âne domestique et celle des bêtes féroces.\n\nLe « sang répandu » est celui qui coule. Qatâda précise que la viande où il reste un peu de sang est permise.",
+     "source": "Tafsir Ibn Kathir (6:145) ; Coran (5:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "146": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une règle donnée aux fils d'Israël",
+     "texte": "L'expression « dhû zufur » désigne des animaux dont le pied n'est pas fendu. Ibn 'Abbas, Mujâhid et As-Suddî citent le chameau et l'autruche.\n\nIbn Kathir rappelle la raison donnée par le Coran : une désobéissance à cette époque. Il renvoie à un verset de la sourate 4 (4:160).",
+     "source": "Tafsir Ibn Kathir (6:146) ; Coran (4:160)"
+    }
+   ],
+   "noms": []
+  },
+  "148": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi cette excuse ne tient pas",
+     "texte": "Ces polythéistes disaient : Allah pourrait nous en empêcher, Il ne le fait pas, donc Il approuve ce que nous faisons. Ibn Kathir répond que cet argument est faux.\n\nS'il était vrai, Allah n'aurait pas châtié les peuples d'avant qui agissaient de la même manière, et Il n'aurait pas donné la victoire à Ses messagers. Le verset leur demande une preuve qu'Allah est satisfait de leurs actes, et ils n'en ont aucune.\n\nLa même excuse est citée à la sourate 16 (16:35). La sourate 36 répond à une excuse proche, au sujet des pauvres que l'on refuse de nourrir (36:47).",
+     "source": "Tafsir Ibn Kathir (6:148) ; Coran (16:35 ; 36:47)"
+    }
+   ],
+   "noms": []
+  },
+  "149": {
+   "interet": [],
+   "noms": [
+    "al-hidayah",
+    "al-irada"
+   ]
+  },
+  "151": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un engagement autour de ces versets",
+     "texte": "'Ubâda ibn as-Sâmit raconte que le Prophète ﷺ demanda à des compagnons de s'engager à respecter ces trois versets, et qu'il les leur récita. Celui qui tient cet engagement reçoit sa récompense d'Allah. Si quelqu'un y manque et qu'il est puni dans ce monde, cette punition efface sa faute. S'il n'est pas puni dans ce monde, sa situation revient à Allah : Il le punit ou lui pardonne, s'Il le veut.\n\nIbn 'Abbas disait que ces versets font partie des versets clairs, qui sont la base du Livre.",
+     "source": "Al-Mustadrak d'Al-Hâkim, qui juge ces deux récits authentiques ; Tafsir Ibn Kathir (6:151)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Juste après l'adoration d'Allah : les parents",
+     "texte": "Ibn Kathir remarque que le Coran cite souvent ensemble l'adoration d'Allah et la bonté envers les parents (17:23). Cette bonté leur est due même s'ils sont polythéistes (31:15).\n\nIbn Mas'ûd demanda au Prophète ﷺ quelle était la meilleure action. Le Prophète ﷺ cita la prière à son heure, puis la bonté envers les parents.\n\nL'interdiction de tuer ses enfants par pauvreté est expliquée à la sourate 17 (17:31).",
+     "source": "Tafsir Ibn Kathir (6:151) ; Sahih al-Bukhari (5970) et Sahih Muslim (85), d'après Ibn Mas'ûd ; Coran (17:23 ; 17:31 ; 31:15)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une vie qu'il est interdit de prendre",
+     "texte": "Ibn Kathir rappelle que cette interdiction protège aussi le non-musulman qui vit en paix avec les musulmans sous un pacte. Le Prophète ﷺ a dit que celui qui tue une telle personne ne sentira pas l'odeur du Paradis.",
+     "source": "Tafsir Ibn Kathir (6:151) ; Sahih al-Bukhari (3166), d'après 'Abdullâh ibn 'Amr"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "152": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des repas séparés, puis partagés",
+     "texte": "Ibn 'Abbas raconte ce que firent des compagnons quand furent révélés ce verset et un autre sur les biens des orphelins (4:10). Ceux qui avaient un orphelin chez eux séparèrent sa nourriture de la leur. S'il en restait, ils la gardaient pour lui, jusqu'à ce qu'il la mange ou qu'elle s'abîme. Cela devint difficile, et ils en parlèrent au Prophète ﷺ. Un verset leur permit de tout partager, dans l'intérêt de l'orphelin (2:220).\n\nAl-Hâkim juge ce récit authentique et Al-Albani le juge bon. Shu'ayb al-Arnâ'ût trouve sa chaîne faible.",
+     "source": "Sunan Abî Dâwûd (2871), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (6:152) ; Coran (2:220 ; 4:10)"
+    }
+   ],
+   "noms": []
+  },
+  "153": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ligne tracée devant eux",
+     "texte": "Ibn Mas'ûd raconte que le Prophète ﷺ traça une ligne et dit que c'était le chemin d'Allah. Il traça ensuite d'autres lignes, à droite et à gauche, et dit que sur chacun de ces chemins se tient un démon qui y appelle. Il récita ensuite ce verset.\n\nIbn Kathir remarque que le chemin d'Allah est au singulier, car la vérité est une. Les autres chemins sont au pluriel, car ils sont nombreux et se séparent.",
+     "source": "Musnad Ahmad (4142, chaîne jugée bonne par Shu'ayb al-Arnâ'ût), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (6:153)"
+    }
+   ],
+   "noms": []
+  },
+  "154": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un bienfait complet, mais pour qui ?",
+     "texte": "Ce verset dit que le Livre fut donné à Mûsâ (Moïse) comme un bienfait complet pour celui qui a fait le bien. Pour Ar-Rabî' ibn Anas, il s'agit de Mûsâ lui-même. At-Tabari retient cet avis. Pour Mujâhid, il s'agit des croyants qui font le bien. Ibn Kathir ne voit pas de contradiction entre ces explications.\n\nIl remarque aussi que le Coran cite souvent ensemble le Livre de Mûsâ et le Coran, comme aux versets 91 et 92 de cette sourate et à la sourate 46 (46:12).",
+     "source": "Tafsir Ibn Kathir (6:154) ; Coran (6:91-92 ; 46:12)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "157": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se détourner ou détourner les autres ?",
+     "texte": "Le verbe « sadafa » a deux explications. Pour Ibn 'Abbas, Mujâhid et Qatâda, il veut dire se détourner soi-même. Pour As-Suddî, il veut dire détourner les autres. Ibn Kathir trouve ce second sens plus fort. Il le rapproche d'un autre verset de la sourate, qui parle des deux fautes (6:26).\n\nLa promesse de ces Mecquois d'être mieux guidés que les autres est expliquée à la sourate 35 (35:42).",
+     "source": "Tafsir Ibn Kathir (6:157) ; Coran (6:26 ; 35:42)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "158": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le jour où le soleil se lèvera à l'ouest",
+     "texte": "Le Prophète ﷺ a dit que l'Heure n'arrivera pas avant que le soleil se lève à l'ouest. Quand les gens le verront, ils croiront tous, mais leur foi ne leur servira plus s'ils ne croyaient pas avant.\n\nTant que ce signe n'est pas venu, la porte du repentir reste ouverte. Ibn Kathir cite un hadith en ce sens, d'après Safwân ibn 'Assâl.\n\nCe signe est aussi cité à la sourate 27, avec la sortie de la Bête (27:82).",
+     "source": "Sahih al-Bukhari (4635) et Sahih Muslim (157), d'après Abû Hurayra ; Tafsir Ibn Kathir (6:158) ; Coran (27:82)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-maji"
+   ]
+  },
+  "159": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Mujâhid, Qatâda et d'autres disent qu'il parle des gens du Livre qui se sont divisés. Un autre avis, rapporté d'Abû Hurayra, y voit des musulmans qui s'écartent de l'enseignement du Prophète ﷺ. Ibn Kathir juge que les versions qui attribuent cette explication au Prophète ﷺ ne sont pas sûres.\n\nIl retient un sens général : ce verset vise toute personne qui quitte la religion d'Allah et s'y oppose. La religion apportée par le Prophète ﷺ est une.",
+     "source": "Tafsir Ibn Kathir (6:159)"
+    }
+   ],
+   "noms": []
+  },
+  "160": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même une bonne intention compte",
+     "texte": "Le Prophète ﷺ a rapporté d'Allah que celui qui a l'intention d'une bonne action sans la faire reçoit déjà une bonne action. S'il la fait, elle compte de dix à sept cents fois, et plus encore.\n\nCelui qui pense à une mauvaise action et y renonce pour Allah reçoit une bonne action. S'il la fait, une seule faute est notée.\n\nLe mot « hasana » est expliqué à la sourate 27 (27:89).",
+     "source": "Sahih al-Bukhari (6491) et Sahih Muslim (131), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (6:160) ; Coran (27:89)"
+    }
+   ],
+   "noms": []
+  },
+  "161": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire hanîf ?",
+     "texte": "Le mot « hanîf » désigne celui qui se détourne du polythéisme pour adorer Allah seul. Il est employé pour Ibrâhîm (Abraham) dans ce verset et au verset 79.\n\nLe Coran demande au Prophète ﷺ de suivre la religion d'Ibrâhîm (16:123). Ibn Kathir précise que cela ne veut pas dire qu'Ibrâhîm avait un rang plus élevé que le Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (6:79 ; 6:161) ; Coran (6:79 ; 16:123)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hidayah"
+   ]
+  },
+  "162": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des mots récités au début de la prière",
+     "texte": "'Ali ibn Abî Tâlib rapporte que le Prophète ﷺ disait ces mots au début de la prière, dans une longue invocation. Il commençait par les paroles d'Ibrâhîm (Abraham) citées au verset 79.\n\nLe mot « nusuk » désigne ici le sacrifice d'une bête pour Allah, selon le Résumé de l'Exégèse. Les polythéistes, eux, sacrifiaient pour leurs idoles.\n\nLa prière et le sacrifice sont aussi cités ensemble à la sourate 108 (108:2).",
+     "source": "Sahih Muslim (771), d'après 'Ali ; Résumé de l'Exégèse (6:162) ; Coran (6:79 ; 108:2)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "163": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le premier, mais de qui ?",
+     "texte": "D'autres prophètes sont venus avant le Prophète ﷺ. Que veut dire « le premier » ? Qatâda répond : le premier de cette communauté.\n\nIbn Kathir explique que tous les prophètes ont appelé à adorer Allah seul, comme Nûh (Noé) (10:72). Leurs lois étaient différentes, mais leur religion était une. Le Prophète ﷺ a comparé les prophètes à des frères qui ont le même père et des mères différentes.",
+     "source": "Tafsir Ibn Kathir (6:163) ; Sahih al-Bukhari (3443), d'après Abû Hurayra ; Coran (10:72)"
+    }
+   ],
+   "noms": []
+  },
+  "165": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des générations qui se succèdent",
+     "texte": "Le mot « khalâ'if » veut dire ceux qui viennent les uns après les autres. Ibn Kathir explique que les hommes peuplent la terre génération après génération.\n\nLes différences entre eux, dans les biens ou l'apparence, sont une épreuve : le riche est interrogé sur sa gratitude, le pauvre sur sa patience. Le Prophète ﷺ a dit que ce monde est doux et vert, et qu'Allah regarde comment les hommes y agissent.\n\nIbn Kathir remarque que la sourate se termine par un avertissement et par une promesse de pardon.",
+     "source": "Tafsir Ibn Kathir (6:165) ; Sahih Muslim (2742), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "15": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "51": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "77": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "78": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "80": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "104": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "117": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "119": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "126": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "132": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "147": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "150": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "164": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

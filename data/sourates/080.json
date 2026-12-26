@@ -1,0 +1,356 @@
+{
+ "numero": 80,
+ "nom": "'Abasa",
+ "sens": "Il s'est renfrogné",
+ "ordre": 24,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate 'Abasa est mecquoise et occupe la vingt-quatrième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Al-Qurtubi dit que tous les savants la considèrent comme mecquoise. À cette époque, les musulmans étaient peu nombreux. Le Prophète ﷺ cherchait à convaincre les chefs de Quraysh, dont l'exemple pouvait en guider beaucoup d'autres.\n\n'Aïcha raconte la cause de sa révélation. Ibn Umm Maktûm, un compagnon aveugle, vint demander au Prophète ﷺ de l'instruire. Le Prophète ﷺ parlait alors à un grand notable polythéiste, et se consacrait à lui, dans l'espoir de le guider. Il se détourna donc d'Ibn Umm Maktûm. Allah lui enseigna alors ce qui était préférable : donner la priorité à celui qui vient de lui-même, avec la crainte d'Allah. Le Prophète ﷺ a transmis ces versets comme tous les autres, alors qu'ils lui adressaient un reproche.\n\nIbn Umm Maktûm devint plus tard l'un des muezzins du Prophète ﷺ à Médine.\n\nLa sourate parle ensuite de la valeur du Coran, puis de l'homme ingrat, à qui elle rappelle son origine et sa nourriture. Elle se termine par le Jour du Jugement : chacun fuira ses proches, et les visages seront soit rayonnants, soit couverts de poussière.",
+  "sources": "Jami' at-Tirmidhi (3331), d'après 'Aïcha, authentifié par Al-Albani ; Sahih al-Bukhari (617), sur l'appel à la prière d'Ibn Umm Maktûm ; Tafsir al-Qurtubi et Tafsir Ibn Kathir (sourate 80)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 10,
+   "titre": "Ibn Umm Maktûm : la priorité à celui qui cherche la vérité"
+  },
+  {
+   "debut": 11,
+   "fin": 16,
+   "titre": "La valeur du Coran"
+  },
+  {
+   "debut": 17,
+   "fin": 23,
+   "titre": "L'homme ingrat face à son origine"
+  },
+  {
+   "debut": 24,
+   "fin": 32,
+   "titre": "La nourriture, un bienfait à regarder"
+  },
+  {
+   "debut": 33,
+   "fin": 42,
+   "titre": "Le Jour où chacun fuira ses proches"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un aveugle vient apprendre",
+     "texte": "'Aïcha raconte que ce passage fut révélé au sujet d'Ibn Umm Maktûm, un compagnon aveugle. Il vint voir le Prophète ﷺ et lui demanda de le guider. Or le Prophète ﷺ était en train de parler à un grand notable polythéiste. Il se tourna vers cet homme et se détourna d'Ibn Umm Maktûm. Il demandait au notable s'il trouvait quelque chose à redire à ses paroles, et celui-ci répondait que non.\nLe Prophète ﷺ espérait ainsi guider un chef, et beaucoup d'autres avec lui. Allah lui enseigna ce qui était préférable : se consacrer d'abord à celui qui vient chercher la vérité. Le récit de 'Aïcha ne nomme pas le notable.",
+     "source": "Jami' at-Tirmidhi (3331), d'après 'Aïcha, authentifié par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « il », puis « tu » ?",
+     "texte": "Les deux premiers versets parlent du Prophète ﷺ à la troisième personne, comme si l'on parlait d'un autre : « il ». À partir du verset 3, Allah s'adresse directement à lui : « tu ».\nAl-Qurtubi rapporte une explication : Allah n'a pas dit « tu t'es renfrogné », par égard pour Son Prophète ﷺ. Le reproche commence ainsi avec douceur. Puis la parole directe vient pour enseigner.\nCe passage montre aussi l'honnêteté du Prophète ﷺ. S'il avait inventé le Coran, il n'y aurait pas mis un reproche contre lui-même. Il l'a transmis, et les musulmans le récitent encore.",
+     "source": "Tafsir al-Qurtubi (80:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui était Ibn Umm Maktûm ?",
+     "texte": "On l'appelait par le nom de sa mère : « le fils d'Umm Maktûm ». Les savants donnent deux prénoms : 'Abdullah ou 'Amr. Il était de Quraysh, cousin de Khadîja, et il fut l'un des premiers musulmans.\nSa cécité ne l'empêcha pas de servir l'islam. À Médine, il fut muezzin du Prophète ﷺ avec Bilâl. Pendant le Ramadan, Bilâl appelait avant l'aube, et l'on pouvait manger jusqu'à l'appel d'Ibn Umm Maktûm. Le Prophète ﷺ lui confia aussi Médine deux fois, pendant ses absences.\nL'homme dont parle ce verset devint ainsi une figure respectée de la communauté.",
+     "source": "Sahih al-Bukhari (617), d'après Ibn 'Umar ; Sunan Abî Dawud (2931), d'après Anas, authentifié par Al-Albani ; Tafsir al-Qurtubi (80:1)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Qui était ce notable ?",
+     "texte": "Il est rapporté que le notable était l'un des grands chefs de Quraysh, mais les exégètes ne donnent pas le même nom. Al-Qurtubi cite plusieurs avis. Pour Qatâda, c'était Umayya ibn Khalaf, ou son frère Ubayy. Pour Mujâhid, ils étaient trois : 'Utba et Shayba, les fils de Rabî'a, et Ubayy ibn Khalaf. D'autres citent Al-Walîd ibn al-Mughîra.\nAucun de ces noms n'est établi par un récit authentique. Le Coran ne le nomme pas non plus : il décrit une attitude, celle d'un homme qui croit n'avoir besoin de rien ni de personne.",
+     "source": "Tafsir al-Qurtubi (80:1)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Transmettre, sans pouvoir forcer les cœurs",
+     "texte": "Le Prophète ﷺ souffrait de voir des gens refuser la vérité. Ce verset le soulage d'un poids : si cet homme ne veut pas se purifier, il n'en est pas responsable.\nSon rôle est de transmettre et de rappeler. Le Coran le répète ailleurs : il n'est pas chargé de contraindre les gens (88:21-22), et il ne peut pas guider lui-même ceux qu'il aime, car c'est Allah qui guide (28:56).\nCelui qui enseigne l'islam peut en tirer une leçon : faire de son mieux, puis laisser le résultat à Allah.",
+     "source": "Coran (28:56 et 88:21-22)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas juger les gens sur leur rang",
+     "texte": "Ce passage fixe une règle pour tous ceux qui enseignent. On ne choisit pas ses élèves selon leur argent, leur métier ou leur influence. Le riche et le pauvre, le chef et l'inconnu ont droit au même message. Et celui qui vient de lui-même, avec l'envie d'apprendre, mérite que l'on s'occupe de lui en premier.\nLe Coran y revient dans deux autres sourates : il demande au Prophète ﷺ de ne pas repousser les croyants pauvres qui invoquent leur Seigneur matin et soir (6:52), et de rester patiemment avec eux (18:28).",
+     "source": "Coran (6:52 et 18:28) ; Tafsir Ibn Kathir (80:1-10)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des feuillets honorés, auprès d'Allah",
+     "texte": "Les versets 13 à 16 parlent de feuillets honorés, élevés et purifiés, tenus par des mains nobles. Il s'agit du Coran, tel qu'il est écrit au ciel. Les versets 56:77-80 en parlent aussi : un noble Coran, dans un Livre bien gardé, que seuls les purifiés touchent.\nLe message est clair pour Quraysh, qui se moquait de ces paroles : elles viennent d'un lieu que nul mensonge n'atteint.\nCes feuillets font partie du monde invisible. Nous y croyons comme Allah les décrit, sans chercher à imaginer leur forme.",
+     "source": "Coran (56:77-80) ; Tafsir Ibn Kathir (80:13-16)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces « safara » ?",
+     "texte": "Le mot arabe « safara » évoque des messagers, qui font le lien entre deux personnes. De qui s'agit-il ?\nPour Ibn 'Abbas et Mujâhid, ce sont les anges. At-Tabari dit que c'est l'avis juste : les anges font le lien entre Allah et Ses créatures, en apportant la révélation. Al-Bukhari l'explique de la même façon.\nDeux autres avis existent. Pour Qatâda, ce sont ceux qui récitent le Coran. Pour Wahb ibn Munabbih, ce sont les compagnons du Prophète ﷺ.\nLe verset suivant décrit ces « safara » : nobles et obéissants.",
+     "source": "Tafsir Ibn Kathir (80:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux récompenses pour celui qui peine",
+     "texte": "Le Prophète ﷺ a repris les mots de ce verset pour parler de ceux qui lisent le Coran. Celui qui le récite avec aisance est avec les nobles anges obéissants. Et celui qui hésite, qui bute sur les mots et trouve cela difficile, a deux récompenses.\nLes savants expliquent ces deux récompenses : l'une pour sa lecture, l'autre pour son effort. Cela ne veut pas dire qu'il dépasse celui qui récite bien, dont le rang est très élevé.\nC'est un encouragement pour tous ceux qui débutent. Lire lentement, se tromper et recommencer n'est pas du temps perdu.",
+     "source": "Sahih al-Bukhari (4937) et Sahih Muslim (798), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une formule très sévère",
+     "texte": "En arabe, le verset dit mot à mot : « qu'il soit tué ». C'est une formule de condamnation. Ibn 'Abbas l'explique ainsi : qu'il soit maudit, c'est-à-dire éloigné de la miséricorde d'Allah.\nDe quel homme s'agit-il ? Pas de tout être humain. Ibn Kathir dit que le verset blâme ceux qui nient la résurrection, sans aucune preuve, seulement parce qu'elle leur paraît impossible.\nLa fin du verset peut se comprendre de deux façons, selon At-Tabari : « comme il est ingrat ! », ou bien « qu'est-ce qui l'a poussé à renier ? ». Les versets suivants lui répondent en lui rappelant son origine.",
+     "source": "Tafsir Ibn Kathir (80:17)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les étapes dans le ventre de la mère",
+     "texte": "Allah a créé l'homme d'une goutte, puis a fixé les étapes de sa formation. Un hadith rapporté par Ibn Mas'ûd les décrit. La création de chacun est rassemblée dans le ventre de sa mère pendant quarante jours. Il devient ensuite une adhérence, puis un morceau de chair, pour une durée semblable à chaque fois.\nUn ange est alors envoyé. Il écrit quatre choses : sa subsistance, le terme de sa vie, ses actes, et s'il sera malheureux ou heureux. Puis l'âme est insufflée.\nCelui qui se croit indépendant est ainsi ramené à la réalité : il a commencé faible, et tout lui a été donné.",
+     "source": "Sahih al-Bukhari (3208) et Sahih Muslim (2643), d'après Ibn Mas'ûd"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel chemin Allah a-t-Il rendu facile ?",
+     "texte": "Les anciens ont compris ce verset de deux façons.\nPour Ibn 'Abbas, 'Ikrima et Qatâda, il s'agit de la naissance : Allah facilite à l'enfant la sortie du ventre de sa mère. At-Tabari retient cet avis. C'est aussi celui du Résumé de l'Exégèse affiché sur ce site.\nPour Mujâhid, Al-Hasan al-Basri et Ibn Zayd, il s'agit du chemin du bien : Allah l'a montré à l'homme et l'a rendu accessible, comme le dit le verset 76:3. Ibn Kathir juge ce sens plus probable. La traduction du verset affichée ici suit cette lecture.\nLes deux rappellent un bienfait.",
+     "source": "Tafsir Ibn Kathir (80:20) ; Coran (76:3)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La tombe, un honneur",
+     "texte": "Le verset cite la tombe parmi les bienfaits d'Allah. Cela peut surprendre. Mais être enterré est un honneur : le corps humain n'est pas abandonné sur le sol, comme celui des bêtes.\nLe Coran raconte l'origine de cette pratique. Quand l'un des deux fils d'Adam tua son frère, il ne sut que faire du corps. Allah envoya un corbeau qui gratta la terre, pour lui montrer comment le cacher. L'homme regretta alors de n'avoir pas su faire comme lui (5:31).\nAujourd'hui encore, les musulmans lavent leurs morts, prient pour eux et les enterrent avec respect.",
+     "source": "Coran (5:31) ; Tafsir as-Sa'di (80:21)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un os que la terre ne mange pas",
+     "texte": "Comment un corps disparu peut-il revivre ? Le Prophète ﷺ a donné un détail : tout le corps de l'homme se décompose, sauf un os, situé au bas de la colonne vertébrale. C'est à partir de lui que les créatures seront recomposées le Jour de la Résurrection.\nIl a aussi comparé ce moment à une chose que chacun connaît : Allah fera descendre une eau du ciel, et les gens pousseront comme poussent les plantes. La sourate reprend cette image à partir du verset 24, avec la pluie et la terre.\nCelui qui a créé une première fois peut recréer.",
+     "source": "Sahih al-Bukhari (4935) et Sahih Muslim (2955), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui n'a pas encore accompli l'ordre ?",
+     "texte": "La phrase arabe peut se comprendre de deux façons.\nSelon la première, elle parle de l'homme : il n'a pas accompli ce qu'Allah lui a ordonné. At-Tabari retient ce sens, contre celui qui prétend avoir rempli tous ses devoirs. Mujâhid va plus loin : personne n'accomplit jamais entièrement tout ce qui lui est demandé.\nSelon la seconde, proposée par Ibn Kathir, elle parle de la résurrection, citée juste avant : Allah ne l'a pas encore accomplie, car le temps fixé pour ce monde n'est pas terminé.\nLa première lecture invite à l'humilité, la seconde à la patience.",
+     "source": "Tafsir Ibn Kathir (80:23)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une preuve dans l'assiette",
+     "texte": "Pourquoi parler de nourriture juste après la résurrection ? Parce que l'une aide à comprendre l'autre. La pluie tombe sur une terre sèche, qui semble morte. La terre s'ouvre, et des plantes en sortent. Le Coran en tire la conclusion ailleurs : Celui qui fait revivre la terre fera revivre les morts (41:39).\nLe verset invite donc à regarder ce que l'on mange autrement. Avant d'arriver dans l'assiette, il a fallu l'eau, la terre et le temps, que l'homme n'a pas créés. C'est un bienfait, et c'est aussi une preuve.",
+     "source": "Coran (41:39) ; Tafsir Ibn Kathir (80:24)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mots rares : « qadb » et « ghulb »",
+     "texte": "Le mot « qadb » vient d'un verbe qui veut dire couper. Selon Ibn 'Abbas et Qatâda, c'est une plante que les bêtes mangent fraîche, proche de la luzerne. On la coupe, et elle repousse. Al-Hasan al-Basri dit simplement : le fourrage.\nLe mot « ghulb », au verset 30, décrit les jardins. Ibn 'Abbas parle d'arbres hauts, qui donnent de l'ombre. 'Ikrima parle d'arbres aux troncs épais. Al-Hasan et Qatâda pensent à de grands et beaux palmiers.\nLa liste va ainsi de l'herbe des bêtes aux grands arbres : tout pousse avec la même eau.",
+     "source": "Tafsir Ibn Kathir (80:28 et 80:30)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "'Umar et le mot « abb »",
+     "texte": "Anas raconte que 'Umar ibn al-Khattâb récita cette sourate. Arrivé à ce verset, il dit : nous savons ce que sont les fruits, mais qu'est-ce que le « abb » ? Puis il se reprit : c'était là se compliquer la tâche.\nIbn Kathir précise que 'Umar cherchait l'espèce exacte de la plante. Le sens général, lui, était clair : une chose qui pousse de la terre. Ibn 'Abbas l'explique : ce que mangent les bêtes, et non les hommes.\nLa leçon est utile : on peut profiter d'un verset sans en connaître chaque détail.",
+     "source": "Tafsir at-Tabari, d'après Anas, chaîne jugée authentique par Ibn Kathir (80:31)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Abû Bakr refuse de parler sans savoir",
+     "texte": "Il est rapporté qu'Abû Bakr fut interrogé sur ce même verset. Il répondit : quel ciel me couvrirait, et quelle terre me porterait, si je disais sur le Livre d'Allah ce que je ne sais pas ?\nIbn Kathir signale que la chaîne de ce récit est interrompue : celui qui le raconte ne l'a pas entendu d'Abû Bakr. On ne peut donc pas affirmer qu'il a prononcé ces mots.\nL'idée, elle, est confirmée par le Coran, qui interdit de dire sur Allah ce que l'on ne sait pas (7:33). Devant un verset difficile, dire « je ne sais pas » est une réponse honorable.",
+     "source": "Tafsir Ibn Kathir (80:31)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« As-Sâkhkha », le bruit qui assourdit",
+     "texte": "Le Coran donne plusieurs noms au Jour du Jugement, et chacun en montre un aspect. Ici, le nom évoque un bruit. Al-Baghawi l'explique : ce cri est si fort qu'il assourdit presque les oreilles.\nPour Ibn 'Abbas, c'est l'un des noms du Jour de la Résurrection. Pour At-Tabari, il peut s'agir du souffle dans la Trompe. Le Coran dit que l'on y soufflera deux fois : au premier souffle, les créatures tomberont foudroyées ; au second, elles se lèveront (39:68). Le Résumé de l'Exégèse retient ici le second souffle.",
+     "source": "Tafsir Ibn Kathir (80:33) ; Coran (39:68)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi fuir ceux que l'on aime ?",
+     "texte": "Les versets 34 à 36 citent les personnes les plus proches : le frère, la mère, le père, l'épouse et les enfants. Pourquoi les fuir ?\nAl-Qurtubi rapporte plusieurs explications. On craint qu'ils ne réclament un droit que l'on n'a pas respecté. On ne veut pas qu'ils voient notre détresse. Ou bien on sait qu'ils ne peuvent plus rien pour nous.\nUn long hadith montre la gravité de ce moment. Les gens iront voir de grands prophètes pour qu'ils intercèdent, et chacun répondra : « moi-même, moi-même ». Ils viendront enfin à Muhammad ﷺ, qui se prosternera devant Allah et intercédera.",
+     "source": "Tafsir al-Qurtubi (80:34) ; Sahih al-Bukhari (4712) et Sahih Muslim (194), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trop inquiet pour regarder les autres",
+     "texte": "Le Prophète ﷺ annonça que les gens seront rassemblés pieds nus, sans vêtements et non circoncis, comme au jour de leur naissance. 'Aïcha s'en étonna : les hommes et les femmes se regarderont-ils donc ? Il lui répondit que la situation sera trop grave pour que l'on y pense.\nDans une autre version, il répondit à une femme en récitant ce verset : chacun aura ce jour-là de quoi l'occuper. Cette version est rapportée par Ibn 'Abbas.\nLa pudeur de 'Aïcha est restée célèbre, et la réponse aussi : personne ne regardera personne.",
+     "source": "Sahih al-Bukhari (6527) et Sahih Muslim (2859), d'après 'Aïcha ; Jami' at-Tirmidhi (3332), d'après Ibn 'Abbas, hasan sahih"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux sortes de visages",
+     "texte": "La sourate se termine par une image : ce jour-là, le visage de chacun montrera déjà ce qui l'attend.\nLes uns seront lumineux, riants et joyeux : ces personnes sauront déjà que leur fin est heureuse. Les autres seront couverts de poussière et d'obscurité. Le dernier verset dit de qui il s'agit : ceux qui ont renié la vérité et vécu dans le mal.\nLe Coran fait la même description en 3:106 et en 75:22-25. Ce tableau avertit, et donne aussi de l'espoir : tant que l'on vit, on peut encore choisir son visage de ce jour-là.",
+     "source": "Coran (3:106 et 75:22-25) ; Tafsir Ibn Kathir (80:38-42)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

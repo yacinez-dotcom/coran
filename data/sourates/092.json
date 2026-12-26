@@ -1,0 +1,204 @@
+{
+ "numero": 92,
+ "nom": "Al-Layl",
+ "sens": "La Nuit",
+ "ordre": 9,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Layl est mecquoise et occupe la neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). À cette époque, le Prophète ﷺ et ses premiers compagnons sont rejetés par les notables de Quraysh, et des croyants sans protection, dont des esclaves, sont maltraités. Abû Bakr dépense alors sa fortune pour en racheter et les libérer ; Bilâl est le plus connu d'entre eux. Un récit jugé bon rapporte que son père, Abû Quhâfa, lui conseilla de libérer plutôt des hommes forts, capables de le défendre. Abû Bakr répondit qu'il ne cherchait que l'agrément d'Allah. On disait que les versets 5 à 21 étaient descendus à ce sujet. Leur sens reste toutefois général : Ibn Kathir précise qu'Abû Bakr en est le premier exemple, et non le seul.\n\nLa sourate s'ouvre sur trois serments, puis annonce que les efforts des hommes sont très différents. Elle oppose celui qui donne par piété, à qui le bien est rendu facile, à l'avare qui croit n'avoir besoin de personne. Elle rappelle que la guidée appartient à Allah, met en garde contre le Feu et se termine par la récompense de celui qui donne seulement pour Lui.\n\nIl est rapporté aussi que la sourate serait descendue au sujet d'un palmier dont le propriétaire privait des enfants pauvres de quelques dattes. Ce récit a conduit certains à la croire médinoise, mais Ibn Kathir le juge très étrange, et la grande majorité des savants la considère comme mecquoise.",
+  "sources": "Al-Hakim, Al-Mustadrak (2/525), d'après 'Abdullah ibn az-Zubayr (Abû Bakr et son père) ; Tafsir Ibn Kathir (sourate 92) ; At-Tabari (92:5-21)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Trois serments et des efforts très différents"
+  },
+  {
+   "debut": 5,
+   "fin": 11,
+   "titre": "Deux voies opposées : le généreux et l'avare"
+  },
+  {
+   "debut": 12,
+   "fin": 16,
+   "titre": "La guidée appartient à Allah ; l'avertissement contre le Feu"
+  },
+  {
+   "debut": 17,
+   "fin": 21,
+   "titre": "Le salut de celui qui donne seulement pour Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi Allah jure-t-Il par la nuit et le jour ?",
+     "texte": "Dans le Coran, Allah jure souvent par Ses créatures : la nuit, le jour, les astres. Il jure par ce qu'Il veut, et chaque serment attire l'attention sur un signe de Sa puissance. Le musulman, lui, ne jure que par Allah : le Prophète ﷺ a demandé à celui qui veut prêter serment de jurer par Allah ou de se taire. Ici, les serments annoncent l'idée principale. La nuit s'oppose au jour, le mâle se distingue de la femelle ; de la même façon, les actes des hommes sont différents et même contraires (92:4). Les uns font le bien, les autres le mal, et leurs résultats ne seront pas les mêmes.",
+     "source": "Sahih al-Bukhari (6646) et Sahih Muslim (1646), d'après Ibn 'Umar ; Tafsir Ibn Kathir (92:1-4)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une autre lecture transmise par deux compagnons",
+     "texte": "Un hadith authentique rapporte que deux compagnons, Ibn Mas'ûd et Abû ad-Dardâ', récitaient ce verset sous une forme plus courte : « par le mâle et la femelle », sans les mots « Celui qui a créé ». Abû ad-Dardâ' affirmait l'avoir entendue ainsi du Prophète ﷺ. Cette lecture ne figure pas dans le Mushaf établi sous le calife 'Uthmân avec l'accord des compagnons. On ne la récite donc pas dans la prière, mais les savants la citent pour l'étude. La lecture suivie ici est celle que les musulmans ont transmise en très grand nombre, de génération en génération. Le sens général du passage reste le même.",
+     "source": "Sahih al-Bukhari (4944) et Sahih Muslim (824), d'après Abû ad-Dardâ' ; Tafsir Ibn Kathir (92:1-3)."
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Abû Bakr et les esclaves libérés",
+     "texte": "À La Mecque, Abû Bakr rachetait des esclaves musulmans pour les libérer. Son père, Abû Quhâfa, s'en étonna : pourquoi choisir des personnes faibles, plutôt que des hommes solides qui pourraient le protéger ? Abû Bakr répondit qu'il ne cherchait que ce qui est auprès d'Allah. 'Abdullah ibn az-Zubayr rapporte qu'on disait que ces versets, jusqu'à la fin de la sourate, étaient descendus au sujet d'Abû Bakr et de cette conversation. Leur sens ne se limite pas à lui : ils décrivent toute personne qui donne, craint Allah et croit à Sa promesse. Ibn Kathir précise qu'Abû Bakr est le premier concerné par cette description.",
+     "source": "Al-Hakim, Al-Mustadrak (2/525), d'après 'Abdullah ibn az-Zubayr ; At-Tabari (92:5-7) ; Tafsir Ibn Kathir (92:5-21)."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que désigne « al-husnâ » ?",
+     "texte": "Le texte arabe dit que cet homme croit à al-husnâ, mot à mot « la plus belle ». La plus belle quoi ? Les premiers exégètes donnent plusieurs réponses. Pour Ibn 'Abbas et Mujahid, c'est ce qu'Allah rend à celui qui dépense, en remplacement de ce qu'il a donné. Pour Qatada, c'est la récompense promise ; la traduction suit ce sens. Pour Abû 'Abd ar-Rahmân as-Sulamî et Ad-Dahhâk, c'est la parole « lâ ilâha illa Allah ». Ces avis se rejoignent : celui qui donne le fait parce qu'il croit. Il est convaincu que ce qu'il offre n'est pas perdu, alors que l'avare du verset 9 n'attend rien de l'au-delà.",
+     "source": "Tafsir Ibn Kathir (92:6)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Si tout est écrit, pourquoi agir ?",
+     "texte": "Lors d'un enterrement au cimetière de Médine, le Prophète ﷺ annonça à ses compagnons que la place de chacun, au Paradis ou en Enfer, est déjà écrite. Ils demandèrent s'il fallait alors compter là-dessus et cesser d'agir. Il répondit : « Œuvrez, car chacun est facilité vers ce pour quoi il a été créé », puis il récita les versets 5 à 10. Le décret d'Allah ne supprime donc pas l'effort de l'homme : personne ne connaît ce qui est écrit pour lui, mais chacun peut choisir de donner ou de refuser. Des salaf ajoutaient qu'une bonne action en attire une autre, et qu'une mauvaise action entraîne la suivante.",
+     "source": "Sahih al-Bukhari (4949) et Sahih Muslim (2647), d'après 'Ali ibn Abî Tâlib ; Tafsir Ibn Kathir (92:7-10)."
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tomber dans la mort ou dans le Feu ?",
+     "texte": "Le verbe arabe taraddâ évoque une chute. Les premiers exégètes l'expliquent de deux façons. Pour Mujahid, il s'agit de la mort : l'avare quitte ce monde et laisse tout derrière lui. Pour Abû Sâlih, Qatada et Zayd ibn Aslam, il s'agit de la chute dans le Feu. At-Tabari préfère ce second sens, car ce verbe est rarement employé en arabe pour parler de la mort ; c'est aussi celui que suit la traduction. Dans les deux cas, la leçon est la même : l'argent que l'avare a gardé pour se sentir à l'abri ne pourra rien pour lui au moment où il en aura le plus besoin.",
+     "source": "At-Tabari (92:11) ; Tafsir Ibn Kathir (92:11)."
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux sortes de guidée",
+     "texte": "De quelle guidée parle ce verset ? Pour Qatada, suivi par At-Tabari, il s'agit d'une guidée qui explique : Allah montre aux hommes ce qui est vrai et faux, permis et interdit. Il l'a fait en envoyant des prophètes et des Livres. Les savants la distinguent d'une autre guidée, celle qui fait entrer la foi dans le cœur. La première peut aussi venir d'un prophète ou d'un enseignant (42:52). La seconde n'appartient qu'à Allah : même le Prophète ﷺ ne pouvait pas la donner à ceux qu'il aimait (28:56). L'homme reçoit donc une explication claire, et il demande à Allah de l'aider à la suivre.",
+     "source": "At-Tabari (92:12) ; Tafsir Ibn Kathir (92:12) ; Coran (28:56, 42:52)."
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un avertissement lancé à haute voix",
+     "texte": "Le verbe arabe talazzâ décrit un feu qui flambe avec force. Pour expliquer ce verset, Ibn Kathir cite An-Nu'mân ibn Bashîr, qui a entendu le Prophète ﷺ avertir les gens du Feu dans un sermon, d'une voix si forte qu'on aurait pu l'entendre depuis le marché. Le même compagnon rapporte que l'homme le moins puni en Enfer aura des braises sous la plante des pieds, et que son cerveau en bouillira. Un autre hadith indique comment se protéger : même avec une moitié de datte donnée en aumône. Cela rejoint le thème de la sourate : un petit don sincère compte.",
+     "source": "Sahih al-Bukhari (6561) et Sahih Muslim (213), d'après An-Nu'mân ibn Bashîr ; Sahih al-Bukhari (1413) et Sahih Muslim (1016), d'après 'Adî ibn Hâtim ; Tafsir Ibn Kathir (92:14)."
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Seul le plus misérable y entrera-t-il ?",
+     "texte": "Ce verset ne veut pas dire que les péchés d'un croyant sont sans conséquence. Ibn Kathir explique qu'il parle d'un Feu qui entoure de tous côtés, réservé à celui que décrit le verset suivant : il a démenti dans son cœur et s'est détourné dans ses actes. D'autres textes montrent que des croyants pécheurs peuvent être punis, puis sortir du Feu (voir 87:13). Ibn Kathir cite aussi ce hadith : toute la communauté du Prophète ﷺ entrera au Paradis, sauf celui qui refuse. Qui refuse ? Celui qui lui désobéit. L'entrée au Feu est donc la suite d'un choix, et non d'un hasard.",
+     "source": "Sahih al-Bukhari (7280), d'après Abû Hurayra ; Tafsir Ibn Kathir (92:15-16)."
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Le plus pieux » : un modèle, Abû Bakr",
+     "texte": "Le mot arabe al-atqâ signifie « le plus pieux ». Beaucoup d'exégètes y reconnaissent Abû Bakr, et certains rapportent même un accord des savants sur ce point. Ibn Kathir ajoute que les termes sont généraux : Abû Bakr est le premier à y correspondre, mais tout croyant peut suivre son exemple. Il cite un hadith sur les portes du Paradis : chacun sera appelé par la porte de l'œuvre qu'il pratiquait le plus, prière, aumône ou jeûne. Abû Bakr demanda si quelqu'un serait appelé par toutes les portes. Le Prophète ﷺ répondit : « Oui, et j'espère que tu en feras partie. »",
+     "source": "Sahih al-Bukhari (1897) et Sahih Muslim (1027), d'après Abû Hurayra ; Tafsir Ibn Kathir (92:17-21)."
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Rechercher le Visage de son Seigneur",
+     "texte": "Mot à mot, le texte arabe dit que cet homme donne « seulement pour rechercher le Visage de son Seigneur, le Très-Haut ». L'expression décrit la sincérité (ikhlâs) : il n'attend ni remerciement, ni service en retour, comme le précise le verset 19. Il espère l'agrément d'Allah et le bonheur de Le voir dans l'au-delà. La traduction rend cette idée par « être agréé ». Le verset affirme aussi un attribut d'Allah : les salaf croient qu'Il a un Visage réel, qui convient à Sa majesté, sans dire comment il est et sans le comparer à celui des créatures. Le sens de sincérité n'annule pas cet attribut.",
+     "source": "Tafsir Ibn Kathir (92:19-20) ; Ibn 'Uthaymin, Sharh al-'Aqida al-Wasitiyya."
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ala",
+    "al-wajh",
+    "al-uluw"
+   ]
+  }
+ }
+}

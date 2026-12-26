@@ -1,0 +1,221 @@
+{
+ "numero": 85,
+ "nom": "Al-Burûj",
+ "sens": "Les Constellations",
+ "ordre": 27,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Burûj occupe la vingt-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, tous les savants la considèrent comme mecquoise. Aucune cause de révélation précise n'est connue, mais elle répond à ce que vivaient les premiers musulmans.\n\nÀ La Mecque, ceux qui n'avaient pas de clan pour les défendre étaient torturés. Ibn Mas'ûd raconte que des polythéistes leur mettaient des cuirasses de fer et les laissaient brûler au soleil. Il cite notamment Bilâl, 'Ammâr et sa mère Sumayya. Un jour, Khabbâb vint demander au Prophète ﷺ d'invoquer Allah pour eux. Le Prophète ﷺ lui parla de croyants d'autrefois que l'on avait mis dans une fosse et tués, sans qu'ils quittent leur religion.\n\nLa sourate console de la même façon. Elle évoque les gens du fossé : des hommes qui jetèrent des croyants dans le feu, seulement parce qu'ils croyaient en Allah. Cela se passait avant Muhammad ﷺ, et les exégètes divergent sur le lieu et l'époque.\n\nElle promet ensuite le châtiment aux bourreaux, tout en leur laissant la porte du repentir ouverte. Elle rappelle qu'Allah est puissant, qu'Il pardonne et qu'Il aime. Elle cite deux puissances détruites, Pharaon et les Thamûd, et se termine par le Coran, gardé auprès d'Allah.",
+  "sources": "Tafsir al-Qurtubi (85:1) ; Sunan Ibn Mâjah (150), d'après Ibn Mas'ûd, jugé hasan par Al-Albani ; Sahih al-Bukhari (3612), d'après Khabbâb ; Tafsir Ibn Kathir (sourate 85)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 9,
+   "titre": "Les serments et les gens du fossé"
+  },
+  {
+   "debut": 10,
+   "fin": 16,
+   "titre": "Le châtiment, le pardon et la puissance d'Allah"
+  },
+  {
+   "debut": 17,
+   "fin": 22,
+   "titre": "Pharaon, les Thamûd et le Coran gardé"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que désigne le mot « burûj » ?",
+     "texte": "« Burûj » est le pluriel de « burj », qui évoque une tour ou une construction élevée, visible de loin. Al-Qurtubi rapporte plusieurs avis d'anciens savants. Pour Al-Hasan, Qatâda, Mujâhid et Ad-Dahhâk, ce sont les étoiles. Pour Ibn 'Abbas et 'Ikrima, ce sont des palais dans le ciel. Pour Abû 'Ubayda et Yahyâ ibn Sallâm, ce sont les étapes que traversent le soleil et la lune.\n\nCe serment attire le regard sur la grandeur de ce qu'Allah a créé. Il n'a aucun lien avec l'astrologie ni avec les horoscopes, qui prétendent lire l'avenir dans les astres et que l'islam interdit.",
+     "source": "Tafsir al-Qurtubi (85:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est le témoin, et de quoi témoigne-t-il ?",
+     "texte": "Le verset ne le précise pas, et les savants ont donné plusieurs explications. Selon Ibn Kathir, la majorité dit que le témoin est le vendredi, et que ce dont on témoigne est le jour de 'Arafa. Un hadith attribue cette explication au Prophète ﷺ, mais sa chaîne est faible : pour Ibn Kathir, il s'agit plutôt d'une parole d'Abû Hurayra.\n\nPour Al-Hasan ibn 'Ali, le témoin est Muhammad ﷺ, et ce dont on témoigne est le Jour de la Résurrection. Il s'appuyait sur les versets 4:41 et 11:103. Le Résumé de l'Exégèse suit une explication proche : chaque prophète sera témoin pour sa communauté.",
+     "source": "Tafsir Ibn Kathir (85:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le roi, le sorcier, le moine et le jeune garçon",
+     "texte": "Le Prophète ﷺ raconte qu'un roi d'autrefois avait un sorcier devenu vieux. On lui envoya un jeune garçon pour qu'il apprenne la sorcellerie. Sur son chemin, le garçon rencontra un moine, et ses paroles lui plurent.\n\nUn jour, une énorme bête bloquait la route. Le garçon demanda à Allah de la tuer si la voie du moine était la meilleure, puis lança une pierre : la bête mourut. Ensuite, par la permission d'Allah, il guérit des aveugles et des lépreux. Un proche du roi retrouva la vue et crut en Allah.\n\nLe roi fit tuer cet homme et le moine. Il voulut faire jeter le garçon d'une montagne, puis dans la mer, mais Allah le sauva. Le garçon lui dit alors : tu ne me tueras qu'en rassemblant les gens et en tirant une flèche « au nom d'Allah, le Seigneur du garçon ». Le roi le fit, et le garçon mourut. Mais tout le peuple crut en son Seigneur. Le roi fit alors creuser des fossés, y alluma des feux et y jeta ceux qui refusaient de renier leur foi.",
+     "source": "Sahih Muslim (3005), d'après Suhayb"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Où et quand cela s'est-il passé ?",
+     "texte": "Il est rapporté, chez Ibn Ishâq, que les gens du fossé vivaient à Najrân, dans le sud de l'Arabie. Ces croyants auraient été tués par Dhû Nuwâs, un roi du Yémen. C'est l'avis que suit la note de traduction du site.\n\nD'autres récits, cités par Ibn Kathir, parlent de la Perse, de l'Abyssinie ou d'un groupe des Fils d'Israël. Le hadith de Sahih Muslim, lui, ne nomme ni le lieu ni le roi. On ne peut donc pas trancher avec certitude. La leçon reste la même : ces croyants ont préféré perdre la vie plutôt que leur foi.",
+     "source": "Ibn Ishâq, cité dans le Tafsir Ibn Kathir (sourate 85)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La mère et son enfant devant le feu",
+     "texte": "Le récit du roi et du jeune garçon se termine par une scène très forte. Une femme arriva devant le fossé avec son petit enfant. Elle hésita à y entrer. L'enfant lui dit alors : « Ô ma mère, sois patiente, car tu es sur la vérité. »\n\nLes bourreaux, assis autour du feu, voyaient tout cela et n'éprouvaient aucune pitié. Le verset rappelle qu'ils étaient témoins de leurs propres actes. Deux versets plus loin, la sourate rappelle qu'Allah, Lui aussi, est témoin de toute chose.",
+     "source": "Sahih Muslim (3005), d'après Suhayb"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hamid"
+   ]
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La porte du repentir reste ouverte, même aux bourreaux",
+     "texte": "Le verset menace ceux qui ont persécuté les croyants « puis ne se sont pas repentis ». Ces quelques mots changent tout : s'ils s'étaient repentis, Allah leur aurait pardonné.\n\nAl-Hasan al-Basri s'en émerveillait. Il invitait à regarder cette générosité : ils ont tué les alliés d'Allah, et Lui les appelle au repentir et au pardon. Le verset 39:53 dit la même chose à tous : que ceux qui ont commis des excès ne désespèrent pas de la miséricorde d'Allah, car Il pardonne tous les péchés à celui qui revient vers Lui.",
+     "source": "Tafsir Ibn Kathir (85:10) ; Coran (39:53)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le verbe « fatana » : passer au feu",
+     "texte": "Le verbe traduit par « persécuter » ou « tourmenter » est « fatana ». Les Arabes l'employaient pour l'orfèvre : il passe la pièce d'or ou d'argent au feu pour vérifier sa qualité. De là vient le mot « fitna », l'épreuve.\n\nIci, Al-Qurtubi l'explique au sens propre : ils ont brûlé les croyants par le feu. Le mot choisi convient donc doublement. Les bourreaux voulaient leur faire quitter leur foi, et cette épreuve a montré combien elle était sincère.",
+     "source": "Tafsir al-Qurtubi (85:10)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un délai n'est pas un oubli",
+     "texte": "Quand l'injuste vit tranquillement, on peut croire que rien ne lui arrivera. Le Prophète ﷺ a répondu à cette idée. Il a dit qu'Allah accorde un délai à l'injuste, mais que, lorsqu'Il le saisit, Il ne le laisse pas échapper. Puis il a récité le verset 11:102, qui parle des cités injustes saisies par Allah.\n\nPour les musulmans torturés à La Mecque, c'était une consolation : le silence apparent ne voulait pas dire qu'Allah les avait oubliés. Et ce délai est aussi une chance de se repentir pour celui qui fait le mal.",
+     "source": "Sahih al-Bukhari (4686) et Sahih Muslim (2583), d'après Abû Mûsâ"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "al-wadud"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Trône d'Allah",
+     "texte": "Le Trône est une réalité, et non une image. C'est une créature immense, élevée au-dessus de toutes les autres. Le Prophète ﷺ a enseigné que le Firdaws est le plus haut degré du Paradis, et que le Trône du Tout Miséricordieux est au-dessus de lui. Le Coran affirme qu'Allah S'est établi au-dessus du Trône (20:5). On y croit tel que c'est dit, sans chercher comment et sans Le comparer à Ses créatures.\n\nLe mot « majîd » (glorieux) se lit de deux façons. Il qualifie soit Allah, soit le Trône. Ibn Kathir dit que les deux sens sont justes.",
+     "source": "Coran (20:5) ; Sahih al-Bukhari (2790), d'après Abû Hurayra ; Tafsir Ibn Kathir (85:15)"
+    }
+   ],
+   "noms": [
+    "al-majid"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "al-irada"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi citer Pharaon et les Thamûd ensemble ?",
+     "texte": "Ce sont deux puissances très différentes. Pharaon était un roi à la tête d'une armée ; il fut noyé avec ses troupes (20:78, 28:39-40). Les Thamûd étaient un peuple d'Arabie, dont l'histoire est racontée aux sourates 89 et 91. Les Mecquois pouvaient encore voir leurs demeures (29:38).\n\nPharaon ressemble aussi aux gens du fossé. Quand ses magiciens crurent au Seigneur de Mûsâ, il les menaça de leur couper les mains et les pieds, puis de les crucifier. Ils répondirent en demandant à Allah la patience (7:123-126). Le message à Quraysh est clair : aucune force ne protège d'Allah.",
+     "source": "Coran (7:123-126 ; 20:78 ; 28:39-40 ; 29:38)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Cernés de tous côtés",
+     "texte": "Le verset emploie l'image d'un encerclement : Allah les cerne « par-derrière », c'est-à-dire du côté où l'on ne regarde pas et par où l'on espère fuir. Ils se croient libres de nier et de comploter. En réalité, explique Ibn Kathir, Allah a tout pouvoir sur eux : ils ne peuvent ni Lui échapper ni L'empêcher d'agir.",
+     "source": "Tafsir Ibn Kathir (85:20)"
+    }
+   ],
+   "noms": [
+    "al-muhit"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que la Table gardée ?",
+     "texte": "La Table gardée (al-Lawh al-Mahfûz) est l'écrit, auprès d'Allah, où tout ce qui arrive est inscrit (57:22). Le Coran s'y trouve aussi, à l'abri de toute modification (43:4, 56:77-78). Le Prophète ﷺ a dit qu'Allah a écrit les destins des créatures cinquante mille ans avant de créer les cieux et la terre.\n\nDes récits décrivent sa matière ou son emplacement. Ibn Kathir les cite sans dire s'ils sont authentiques : mieux vaut ne pas s'appuyer dessus. La descente du Coran depuis la Table gardée est expliquée à la sourate 97.",
+     "source": "Coran (43:4 ; 56:77-78 ; 57:22) ; Sahih Muslim (2653), d'après 'Abdullah ibn 'Amr ; Tafsir Ibn Kathir (85:22)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

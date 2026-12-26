@@ -1,0 +1,277 @@
+{
+ "numero": 75,
+ "nom": "Al-Qiyâma",
+ "sens": "La Résurrection",
+ "ordre": 31,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Qiyâma occupe la trente et unième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle est mecquoise. À cette époque, beaucoup de Mecquois niaient la résurrection et demandaient par moquerie quand ce Jour aurait lieu (75:6). La sourate leur répond du début à la fin.\n\nIl est rapporté qu'un homme nommé 'Adî ibn Rabî'a interrogea le Prophète ﷺ sur ce Jour, puis refusa d'y croire : comment Allah rassemblerait-Il les os ? L'authenticité de ce récit n'est pas établie.\n\nLa sourate décrit d'abord les signes de ce Jour. L'être humain y sera témoin contre lui-même. Les croyants verront réellement leur Seigneur. Elle parle ensuite de l'agonie, puis donne une preuve simple : Celui qui a créé l'homme une première fois peut le ramener à la vie.\n\nAu milieu, les versets 16 à 19 s'adressent au Prophète ﷺ. Quand Jibrîl lui récitait le Coran, il remuait les lèvres pour ne rien en perdre. Allah le rassure : c'est à Lui de le lui faire retenir.",
+  "sources": "Tafsir Ibn Kathir (75:1) ; Tafsir al-Baghawi (75:3), pour le récit sur 'Adî ibn Rabî'a ; Sahih al-Bukhari (5) et Sahih Muslim (448), d'après Ibn 'Abbas"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Les serments et ceux qui nient la résurrection"
+  },
+  {
+   "debut": 7,
+   "fin": 15,
+   "titre": "Les signes de ce Jour et l'homme témoin contre lui-même"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "Comment le Prophète ﷺ recevait la révélation"
+  },
+  {
+   "debut": 20,
+   "fin": 25,
+   "titre": "L'amour de ce monde et les visages au Jour dernier"
+  },
+  {
+   "debut": 26,
+   "fin": 35,
+   "titre": "L'agonie et la menace contre celui qui nie"
+  },
+  {
+   "debut": 36,
+   "fin": 40,
+   "titre": "La première création, preuve de la résurrection"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que l'âme qui se blâme ?",
+     "texte": "Pour Mujâhid, c'est l'âme qui regrette ce qui est passé et se le reproche. Pour Sa'îd ibn Jubayr et 'Ikrima, elle se blâme pour le bien comme pour le mal : elle aurait voulu faire plus de bien et éviter le mal.\n\nAl-Hasan al-Basri pense au Jour de la Résurrection : ce Jour-là, chacun se fera des reproches.\n\nAt-Tabari trouve ces avis proches : tous décrivent une âme qui se juge elle-même et regrette le passé.",
+     "source": "Tafsir Ibn Kathir (75:2)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler du bout des doigts ?",
+     "texte": "Les savants donnent deux explications.\n\nPour Ibn 'Abbas, Mujâhid, 'Ikrima, Al-Hasan et Qatâda, le verset montre la puissance d'Allah : s'Il le voulait, Il ferait des doigts de l'homme une seule pièce, comme le sabot d'un animal.\n\nPour Ibn Qutayba et Az-Zajjâj, il s'agit de la résurrection. Allah reformera même les petits os du bout des doigts. Il peut donc, à plus forte raison, rassembler les grands os, ce que les négateurs jugeaient impossible.",
+     "source": "Tafsir Ibn Kathir (75:4)"
+    }
+   ],
+   "noms": [
+    "al-qaadir"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le soleil et la lune enroulés",
+     "texte": "Chaque jour, le soleil et la lune suivent leur course, chacun de son côté. Au Jour de la Résurrection, ils seront réunis. Mujâhid l'explique ainsi : ils seront enroulés.\n\nLe Prophète ﷺ l'a annoncé. D'après Abû Hurayra, il a dit que le soleil et la lune seront enroulés au Jour de la Résurrection.\n\nIbn Zayd relie ce verset au début de la sourate At-Takwîr (81:1-2), déjà étudiée sur le site, qui parle du soleil enroulé et des étoiles qui tombent.",
+     "source": "Sahih al-Bukhari (3200), d'après Abû Hurayra ; Tafsir Ibn Kathir (75:9)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Témoin contre soi-même",
+     "texte": "Comment peut-on témoigner contre soi-même ? Pour Ibn 'Abbas, ce sont les membres de l'homme qui parleront : son ouïe, sa vue, ses mains et ses pieds. D'autres versets l'annoncent aussi (36:65, 41:20-21).\n\nQatâda ajoute une leçon pour ce monde : l'homme voit bien les défauts des autres, mais il ignore les siens.\n\nLe verset 15 ferme la dernière issue. Même si l'homme présente des excuses, elles ne changeront rien, car il sait lui-même ce qu'il a fait.",
+     "source": "Tafsir Ibn Kathir (75:14) ; Coran (36:65 ; 41:20-21)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ remuait les lèvres pendant la révélation",
+     "texte": "Ibn 'Abbas raconte que la descente de la révélation était éprouvante pour le Prophète ﷺ. Il remuait les lèvres pendant que Jibrîl récitait, par souci de tout retenir. Pour montrer ce geste à Sa'îd ibn Jubayr, Ibn 'Abbas remua lui-même les lèvres.\n\nCes versets descendirent alors. Désormais, le Prophète ﷺ écoutait Jibrîl. Après son départ, il récitait le passage comme Jibrîl le lui avait récité.\n\nUn autre verset lui donne le même conseil : ne pas se hâter de réciter avant la fin de la révélation (20:114).",
+     "source": "Sahih al-Bukhari (5) et Sahih Muslim (448), d'après Ibn 'Abbas ; Coran (20:114)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois promesses d'Allah à Son Messager ﷺ",
+     "texte": "Ibn Kathir distingue trois étapes dans ces versets. D'abord, Allah promet au Prophète ﷺ de garder le Coran dans son cœur (verset 17). Ensuite, de le lui faire réciter comme il l'a reçu (versets 17 et 18). Enfin, de lui en expliquer le sens (verset 19).\n\nLe Coran ne dépend donc pas de la seule mémoire d'un homme. C'est Allah qui l'a fait descendre, et c'est Lui qui le garde (15:9).",
+     "source": "Tafsir Ibn Kathir (75:16) ; Coran (15:9)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La vraie raison du refus",
+     "texte": "Pourquoi nier la résurrection ? Ce n'est pas faute de preuves. Le verset donne la vraie raison : l'amour de ce monde, qui passe vite. Croire au Jugement oblige à changer de vie. Le verset 5 l'avait déjà dit : l'homme veut continuer à pécher sans rien craindre.\n\nLa sourate Al-A'lâ fait le même constat : les gens préfèrent la vie d'ici-bas, alors que l'au-delà est meilleur et dure toujours (87:16-17).",
+     "source": "Coran (75:5 ; 87:16-17)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les croyants verront leur Seigneur",
+     "texte": "Une nuit de pleine lune, le Prophète ﷺ regarda la lune. Il annonça à ses compagnons qu'ils verraient leur Seigneur comme ils voyaient cette lune, sans se gêner les uns les autres. Il les encouragea aussi à ne pas manquer les prières d'avant le lever et d'avant le coucher du soleil.\n\nLa comparaison porte sur la clarté de la vision : Allah ne ressemble pas à la lune. Les croyants Le verront réellement, de leurs yeux. On y croit sans chercher comment.\n\nIbn Kathir rappelle que les compagnons et les générations suivantes étaient d'accord là-dessus. Les mécréants, eux, en seront privés (83:15).",
+     "source": "Sahih al-Bukhari (554) et Sahih Muslim (633), d'après Jarîr ibn 'Abdillah ; Tafsir Ibn Kathir (75:23) ; Coran (83:15)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'âme arrive aux clavicules",
+     "texte": "Le mot « tarâqî » désigne les clavicules, les os situés entre la base de la gorge et l'épaule. Ibn Kathir explique que le verset décrit le moment où l'âme quitte le corps et arrive à ce niveau.\n\nLa sourate Al-Wâqi'a décrit la même scène (56:83-87). Ceux qui entourent le mourant le regardent, mais aucun d'eux ne peut ramener son âme.",
+     "source": "Tafsir Ibn Kathir (75:26) ; Coran (56:83-87)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une question, deux sens",
+     "texte": "Le mot arabe « râq » peut avoir deux sens : celui qui soigne par la récitation, ou celui qui monte. Le verset se comprend donc de deux façons.\n\nPremier sens : qui peut le guérir ? Les proches cherchent un remède. C'est l'avis d'Ibn 'Abbas selon 'Ikrima, et celui d'Abû Qilâba, de Qatâda, d'Ad-Dahhâk et d'Ibn Zayd.\n\nSecond sens, dans une autre parole d'Ibn 'Abbas : qui montera avec son âme ? Ce sont alors les anges qui parlent : ceux de la miséricorde, ou ceux du châtiment ?",
+     "source": "Tafsir Ibn Kathir (75:27)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La jambe s'enroule à la jambe",
+     "texte": "Les anciens savants expliquent cette image de plusieurs façons.\n\nPour Ibn 'Abbas, deux jours se rejoignent : le dernier de ce monde et le premier de l'au-delà.\n\nPour Al-Hasan al-Basri, il s'agit des jambes du mourant, qui ne le portent plus. Selon une autre parole de lui, ce sont ses jambes réunies dans le linceul.\n\nPour Ad-Dahhâk, deux préparations se font en même temps : les hommes préparent son corps, et les anges préparent son âme.",
+     "source": "Tafsir Ibn Kathir (75:29)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une menace adressée à Abû Jahl",
+     "texte": "Sa'îd ibn Jubayr demanda à Ibn 'Abbas si cette parole venait du Prophète ﷺ ou d'Allah. Ibn 'Abbas répondit que le Prophète ﷺ l'avait dite à Abû Jahl, puis qu'Allah l'avait révélée.\n\nAbû Jahl était l'un des chefs de Quraysh les plus hostiles à l'islam. Le verset 33 décrit un homme de ce genre : il refuse la vérité, puis rentre chez lui d'une démarche orgueilleuse.\n\nL'expression est répétée quatre fois en deux versets. En arabe, cette répétition rend la menace plus forte.",
+     "source": "An-Nasâ'î, As-Sunan al-Kubrâ, et Al-Hâkim, qui le juge authentique, d'après Ibn 'Abbas ; Tafsir Ibn Kathir (75:34)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot « sudâ » : laissé à l'abandon",
+     "texte": "« Sudâ » se dit de ce qui est laissé à l'abandon. Mais abandonné comment ?\n\nPour As-Suddî : sans être ressuscité. Pour Mujâhid, Ash-Shâfi'î et Ibn Zayd : sans recevoir ni ordre ni interdiction.\n\nIbn Kathir réunit les deux sens. Dans ce monde, l'homme n'est pas laissé sans devoirs. Après sa mort, il ne sera pas oublié dans sa tombe : il sera ressuscité pour rendre compte de ses actes.",
+     "source": "Tafsir Ibn Kathir (75:36)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui a créé peut recréer",
+     "texte": "Au début de la sourate, l'homme doutait qu'Allah puisse rassembler ses os (75:3). La fin lui répond par sa propre origine : il a été une simple goutte, et Allah en a fait un être humain complet. Celui qui a fait cela peut le recréer.\n\nCet argument revient ailleurs dans le Coran : recommencer la création est plus facile que la commencer (30:27), et Celui qui a créé les os une première fois leur rendra la vie (36:78-79). Les étapes de cette création sont expliquées à la sourate 80.",
+     "source": "Coran (30:27 ; 36:78-79 ; 75:3)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que dire après le dernier verset ?",
+     "texte": "Un homme priait sur le toit de sa maison. Quand il récitait ce verset, il répondait : « Subhânaka fa-balâ » (Gloire à Toi, bien sûr que si). On l'interrogea, et il dit l'avoir entendu du Prophète ﷺ.\n\nAl-Albani juge ce hadith authentique. D'autres spécialistes discutent sa chaîne, car un maillon semble manquer. Mais la même réponse est aussi rapportée d'Ibn 'Abbas.\n\nLe verset pose une question, et le croyant y répond : oui, Allah peut rendre la vie aux morts.",
+     "source": "Sunan Abû Dâwud (884), jugé sahih par Al-Albani ; Tafsir Ibn Kathir (75:40)"
+    }
+   ],
+   "noms": [
+    "al-qaadir",
+    "al-ihya-wal-imata"
+   ]
+  }
+ }
+}

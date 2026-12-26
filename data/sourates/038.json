@@ -1,0 +1,395 @@
+{
+ "numero": 38,
+ "nom": "Sâd",
+ "sens": "Sâd",
+ "ordre": 38,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Sâd occupe la trente-huitième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Al-Qurtubi indique que tous les savants la considèrent comme mecquoise. Elle porte le nom de la lettre arabe qui l'ouvre.\n\nÀ La Mecque, des chefs de Quraysh s'étonnaient qu'un homme de leur peuple vienne les avertir. Ils refusaient d'abandonner leurs divinités pour un Dieu unique (38:4-8).\n\nIl est rapporté qu'Abû Tâlib tomba malade et que des gens de Quraysh, dont Abû Jahl, vinrent chez lui se plaindre du Prophète ﷺ. Celui-ci répondit à son oncle qu'il leur demandait une seule parole : dire qu'il n'y a de divinité qu'Allah. Ils refusèrent, et le début de la sourate fut révélé à leur sujet. Les spécialistes ne sont pas d'accord sur la solidité de ce récit.\n\nLa sourate parle d'abord du refus des Mecquois et des peuples anciens détruits avant eux. Elle appelle ensuite le Prophète ﷺ à la patience, avec l'histoire de Dâwûd, puis celles de Sulaymân et d'Ayyûb. D'autres prophètes sont cités brièvement : Ibrâhîm, Ishâq, Ya'qûb, Ismâ'îl, Al-Yasa' et Dhû al-Kifl. Viennent enfin le Paradis des pieux, la dispute des gens du Feu, puis la création d'Âdam et le refus orgueilleux d'Iblîs.\n\nIbn 'Abbas a vu le Prophète ﷺ se prosterner en récitant cette sourate. Cette prosternation se fait au verset 24.",
+  "sources": "Tafsir al-Qurtubi (38:1) ; Sunan at-Tirmidhi (3232), d'après Ibn 'Abbas ; Sahih al-Bukhari (1069), d'après Ibn 'Abbas"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 16,
+   "titre": "Le refus de Quraysh et les peuples anciens"
+  },
+  {
+   "debut": 17,
+   "fin": 29,
+   "titre": "La patience et l'épreuve de Dâwûd"
+  },
+  {
+   "debut": 30,
+   "fin": 40,
+   "titre": "L'épreuve et le royaume de Sulaymân"
+  },
+  {
+   "debut": 41,
+   "fin": 48,
+   "titre": "La patience d'Ayyûb et d'autres prophètes"
+  },
+  {
+   "debut": 49,
+   "fin": 64,
+   "titre": "Le Paradis des pieux, la dispute du Feu"
+  },
+  {
+   "debut": 65,
+   "fin": 88,
+   "titre": "La création d'Âdam et l'orgueil d'Iblîs"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire la lettre Sâd ?",
+     "texte": "Al-Qurtubi rapporte plusieurs avis. Ibn 'Abbas et Jâbir disent ne pas savoir ce qu'elle signifie. Pour Mujâhid, c'est une ouverture de la sourate. Pour Ad-Dahhâk, elle veut dire « Allah a dit vrai ». Un autre avis dit que seul Allah en connaît le sens.\n\nLes sourates 68 et 50 s'ouvrent aussi par une seule lettre.",
+     "source": "Tafsir al-Qurtubi (38:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un appel qui arrive trop tard",
+     "texte": "L'expression arabe veut dire que ce n'est plus le moment de fuir. Pour Ibn 'Abbas, ce n'est plus le moment d'appeler ni de s'enfuir. Qatâda explique que ces peuples voulurent se repentir en voyant le châtiment, alors que le moment était passé.\n\nLes Mecquois sont ainsi invités à répondre avant qu'il ne soit trop tard.",
+     "source": "Tafsir Ibn Kathir (38:3)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette dernière religion ?",
+     "texte": "Les savants ont deux avis. Pour Mujâhid, Qatâda et Ibn Zayd, les Mecquois parlent de la religion de Quraysh. Pour Muhammad ibn Ka'b et As-Suddî, ils parlent du christianisme ; cet avis est aussi rapporté d'Ibn 'Abbas.\n\nDans les deux cas, ils rejettent l'appel à un Dieu unique parce qu'il est nouveau pour eux.",
+     "source": "Tafsir Ibn Kathir (38:7)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-wahhab"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Réclamer sa part tout de suite",
+     "texte": "Le mot arabe « qitt » peut désigner un registre ou une part. Pour Ibn 'Abbas, Mujâhid et d'autres, les Mecquois demandent que leur châtiment vienne plus vite. D'autres pensent qu'ils réclament leur part du Paradis dès ce monde, si elle existe.\n\nAt-Tabari réunit ces idées : ils demandent à recevoir tout de suite ce qu'ils méritent, en bien ou en mal. Ibn Kathir approuve cet avis.\n\nIls parlent par moquerie. Le Coran rapporte ailleurs une demande semblable (8:32).",
+     "source": "Tafsir Ibn Kathir (38:16) ; Coran (8:32)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La force de Dâwûd",
+     "texte": "Ibn Kathir explique que cette force était dans la science et dans l'action. Pour Qatâda, c'était une force dans l'adoration et une bonne compréhension de la religion.\n\nUn hadith le montre : le Prophète ﷺ a dit que la prière la plus aimée d'Allah est celle de Dâwûd, et le jeûne le plus aimé est celui de Dâwûd. Il dormait la moitié de la nuit, priait un tiers, puis dormait un sixième. Il jeûnait un jour sur deux.\n\nIl s'agit de la prière de nuit et du jeûne facultatifs.",
+     "source": "Tafsir Ibn Kathir (38:17) ; Sahih al-Bukhari (1131) et Sahih Muslim (1159), d'après 'Abdullâh ibn 'Amr"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Savoir trancher",
+     "texte": "L'expression arabe « fasl al-khitâb » a plusieurs explications. Pour Mujâhid et As-Suddî, c'est la capacité de bien juger une affaire. Pour le juge Shurayh et Ash-Sha'bî, c'est la règle des témoins et du serment dans un procès. Ibn Kathir dit que ces sens se rejoignent.\n\nCela prépare la scène suivante, où deux hommes viennent demander à Dâwûd de juger leur affaire.",
+     "source": "Tafsir Ibn Kathir (38:20)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faut-il retenir de ce récit ?",
+     "texte": "Le Coran raconte que deux hommes entrent chez Dâwûd et lui exposent leur dispute. Il comprend ensuite qu'il a été éprouvé, demande pardon, et Allah lui pardonne (38:24-25). Le Coran ne dit pas en quoi consistait exactement l'épreuve.\n\nIbn Kathir avertit que beaucoup de détails racontés à ce sujet viennent des traditions des Gens du Livre, et qu'aucun hadith sûr ne les confirme. Il conseille de lire l'histoire telle quelle, et de laisser le reste à la science d'Allah.\n\nDes histoires indignes d'un prophète circulent sur Dâwûd. Il ne faut pas les accepter.",
+     "source": "Tafsir Ibn Kathir (38:21) ; Coran (38:24-25)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se prosterner à ce verset",
+     "texte": "Dâwûd se prosterna pour revenir à Allah. Ibn 'Abbas dit que cette prosternation ne fait pas partie de celles qui sont fortement demandées, mais qu'il a vu le Prophète ﷺ la faire.\n\nIbn Kathir rapporte l'avis d'Ash-Shâfi'î : c'est une prosternation de remerciement.",
+     "source": "Sahih al-Bukhari (1069), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (38:24)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trancher ou caresser ?",
+     "texte": "Le verbe arabe peut se comprendre de deux façons. Pour Al-Hasan et Qatâda, Sulaymân abattit ces chevaux, qui l'avaient distrait du rappel d'Allah. Ibn Kathir préfère cet avis : il y voit un geste fait pour Allah, qui pouvait être permis dans la loi de Sulaymân.\n\nSelon une parole rapportée d'Ibn 'Abbas, il leur caressa la crinière et les pattes. At-Tabari retient cet avis, car un prophète ne ferait pas souffrir un animal sans raison.\n\nLa traduction du site suit le premier avis, et sa note signale le second.",
+     "source": "Tafsir Ibn Kathir (38:33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Le corps placé sur le trône",
+     "texte": "Il est rapporté, d'après plusieurs anciens savants, que ce corps était un démon. Ibn Kathir explique que les histoires racontées à ce sujet viennent des traditions des Gens du Livre, et il rejette certains de leurs détails.\n\nLe Coran ne précise pas ce qu'était ce corps. L'essentiel est sûr : Sulaymân fut éprouvé, puis il revint à Allah.",
+     "source": "Tafsir Ibn Kathir (38:34) ; Coran (38:34-35)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ se souvient de cette invocation",
+     "texte": "Le Prophète ﷺ raconta qu'un djinn puissant avait essayé d'interrompre sa prière pendant la nuit. Allah lui donna le dessus sur lui. Il voulut l'attacher à une colonne de la mosquée, pour que tous le voient au matin. Puis il se souvint de l'invocation de Sulaymân, qui avait demandé un royaume que nul n'aurait après lui, et le djinn fut repoussé.\n\nParmi les faveurs de Sulaymân, il y avait le pouvoir sur les démons (38:37-38).",
+     "source": "Sahih al-Bukhari (461) et Sahih Muslim (541), d'après Abû Hurayra ; Coran (38:37-38)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-wahhab"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment Ayyûb demande-t-il de l'aide ?",
+     "texte": "Une autre sourate rapporte aussi son invocation : il dit que le mal l'a touché, et qu'Allah est le plus miséricordieux des miséricordieux (21:83). Allah lui répondit, enleva son mal et lui rendit sa famille (21:84).\n\nSe plaindre à Allah ne contredit pas la patience. À la fin du récit, Allah dit qu'Ayyûb était patient (38:44).",
+     "source": "Coran (21:83-84 ; 38:44)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des sauterelles en or",
+     "texte": "Le Prophète ﷺ raconte qu'un jour, pendant qu'Ayyûb se lavait, des sauterelles en or tombèrent sur lui. Il se mit à les ramasser dans son vêtement.\n\nSon Seigneur l'appela et lui demanda s'Il ne l'avait pas déjà rendu assez riche. Ayyûb répondit que si, mais qu'il ne pouvait se passer de Sa bénédiction.\n\nLe hadith ne dit pas à quel moment de sa vie cela arriva.",
+     "source": "Sahih al-Bukhari (279 et 3391), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Pourquoi ce faisceau de brindilles ?",
+     "texte": "Il est rapporté qu'Ayyûb s'était mis en colère contre sa femme pendant sa maladie. Il avait juré de lui donner cent coups s'il guérissait. Or elle l'avait servi avec dévouement.\n\nAllah lui montra alors une solution : prendre cent brindilles réunies et la toucher une seule fois. Son serment était tenu, et elle n'était pas maltraitée.\n\nIbn Kathir raconte cette histoire sans chaîne de transmission. Le Coran confirme le faisceau et le serment, mais ne donne ni la cause ni le nombre de coups.",
+     "source": "Tafsir Ibn Kathir (38:44) ; Coran (38:44)"
+    }
+   ],
+   "noms": []
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux boissons opposées",
+     "texte": "Le mot arabe « hamîm » désigne une eau dont la chaleur a atteint son plus haut degré. Pour Ibn Kathir, « ghassâq » est son contraire : un froid si fort qu'on ne peut le supporter. La traduction du site suit une autre explication : une boisson purulente.\n\nLes pieux, eux, demandent les fruits et les boissons qu'ils veulent (38:51).",
+     "source": "Tafsir Ibn Kathir (38:57) ; Coran (38:51)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Où sont ceux dont on se moquait ?",
+     "texte": "Ibn Kathir explique que ce sont les mécréants qui parlent, une fois dans le Feu. Ils cherchent des croyants qu'ils prenaient pour des gens mauvais, et ne les trouvent pas.\n\nMujâhid donne un exemple : Abû Jahl demandera pourquoi il ne voit pas Bilâl, 'Ammâr et Suhayb. C'étaient des croyants de La Mecque, sans clan puissant pour les défendre, que Quraysh méprisait. Ibn Kathir précise que c'est un exemple : le verset concerne tous les mécréants.",
+     "source": "Tafsir Ibn Kathir (38:62)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [],
+   "noms": [
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "66": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-ghaffar"
+   ]
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un débat dans le ciel",
+     "texte": "L'expression arabe « al-mala' al-a'lâ » désigne l'assemblée d'en haut, celle des anges. Ibn Kathir explique que ce débat porte sur la création d'Âdam et sur le refus d'Iblîs de se prosterner. La suite de la sourate le raconte (38:71-85).\n\nLe Prophète ﷺ ne pouvait le savoir que par la révélation.",
+     "source": "Tafsir Ibn Kathir (38:69) ; Coran (38:71-85)"
+    }
+   ],
+   "noms": []
+  },
+  "74": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Iblîs était-il un ange ?",
+     "texte": "Non. Le Coran dit clairement qu'il était du nombre des djinns (18:50). Le Prophète ﷺ a dit que les anges ont été créés de lumière, et les djinns de feu. Iblîs dit lui-même qu'il a été créé de feu (38:76).\n\nIl se trouvait avec les anges quand l'ordre de se prosterner fut donné, et cet ordre le concernait aussi (7:12).",
+     "source": "Coran (7:12 ; 18:50 ; 38:76) ; Sahih Muslim (2996), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'honneur fait à Âdam",
+     "texte": "Allah dit qu'Il a créé Âdam de Ses deux mains. C'est un honneur particulier.\n\nLe Prophète ﷺ raconte qu'au Jour de la résurrection, les gens iront voir Âdam et lui rappelleront ces faveurs : Allah l'a créé de Sa main, a insufflé en lui de Son esprit et a ordonné aux anges de se prosterner devant lui.\n\nCette prosternation obéissait à l'ordre d'Allah : elle honorait Âdam et n'était pas une adoration.",
+     "source": "Coran (38:75) ; Sahih al-Bukhari (4712) et Sahih Muslim (194), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-yadayn"
+   ]
+  },
+  "86": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Savoir dire : je ne sais pas",
+     "texte": "Ibn Mas'ûd s'est appuyé sur ce verset pour donner un conseil : celui qui sait une chose peut la dire, et celui qui ne sait pas doit dire « Allah sait mieux ». Il ajoute que cela fait partie de la science.\n\nLe verset dit en effet que le Prophète ﷺ n'invente rien et ne s'attribue rien qu'il n'ait reçu.",
+     "source": "Sahih al-Bukhari (4809), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (38:86)"
+    }
+   ],
+   "noms": []
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand le sauront-ils ?",
+     "texte": "Le verset annonce que les négateurs connaîtront bientôt la vérité du Coran. Pour Qatâda, ce sera après la mort. Pour 'Ikrima, ce sera le Jour de la résurrection.\n\nIbn Kathir dit que les deux avis ne s'opposent pas : celui qui meurt est déjà entré dans l'au-delà.",
+     "source": "Tafsir Ibn Kathir (38:88)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "61": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "71": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "79": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "numero": 28,
+ "nom": "Al-Qasas",
+ "sens": "Le Récit",
+ "ordre": 49,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Qasas occupe la quarante-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate An-Naml. Al-Qurtubi rapporte qu'Al-Hasan, 'Ikrima et 'Atâ' la disent entièrement mecquoise. D'autres savants exceptent quelques versets.\n\nSon nom veut dire « Le Récit ». Il vient du verset 25, où Mûsâ (Moïse) raconte son histoire à un vieil homme de Madyan.\n\nLa sourate raconte la jeunesse de Mûsâ : sa mère le confie au fleuve, il grandit chez Pharaon, puis il doit fuir et se marie à Madyan. Allah l'appelle ensuite près du mont.\n\nDes Mecquois craignaient d'être chassés de leur terre s'ils suivaient le Prophète ﷺ (28:57). La sourate leur rappelle qu'Allah leur a donné une ville sûre.\n\nLe verset 56 est lié à la mort d'Abû Tâlib, l'oncle du Prophète ﷺ. Le Prophète ﷺ l'invita à dire qu'il n'y a de dieu qu'Allah, mais Abû Tâlib refusa.\n\nLa sourate présente aussi deux hommes perdus par leur orgueil : Pharaon, par son pouvoir (28:39), et Qârûn (Coré), par sa richesse (28:76-81).\n\nElle commence par l'oppression de Pharaon et l'enfance de Mûsâ (1 à 13), puis raconte sa fuite, son séjour à Madyan et l'appel d'Allah (14 à 35). Vient ensuite la fin de Pharaon (36 à 42). La sourate rappelle que le Prophète ﷺ n'a pas vu ces faits (43 à 51), puis parle de gens du Livre qui croient au Coran (52 à 55) et de la guidée, qui appartient à Allah (56 à 61). Elle évoque les faux dieux au Jour de la résurrection (62 à 70), puis la nuit et le jour (71 à 75). Elle se termine par le récit de Qârûn (76 à 84) et la promesse du retour (85 à 88).",
+  "sources": "Tafsir al-Qurtubi (28:1) ; Sahih al-Bukhari (4772) et Sahih Muslim (24), d'après Al-Musayyib ibn Hazn ; Coran (28:1-88)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Pharaon et le peuple opprimé"
+  },
+  {
+   "debut": 7,
+   "fin": 13,
+   "titre": "Mûsâ confié au fleuve"
+  },
+  {
+   "debut": 14,
+   "fin": 21,
+   "titre": "L'homme tué et la fuite de Mûsâ"
+  },
+  {
+   "debut": 22,
+   "fin": 28,
+   "titre": "Mûsâ à Madyan"
+  },
+  {
+   "debut": 29,
+   "fin": 35,
+   "titre": "L'appel d'Allah près du mont"
+  },
+  {
+   "debut": 36,
+   "fin": 42,
+   "titre": "L'orgueil et la fin de Pharaon"
+  },
+  {
+   "debut": 43,
+   "fin": 51,
+   "titre": "Un récit que le Prophète ﷺ n'a pas vu"
+  },
+  {
+   "debut": 52,
+   "fin": 55,
+   "titre": "Des gens du Livre qui croient au Coran"
+  },
+  {
+   "debut": 56,
+   "fin": 61,
+   "titre": "La guidée appartient à Allah"
+  },
+  {
+   "debut": 62,
+   "fin": 70,
+   "titre": "Les faux dieux au Jour de la résurrection"
+  },
+  {
+   "debut": 71,
+   "fin": 75,
+   "titre": "La nuit et le jour, deux bienfaits"
+  },
+  {
+   "debut": 76,
+   "fin": 84,
+   "titre": "Qârûn, perdu par sa richesse"
+  },
+  {
+   "debut": 85,
+   "fin": 88,
+   "titre": "La promesse du retour"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 52,
+   "fin": 55,
+   "contexte": "Muqâtil les dit révélés à Médine. Mais Al-Hasan, 'Ikrima et 'Atâ' disent toute la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 28) ; Tafsir al-Qurtubi (28:1)"
+  },
+  {
+   "debut": 85,
+   "fin": 85,
+   "contexte": "Il aurait été révélé à Al-Juhfa, entre La Mecque et Médine, pendant l'Hégire. Mais Al-Hasan, 'Ikrima et 'Atâ' disent toute la sourate mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 28) ; Tafsir al-Qurtubi (28:1)"
+  }
+ ],
+ "versets": {
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Pourquoi tuer les garçons ?",
+     "texte": "Il est rapporté que les Égyptiens avaient appris des Enfants d'Israël une ancienne annonce, liée au passage d'Ibrâhîm (Abraham) en Égypte : un homme de sa descendance causerait la perte du roi d'Égypte. Pharaon aurait donc fait tuer les garçons pour l'empêcher.\n\nLe Coran ne raconte pas cette annonce. Il dit seulement que Pharaon, Hâmân et leurs armées redoutaient quelque chose de la part de ce peuple (28:6). Hâmân était un proche de Pharaon.\n\nMalgré ces meurtres, l'enfant que Pharaon redoutait grandit dans sa propre maison (28:8-9).",
+     "source": "Tafsir Ibn Kathir (28:4) ; Coran (28:6 ; 28:8-9)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une inspiration, pas une prophétie",
+     "texte": "Le verbe arabe employé ici est « awhaynâ ». Il sert souvent à parler de la révélation faite aux prophètes. Al-Baghawi explique qu'il s'agit ici d'une inspiration, et non d'une révélation de prophète. Pour Qatâda, Allah a mis cette idée dans le cœur de la mère de Mûsâ.\n\nLe Coran emploie le même verbe pour les abeilles (16:68).",
+     "source": "Tafsir al-Baghawi (28:7) ; Coran (16:68)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Âsiya, la femme de Pharaon",
+     "texte": "Ibn Kathir donne le nom de la femme de Pharaon : Âsiya, fille de Muzâhim. Elle défend l'enfant devant son mari. Ibn Kathir explique qu'Allah la guida ensuite grâce à Mûsâ.\n\nLe Prophète ﷺ a cité Âsiya et Maryam (Marie) comme des femmes qui ont atteint la perfection.\n\nLe Coran donne Âsiya en exemple aux croyants à la sourate 66 (66:11).",
+     "source": "Tafsir Ibn Kathir (28:9) ; Sahih al-Bukhari (3411) et Sahih Muslim (2431), d'après Abû Mûsâ al-Ash'arî ; Coran (66:11)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une épreuve dont l'issue était bonne",
+     "texte": "La mère de Mûsâ retrouve son enfant, comme Allah le lui avait promis (28:7). Ibn Kathir en tire une leçon : une chose peut sembler pénible au départ et avoir une bonne issue. Il cite deux versets qui le rappellent (2:216 ; 4:19).\n\nDans les moments difficiles, on ne voit pas toujours le bien qui peut se cacher derrière une épreuve.\n\nL'arrivée du coffre chez Pharaon est présentée à la sourate 20 (20:39).",
+     "source": "Tafsir Ibn Kathir (28:13) ; Coran (28:7 ; 2:216 ; 4:19 ; 20:39)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un seul coup, sans vouloir tuer",
+     "texte": "Le mot arabe « wakaza » veut dire frapper d'un coup. Pour Mujâhid, Mûsâ frappa du plat de la main ; pour Qatâda, avec un bâton. Mûsâ voulait aider un homme de son peuple, pas tuer son adversaire.\n\nLes savants cherchent aussi à quelle heure la ville était si calme : entre le coucher du soleil et la nuit selon Ibn 'Abbas, au milieu du jour selon Sa'îd ibn Jubayr, 'Ikrima et Qatâda.\n\nMûsâ n'était pas encore prophète (26:20). Cet épisode est aussi présenté à la sourate 20 (20:40).",
+     "source": "Tafsir Ibn Kathir (28:15) ; Coran (20:40 ; 26:20)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a révélé le secret ?",
+     "texte": "Le verset ne dit pas clairement qui accuse Mûsâ d'avoir tué un homme la veille. Pour Ibn Kathir, c'est l'Israélite : il croit que Mûsâ va le frapper et parle pour se défendre. L'Égyptien l'entend et rapporte la nouvelle à Pharaon.\n\nLe Résumé de l'Exégèse suit un autre avis : c'est l'Égyptien qui parle.\n\nDans les deux cas, l'affaire est connue, et Mûsâ doit quitter la ville (28:20-21).",
+     "source": "Tafsir Ibn Kathir (28:19) ; Résumé de l'Exégèse (28:19) ; Coran (28:20-21)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La prière d'un homme qui a faim",
+     "texte": "Mûsâ vient d'aider deux femmes sans rien demander. Il s'assoit à l'ombre d'un arbre. Al-Baghawi explique qu'il avait faim et qu'il faisait très chaud. Le « bien » dont il dit avoir besoin serait donc de la nourriture : selon Ibn 'Abbas, il demandait un morceau de pain pour reprendre des forces.\n\nIl demande à Allah, pas aux gens. L'invitation du père arrive au verset suivant.\n\nMadyan est présentée à la sourate 7 (7:85).",
+     "source": "Tafsir al-Baghawi (28:24) ; Coran (28:25 ; 7:85)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le vieil homme était-il Shu'ayb ?",
+     "texte": "Beaucoup disent que cet homme était le prophète Shu'ayb. C'est l'avis d'Al-Hasan al-Basrî. Ibn Kathir y voit une difficulté : Shu'ayb semble avoir vécu bien avant Mûsâ. D'autres savants donnent d'autres noms.\n\nPour At-Tabari, seul un récit sûr permettrait de le savoir, et il n'y en a pas. Le Coran dit seulement que c'était un homme âgé (28:23).",
+     "source": "Tafsir Ibn Kathir (28:25) ; Coran (28:23)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Comment savait-elle qu'il était fort et loyal ?",
+     "texte": "Il est rapporté que le père demanda à sa fille comment elle savait que Mûsâ était fort et loyal. Pour la force, elle dit qu'il avait soulevé seul une pierre que dix hommes portaient avec peine. Pour la loyauté, elle dit qu'il lui avait demandé de marcher derrière lui et de lui indiquer le chemin en lançant de petits cailloux.\n\nCe récit est attribué à d'anciens savants, dont Ibn 'Abbas et Qatâda. Le Coran ne donne pas ces détails.",
+     "source": "Tafsir Ibn Kathir (28:26) ; Coran (28:26)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Huit ans ou dix ans ?",
+     "texte": "Le Coran ne dit pas quelle durée Mûsâ accomplit. Un juif d'Al-Hîra, une ville d'Irak, posa la question à Sa'îd ibn Jubayr, qui interrogea Ibn 'Abbas. Celui-ci répondit que Mûsâ accomplit la durée la plus longue et la meilleure, car un messager d'Allah fait ce qu'il dit.\n\nLa durée la plus longue était de dix ans (28:27).",
+     "source": "Sahih al-Bukhari (2684), parole d'Ibn 'Abbas ; Tafsir Ibn Kathir (28:28) ; Coran (28:27)"
+    }
+   ],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Quel était cet arbre ?",
+     "texte": "Il est rapporté que cet arbre était un acacia vert : c'est l'avis d'Ibn Mas'ûd. Pour Wahb ibn Munabbih, c'était une ronce. Pour Qatâda, c'était un lyciet, un arbuste épineux.\n\nLe Coran ne nomme pas l'arbre : il indique seulement l'endroit de l'appel. Celui qui parle à Mûsâ est Allah, le Seigneur de toute la création.\n\nL'arrivée de Mûsâ près du feu est présentée à la sourate 20 (20:10), et l'appel du côté droit à la sourate 19 (19:52).",
+     "source": "Tafsir Ibn Kathir (28:30) ; Coran (28:30 ; 20:10 ; 19:52)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "an-nida",
+    "al-kalam"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un geste pour calmer la peur",
+     "texte": "Le mot arabe « janâh » veut dire « aile ». Ici, il désigne le bras. Mûsâ vient de voir son bâton bouger comme un serpent. Allah lui demande de ramener son bras contre lui pour que sa peur s'apaise. Pour At-Tabari, il s'agit de la peur causée par ce serpent.\n\nIbn Kathir donne au geste un sens plus large : une personne qui a peur peut poser la main sur sa poitrine, en suivant l'exemple de Mûsâ, pour se calmer.",
+     "source": "Tafsir Ibn Kathir (28:32) ; Coran (28:31)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une tour pour convaincre son peuple",
+     "texte": "Hâmân était le ministre de Pharaon. Pharaon lui ordonne de cuire de l'argile pour faire des briques, puis de bâtir un « sarh », une construction très haute. Le même mot désigne le palais de Sulaymân à la sourate 27 (27:44).\n\nIbn Kathir explique le but de Pharaon : montrer à son peuple que Mûsâ mentait en parlant d'un autre dieu que lui.\n\nLes divinités de Pharaon sont présentées à la sourate 7 (7:127).",
+     "source": "Tafsir Ibn Kathir (28:38) ; Coran (27:44 ; 7:127)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux sortes de guides",
+     "texte": "Le mot arabe employé ici est « a'imma », le pluriel d'« imâm » : un guide que l'on suit, en bien ou en mal. La sourate l'emploie deux fois. Au début, Allah veut faire du peuple opprimé des guides (28:5) : pour le Résumé de l'Exégèse, ils appellent à la vérité. Ici, Pharaon et les siens sont des guides qui appellent au Feu.\n\nSelon le Résumé de l'Exégèse, celui qui entraîne les autres dans le mal porte aussi une part de leur faute.",
+     "source": "Coran (28:5 ; 28:41) ; Résumé de l'Exégèse (28:5 ; 28:41)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un changement après la Torah",
+     "texte": "Le verset place la révélation de la Torah après la destruction de peuples anciens. Ibn Kathir explique qu'à partir de ce moment-là, Allah n'a plus détruit un peuple entier par un châtiment général.\n\nPharaon et ses armées avaient été noyés avant la venue de ce livre (28:40).",
+     "source": "Tafsir Ibn Kathir (28:43) ; Coran (28:40)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Raconter sans avoir été témoin",
+     "texte": "Ibn Kathir voit dans ce verset une preuve que Muhammad ﷺ est prophète. Il raconte des événements anciens comme s'il les avait vus. Pourtant, il ne savait ni lire ni écrire, et son peuple ne connaissait pas ces récits. Il les a donc reçus par la révélation.\n\nLe Coran fait la même remarque après d'autres récits : Maryam (3:44), Nûh (11:49) et Yûsuf (12:102).",
+     "source": "Tafsir Ibn Kathir (28:44) ; Coran (3:44 ; 11:49 ; 12:102)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelles sont ces deux magies ?",
+     "texte": "Des gens de Quraysh demandent au Prophète ﷺ les mêmes signes que ceux de Mûsâ. Le verset répond que ces signes aussi ont été refusés.\n\nCes opposants parlent de « deux magies ». Ibn Kathir préfère y voir la Torah et le Coran. Le verset suivant parle d'ailleurs d'un livre qui guiderait mieux que ces deux-là (28:49).\n\nUne autre lecture du mot arabe donne « deux magiciens » : pour Mujâhid et Sa'îd ibn Jubayr, ce sont Mûsâ et Hârûn.",
+     "source": "Tafsir Ibn Kathir (28:48) ; Coran (28:49)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Les envoyés du Négus",
+     "texte": "Il est rapporté que le Négus, le roi d'Abyssinie, envoya soixante-dix religieux chrétiens auprès du Prophète ﷺ. Le Prophète ﷺ leur récita la sourate Yâ-Sîn. Ils pleurèrent et devinrent musulmans. Ces versets auraient été révélés à leur sujet.\n\nCe récit vient de Sa'îd ibn Jubayr, un savant de la génération après les Compagnons : il n'a pas vu la scène.",
+     "source": "Tafsir Ibn Kathir (28:52)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi deux récompenses ?",
+     "texte": "Le Prophète ﷺ a cité trois personnes qui reçoivent une double récompense. L'une d'elles est une personne des gens du Livre (les juifs et les chrétiens) qui a cru en son prophète, puis en Muhammad ﷺ.\n\nIbn Kathir explique pourquoi le verset parle de patience : suivre ainsi la vérité est difficile.",
+     "source": "Sahih al-Bukhari (97) et Sahih Muslim (154), d'après Abû Mûsâ al-Ash'arî ; Tafsir Ibn Kathir (28:54)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Répondre aux moqueries par la paix",
+     "texte": "Il est rapporté qu'une vingtaine de chrétiens vinrent voir le Prophète ﷺ à La Mecque, après avoir entendu parler de lui en Abyssinie. Ils l'interrogèrent, écoutèrent le Coran, pleurèrent et crurent. À leur départ, Abû Jahl et d'autres hommes de Quraysh se moquèrent d'eux. Ils répondirent par la paix et refusèrent de se disputer.\n\nCe récit est rapporté par Ibn Ishâq. D'autres disent que ces hommes venaient de Najrân, une région du sud de l'Arabie.",
+     "source": "Tafsir Ibn Kathir (28:55), d'après Ibn Ishâq"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les derniers instants d'Abû Tâlib",
+     "texte": "Abû Tâlib, l'oncle du Prophète ﷺ, l'avait protégé et soutenu. Quand il fut mourant, le Prophète ﷺ l'invita à dire qu'il n'y a de dieu qu'Allah. Abû Tâlib refusa et resta sur la religion de ses ancêtres. Ce verset fut révélé à son sujet.\n\nIbn Kathir explique que la tâche du Prophète ﷺ est de transmettre le message : c'est Allah qui guide.",
+     "source": "Sahih al-Bukhari (4772) et Sahih Muslim (24), d'après Al-Musayyib ibn Hazn ; Tafsir Ibn Kathir (28:56)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La peur de perdre leur ville",
+     "texte": "Des Mecquois craignaient d'être attaqués et chassés s'ils suivaient le Prophète ﷺ. Ibn Kathir répond avec la logique du verset : La Mecque était un lieu sûr alors qu'ils adoraient des idoles. Pourquoi ne le serait-elle plus s'ils adoraient Allah seul ?\n\nLes « fruits » du verset sont les produits apportés des alentours, par exemple de Tâ'if, une ville voisine, et les marchandises.\n\nLe caractère sacré de La Mecque est présenté à la sourate 27 (27:91).",
+     "source": "Tafsir Ibn Kathir (28:57) ; Coran (27:91)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [],
+   "noms": [
+    "al-warith"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un doigt trempé dans la mer",
+     "texte": "Le Prophète ﷺ a comparé ce monde et l'au-delà : ce monde est comme l'eau qui reste sur un doigt trempé dans la mer. Ibn Kathir cite ce hadith à propos de ce verset.\n\nLe verset ne condamne pas les biens de ce monde, il rappelle qu'ils ne durent pas.",
+     "source": "Sahih Muslim (2858), d'après Al-Mustawrid ibn Shaddâd ; Tafsir Ibn Kathir (28:60)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le choix revient à Allah",
+     "texte": "Un petit mot arabe de ce verset, « mâ », peut se comprendre de deux façons. Pour Ibn 'Abbas et d'autres, il exprime une négation : les hommes n'ont pas le choix face à ce qu'Allah décide. At-Tabari le comprend autrement : Allah choisit ce qui est bon pour eux. Ibn Kathir retient le premier avis, car le verset parle du choix d'Allah seul, sans associé.\n\nPour le Résumé de l'Exégèse, il s'agit ici du choix des prophètes. Ibn Kathir rapproche ce verset d'un autre, qui parle d'accepter la décision d'Allah et de Son Messager (33:36).",
+     "source": "Tafsir Ibn Kathir (28:68) ; Résumé de l'Exégèse (28:68) ; Coran (33:36)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-khaliq",
+    "al-irada"
+   ]
+  },
+  "70": {
+   "interet": [],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un bienfait auquel on ne pense plus",
+     "texte": "La nuit et le jour se suivent sans arrêt, et l'on finit par ne plus y penser. Le verset demande d'imaginer une nuit sans fin. Ibn Kathir explique que les hommes ne peuvent se passer ni de l'un ni de l'autre. Une nuit qui durerait toujours leur ferait du mal, et ils s'en lasseraient.\n\nLe verset suivant pose la même question pour un jour sans fin (28:72). La réponse vient ensuite : la nuit sert au repos, et le jour à chercher de quoi vivre (28:73).\n\nCe passage appelle à remercier Celui qui donne ces deux bienfaits.",
+     "source": "Tafsir Ibn Kathir (28:71) ; Coran (28:72-73)"
+    }
+   ],
+   "noms": []
+  },
+  "76": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Est-il interdit de se réjouir ?",
+     "texte": "Le peuple de Qârûn lui dit « lâ tafrah », ce qui signifie mot à mot « ne te réjouis pas ». Al-Baghawi explique qu'il ne s'agit pas de toute joie. Le mot vise ici l'orgueil, la vantardise et l'oubli de remercier Allah.",
+     "source": "Tafsir al-Baghawi (28:76)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Qârûn et ses clés",
+     "texte": "Il est rapporté que Qârûn était le cousin de Mûsâ ; pour Ibn Ishâq, il était plutôt son oncle. On raconte aussi que ses clés étaient portées par quarante mules. Les avis changent sur le nombre d'hommes qu'il fallait pour les porter.\n\nLe Coran dit seulement qu'il était du peuple de Mûsâ, et qu'un groupe d'hommes forts portait ces clés avec peine.",
+     "source": "Tafsir al-Baghawi (28:76) ; Coran (28:76)"
+    }
+   ],
+   "noms": []
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Penser à l'au-delà sans oublier ce monde",
+     "texte": "Ibn Kathir explique la « part » de ce monde : ce qu'Allah a permis, comme la nourriture, la boisson, les vêtements, le logement et le mariage. Il rappelle que chacun a des devoirs envers son Seigneur, envers lui-même, envers sa famille et envers ses visiteurs.\n\nOn ne demande donc pas à Qârûn d'abandonner ses biens, mais de bien s'en servir.",
+     "source": "Tafsir Ibn Kathir (28:77)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La richesse prouve-t-elle qu'Allah est satisfait ?",
+     "texte": "Qârûn pense que sa fortune lui revient de droit. Ibn Kathir explique sa réponse : pour lui, Allah la lui a donnée parce qu'il la méritait. Ibn Zayd le comprend de la même façon.\n\nLe verset répond : des peuples plus forts et plus riches ont été détruits. La richesse n'est donc pas une preuve de la satisfaction d'Allah.\n\nCertains ont dit que Qârûn savait fabriquer de l'or, mais Ibn Kathir juge cette explication faible.",
+     "source": "Tafsir Ibn Kathir (28:78) ; Coran (28:78)"
+    }
+   ],
+   "noms": []
+  },
+  "81": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un autre homme englouti par la terre",
+     "texte": "Le Prophète ﷺ a parlé d'un homme qui traînait son vêtement par orgueil : la terre l'engloutit, et il s'y enfonce jusqu'au Jour de la résurrection. Ibn Kathir cite ce hadith à propos de Qârûn.\n\nLe hadith ne nomme pas cet homme. Son point commun avec Qârûn est l'orgueil.",
+     "source": "Sahih al-Bukhari (3485), d'après Ibn 'Umar ; Tafsir Ibn Kathir (28:81)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aimer les beaux vêtements, est-ce de l'orgueil ?",
+     "texte": "Ibn Kathir explique que le verset vise ceux qui veulent dominer les autres et se montrer supérieurs.\n\nUn homme demanda si aimer un beau vêtement et de belles sandales était de l'orgueil. Le Prophète ﷺ répondit qu'Allah est beau et qu'Il aime la beauté. L'orgueil, c'est refuser la vérité et mépriser les gens.",
+     "source": "Sahih Muslim (91), d'après 'Abdullâh ibn Mas'ûd ; Tafsir Ibn Kathir (28:83)"
+    }
+   ],
+   "noms": []
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Revenir, mais où ?",
+     "texte": "Le mot arabe « ma'âd » veut dire « lieu où l'on revient ». Dans Al-Bukhari, Ibn 'Abbas l'explique par La Mecque : le Prophète ﷺ y reviendra. Il y revint en effet des années plus tard, le jour où les musulmans reprirent la ville.\n\nD'autres avis sont rapportés : la mort, le Jour de la résurrection ou le Paradis. Ibn Kathir les relie : le retour à La Mecque annonçait que la vie du Prophète ﷺ approchait de sa fin.",
+     "source": "Sahih al-Bukhari (4773), parole d'Ibn 'Abbas ; Tafsir Ibn Kathir (28:85)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tout disparaît, sauf Son Visage",
+     "texte": "Le verset affirme qu'Allah a un Visage, qui convient à Sa majesté et ne ressemble pas à celui des créatures. Tout finit, et Allah demeure.\n\nMujâhid et Ath-Thawrî en tirent aussi une leçon sur les actes : seul reste ce qui a été fait pour le Visage d'Allah, c'est-à-dire pour Lui seul. Ce sens n'annule pas l'attribut.\n\nLe Prophète ﷺ a dit que la parole la plus vraie d'un poète était celle de Labîd, qui disait que tout, en dehors d'Allah, est vain.\n\nL'expression « le Visage de son Seigneur » est présentée à la sourate 92 (92:20).",
+     "source": "Tafsir Ibn Kathir (28:88) ; Sahih al-Bukhari (3841) et Sahih Muslim (2256), d'après Abû Hurayra ; Coran (92:20)"
+    }
+   ],
+   "noms": [
+    "al-ilah",
+    "al-wajh"
+   ]
+  },
+  "17": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "33": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "47": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "53": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "59": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "63": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "69": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "86": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "87": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

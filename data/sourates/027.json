@@ -1,0 +1,515 @@
+{
+ "numero": 27,
+ "nom": "An-Naml",
+ "sens": "Les Fourmis",
+ "ordre": 48,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate An-Naml occupe la quarante-huitième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ash-Shu'arâ'. Al-Qurtubi dit que tous les savants la classent comme entièrement mecquoise.\n\nSon nom veut dire « Les Fourmis ». Il vient du verset 18, où une fourmi avertit les autres à l'approche de l'armée de Sulaymân (Salomon).\n\nDes Mecquois niaient la résurrection et la traitaient de légende ancienne (27:67-68). La sourate demande au Prophète ﷺ de ne pas s'attrister à leur sujet (27:70).\n\nSulaymân est à la fois prophète et roi. Il reçoit de grands bienfaits et remercie Allah (27:19 et 27:40). Pharaon et son peuple, eux, refusent les signes par orgueil (27:12-14).\n\nUne suite de questions rappelle ce qu'Allah a créé et demande s'il existe un autre dieu avec Lui. Cette question revient cinq fois (27:60-64).\n\nLa sourate commence par le Coran et ceux qui y croient (1 à 6), puis raconte Mûsâ et ses signes (7 à 14). Viennent ensuite Sulaymân, la fourmi, la huppe et la reine de Saba' (15 à 44), puis Sâlih et Lût (45 à 58). Après les questions sur la création (59 à 66), la sourate répond aux moqueries des Mecquois (67 à 81). Les derniers passages parlent de la fin des temps et du Jour de la résurrection (82 à 90), puis de la mission du Prophète ﷺ (91 à 93).",
+  "sources": "Tafsir al-Qurtubi (27:1) ; Coran (27:1-93)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Le Coran, une guidée pour ceux qui croient"
+  },
+  {
+   "debut": 7,
+   "fin": 14,
+   "titre": "Mûsâ près du feu"
+  },
+  {
+   "debut": 15,
+   "fin": 19,
+   "titre": "Sulaymân et la fourmi"
+  },
+  {
+   "debut": 20,
+   "fin": 28,
+   "titre": "La huppe et la nouvelle de Saba'"
+  },
+  {
+   "debut": 29,
+   "fin": 37,
+   "titre": "La lettre de Sulaymân à la reine"
+  },
+  {
+   "debut": 38,
+   "fin": 44,
+   "titre": "Le trône et la foi de la reine"
+  },
+  {
+   "debut": 45,
+   "fin": 53,
+   "titre": "Sâlih et le complot des neuf"
+  },
+  {
+   "debut": 54,
+   "fin": 58,
+   "titre": "Lût et son peuple"
+  },
+  {
+   "debut": 59,
+   "fin": 66,
+   "titre": "Existe-t-il un autre dieu avec Allah ?"
+  },
+  {
+   "debut": 67,
+   "fin": 81,
+   "titre": "Les moqueries des Mecquois et la réponse"
+  },
+  {
+   "debut": 82,
+   "fin": 90,
+   "titre": "La fin des temps et la résurrection"
+  },
+  {
+   "debut": 91,
+   "fin": 93,
+   "titre": "La mission du Prophète ﷺ"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand le mal paraît beau",
+     "texte": "Le verset dit qu'Allah embellit leurs actes aux yeux de ceux qui ne croient pas à l'au-delà. Ibn Kathir explique qu'ils ont d'abord nié la vie future, et que cet égarement en est la sanction. Il rapproche ce passage d'un autre verset, où Allah détourne les cœurs de gens qui avaient refusé de croire la première fois (6:110).\n\nPlus loin, la sourate dit que Satan embellit les actes du peuple de Saba' (27:24). Satan pousse au mal, et rien n'arrive sans la volonté d'Allah.",
+     "source": "Tafsir Ibn Kathir (27:4) ; Coran (6:110 ; 27:24)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un feu qui était une lumière",
+     "texte": "Mûsâ croyait voir un feu. Ibn 'Abbas explique qu'il s'agissait d'une lumière. Pour lui, 'Ikrima, Al-Hasan, Qatâda et d'autres, ceux qui se trouvaient autour sont les anges.\n\nLe Prophète ﷺ a dit que le voile d'Allah est la lumière. Un des rapporteurs de ce hadith récitait ce verset en le transmettant.\n\nLe verset se termine en glorifiant Allah, qui ne ressemble à aucune créature. L'arrivée de Mûsâ près du feu est présentée à la sourate 20 (20:10).",
+     "source": "Tafsir Ibn Kathir (27:8) ; Sahih Muslim (179), d'après Abû Mûsâ ; Coran (20:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "an-nida"
+   ]
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "11": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Savoir, et refuser quand même",
+     "texte": "Ibn Kathir explique que Pharaon et son peuple savaient au fond d'eux-mêmes que ces signes venaient d'Allah. Ils les ont rejetés par injustice et par orgueil. Ce récit avertit aussi ceux qui rejettent le message du Prophète ﷺ.\n\nNe pas croire ne vient donc pas toujours d'un manque de preuves. Un autre verset le dit au Prophète ﷺ au sujet de ses opposants : ce n'est pas lui qu'ils traitent de menteur, ce sont les versets d'Allah qu'ils refusent (6:33).",
+     "source": "Tafsir Ibn Kathir (27:14) ; Coran (6:33)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quoi Sulaymân a-t-il hérité ?",
+     "texte": "Ibn Kathir explique que Sulaymân hérita de son père Dâwûd (David) la royauté et la prophétie, et non ses biens. Le Prophète ﷺ a dit que les prophètes ne laissent pas d'héritage : ce qu'ils laissent est une aumône.\n\nIbn Kathir précise aussi que comprendre le langage des oiseaux était un don d'Allah fait à Sulaymân.",
+     "source": "Tafsir Ibn Kathir (27:16) ; Sahih al-Bukhari (3093) et Sahih Muslim (1759), d'après Abû Bakr"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une communauté qui glorifie Allah",
+     "texte": "La fourmi avertit les autres, et elle excuse Sulaymân d'avance : son armée pourrait les écraser sans s'en rendre compte.\n\nLe Prophète ﷺ raconte qu'une fourmi piqua un prophète, qui fit brûler toute la fourmilière. Allah lui révéla qu'à cause d'une seule fourmi, il avait brûlé une communauté qui Le glorifiait. Le hadith ne nomme pas ce prophète.\n\nCe récit rappelle le respect dû aux animaux.",
+     "source": "Coran (27:18) ; Sahih al-Bukhari (3019) et Sahih Muslim (2241), d'après Abû Hurayra"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Le nom et la taille de la fourmi",
+     "texte": "Il est rapporté que cette fourmi avait un nom, qu'elle boitait et qu'elle avait la taille d'un loup. Ce récit est attribué à Al-Hasan al-Basrî.\n\nNi le Coran ni un hadith sûr ne le dit. Le verset montre au contraire des fourmis qui peuvent être écrasées sans que l'armée s'en aperçoive.",
+     "source": "Tafsir Ibn Kathir (27:18) ; Coran (27:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "ar-rida"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Pourquoi chercher la huppe ?",
+     "texte": "Il est rapporté que la huppe, un oiseau à crête, repérait l'eau sous la terre pour l'armée de Sulaymân. C'est l'explication de Mujâhid, de Sa'îd ibn Jubayr et d'autres.\n\nUn homme, Nâfi' ibn al-Azraq, objecta à Ibn 'Abbas qu'un enfant peut pourtant attraper une huppe dans un piège qu'elle ne voit pas. Ibn 'Abbas répondit que, lorsque le décret d'Allah arrive, la vue ne sert plus à rien.\n\nLe Coran ne dit pas pourquoi Sulaymân la cherchait.",
+     "source": "Tafsir Ibn Kathir (27:20)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Saba', un homme devenu un peuple",
+     "texte": "On demanda au Prophète ﷺ si Saba' était une terre ou une femme. Il répondit que c'était un homme, qui eut dix enfants parmi les Arabes : six s'installèrent du côté du Yémen, et quatre du côté du Shâm (la région de la Syrie et de la Palestine). Ibn Kathir précise que les gens de Saba' étaient les rois du Yémen.\n\nUne autre sourate porte leur nom : la sourate 34.",
+     "source": "Sunan Abî Dâwûd (3988) et Sunan at-Tirmidhi (3222), d'après Farwa ibn Musayk (jugé hasan sahih par Al-Albani) ; Tafsir Ibn Kathir (27:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Que sait-on de cette reine ?",
+     "texte": "Il est rapporté que cette reine s'appelait Bilqîs : c'est le nom que lui donne Al-Hasan al-Basrî. Des récits lui donnent une mère djinn, ou décrivent son trône en or et ses dimensions.\n\nNi le Coran ni un hadith sûr ne confirme ces détails : on ne peut ni les affirmer, ni bâtir une leçon dessus. Le Coran dit seulement qu'elle régnait sur son peuple, qu'elle avait reçu beaucoup de biens et qu'elle avait un trône magnifique.",
+     "source": "Tafsir Ibn Kathir (27:23) ; Coran (27:23)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un oiseau qui appelle à adorer Allah",
+     "texte": "La huppe s'étonne que des gens se prosternent devant le soleil plutôt que devant Allah.\n\nLe Prophète ﷺ a interdit de tuer quatre animaux : la fourmi, l'abeille, la huppe et la pie-grièche (un petit oiseau). Pour la huppe, Ibn Kathir relie cette interdiction à son appel au bien et à l'adoration d'Allah seul.\n\nOn se prosterne en récitant ce verset.",
+     "source": "Sunan Abî Dâwûd (5267), d'après Ibn 'Abbas (jugé authentique par Al-Albani) ; Tafsir Ibn Kathir (27:26)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ilah"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une lettre courte qui commence par le nom d'Allah",
+     "texte": "La lettre de Sulaymân tient en peu de mots. Ibn Kathir remarque sa brièveté et sa clarté. Elle s'ouvre par la basmala, la formule « Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux ». Des savants cités par Ibn Kathir disent que personne ne l'avait écrite avant lui.\n\nLe Prophète ﷺ commença lui aussi par la basmala sa lettre à Héraclius, l'empereur de Byzance.",
+     "source": "Tafsir Ibn Kathir (27:30) ; Sahih al-Bukhari (6260) et Sahih Muslim (1773), d'après Abû Sufyân"
+    }
+   ],
+   "noms": [
+    "ar-rahman",
+    "ar-rahim"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un cadeau pour savoir à qui elle a affaire",
+     "texte": "Les conseillers de la reine parlent de leur force (27:33). Elle préfère envoyer un cadeau. Ibn 'Abbas et d'autres expliquent son idée : si Sulaymân accepte le cadeau, c'est un roi comme les autres ; s'il le refuse, c'est un prophète. Qatâda loue son intelligence, avant et après sa conversion à l'islam.\n\nSulaymân refuse le cadeau, car ce qu'Allah lui a donné vaut mieux (27:36).",
+     "source": "Tafsir Ibn Kathir (27:35) ; Coran (27:33 ; 27:36)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Qui a apporté le trône ?",
+     "texte": "Il est rapporté que l'homme qui apporta le trône s'appelait Âsaf et qu'il était le scribe de Sulaymân. C'est l'avis d'Ibn 'Abbas. D'autres anciens savants donnent d'autres noms. Ibn Kathir trouve très étrange l'avis qui y voit Al-Khidr, l'homme que rencontra Mûsâ.\n\nLe Coran dit seulement que cet homme avait une science du Livre.\n\nDevant le trône, Sulaymân ne parle pas de sa propre puissance. Il y voit un bienfait d'Allah et une épreuve : sera-t-il reconnaissant ?",
+     "source": "Tafsir Ibn Kathir (27:40) ; Coran (27:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghani",
+    "al-karim"
+   ]
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse prudente",
+     "texte": "Le trône a été modifié, et on demande à la reine si le sien lui ressemble. Elle ne dit ni oui ni non : elle dit que c'est comme si c'était lui. Ibn Kathir y voit un signe d'intelligence et de prudence.\n\nLa seconde partie du verset, sur la science reçue avant elle, est une parole de Sulaymân selon Mujâhid. La traduction du site suit cet avis.",
+     "source": "Tafsir Ibn Kathir (27:42)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un sol de verre pris pour de l'eau",
+     "texte": "Le mot arabe « sarh » désigne un palais ou une construction élevée. Ibn Kathir explique que le sol était de verre, avec de l'eau dessous. La reine crut entrer dans l'eau. Elle vit alors la grandeur de ce qu'Allah avait donné à Sulaymân et reconnut son erreur.\n\nLa reine ne se soumet pas à Sulaymân, mais à Allah, avec Sulaymân.\n\nDes récits ajoutent des détails sur elle et sur les intentions de Sulaymân. Ibn Kathir les rejette et pense qu'ils viennent des gens du Livre.",
+     "source": "Tafsir Ibn Kathir (27:44)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Neuf hommes contre un prophète",
+     "texte": "Ibn Kathir explique que ces neuf hommes étaient des chefs des Thamûd. Ils entraînaient les autres à rejeter Sâlih, et la chamelle fut tuée sur leur conseil. L'homme qui la tua était l'un d'eux : il est présenté à la sourate 91 (91:12).\n\n'Atâ' donne un exemple de leur corruption : ils rognaient les pièces d'argent, c'est-à-dire qu'ils en coupaient un peu de métal pour le garder.",
+     "source": "Tafsir Ibn Kathir (27:48) ; Coran (91:12)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des complots contre deux prophètes",
+     "texte": "Les neuf jurent de tuer Sâlih et sa famille pendant la nuit, puis de nier devant ses proches (27:49). Leur plan échoue, et Allah sauve les croyants (27:53).\n\nÀ La Mecque, des mécréants complotèrent aussi contre le Prophète ﷺ, pour l'emprisonner, le tuer ou l'expulser (8:30). Cela arriva après cette sourate.\n\nLe mot « makr », quand il est attribué à Allah, est expliqué à la sourate 86 (86:16).",
+     "source": "Tafsir Ibn Kathir (27:50) ; Coran (27:49 ; 27:53 ; 8:30 ; 86:16)"
+    }
+   ],
+   "noms": [
+    "al-makr"
+   ]
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Reprocher à quelqu'un d'être pur",
+     "texte": "Le peuple de Lût ne répond pas à ses arguments : il demande son expulsion et celle de sa famille. Le mot arabe « yatatahharûn » veut dire « ils se gardent purs ». Ibn Kathir explique que Lût et les siens refusaient de faire comme leur peuple et ne l'approuvaient pas. Le Résumé de l'Exégèse y voit une moquerie : une qualité devient ici un reproche.\n\nLût est présenté à la sourate 7 (7:80), et sa réponse à la menace à la sourate 26 (26:168).",
+     "source": "Tafsir Ibn Kathir (27:56) ; Résumé de l'Exégèse (27:56) ; Coran (7:80 ; 26:168)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question dont ils connaissaient la réponse",
+     "texte": "Ibn Kathir explique que les polythéistes de La Mecque reconnaissaient eux-mêmes qu'Allah est le Créateur et Celui qui nourrit. Il cite deux autres versets qui le confirment (43:87 ; 29:63). La question posée ici les place donc devant une contradiction : pourquoi adorer d'autres que Lui ?\n\nLa même question termine cinq versets de suite (27:60-64).",
+     "source": "Tafsir Ibn Kathir (27:60) ; Coran (43:87 ; 29:63 ; 27:60-64)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui n'a plus d'autre secours",
+     "texte": "Le mot arabe « mudtarr » désigne une personne en détresse, qui n'a plus d'autre recours. Ibn Kathir explique que c'est Allah que l'on appelle dans les épreuves.\n\nLes Mecquois le faisaient eux aussi : en mer, dans le danger, ils invoquaient Allah seul. Une fois sauvés, ils revenaient à leurs idoles (29:65).\n\nLa porte de l'invocation est ouverte à toute personne en difficulté.",
+     "source": "Tafsir Ibn Kathir (27:62) ; Coran (29:65)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni les astres ni les hommes ne connaissent l'avenir",
+     "texte": "'Aïcha a cité ce verset pour répondre à ceux qui prétendent que le Prophète ﷺ savait ce qui arriverait demain : seul Allah le sait. Le Prophète ﷺ connaissait seulement ce qu'Allah lui révélait (72:26-27).\n\nQatâda explique qu'Allah a créé les étoiles pour trois choses : orner le ciel, guider les voyageurs et chasser les démons. Chercher l'avenir dans les étoiles n'a donc aucun fondement.\n\nLes cinq clés de l'invisible sont présentées à la sourate 72 (72:26).",
+     "source": "Sahih Muslim (177), parole de 'Aïcha ; Tafsir Ibn Kathir (27:65) ; Coran (72:26-27)"
+    }
+   ],
+   "noms": []
+  },
+  "76": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un exemple de désaccord : 'Îsâ",
+     "texte": "Le verset dit que le Coran expose aux Enfants d'Israël la plupart de leurs désaccords. Ibn Kathir donne l'exemple de 'Îsâ (Jésus) : des juifs l'ont accusé à tort, et des chrétiens l'ont élevé au-dessus de son rang. Le Coran tient une position du milieu : il est un serviteur d'Allah et l'un de Ses prophètes.\n\n'Îsâ se présente lui-même comme serviteur d'Allah à la sourate 19 (19:30).",
+     "source": "Tafsir Ibn Kathir (27:76) ; Coran (19:30)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La Bête, un signe de la fin des temps",
+     "texte": "Le Prophète ﷺ a cité parmi les premiers grands signes le lever du soleil à l'ouest et la sortie de la Bête devant les gens, en pleine matinée. Quand l'un des deux arrivera, l'autre suivra de près.\n\nIbn 'Abbas, Al-Hasan et Qatâda expliquent qu'elle parlera aux gens. Ibn Kathir précise qu'elle sortira quand les gens auront abandonné les ordres d'Allah.",
+     "source": "Sahih Muslim (2941), d'après 'Abdullâh ibn 'Amr ; Tafsir Ibn Kathir (27:82)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "À quoi ressemblera la Bête ?",
+     "texte": "Il est rapporté que la Bête portera le bâton de Mûsâ et l'anneau de Sulaymân. D'autres récits décrivent son apparence et le lieu où elle sortira.\n\nCes récits ne sont pas d'accord entre eux, et Ibn Kathir juge la chaîne de l'un d'eux non authentique. Le Coran dit seulement qu'elle sortira de la terre et qu'elle parlera aux gens.",
+     "source": "Tafsir Ibn Kathir (27:82) ; Coran (27:82)"
+    }
+   ],
+   "noms": []
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des montagnes qui passent comme les nuages",
+     "texte": "Ibn Kathir explique que les montagnes sembleront immobiles, mais qu'elles quitteront leur place. Il rapproche ce verset de deux autres qui parlent du Jour de la résurrection (52:9-10 ; 18:47). La grande majorité des exégètes le comprend ainsi, comme le dit la note de la traduction.\n\nL'image de la laine, pour ces mêmes montagnes, est présentée à la sourate 101 (101:5).",
+     "source": "Tafsir Ibn Kathir (27:88) ; note de la traduction (27:88) ; Coran (52:9-10 ; 18:47 ; 101:5)"
+    }
+   ],
+   "noms": [
+    "al-khabir",
+    "al-itqan"
+   ]
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette bonne œuvre ?",
+     "texte": "Le mot arabe est « hasana ». Pour Qatâda, c'est la sincérité envers Allah. Pour Zayn al-'Âbidîn, l'arrière-petit-fils du Prophète ﷺ, c'est l'attestation qu'il n'y a de dieu qu'Allah.\n\nIbn Kathir rappelle qu'un autre verset promet dix fois la valeur d'une bonne œuvre (6:160).\n\nLa seconde promesse du verset est d'être à l'abri de la frayeur ce Jour-là.",
+     "source": "Tafsir Ibn Kathir (27:89) ; Coran (6:160)"
+    }
+   ],
+   "noms": []
+  },
+  "91": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ville sacrée depuis l'origine",
+     "texte": "Cette cité est La Mecque. Le jour où les musulmans la reprirent, des années après cette sourate, le Prophète ﷺ dit qu'Allah l'avait rendue sacrée le jour où Il créa les cieux et la terre. On n'y coupe pas les épines, on n'y effraie pas le gibier, et on n'y ramasse un objet perdu que pour en chercher le propriétaire.\n\nLes Mecquois profitaient de la sécurité de cette ville, mais ils y adoraient des idoles. Le verset leur rappelle qu'elle a un Seigneur, et que Lui seul mérite l'adoration.",
+     "source": "Sahih al-Bukhari (1587 et 1834) et Sahih Muslim (1353), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (27:91)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "74": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "93": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

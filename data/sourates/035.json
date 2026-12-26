@@ -1,0 +1,412 @@
+{
+ "numero": 35,
+ "nom": "Fâtir",
+ "sens": "Le Créateur",
+ "ordre": 43,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Fâtir occupe la quarante-troisième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Furqân. Al-Marâghî la classe comme mecquoise.\n\nSon nom vient du premier verset. « Fâtir » désigne Celui qui a créé les cieux et la terre sans modèle préalable. On l'appelle aussi « Al-Malâ'ika » (Les Anges), car le premier verset parle d'eux.\n\nÀ propos du verset 42, Ibn Kathir explique qu'avant la venue du Prophète ﷺ, Quraysh et des Arabes avaient juré que si un messager venait les avertir, ils seraient mieux guidés que toute autre communauté. Quand il est venu, ils se sont éloignés de la vérité. La sourate soutient le Prophète ﷺ : d'autres messagers ont été traités de menteurs avant lui (35:4 et 35:25), et il ne doit pas se laisser consumer par la tristesse (35:8).\n\nLa sourate rappelle d'abord les bienfaits d'Allah et avertit contre Satan (1 à 8). Elle montre les signes d'Allah dans la création (9 à 14) et le besoin que les hommes ont de Lui (15 à 18). Elle distingue ensuite la foi de la mécréance (19 à 26), et parle de ceux qui connaissent Allah et récitent Son Livre (27 à 35). Elle décrit le sort des mécréants et la faiblesse des idoles (36 à 41). Elle se termine par le serment non tenu et le délai accordé aux hommes (42 à 45).",
+  "sources": "Tafsir al-Marâghî (sourate 35) ; Tafsir Ibn Kathir (35:42) ; Coran (35:1 ; 35:4 ; 35:8 ; 35:25 ; 35:42)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "Les bienfaits d'Allah et la tromperie de Satan"
+  },
+  {
+   "debut": 9,
+   "fin": 14,
+   "titre": "Les signes d'Allah dans la création"
+  },
+  {
+   "debut": 15,
+   "fin": 18,
+   "titre": "Les hommes ont besoin d'Allah"
+  },
+  {
+   "debut": 19,
+   "fin": 26,
+   "titre": "L'aveugle et le clairvoyant"
+  },
+  {
+   "debut": 27,
+   "fin": 35,
+   "titre": "Ceux qui connaissent Allah et récitent Son Livre"
+  },
+  {
+   "debut": 36,
+   "fin": 41,
+   "titre": "Le regret des mécréants et la faiblesse des idoles"
+  },
+  {
+   "debut": 42,
+   "fin": 45,
+   "titre": "Le serment non tenu et le délai accordé"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Deux bédouins et un puits",
+     "texte": "Il est rapporté qu'Ibn 'Abbas ne comprenait pas bien le mot « Fâtir », jusqu'au jour où deux bédouins vinrent se disputer un puits. L'un d'eux dit : « C'est moi qui l'ai fatartu », c'est-à-dire : c'est moi qui l'ai creusé le premier.\n\nLe mot rappelle donc qu'Allah a commencé la création des cieux et de la terre, sans aucun modèle avant elle.",
+     "source": "Tafsir Ibn Kathir (35:1)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des anges avec des ailes",
+     "texte": "Le verset dit que des anges ont deux, trois ou quatre ailes, et qu'Allah ajoute à la création ce qu'Il veut. Ibn Kathir cite à ce sujet l'ange Jibrîl : le Prophète ﷺ l'a vu avec six cents ailes. Cette vision est racontée à la sourate 53 (53:5).\n\nLes anges sont des serviteurs d'Allah, envoyés pour exécuter Ses ordres.",
+     "source": "Tafsir Ibn Kathir (35:1) ; Sahih al-Bukhari (3232) et Sahih Muslim (174), d'après Ibn Mas'ûd"
+    }
+   ],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole du Prophète ﷺ après la prière",
+     "texte": "Al-Mughîra ibn Shu'ba rapporte une invocation que le Prophète ﷺ disait après chaque prière obligatoire. Il y disait notamment que nul ne peut retenir ce qu'Allah donne, et que nul ne peut donner ce qu'Il retient. Ibn Kathir cite ce hadith pour expliquer le verset.\n\nLe musulman qui dit cette invocation répète chaque jour l'idée du verset. Il apprend à demander à Allah avant de compter sur les hommes.",
+     "source": "Sahih al-Bukhari (844) et Sahih Muslim (593), d'après Al-Mughîra ibn Shu'ba ; Tafsir Ibn Kathir (35:2)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un ennemi depuis Âdam",
+     "texte": "Ibn Kathir rappelle un autre verset (18:50) : Iblîs a refusé de se prosterner devant Âdam. Comment les hommes pourraient-ils alors le prendre pour allié, lui et sa descendance, à la place d'Allah ?\n\nTraiter Satan en ennemi veut dire lui désobéir, et ne pas croire ce qu'il embellit.\n\nL'histoire d'Âdam et d'Iblîs est racontée à la sourate 7.",
+     "source": "Tafsir Ibn Kathir (35:6) ; Coran (18:50)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Chercher l'honneur auprès des idoles",
+     "texte": "Mujâhid explique que le verset parle de ceux qui cherchaient la puissance et l'honneur en adorant des idoles. Une autre sourate décrit la même erreur : ils ont pris des divinités en dehors d'Allah pour en recevoir de la puissance (19:81).\n\nIbn Kathir explique que celui qui veut l'honneur dans cette vie et dans l'au-delà doit obéir à Allah, car l'honneur Lui appartient en entier.",
+     "source": "Tafsir Ibn Kathir (35:10) ; Coran (19:81)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La parole et l'acte vont ensemble",
+     "texte": "Pour plusieurs anciens savants, les « bonnes paroles » sont le rappel d'Allah, la récitation du Coran et l'invocation. Ibn 'Abbas explique que les bonnes œuvres sont les obligations : celui qui évoque Allah sans les accomplir voit sa parole rejetée. Al-Hasan et Qatâda disent aussi qu'une parole n'est acceptée qu'avec des actes.\n\nLe verset affirme que les bonnes paroles montent vers Allah, qui est au-dessus de Sa création.",
+     "source": "Tafsir Ibn Kathir (35:10)"
+    }
+   ],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une vie longue, une vie courte",
+     "texte": "Ibn 'Abbas explique que chacun atteint le terme qu'Allah a écrit pour lui, que sa vie soit longue ou courte. C'est l'avis que préfèrent At-Tabari et Ibn Kathir.\n\nIbn Kathir cite aussi ce hadith : celui qui veut que ses biens augmentent et que sa vie soit prolongée doit garder de bons liens avec sa famille.\n\nCe n'est pas contradictoire, car Allah connaît et a écrit à l'avance la cause et son résultat.",
+     "source": "Tafsir Ibn Kathir (35:11) ; Sahih al-Bukhari (2067) et Sahih Muslim (2557), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La peau d'un noyau de datte",
+     "texte": "Le texte arabe dit que les idoles ne possèdent même pas un « qitmîr ». Ibn 'Abbas, Mujâhid et d'autres expliquent ce mot : c'est la peau très fine qui entoure le noyau de la datte.\n\nL'image parlait aux Arabes, qui connaissaient bien les dattes : ils adoraient des idoles qui ne possédaient même pas cette chose sans valeur.",
+     "source": "Tafsir Ibn Kathir (35:13)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous dans le besoin",
+     "texte": "Ibn Kathir explique que les hommes ont besoin d'Allah dans tout ce qu'ils font, alors que Lui n'a besoin d'aucun d'eux.\n\nDans un hadith, Allah dit à Ses serviteurs qu'ils ont tous faim, sauf celui qu'Il nourrit, et qu'ils doivent donc Lui demander leur nourriture. Il dit aussi que même si tous les hommes et tous les djinns étaient les plus pieux, cela n'ajouterait rien à Son royaume.\n\nL'adoration est utile à l'homme, pas à Allah.",
+     "source": "Tafsir Ibn Kathir (35:15) ; Sahih Muslim (2577), d'après Abû Dharr"
+    }
+   ],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même un proche ne pourra rien porter",
+     "texte": "Ibn Kathir rapproche ce verset de deux autres passages du Coran. Le premier dit qu'un père ne pourra rien pour son enfant, ni un enfant pour son père (31:33). Le second décrit ce Jour : l'homme fuira son frère, sa mère, son père, son épouse et ses enfants (80:34-37), car chacun sera occupé par son propre sort.\n\nLa responsabilité de chacun est aussi expliquée à la sourate 53 (53:38).",
+     "source": "Tafsir Ibn Kathir (35:18) ; Coran (31:33 ; 80:34-37 ; 53:38)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un père demande une seule bonne action",
+     "texte": "Il est rapporté que 'Ikrima, un élève d'Ibn 'Abbas, décrivait ainsi cette scène. Un père demandera à son enfant une toute petite part de ses bonnes actions. L'enfant répondra que c'est peu de chose, mais qu'il a peur lui aussi, et qu'il ne peut rien lui donner. L'homme fera la même demande à son épouse, et recevra la même réponse.\n\nC'est une parole de 'Ikrima, et non un hadith du Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (35:18)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler de morts ?",
+     "texte": "Les morts du verset sont une image : ils représentent ceux qui refusent la vérité. Ibn Kathir explique qu'un mort dans sa tombe ne peut plus profiter d'un appel à la foi, et que ces polythéistes n'en profitent pas non plus. Il rapproche ce verset d'un autre (6:122), où celui qui reçoit la foi est comparé à un mort à qui Allah redonne la vie.\n\nLe verset soutient le Prophète ﷺ. Leur refus n'est pas un échec de sa part : sa mission est d'avertir (35:23), et c'est Allah qui guide.\n\nL'appel du Prophète ﷺ aux morts de Badr est raconté à la sourate 7 (7:79).",
+     "source": "Tafsir Ibn Kathir (35:22) ; Coran (6:122 ; 35:23 ; 7:79)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aucun peuple n'a été oublié",
+     "texte": "Ibn Kathir explique qu'Allah a envoyé des avertisseurs à toutes les communautés, pour qu'elles n'aient plus d'excuse. Il cite un autre verset : chaque communauté a reçu un messager qui l'appelait à adorer Allah et à s'éloigner des fausses divinités (16:36).\n\nLe Coran ne nomme qu'une partie des messagers : il dit lui-même que l'histoire de certains n'a pas été racontée au Prophète ﷺ (40:78).\n\nLe Prophète ﷺ n'apporte donc pas une idée nouvelle : il continue l'appel des messagers avant lui.",
+     "source": "Tafsir Ibn Kathir (35:24) ; Coran (16:36 ; 40:78)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les vrais savants ?",
+     "texte": "Le mot arabe du verset est « 'ulamâ' », les savants. Pour Ibn 'Abbas, ce sont ceux qui savent qu'Allah est capable de toute chose.\n\nIbn Mas'ûd disait que la science ne se mesure pas au nombre de paroles apprises, mais à la crainte d'Allah. Sa'îd ibn Jubayr explique cette crainte : c'est ce qui te retient de désobéir à Allah.\n\nPlus une personne connaît Allah, plus elle Le craint et Le respecte.",
+     "source": "Tafsir Ibn Kathir (35:28)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-ghafur"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ash-shakur"
+   ]
+  },
+  "31": {
+   "interet": [],
+   "noms": [
+    "al-khabir",
+    "al-basir"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois groupes dans une même communauté",
+     "texte": "Ibn Kathir décrit trois groupes. Le premier néglige des obligations et commet des interdits. Le deuxième fait ce qui est obligatoire et évite ce qui est interdit. Le troisième ajoute à cela les actes recommandés.\n\nLes anciens savants ne sont pas d'accord sur le premier groupe. Pour certains, il s'agit du mécréant ou de l'hypocrite. Pour At-Tabari et Ibn Kathir, il s'agit plutôt de musulmans qui commettent des péchés. Ibn 'Abbas dit, dans l'un des avis rapportés de lui, que les fautes de ce groupe seront pardonnées.\n\nChacun peut se demander où il se trouve, et chercher à avancer.",
+     "source": "Tafsir Ibn Kathir (35:32)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des bijoux là où passait l'eau",
+     "texte": "Le verset parle des bijoux des gens du Paradis. Le Prophète ﷺ a dit que la parure du croyant atteindra les endroits que l'eau des ablutions atteignait. Les ablutions sont le lavage du visage, des bras et des pieds avant la prière, avec le passage des mains mouillées sur la tête.\n\nUn geste répété chaque jour prépare donc une récompense.",
+     "source": "Sahih Muslim (250), d'après Abû Hurayra ; Coran (35:33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ash-shakur"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entrer au Paradis par la grâce d'Allah",
+     "texte": "Les gens du Paradis disent qu'ils y sont par la grâce d'Allah. Ibn Kathir cite à ce sujet un hadith : le Prophète ﷺ a dit que personne n'entrera au Paradis par ses seules œuvres. On lui demanda si c'était vrai aussi pour lui. Il répondit : pour lui aussi, à moins qu'Allah ne le couvre de Sa miséricorde et de Sa grâce.\n\nLes œuvres restent nécessaires. Elles sont une cause pour entrer au Paradis (16:32), mais elles n'en sont pas le prix.",
+     "source": "Tafsir Ibn Kathir (35:35) ; Sahih al-Bukhari (5673) et Sahih Muslim (2816), d'après Abû Hurayra ; Coran (16:32)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une vie assez longue pour réfléchir",
+     "texte": "Quel âge est visé par le verset ? Les anciens savants ont donné plusieurs réponses, de dix-sept à soixante ans. Ibn Kathir retient soixante ans, en s'appuyant sur ce hadith : Allah ne laisse plus d'excuse à celui dont Il a prolongé la vie jusqu'à soixante ans.\n\nLe verset parle aussi d'un « avertisseur ». Pour Ibn 'Abbas et d'autres, ce sont les cheveux blancs. Pour d'autres savants, c'est le Prophète ﷺ : c'est l'avis que préfère Ibn Kathir.\n\nCela n'autorise pas à attendre, car personne ne connaît la durée de sa vie.",
+     "source": "Tafsir Ibn Kathir (35:37) ; Sahih al-Bukhari (6419), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "38": {
+   "interet": [],
+   "noms": [
+    "al-aalim",
+    "al-alim"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah ne dort pas",
+     "texte": "Le verset dit qu'Allah retient les cieux et la terre. Ibn Kathir cite deux textes à ce sujet. Le verset du Trône (2:255) dit que ni la somnolence ni le sommeil ne Le saisissent. Dans un hadith, le Prophète ﷺ dit qu'Allah ne dort pas et qu'il ne Lui convient pas de dormir.\n\nC'est la différence avec le verset 40 : les idoles n'ont rien créé et n'ont aucune part dans les cieux, alors qu'Allah a tout créé et maintient tout à chaque instant.\n\nLe verset se termine par deux noms d'Allah qui parlent de patience et de pardon : Il ne se hâte pas de punir.",
+     "source": "Tafsir Ibn Kathir (35:41) ; Coran (2:255 ; 35:40) ; Sahih Muslim (179), d'après Abû Mûsâ al-Ash'arî"
+    }
+   ],
+   "noms": [
+    "al-halim",
+    "al-ghafur"
+   ]
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse faite avant l'islam",
+     "texte": "Ibn Kathir explique que Quraysh et des Arabes avaient fait ce serment avant l'envoi du Prophète ﷺ.\n\nIl rapproche ce verset de deux autres passages. Le premier dit que le Coran leur enlève une excuse : ils ne peuvent plus dire que le Livre n'est descendu que sur deux communautés avant eux, ni qu'ils auraient été mieux guidés s'ils en avaient reçu un (6:156-157). Dans le second, ils disaient que s'ils avaient eu un rappel venu des anciens, ils auraient été des serviteurs sincères (37:167-169).\n\nIls ont reçu ce qu'ils demandaient, et ils l'ont refusé. Le verset 43 en donne la raison : l'orgueil.",
+     "source": "Tafsir Ibn Kathir (35:42) ; Coran (6:156-157 ; 37:167-169 ; 35:43)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois actes qui se retournent contre leur auteur",
+     "texte": "Muhammad ibn Ka'b al-Qurazî, un savant de la génération après les Compagnons, citait trois actes dont l'auteur subit toujours les conséquences : la ruse pour faire du mal, l'injustice envers les autres et la parole trahie.\n\nIl en donnait les preuves dans le Coran : ce verset pour la ruse, 10:23 pour l'injustice et 48:10 pour la parole trahie.\n\nLes Mecquois sont concernés : ils avaient fait un serment, ne l'ont pas tenu, et ont rusé contre le message.",
+     "source": "Tafsir Ibn Kathir (35:43) ; Coran (10:23 ; 48:10)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-qadir"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler des animaux ?",
+     "texte": "Le verset dit que si Allah punissait tout de suite les hommes, aucun être vivant ne resterait sur la terre. Sa'îd ibn Jubayr et As-Suddî l'expliquent ainsi : Allah retiendrait la pluie, et les animaux mourraient eux aussi.\n\nCe délai n'est pas un oubli. Il laisse aux hommes le temps de se repentir, jusqu'à un terme fixé. Une autre sourate dit la même chose (16:61).\n\nAu début de la sourate, Allah parle de Sa miséricorde (35:2). À la fin, Il parle du délai qu'Il accorde.",
+     "source": "Tafsir Ibn Kathir (35:45) ; Coran (16:61 ; 35:2)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

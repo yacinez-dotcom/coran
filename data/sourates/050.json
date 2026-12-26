@@ -1,0 +1,344 @@
+{
+ "numero": 50,
+ "nom": "Qâf",
+ "sens": "Qâf",
+ "ordre": 34,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Qâf occupe la trente-quatrième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle est entièrement mecquoise selon Al-Hasan, 'Atâ', 'Ikrima et Jâbir. Ibn 'Abbas et Qatâda en exceptent un verset, le trente-huitième.\n\nLes Mecquois s'étonnaient qu'un homme de chez eux vienne les avertir. Ils jugeaient aussi impossible de revivre après être devenus poussière (versets 2 et 3). La sourate répond à ces deux refus. Elle montre les signes d'Allah dans le ciel et sur la terre, et rappelle les peuples anciens. Elle parle ensuite des anges qui notent les paroles, de la mort et du Jugement. Elle se termine en demandant au Prophète ﷺ de patienter.\n\nPlus tard, à Médine, le Prophète ﷺ la récitait souvent en public. Umm Hishâm bint Hâritha raconte qu'elle l'a apprise de sa bouche : il la récitait chaque vendredi sur la chaire, pendant son sermon.\n\nIl la récitait aussi aux prières des deux fêtes, avec la sourate Al-Qamar, d'après Abû Wâqid al-Laythî. Ibn Kathir explique ce choix : la sourate rassemble la création, la résurrection, le Jugement, le Paradis et l'Enfer.",
+  "sources": "Tafsir al-Qurtubi (50:1) ; Tafsir Ibn Kathir (50:1) ; Sahih Muslim (873), d'après Umm Hishâm bint Hâritha ; Sahih Muslim (891), d'après Abû Wâqid al-Laythî"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "L'étonnement des Mecquois"
+  },
+  {
+   "debut": 6,
+   "fin": 15,
+   "titre": "Les signes de la création et les peuples anciens"
+  },
+  {
+   "debut": 16,
+   "fin": 22,
+   "titre": "Les anges qui notent, la mort et le réveil"
+  },
+  {
+   "debut": 23,
+   "fin": 35,
+   "titre": "Le Jugement, l'Enfer et le Paradis"
+  },
+  {
+   "debut": 36,
+   "fin": 45,
+   "titre": "L'ordre de patienter et le dernier rappel"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 38,
+   "fin": 38,
+   "contexte": "Il est rapporté, d'après Qatâda, que ce verset répond à des juifs qui disaient qu'Allah S'était reposé le septième jour après la création ; Ibn 'Abbas et Qatâda l'exceptent de la partie mecquoise, un avis minoritaire.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir Ibn Kathir (50:38) ; Tafsir al-Qurtubi (50:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Qâf », une lettre et non une montagne",
+     "texte": "La sourate s'ouvre par une seule lettre de l'alphabet arabe : « Qâf ». Pour Mujâhid, c'est une lettre isolée, comme « Nûn » au début de la sourate 68. Ibn Kathir retient cet avis.\n\nOn lit parfois une autre explication : Qâf serait une immense montagne qui entoure la terre. Ibn Kathir s'en méfie. Pour lui, cette histoire vient des récits des Gens du Livre, et rien d'authentique ne la confirme.",
+     "source": "Tafsir Ibn Kathir (50:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux choses que les Mecquois refusaient",
+     "texte": "Les versets 2 et 3 rapportent deux étonnements. Le premier : un simple homme, issu de leur peuple, vient les avertir. Le second : on revivrait après être devenu poussière.\n\nCes deux refus reviennent souvent dans le Coran. À la sourate 38, ils s'étonnent encore qu'un avertisseur soit l'un des leurs (38:4). À la sourate 17, ils demandent comment des os en poussière pourraient être recréés (17:49).",
+     "source": "Coran (17:49 ; 38:4 ; 50:2-3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rien ne se perd",
+     "texte": "Les Mecquois voyaient les corps disparaître dans la terre, et ils en concluaient que tout était perdu. Le verset répond sur ce point précis : Allah sait ce que la terre prend de chaque corps, et tout est gardé dans un Livre.\n\nLa question n'est donc pas de savoir où sont passés les corps. La sourate 85 parle aussi de cet écrit gardé auprès d'Allah : la Table gardée (85:22).",
+     "source": "Coran (50:3-4 ; 85:22)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La terre morte qui revit",
+     "texte": "La terre est sèche, la pluie tombe, et tout repousse. Chacun a déjà vu cette scène. Le verset en tire lui-même la leçon : la sortie des tombes sera ainsi.\n\nUn autre verset donne le même argument : Celui qui fait revivre la terre fera revivre les morts (41:39). Le hadith sur les corps qui pousseront comme des plantes est raconté à la sourate 100.",
+     "source": "Coran (41:39 ; 50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les gens d'Ar-Rass ?",
+     "texte": "« Ar-Rass » évoque un puits. Les savants ne sont pas d'accord sur ce peuple.\n\nPour Ibn 'Abbas, c'étaient les habitants d'un village des Thamûd. Pour 'Ikrima, le nom vient d'un puits où ils enterrèrent leur prophète. Pour At-Tabari, ce sont les gens du fossé, dont parle la sourate 85.\n\nLe Coran n'en dit pas plus. L'essentiel est ailleurs : ils ont traité leur prophète de menteur, comme les autres peuples cités ici.",
+     "source": "Tafsir Ibn Kathir (25:38)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les gens d'Al-Ayka et Tubba'",
+     "texte": "Les gens d'Al-Ayka sont le peuple du prophète Shu'ayb. Il leur demandait d'adorer Allah et de ne plus tricher sur les mesures et les poids (26:176-183). Tubba', lui, était un roi du Yémen.\n\nLe verset dit que chacun de ces peuples a nié « les messagers », au pluriel. Pourtant, chacun n'en avait reçu qu'un. Ibn Kathir l'explique : nier un seul messager, c'est les nier tous, car ils portent le même appel.",
+     "source": "Tafsir Ibn Kathir (50:14) ; Coran (26:176-183)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La première création n'a pas fatigué Allah",
+     "texte": "Le verset pose une question simple : la première création a-t-elle été trop difficile pour Allah ? Personne ne peut répondre oui. Alors pourquoi douter de la seconde ?\n\nLe verset 38 complète la réponse : aucune fatigue ne L'a touché quand Il a créé les cieux et la terre. Cet argument est aussi développé aux sourates 75 et 77.",
+     "source": "Coran (50:15 ; 50:38)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Plus proche que la veine jugulaire",
+     "texte": "Ibn Kathir explique que « Nous » désigne ici les anges d'Allah, qui agissent par Son ordre. Le verset suivant parle justement de deux anges, à droite et à gauche de l'homme. D'autres savants comprennent : Allah est proche par Sa science, car Il connaît même les pensées.\n\nCes savants s'accordent sur un point : le verset ne veut pas dire qu'Allah Se trouve dans l'homme ou Se mélange à Ses créatures. Il est au-dessus de Son Trône, et rien ne Lui échappe.",
+     "source": "Tafsir Ibn Kathir (50:16) ; Coran (20:5)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les anges notent-ils tout ?",
+     "texte": "Les savants ne répondent pas tous de la même façon.\n\nPour Mujâhid, les anges notent tout, même les gémissements du malade. Pour 'Ikrima, ils ne notent que ce qui mérite une récompense ou un châtiment. Un troisième avis réunit les deux : tout est noté, puis les paroles sans importance, comme « mange » ou « assieds-toi », sont effacées.",
+     "source": "Tafsir al-Baghawi (50:18) ; Tafsir al-Qurtubi (50:18)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le poids d'une seule parole",
+     "texte": "Le Prophète ﷺ a dit qu'un serviteur peut prononcer une parole qui plaît à Allah, sans y prêter attention, et qu'Allah l'élève grâce à elle de plusieurs degrés. Il peut aussi prononcer une parole qui déplaît à Allah, sans y prêter attention, et tomber à cause d'elle dans l'Enfer.\n\nUne parole ne coûte rien à dire. Mais elle est notée, et elle peut peser lourd.",
+     "source": "Sahih al-Bukhari (6478), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même le Prophète ﷺ a connu les affres de la mort",
+     "texte": "Le mot « sakra » évoque l'état de celui qui perd ses esprits, comme dans l'ivresse. Il désigne ici les moments difficiles qui précèdent la mort.\n\n'Aïcha raconte les derniers instants du Prophète ﷺ. Il trempait ses mains dans l'eau et les passait sur son visage. Il disait qu'il n'y a de dieu qu'Allah, et que la mort a ses affres.\n\nCes douleurs ne sont donc pas un signe de la colère d'Allah : le meilleur des hommes les a connues.",
+     "source": "Sahih al-Bukhari (4449), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux compagnons différents",
+     "texte": "Le mot « qarîn », compagnon, apparaît deux fois, mais il ne désigne pas le même être. Au verset 23, selon de nombreux exégètes, c'est l'ange qui a noté les œuvres. Au verset 27, c'est le démon attaché à l'homme, selon Ibn 'Abbas, Mujâhid et Qatâda.\n\nCe démon abandonne celui qu'il poussait au mal. Satan fera de même : il dira qu'il n'avait aucun pouvoir sur les gens, qu'il les a seulement appelés, et qu'ils l'ont suivi (14:22).",
+     "source": "Tafsir Ibn Kathir (50:27) ; Coran (14:22)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [],
+   "noms": [
+    "al-kalam"
+   ]
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "al-adl"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Y en a-t-il encore ? »",
+     "texte": "Le Prophète ﷺ a raconté la suite de cette scène. On jettera des gens dans l'Enfer, et il demandera s'il y en a encore, jusqu'à ce que le Seigneur y pose Son Pied. L'Enfer se resserrera alors et dira : assez, assez.\n\nOn affirme le Pied d'Allah comme le hadith le rapporte, sans lui donner un autre sens et sans le comparer à ce qui est créé.\n\nLe verset 29 vient de le rappeler : Allah n'est injuste envers personne.",
+     "source": "Sahih al-Bukhari (4848) et Sahih Muslim (2848), d'après Anas ; Coran (50:29)"
+    }
+   ],
+   "noms": [
+    "al-qadam",
+    "al-kalam"
+   ]
+  },
+  "33": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que peut-il y avoir de plus que le Paradis ?",
+     "texte": "Le verset promet aux gens du Paradis tout ce qu'ils voudront, et « davantage ». Ibn Kathir explique ce surplus : c'est la vision d'Allah.\n\nLe Prophète ﷺ a décrit ce moment. Quand ils seront entrés au Paradis, Allah leur demandera s'ils veulent autre chose. Ils répondront qu'Il a illuminé leurs visages, qu'Il les a fait entrer au Paradis et sauvés du Feu. Il lèvera alors le voile, et rien ne leur sera plus cher que de regarder leur Seigneur.\n\nLa vision d'Allah est aussi expliquée à la sourate 75.",
+     "source": "Sahih Muslim (181), d'après Suhayb ; Tafsir Ibn Kathir (50:35)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Allah ne Se fatigue pas",
+     "texte": "Il est rapporté, d'après Qatâda, que des juifs disaient qu'Allah avait créé les cieux et la terre en six jours, puis S'était reposé le septième. Le verset répond qu'aucune fatigue ne L'a touché.\n\nCe récit s'arrête à Qatâda, qui n'a pas connu le Prophète ﷺ : on ne peut donc pas l'affirmer avec certitude. Le sens du verset, lui, est clair. Ibn Kathir y voit une preuve de la résurrection : Celui qui a créé l'univers sans fatigue peut faire revivre les morts.",
+     "source": "Tafsir Ibn Kathir (50:38)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire après la prière ?",
+     "texte": "Le verset demande de glorifier Allah « après les prosternations ». Pour Ibn 'Abbas, il s'agit de dire des formules de glorification après chaque prière. Beaucoup de musulmans le font encore aujourd'hui, en répétant « SubhânAllâh ».\n\nD'autres compagnons, dont 'Umar et 'Ali, y voient les deux unités de prière que l'on ajoute après le Maghrib.",
+     "source": "Sahih al-Bukhari (4852), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (50:40)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "ISRA",
+     "titre": "D'où viendra l'appel ?",
+     "texte": "Il est rapporté, d'après Ka'b al-Ahbâr, qu'un ange appellera depuis le rocher de Jérusalem et ordonnera aux os dispersés de se rassembler.\n\nKa'b connaissait bien les récits des Gens du Livre, et il en a transmis beaucoup. Rien ne confirme ce détail. Le Coran dit seulement que l'appel viendra d'un lieu proche : tous l'entendront.",
+     "source": "Tafsir Ibn Kathir (50:41)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le premier à sortir de sa tombe",
+     "texte": "Quand la terre se fendra, qui sortira le premier ? Le Prophète ﷺ l'a annoncé : ce sera lui. Il a dit qu'il sera le maître des fils d'Adam au Jour de la Résurrection et le premier dont la tombe s'ouvrira. Il sera aussi le premier à intercéder, et le premier dont l'intercession sera acceptée.",
+     "source": "Sahih Muslim (2278), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Transmettre sans contraindre",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ n'est pas chargé de forcer les gens à croire. Sa mission est de transmettre et de rappeler. Un autre verset le dit aussi : il est celui qui rappelle, et non celui qui domine (88:21-22).\n\nLe rappel profite à celui qui craint la menace d'Allah. Qatâda demandait à Allah, dans une invocation, d'être parmi ceux qui craignent Sa menace et espèrent Sa promesse.",
+     "source": "Tafsir Ibn Kathir (50:45) ; Coran (88:21-22)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

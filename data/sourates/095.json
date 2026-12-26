@@ -1,0 +1,153 @@
+{
+ "numero": 95,
+ "nom": "At-Tîn",
+ "sens": "Le Figuier",
+ "ordre": 28,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate At-Tîn occupe la vingt-huitième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle compte huit versets. La majorité des savants la dit mecquoise. Al-Qurtubi rapporte toutefois qu'Ibn 'Abbas et Qatâda la disaient médinoise. Le verset 3 désigne La Mecque par les mots « ce pays », ce qui appuie l'avis de la majorité.\n\nAucune cause de révélation précise n'est connue. À cette époque, le Prophète ﷺ appelait les Mecquois à croire en Allah seul et au Jour dernier, que beaucoup refusaient d'admettre.\n\nLa sourate s'ouvre par des serments sur des fruits et des lieux bénis. Elle rappelle ensuite la belle forme qu'Allah a donnée à l'être humain, puis sa chute au plus bas, sauf pour ceux qui croient et font de bonnes œuvres. Elle se termine par le Jugement et par la justice d'Allah.\n\nLe Prophète ﷺ la récitait dans la prière. Al-Barâ' ibn 'Âzib l'entendit lors d'un voyage, pendant la prière du 'Ishâ'. Il disait n'avoir jamais entendu une plus belle voix que la sienne. Ce récit ne dit rien du moment de la révélation.",
+  "sources": "Tafsir al-Qurtubi (95:1) ; Tafsir Ibn Kathir (sourate 95) ; Sahih al-Bukhari (767 et 769) et Sahih Muslim (464), d'après Al-Barâ' ibn 'Âzib"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Les serments, la belle forme de l'homme et sa chute"
+  },
+  {
+   "debut": 7,
+   "fin": 8,
+   "titre": "Le Jugement et la justice d'Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que désignent le figuier et l'olivier ?",
+     "texte": "Les savants ont donné deux explications principales. Pour Mujâhid, 'Ikrima et Al-Hasan, il s'agit des fruits que l'on connaît : la figue que l'on mange et l'olive que l'on presse. Al-Qurtubi juge cet avis le plus juste, car c'est le sens premier des mots.\n\nPour Qatâda, Ka'b al-Ahbâr et Ibn Zayd, ces mots désignent des lieux : Damas pour le figuier, Jérusalem pour l'olivier. Le Résumé de l'Exégèse réunit les deux sens : les fruits et la terre où ils poussent.",
+     "source": "Tafsir al-Qurtubi (95:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mont Sinaï et les lieux des messagers",
+     "texte": "Le mont Sinaï est la montagne près de laquelle Allah parla à Mûsâ (19:52, 28:30).\n\nIbn Kathir cite l'explication de certains savants : les trois premiers versets désignent les lieux de trois grands messagers. Le figuier et l'olivier désignent Jérusalem, où fut envoyé 'Îsâ. Le mont Sinaï est le lieu où Allah parla à Mûsâ. Le « pays sûr » est La Mecque, où fut envoyé Muhammad ﷺ. Ces serments rappellent ainsi que les messagers ont porté un même appel : adorer Allah seul.",
+     "source": "Coran (19:52 ; 28:30) ; Tafsir Ibn Kathir (95:3)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi La Mecque est-elle appelée « sûre » ?",
+     "texte": "Allah a fait de La Mecque un lieu sacré, où celui qui entre est en sécurité (3:97). Ibn 'Abbas rapporte que le Prophète ﷺ l'a rappelé le jour de la conquête de la ville : Allah l'a rendue sacrée le jour où Il créa les cieux et la terre. On n'y coupe pas les épineux et on n'y effraie pas le gibier.\n\nLes Mecquois profitaient de cette sécurité, alors qu'autour d'eux les gens se faisaient enlever (29:67).",
+     "source": "Coran (3:97 ; 29:67) ; Sahih al-Bukhari (1834) et Sahih Muslim (1353), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le sens du mot « taqwîm »",
+     "texte": "« Taqwîm » vient d'un verbe qui signifie redresser, rendre droit et équilibré. Ibn Kathir l'explique ainsi : Allah a créé l'être humain dans la plus belle forme, le corps dressé et les membres bien proportionnés.\n\nC'est la réponse aux serments des trois premiers versets : Allah a juré pour affirmer cette vérité. L'être humain a donc reçu un grand honneur dès sa création, et il doit en être reconnaissant.",
+     "source": "Tafsir Ibn Kathir (95:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les deux sens du « plus bas des bas »",
+     "texte": "Pour Ibn 'Abbas, 'Ikrima et Qatâda, il s'agit de la grande vieillesse, quand l'être humain perd ses forces et parfois sa raison. At-Tabari préfère cet avis : les Mecquois niaient l'Enfer, mais ils voyaient tous les hommes vieillir. Cette vieillesse n'est pas une punition.\n\nPour Mujâhid, Al-Hasan et Ibn Zayd, il s'agit de l'Enfer. C'est l'avis que présente Ibn Kathir : malgré sa belle forme, l'être humain y va s'il n'obéit pas à Allah et ne suit pas les messagers. Le Résumé de l'Exégèse mentionne les deux sens.",
+     "source": "Tafsir at-Tabari (95:5) ; Tafsir Ibn Kathir (95:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense qui ne s'interrompt pas",
+     "texte": "Que devient le croyant trop âgé pour prier ou jeûner comme avant ? Ibn 'Abbas explique que s'il obéissait à Allah dans sa jeunesse, on continue de lui inscrire les mêmes bonnes œuvres, même s'il a perdu la raison. Ibrâhîm an-Nakha'î et Qatâda disent la même chose.\n\nLe Prophète ﷺ a enseigné une règle proche. Quand le serviteur est malade ou en voyage, on lui inscrit ce qu'il faisait lorsqu'il était chez lui et en bonne santé.",
+     "source": "Tafsir at-Tabari (95:6) ; Sahih al-Bukhari (2996), d'après Abû Mûsâ"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À qui s'adresse cette question ?",
+     "texte": "On a demandé à Mujâhid si ce verset visait le Prophète ﷺ. Il a répondu : « Qu'Allah nous en préserve ! Il s'agit de l'être humain. » La question s'adresse donc à celui qui nie la résurrection.\n\nLe mot « dîn » signifie souvent « religion ». Ici, il signifie la rétribution, comme dans la sourate 1, verset 4. L'argument est simple : l'être humain sait qu'il a été créé une première fois. Celui qui l'a créé peut donc le ramener à la vie, et c'est encore plus facile pour Lui (30:27).",
+     "source": "Tafsir Ibn Kathir (95:7) ; Coran (1:4 ; 30:27)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi la justice d'Allah exige un Jugement",
+     "texte": "Ibn Kathir explique ce verset ainsi : Allah est le plus juste des juges, Il n'opprime et ne lèse personne. Dans un hadith, Allah dit qu'Il S'est interdit l'injustice et qu'Il l'a interdite entre Ses serviteurs.\n\nOr, dans ce monde, l'oppresseur meurt parfois sans avoir été puni, et sa victime sans avoir obtenu son droit. S'il n'y avait pas de Jugement, tous deux auraient la même fin. Le Coran rejette cette idée : ceux qui font le mal ne seront pas traités comme ceux qui croient et font le bien (45:21, 68:35-36).",
+     "source": "Tafsir Ibn Kathir (95:8) ; Sahih Muslim (2577), d'après Abû Dharr ; Coran (45:21 ; 68:35-36)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Une réponse rapportée à la fin de la sourate",
+     "texte": "Il est rapporté, d'après Abû Hurayra, que celui qui récite cette sourate jusqu'à son dernier verset doit répondre : « Oui, et j'en suis témoin. »\n\nCe hadith se trouve chez Abû Dâwud, mais Al-Albani l'a jugé faible. Le rapporteur qui le tient d'Abû Hurayra n'est pas nommé : on ne peut donc pas vérifier s'il est fiable. Ce récit ne suffit pas à établir une règle.",
+     "source": "Sunan Abû Dâwud (887), jugé faible par Al-Albani"
+    }
+   ],
+   "noms": [
+    "al-adl"
+   ]
+  }
+ }
+}

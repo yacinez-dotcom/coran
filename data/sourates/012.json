@@ -1,0 +1,1001 @@
+{
+ "numero": 12,
+ "nom": "Yûsuf",
+ "sens": "Joseph",
+ "ordre": 53,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Yûsuf occupe la cinquante-troisième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Hûd. Elle est mecquoise. Des savants exceptent quelques versets.\n\nElle porte le nom du prophète Yûsuf (Joseph), fils de Ya'qûb (Jacob). Son histoire occupe presque toute la sourate (versets 4 à 101).\n\nSa'd ibn Abî Waqqâs rapporte que le Prophète ﷺ récita le Coran à ses compagnons pendant un temps. Ils lui dirent qu'ils aimeraient qu'il leur raconte des récits. Le début de cette sourate fut alors révélé (12:1-3).\n\nIl est rapporté aussi que des juifs interrogèrent le Prophète ﷺ sur l'histoire de Yûsuf, et que la sourate répondit à leur question.\n\nAl-Qurtubi rapporte une remarque de savants : les récits des autres prophètes reviennent dans plusieurs sourates, sous des formes différentes. Celui de Yûsuf n'est raconté qu'une seule fois, ici.\n\nLa sourate finit comme elle commence, en parlant des récits : ils sont une leçon pour ceux qui réfléchissent (12:111).\n\nElle s'ouvre sur le Coran et le plus beau des récits (1 à 3). Yûsuf raconte son rêve à son père (4 à 6). Ses frères complotent (7 à 14), le jettent dans un puits et rapportent une fausse preuve (15 à 18). Il est vendu en Égypte (19 à 22). Une femme veut le séduire, et il refuse (23 à 29). Les femmes de la ville en parlent, et il est mis en prison (30 à 35).\n\nLà, il appelle deux compagnons à adorer Allah seul (36 à 42), puis il explique le rêve du roi (43 à 49). Son innocence est reconnue (50 à 53), et il devient gardien des réserves d'Égypte (54 à 57). Ses frères viennent devant lui sans le reconnaître (58 à 62), et Ya'qûb leur demande un serment (63 à 68). Une coupe du roi est trouvée dans un bagage (69 à 76), et un frère est retenu en Égypte (77 à 82). Ya'qûb a du chagrin, mais garde espoir en Allah (83 à 87).\n\nYûsuf pardonne à ses frères (88 à 93), Ya'qûb retrouve la vue (94 à 98) et le rêve du début se réalise (99 à 101). La sourate parle ensuite des signes que les hommes ne voient pas (102 à 107), puis de la leçon de ces récits (108 à 111).",
+  "sources": "Sahih Ibn Hibban (6209), d'après Sa'd ibn Abî Waqqâs (jugé authentique par Al-Albani) ; Tafsir al-Qurtubi (12:1) ; Tafsir Ibn Kathir (12:1) ; Coran (12:1-111)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Le plus beau des récits"
+  },
+  {
+   "debut": 4,
+   "fin": 6,
+   "titre": "Le rêve de Yûsuf"
+  },
+  {
+   "debut": 7,
+   "fin": 14,
+   "titre": "Le complot des frères"
+  },
+  {
+   "debut": 15,
+   "fin": 18,
+   "titre": "Le puits et la fausse preuve"
+  },
+  {
+   "debut": 19,
+   "fin": 22,
+   "titre": "Vendu en Égypte"
+  },
+  {
+   "debut": 23,
+   "fin": 29,
+   "titre": "La tunique déchirée"
+  },
+  {
+   "debut": 30,
+   "fin": 35,
+   "titre": "Les femmes de la ville"
+  },
+  {
+   "debut": 36,
+   "fin": 42,
+   "titre": "Les deux compagnons de prison"
+  },
+  {
+   "debut": 43,
+   "fin": 49,
+   "titre": "Le rêve du roi"
+  },
+  {
+   "debut": 50,
+   "fin": 53,
+   "titre": "L'innocence reconnue"
+  },
+  {
+   "debut": 54,
+   "fin": 57,
+   "titre": "Gardien des réserves d'Égypte"
+  },
+  {
+   "debut": 58,
+   "fin": 62,
+   "titre": "Les frères devant Yûsuf"
+  },
+  {
+   "debut": 63,
+   "fin": 68,
+   "titre": "Le serment demandé par Ya'qûb"
+  },
+  {
+   "debut": 69,
+   "fin": 76,
+   "titre": "La coupe du roi"
+  },
+  {
+   "debut": 77,
+   "fin": 82,
+   "titre": "Le frère retenu en Égypte"
+  },
+  {
+   "debut": 83,
+   "fin": 87,
+   "titre": "Le chagrin de Ya'qûb"
+  },
+  {
+   "debut": 88,
+   "fin": 93,
+   "titre": "Pas de reproche aujourd'hui"
+  },
+  {
+   "debut": 94,
+   "fin": 98,
+   "titre": "La vue retrouvée"
+  },
+  {
+   "debut": 99,
+   "fin": 101,
+   "titre": "Le rêve réalisé"
+  },
+  {
+   "debut": 102,
+   "fin": 107,
+   "titre": "Des signes que l'on ne voit pas"
+  },
+  {
+   "debut": 108,
+   "fin": 111,
+   "titre": "Une leçon pour ceux qui réfléchissent"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine, et Al-Qurtubi rapporte d'Ibn 'Abbas et de Qatâda que quatre versets font exception. Mais Ibn Kathir dit que la sourate est mecquoise et ne signale pas d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 12) ; Tafsir al-Qurtubi (12:1) ; Tafsir Ibn Kathir (12:1)"
+  },
+  {
+   "debut": 7,
+   "fin": 7,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine, et Al-Qurtubi rapporte d'Ibn 'Abbas et de Qatâda que quatre versets font exception. Mais Ibn Kathir dit que la sourate est mecquoise et ne signale pas d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 12) ; Tafsir al-Qurtubi (12:1) ; Tafsir Ibn Kathir (12:1)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le plus beau des récits ?",
+     "texte": "L'expression arabe est « ahsan al-qasas ». Al-Baghawi donne deux explications. Dans la première, elle concerne tous les récits du Coran sur les peuples d'avant : Allah les raconte de la meilleure façon. Dans la seconde, elle désigne l'histoire de Yûsuf (Joseph), à cause de ses leçons : la patience face à ceux qui font du mal, puis le pardon quand on a le pouvoir de se venger.\n\nLe verset dit aussi que le Prophète ﷺ ne connaissait pas ces récits avant la révélation. Al-Baghawi l'explique ainsi : il n'en avait pas été informé.\n\nLes lettres du début (12:1) sont présentées à la sourate 10 (10:1).",
+     "source": "Tafsir al-Baghawi (12:3) ; Coran (10:1)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un rêve qui annonce la fin du récit",
+     "texte": "Ibn 'Abbas a dit que les rêves des prophètes sont une révélation. Celui de Yûsuf (Joseph) annonce la fin de son histoire : il se réalise au verset 100, quand sa famille le rejoint en Égypte.\n\nTout ce qui se passe entre les deux semble pourtant l'en éloigner : le puits, la vente et la prison.\n\nLa note de la traduction explique ce que représentent les astres, et la page Prophètes du site raconte toute l'histoire.",
+     "source": "Tafsir Ibn Kathir (12:4) ; Coran (12:100)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui raconter un rêve ?",
+     "texte": "Ya'qûb (Jacob) demande à son fils Yûsuf (Joseph) de ne pas raconter son rêve à ses frères, par crainte de leur jalousie.\n\nLe Prophète ﷺ a dit que le bon rêve vient d'Allah, et qu'on ne le raconte qu'à une personne que l'on aime.\n\nCelui qui voit un rêve qu'il déteste demande la protection d'Allah contre son mal et contre Satan. Il souffle légèrement trois fois à sa gauche et n'en parle à personne : ce rêve ne lui nuira pas.",
+     "source": "Tafsir Ibn Kathir (12:5) ; Sahih al-Bukhari (7044) et Sahih Muslim (2261), d'après Abû Qatâda"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un savoir qui servira plus tard",
+     "texte": "L'expression « ta'wîl al-ahâdîth » veut dire, mot à mot, l'interprétation des paroles ou des récits. Mujâhid et d'autres expliquent qu'il s'agit ici de l'interprétation des rêves.\n\nCe savoir reviendra deux fois dans la sourate : avec les compagnons de prison (12:41) et avec le roi (12:47-49).\n\nPour Ibn Kathir, le bienfait qu'Allah va compléter pour Yûsuf (Joseph) est la prophétie.",
+     "source": "Tafsir Ibn Kathir (12:6) ; Coran (12:41 ; 12:47-49)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que reprochent-ils à leur père ?",
+     "texte": "Les frères emploient le mot « dalâl », qui veut souvent dire « égarement ». Al-Baghawi explique qu'ils ne parlent pas de la religion de leur père. Ils veulent dire qu'il se trompe dans une affaire de la vie courante.\n\nIls se croient plus utiles que Yûsuf (Joseph), car ils s'occupent des troupeaux et des biens de leur père. Le mot « 'usba » désigne un groupe dont les membres se soutiennent : ils mettent en avant leur nombre et leur force.",
+     "source": "Tafsir al-Baghawi (12:8)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les frères de Yûsuf étaient-ils prophètes ?",
+     "texte": "Certains l'ont pensé, à cause du mot « asbât », cité avec les prophètes dans un autre verset (2:136).\n\nIbn Kathir répond qu'aucune preuve ne l'établit. Ce mot désigne les tribus des Enfants d'Israël, qui descendent des fils de Ya'qûb (Jacob), et non chacun des frères. Pour lui, ce que raconte la sourate va plutôt dans l'autre sens.",
+     "source": "Tafsir Ibn Kathir (12:8) ; Coran (2:136)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prévoir de se repentir avant la faute",
+     "texte": "Les frères comptent commettre leur faute, puis redevenir des gens de bien. Ibn Kathir le résume ainsi : ils ont prévu le repentir avant le péché.\n\nIls reconnaîtront leur faute bien plus tard, devant Yûsuf (Joseph) (12:91). Ils demanderont ensuite à leur père d'implorer le pardon pour eux (12:97).",
+     "source": "Tafsir Ibn Kathir (12:9) ; Coran (12:91 ; 12:97)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La crainte du père devient leur excuse",
+     "texte": "Ya'qûb (Jacob) dit qu'il craint le loup. Ibn Kathir remarque que ses fils ont retenu cette parole et s'en sont servis : le soir, ils diront que le loup a mangé leur frère (12:17).\n\nIl explique aussi que Ya'qûb aimait beaucoup Yûsuf (Joseph), car il voyait en lui les signes d'un grand bien.",
+     "source": "Tafsir Ibn Kathir (12:13) ; Coran (12:17)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse au moment le plus dur",
+     "texte": "Allah révèle à Yûsuf (Joseph) ce qui arrivera. Ibn Kathir explique que cette parole le réconforte : une issue viendra, Allah l'aidera et élèvera son rang.\n\nLa fin du verset a deux explications. Pour Ibn 'Abbas, ses frères ne le reconnaîtront pas quand il leur rappellera ce qu'ils ont fait. Pour Mujâhid et Qatâda, ils ne savent pas qu'Allah lui a fait cette révélation.\n\nCette promesse se réalise au verset 89.",
+     "source": "Tafsir Ibn Kathir (12:15) ; Coran (12:89)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qu'une belle patience ?",
+     "texte": "L'expression arabe est « sabr jamîl ». Mujâhid l'explique comme une patience sans révolte contre l'épreuve. Ya'qûb (Jacob) demande en même temps l'aide d'Allah. Cette patience n'empêche pas le chagrin : sa tristesse pour Yûsuf (Joseph) lui fera perdre la vue (12:84).\n\nDes années après la révélation de cette sourate, à Médine, des gens accusèrent faussement 'Aïcha. Elle dit qu'elle ne trouvait pas d'autre exemple que celui du père de Yûsuf, et elle récita sa parole. Allah révéla ensuite son innocence (24:11).\n\nCet événement est raconté sur la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (12:18) ; Sahih al-Bukhari (4690), d'après 'Aïcha ; Coran (12:84 ; 24:11)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un réconfort pour le Prophète ﷺ",
+     "texte": "Allah savait ce que ces gens faisaient et pouvait les en empêcher. Ibn Kathir explique qu'Il a laissé faire, car Il avait décidé la suite.\n\nIl y voit un réconfort pour le Prophète ﷺ : Allah connaît le mal que lui fait son peuple. Allah lui donnera une fin heureuse, comme à Yûsuf (Joseph) face à ses frères.",
+     "source": "Tafsir Ibn Kathir (12:19)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a vendu Yûsuf ?",
+     "texte": "Le verset dit « ils le vendirent », sans dire qui. Pour Ibn 'Abbas, Mujâhid et Ad-Dahhâk, ce sont ses frères. Pour Qatâda, ce sont les voyageurs : le Résumé de l'Exégèse suit cette explication.\n\nIbn Kathir préfère la première, car la fin du verset parle de gens qui ne tenaient pas à Yûsuf (Joseph), alors que les voyageurs s'étaient réjouis de l'avoir trouvé.\n\nLe mot « bakhs » désigne un prix bien inférieur à la valeur réelle.",
+     "source": "Tafsir Ibn Kathir (12:20)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois personnes qui ont vu juste",
+     "texte": "Ibn Mas'ûd cite trois personnes qui ont su reconnaître la valeur de quelqu'un.\n\nLa première est ce notable d'Égypte, quand il demande à sa femme de bien accueillir Yûsuf (Joseph). La deuxième est la jeune femme qui conseille à son père d'engager Mûsâ, ou Moïse (28:26). La troisième est Abû Bakr, quand il choisit 'Umar pour lui succéder.",
+     "source": "Tafsir Ibn Kathir (12:21), d'après Ibn Mas'ûd ; Coran (28:26)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À quel âge reçut-il ce don ?",
+     "texte": "Le mot « ashudd » désigne le moment où le corps et la raison sont pleinement formés. Ibn Kathir explique que la sagesse et la science données ici à Yûsuf (Joseph) sont la prophétie.\n\nLes anciens savants ne sont pas d'accord sur son âge : leurs avis vont de dix-huit ans à quarante ans. Le Coran ne donne pas de chiffre.",
+     "source": "Tafsir Ibn Kathir (12:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est ce maître ?",
+     "texte": "Dans sa réponse, Yûsuf (Joseph) emploie le mot « rabbî ». Ce mot désigne le plus souvent Allah. Ici, Mujâhid, As-Suddî et Ibn Ishâq expliquent qu'il désigne le maître de la maison : à cette époque, on appelait ainsi un maître ou un grand personnage.\n\nCet homme l'avait bien accueilli, et Yûsuf refuse de le trahir. Avant cela, il a demandé la protection d'Allah.",
+     "source": "Tafsir Ibn Kathir (12:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel signe Yûsuf a-t-il vu ?",
+     "texte": "Le mot arabe est « burhân », une preuve. Les anciens savants ont proposé plusieurs explications. Pour At-Tabari, rien ne permet de choisir : on dit seulement, comme le Coran, que Yûsuf (Joseph) vit un signe de son Seigneur qui le retint.\n\nLa fin du verset donne la conclusion. Allah écarta de lui le mal, car il faisait partie de Ses serviteurs choisis. Ibn Kathir explique qu'Allah le protégea ainsi dans toutes ses affaires.",
+     "source": "Tafsir Ibn Kathir (12:24)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un homme ou un nourrisson ?",
+     "texte": "Le Coran parle d'un témoin de la famille de cette femme, sans dire qui il était. Les premiers savants ont deux avis. Pour Mujâhid, 'Ikrima et Qatâda, c'était un homme. Pour Sa'îd ibn Jubayr et Ad-Dahhâk, c'était un enfant au berceau : At-Tabari retient cet avis, et le Résumé de l'Exégèse le suit. Les deux avis sont rapportés d'Ibn 'Abbas.\n\nDans les deux cas, ce témoin donne une règle simple, et la tunique prouve l'innocence de Yûsuf (Joseph).",
+     "source": "Tafsir Ibn Kathir (12:26)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La moitié de la beauté",
+     "texte": "Le Prophète ﷺ a raconté sa rencontre avec Yûsuf (Joseph) au troisième ciel, la nuit de l'Ascension. Il a dit que Yûsuf avait reçu la moitié de la beauté. Ibn Kathir cite ce hadith pour expliquer la surprise de ces femmes : elles n'avaient jamais vu un tel visage.\n\nCette beauté fut pour lui une épreuve. La sourate retient surtout sa crainte d'Allah et sa patience.",
+     "source": "Tafsir Ibn Kathir (12:31) ; Sahih Muslim (162), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Choisir la prison plutôt que la faute",
+     "texte": "Ibn Kathir explique que Yûsuf (Joseph) ne compte pas sur sa propre force. Avec humilité, il demande à Allah de ne pas le laisser à lui-même. L'épreuve était pourtant difficile : Yûsuf était jeune, et la femme était riche et de haut rang.\n\nIbn Kathir cite à ce sujet un hadith. Parmi les sept personnes qu'Allah abritera de Son ombre au Jour de la Résurrection, le Prophète ﷺ a cité celui qu'une femme belle et de haut rang invite au péché, et qui répond qu'il craint Allah.",
+     "source": "Tafsir Ibn Kathir (12:33) ; Sahih al-Bukhari (660) et Sahih Muslim (1031), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi emprisonner un innocent ?",
+     "texte": "L'innocence de Yûsuf (Joseph) était prouvée, et on l'emprisonna quand même. Ibn Kathir explique que l'histoire circulait en ville. En l'enfermant, on laissait croire qu'il était coupable. As-Suddî ajoute qu'on voulait protéger la réputation de cette femme.\n\nPlus tard, avant de sortir, Yûsuf demandera que la vérité soit établie (12:50).",
+     "source": "Tafsir Ibn Kathir (12:35) ; Coran (12:50)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi s'adressent-ils à lui ?",
+     "texte": "Pour Qatâda, l'un de ces hommes servait à boire au roi, et l'autre était son boulanger. Ils disent à Yûsuf (Joseph) qu'ils voient en lui un homme de bien.\n\nIbn Kathir décrit sa conduite en prison : il disait la vérité, adorait beaucoup Allah, était bon avec les prisonniers et rendait visite aux malades. Les deux hommes s'attachèrent à lui.",
+     "source": "Tafsir Ibn Kathir (12:36)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Parler d'Allah avant d'expliquer les rêves",
+     "texte": "Les deux hommes posent une question sur leurs rêves. Yûsuf (Joseph) promet d'y répondre, mais il les appelle d'abord à adorer Allah seul.\n\nIbn Kathir explique pourquoi : Yûsuf avait vu qu'ils étaient prêts à écouter, et leur question lui en donnait l'occasion. Il explique ensuite leurs rêves (12:41), sans qu'ils aient à répéter leur question.\n\nL'idée des idoles qui ne sont que des noms est expliquée à la sourate 7 (7:71).",
+     "source": "Tafsir Ibn Kathir (12:40) ; Coran (7:71 ; 12:41)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a oublié ?",
+     "texte": "Pour Mujâhid et Ibn Ishâq, celui qui oublia est l'homme libéré : il ne parla pas de Yûsuf (Joseph) au roi. Ibn Kathir dit que cet avis est le bon. Un autre avis attribue l'oubli à Yûsuf, mais Ibn Kathir ne le retient pas.\n\nLe mot « bid' » désigne un petit nombre : entre trois et neuf, selon Mujâhid et Qatâda. Le Coran ne dit pas combien d'années exactement Yûsuf resta en prison.",
+     "source": "Tafsir Ibn Kathir (12:42)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Aucun reproche pour l'oubli",
+     "texte": "Le mot « umma » veut dire ici « un certain temps » : l'homme se souvient de Yûsuf (Joseph) longtemps après. Les autres sens de ce mot sont présentés à la sourate 11 (11:8).\n\nIbn Kathir remarque que Yûsuf ne reproche rien à cet homme et ne demande pas à sortir en échange. Il explique le rêve tout de suite.",
+     "source": "Tafsir Ibn Kathir (12:45 et 12:46) ; Coran (11:8)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un rêve expliqué, et un conseil en plus",
+     "texte": "Ibn Kathir explique le lien entre les vaches et les années : les vaches labourent la terre d'où viennent les récoltes. Les épis verts sont les bonnes années, et les épis secs les années de disette.\n\nYûsuf (Joseph) ne donne pas seulement le sens du rêve : il dit aussi quoi faire. Le grain laissé dans son épi se garde mieux, et on n'en prend que ce qu'il faut pour manger.",
+     "source": "Tafsir Ibn Kathir (12:47)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'année que le rêve ne montrait pas",
+     "texte": "Le rêve du roi montrait deux fois sept années. Yûsuf (Joseph) annonce aussi l'année suivante, celle du soulagement : le rêve n'en disait rien. Ibn Kathir explique que la pluie viendra et que les terres donneront beaucoup.\n\nLe verbe « ya'sirûn » veut dire « presser » : les gens presseront de nouveau de quoi faire de l'huile, par exemple. Ibn 'Abbas l'explique par « traire » : le lait des bêtes reviendra.",
+     "source": "Tafsir Ibn Kathir (12:49) ; Coran (12:43)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Refuser de sortir de prison",
+     "texte": "Yûsuf (Joseph) veut que son innocence soit établie avant de sortir. Ibn Kathir y voit de la patience et de la dignité, et non de l'orgueil.\n\nLe Prophète ﷺ a dit que, s'il était resté en prison aussi longtemps que Yûsuf, il aurait répondu à celui qui venait l'appeler. Il parlait ainsi par modestie, pour louer la patience de Yûsuf.\n\nYûsuf parle seulement des femmes qui s'étaient blessé les mains. Il ne nomme pas la femme du notable.",
+     "source": "Tafsir Ibn Kathir (12:50) ; Sahih al-Bukhari (3387) et Sahih Muslim (151), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-alim"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'âme qui pousse au mal",
+     "texte": "Le mot « nafs » désigne l'âme, ou la personne elle-même. Le Coran la décrit dans trois situations : elle pousse au mal (12:53), elle se blâme (75:2) et elle est apaisée (89:27). L'âme qui se blâme est expliquée à la sourate 75 (75:2).\n\nLe verset ajoute une exception : celui à qui Allah fait miséricorde. L'être humain a donc besoin de l'aide d'Allah pour résister au mal.\n\nLa note de la traduction explique qui prononce ces paroles, selon les savants.",
+     "source": "Tafsir Ibn Kathir (12:53) ; Coran (75:2 ; 89:27)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on dire du bien de soi ?",
+     "texte": "Yûsuf (Joseph) cite deux de ses qualités. « Hafîz » veut dire qu'il garde bien ce qu'on lui confie. « 'Alîm » veut dire qu'il connaît le travail à faire. Ibn Kathir explique qu'un homme peut parler ainsi de lui-même si les autres ne le connaissent pas, et si c'est nécessaire.\n\nIbn Kathir précise aussi ce que Yûsuf demande. Il s'agit des greniers où l'on garde les récoltes, avant les années de disette. Il veut les gérer de la meilleure façon.",
+     "source": "Tafsir Ibn Kathir (12:55)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Du puits au pouvoir",
+     "texte": "Yûsuf (Joseph) a connu le puits, l'esclavage et la prison. Il peut maintenant s'installer où il veut en Égypte. Ibn Kathir relie ce verset à sa patience : il a supporté le mal fait par ses frères, puis la prison. Allah n'a pas laissé perdre sa récompense, et lui a donné la sécurité et le soutien.\n\nLe verset suivant rappelle une récompense meilleure encore, celle de l'au-delà (12:57).",
+     "source": "Tafsir Ibn Kathir (12:56) ; Coran (12:57)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Une charge de grain par personne",
+     "texte": "Il est rapporté que la disette s'étendit jusqu'au pays de Canaan, où vivait la famille de Ya'qûb (Jacob). Des gens venaient de partout acheter du grain. Yûsuf (Joseph) n'en donnait qu'une charge de chameau par homme et par an. Il ne mangeait lui-même qu'une fois par jour, pour que les réserves durent.\n\nCes détails viennent d'As-Suddî, d'Ibn Ishâq et d'autres. Le Coran ne les donne pas.",
+     "source": "Tafsir Ibn Kathir (12:58)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi leur rendre ce qu'ils ont payé ?",
+     "texte": "Le verset dit que Yûsuf (Joseph) espérait voir ses frères revenir. Ibn Kathir cite trois raisons possibles, sans choisir entre elles.\n\nYûsuf craignait qu'ils n'aient plus rien pour acheter du grain une autre fois. Il ne voulait pas non plus faire payer de la nourriture à son père Ya'qûb (Jacob) et à ses frères. Enfin, il savait qu'ils viendraient rendre ce bien, s'ils le trouvaient dans leurs bagages.",
+     "source": "Tafsir Ibn Kathir (12:62)"
+    }
+   ],
+   "noms": []
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mêmes mots, des années plus tard",
+     "texte": "Les fils de Ya'qûb (Jacob) promettent de veiller sur leur jeune frère (12:63). Ils avaient fait la même promesse pour Yûsuf (Joseph) (12:12), et leur père s'en souvient.\n\nIbn Kathir explique que Ya'qûb craint de perdre ce fils comme il a perdu Yûsuf. Il s'en remet alors à la garde d'Allah, et espère qu'Il réunira sa famille.",
+     "source": "Tafsir Ibn Kathir (12:64) ; Coran (12:12 ; 12:63)"
+    }
+   ],
+   "noms": [
+    "al-haafiz",
+    "ar-rahim"
+   ]
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi finit-il par accepter ?",
+     "texte": "Ibn Ishâq explique que Ya'qûb (Jacob) n'avait pas d'autre choix : sa famille avait besoin de nourriture.\n\nIl demande à ses fils de jurer par Allah qu'ils ramèneront leur frère. Il prévoit une seule exception. Ibn Kathir l'explique ainsi : s'ils sont tous vaincus et ne peuvent plus le sauver.",
+     "source": "Tafsir Ibn Kathir (12:66)"
+    }
+   ],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prendre une précaution et compter sur Allah",
+     "texte": "Ibn 'Abbas, Mujâhid, Qatâda et d'autres expliquent que Ya'qûb (Jacob) craignait le mauvais œil pour ses fils, car ils étaient nombreux et beaux. Le Prophète ﷺ a dit que le mauvais œil est une réalité, mais que rien ne devance le décret d'Allah.\n\nYa'qûb fait donc deux choses en même temps. Il prend une précaution, et il dit qu'elle ne peut rien contre la décision d'Allah. C'est à Lui qu'il fait confiance.\n\nL'envie est expliquée à la sourate 113 (113:5).",
+     "source": "Tafsir Ibn Kathir (12:67) ; Sahih Muslim (2188), d'après Ibn 'Abbas ; Coran (113:5)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un secret entre deux frères",
+     "texte": "Ibn Kathir explique que Yûsuf (Joseph) prit son jeune frère à part. Il lui raconta ce qui lui était arrivé, le rassura et lui demanda de n'en rien dire aux autres.\n\nIls se mirent d'accord : Yûsuf trouverait un moyen de le garder près de lui, en le traitant avec honneur. Ce frère savait donc que Yûsuf ne lui voulait aucun mal.",
+     "source": "Tafsir Ibn Kathir (12:69)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi les appeler voleurs ?",
+     "texte": "Les frères n'avaient pas volé la coupe. Al-Baghawi rapporte plusieurs explications. Dans l'une, le crieur parla de lui-même, sans que Yûsuf (Joseph) le lui ait ordonné. Dans une autre, le mot vise leur faute ancienne : ils avaient enlevé Yûsuf à son père.\n\nLe Coran précise plus loin qu'Allah Lui-même a inspiré ce moyen à Yûsuf (12:76).",
+     "source": "Tafsir al-Baghawi (12:70) ; Coran (12:76)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense promise, un garant",
+     "texte": "Le mot « suwâ' » désigne la coupe du roi. Ibn Kathir rapporte qu'elle servait à boire, et aussi à mesurer le grain pendant la disette.\n\nIl remarque que ce verset contient deux idées connues du droit musulman. La première est de promettre une récompense à celui qui fera un travail précis. La seconde est de se porter garant d'une promesse.",
+     "source": "Tafsir Ibn Kathir (12:72)"
+    }
+   ],
+   "noms": []
+  },
+  "76": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux lois, et une seule issue",
+     "texte": "La loi du roi ne permettait pas à Yûsuf (Joseph) de garder son frère. Mais la règle suivie dans la famille d'Ibrâhîm (Abraham) était de remettre le voleur à celui qu'il avait volé. Les frères l'annoncent eux-mêmes (12:75) : Yûsuf applique donc leur propre règle.\n\nLa fin du verset parle du savoir. Al-Hasan l'explique ainsi : au-dessus de chaque savant, il y en a un plus savant, jusqu'à Allah.",
+     "source": "Tafsir Ibn Kathir (12:76) ; Coran (12:75)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Accusé devant lui, il se tait",
+     "texte": "Les frères accusent Yûsuf (Joseph) de vol, sans savoir qu'il les écoute. Il a pourtant le pouvoir de les punir.\n\nIbn Kathir explique que Yûsuf garda sa réponse en lui-même et ne la leur dit pas. Plus tard, il leur pardonnera (12:92).",
+     "source": "Tafsir Ibn Kathir (12:77) ; Coran (12:92)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "D'où venait cette accusation ?",
+     "texte": "Il est rapporté que la tante de Yûsuf (Joseph) l'avait élevé et ne voulait pas se séparer de lui. Elle cacha sur l'enfant une ceinture qui venait d'Ishâq (Isaac), son père à elle, puis dit que Yûsuf l'avait prise. Elle put ainsi le garder auprès d'elle. Yûsuf n'avait donc rien volé.\n\nCe récit est transmis par Mujâhid. Le Coran ne le raconte pas.",
+     "source": "Tafsir Ibn Kathir (12:77)"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'aîné ne veut pas rentrer",
+     "texte": "L'aîné rappelle deux choses à ses frères : le serment fait à leur père (12:66) et leur faute envers Yûsuf (Joseph). Des années après le puits, il ne l'a pas oubliée.\n\nIl refuse de rentrer sans son jeune frère. Ibn Kathir explique qu'il attend la permission de son père, ou une décision d'Allah qui lui permette de le ramener.",
+     "source": "Tafsir Ibn Kathir (12:80) ; Coran (12:66)"
+    }
+   ],
+   "noms": []
+  },
+  "81": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne témoigner que de ce que l'on sait",
+     "texte": "Les frères s'appuient sur ce qu'ils ont vu : la coupe trouvée dans le bagage. Pour 'Ikrima et Qatâda, la fin du verset veut dire qu'ils ne savaient pas que leur frère volerait.\n\nOr il n'avait pas volé. Ce qu'ils avaient vu était vrai, mais ils en tiraient une conclusion fausse.",
+     "source": "Tafsir Ibn Kathir (12:81)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "84": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un prophète peut-il pleurer ?",
+     "texte": "Ibn Kathir explique que la perte du second fils réveille chez Ya'qûb (Jacob) l'ancien chagrin pour Yûsuf (Joseph). Le mot « kazîm » décrit celui qui garde sa peine en lui et ne se plaint pas aux gens.\n\nLe Prophète ﷺ a pleuré quand son fils Ibrâhîm mourait. On s'en étonna. Il répondit que ces larmes sont une miséricorde : l'œil pleure, le cœur est triste, et l'on ne dit que ce qui plaît à Allah.",
+     "source": "Tafsir Ibn Kathir (12:84) ; Sahih al-Bukhari (1303), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "86": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À qui se plaindre ?",
+     "texte": "Le mot « bathth » désigne une peine profonde. Ya'qûb (Jacob) la confie à Allah, et il espère de Lui tout le bien.\n\nIl dit aussi qu'il sait d'Allah ce que ses fils ne savent pas. Ibn 'Abbas l'explique ainsi : Ya'qûb savait que le rêve de Yûsuf (Joseph) était vrai, et qu'Allah le réaliserait.",
+     "source": "Tafsir Ibn Kathir (12:86)"
+    }
+   ],
+   "noms": []
+  },
+  "87": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chercher sans perdre espoir",
+     "texte": "Ya'qûb (Jacob) envoie ses fils chercher Yûsuf (Joseph), des années après sa disparition. Ibn Kathir explique le mot employé : « tahassus » veut dire chercher des nouvelles pour un bien. Un mot proche, « tajassus », veut dire espionner pour un mal : le Coran l'interdit (49:12).\n\nLe mot « rawh » désigne ici la miséricorde d'Allah et le soulagement qu'Il donne.",
+     "source": "Tafsir Ibn Kathir (12:87) ; Coran (49:12)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une question qui laisse une porte ouverte",
+     "texte": "Yûsuf (Joseph) rappelle à ses frères ce qu'ils ont fait quand ils étaient « ignorants ». Ibn Kathir explique ce mot : il ne s'agit pas d'un manque d'instruction. D'anciens savants disaient que toute personne qui désobéit à Allah agit en ignorant. Un autre verset promet le pardon à ceux qui font le mal par ignorance, puis se repentent (16:119).\n\nIbn Kathir ajoute que Yûsuf eut pitié de ses frères en voyant leur misère, et qu'il se fit alors connaître.\n\nLa promesse reçue dans le puits se réalise ici (12:15).",
+     "source": "Tafsir Ibn Kathir (12:89 et 12:90) ; Coran (12:15 ; 16:119)"
+    }
+   ],
+   "noms": []
+  },
+  "92": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pardonner sans rappeler la faute",
+     "texte": "Le mot « tathrîb » veut dire reproche, blâme. As-Suddî explique que les frères s'étaient excusés, et que Yûsuf (Joseph) leur répondit qu'il ne parlerait plus de leur faute. Il demande aussi à Allah de leur pardonner, alors qu'il avait le pouvoir de les punir.\n\nPlus tard, devant sa famille réunie, Yûsuf parlera de sa prison, mais pas du puits (12:100).",
+     "source": "Tafsir Ibn Kathir (12:92) ; Coran (12:100)"
+    }
+   ],
+   "noms": [
+    "ar-rahim"
+   ]
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Une odeur venue de très loin",
+     "texte": "Il est rapporté qu'un vent se leva et porta à Ya'qûb (Jacob) l'odeur de la tunique, alors que la caravane était encore à huit jours de marche. Ce récit vient d'Ibn 'Abbas.\n\nLe Coran dit seulement que Ya'qûb sentit cette odeur quand la caravane se mit en route.",
+     "source": "Tafsir Ibn Kathir (12:94)"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Deux tuniques, un même porteur ?",
+     "texte": "Il est rapporté que le porteur de la bonne nouvelle était l'un des fils de Ya'qûb (Jacob) : c'est l'avis de Mujâhid et d'As-Suddî. As-Suddî ajoute que ce fils avait apporté autrefois la tunique tachée d'un faux sang (12:18). Il voulut réparer sa faute en apportant celle-ci.\n\nIbn 'Abbas et Ad-Dahhâk disent seulement qu'il s'agit du messager. Le Coran ne donne pas son nom.",
+     "source": "Tafsir Ibn Kathir (12:96) ; Coran (12:18)"
+    }
+   ],
+   "noms": []
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi attendre pour demander pardon ?",
+     "texte": "Ya'qûb (Jacob) ne refuse pas : il promet de demander pardon pour ses fils.\n\nIbn Mas'ûd et d'autres expliquent qu'il attendait la fin de la nuit, juste avant l'aube. Le Coran loue ailleurs ceux qui demandent pardon à ce moment (51:18).",
+     "source": "Tafsir Ibn Kathir (12:98), d'après Ibn Mas'ûd ; Coran (51:18)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "100": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que Yûsuf choisit de dire",
+     "texte": "Yûsuf (Joseph) remercie Allah de l'avoir fait sortir de prison. Devant ses frères, il ne parle pas du puits, et il attribue la querelle à Satan. Il leur avait dit qu'il ne leur ferait aucun reproche (12:92).\n\nIl nomme Allah « Al-Latîf ». Ibn Kathir l'explique ainsi : quand Allah veut une chose, Il en prépare les causes et la rend facile. Le puits, la vente et la prison ont conduit Yûsuf jusqu'au lieu où il a pu nourrir sa famille pendant la disette.\n\nLa note de la traduction explique la prosternation, permise autrefois comme salut et réservée ensuite à Allah.",
+     "source": "Tafsir Ibn Kathir (12:100) ; Coran (12:92)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-latif",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Au sommet, une prière",
+     "texte": "Yûsuf (Joseph) a retrouvé sa famille et il a le pouvoir. Il se tourne alors vers Allah, et demande une bonne fin : mourir musulman et rejoindre les gens de bien.\n\nIbn Kathir explique que cette prière peut vouloir dire : quand ma vie se terminera, que je sois encore musulman. Ce n'est pas demander la mort. Le Prophète ﷺ a interdit de la souhaiter à cause d'un malheur.\n\nIbn Kathir rappelle aussi que la vie permet au croyant de faire encore du bien.",
+     "source": "Tafsir Ibn Kathir (12:101) ; Sahih al-Bukhari (5671) et Sahih Muslim (2680), d'après Anas"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "102": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De l'histoire de Yûsuf à celle de La Mecque",
+     "texte": "Le récit est terminé, et le Coran s'adresse au Prophète ﷺ. Il n'était pas présent quand les frères de Yûsuf (Joseph) complotaient : il l'a appris par la révélation. Cette même preuve est donnée après d'autres récits, et la sourate 28 l'explique (28:44).\n\nLe verset suivant (12:103) lui rappelle que beaucoup ne croiront pas, même s'il le désire vivement.",
+     "source": "Coran (12:102-103 ; 28:44)"
+    }
+   ],
+   "noms": []
+  },
+  "106": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire en Allah et Lui donner des associés",
+     "texte": "Ibn 'Abbas explique la croyance des polythéistes de cette époque. Quand on leur demandait qui a créé les cieux et la terre, ils répondaient : Allah. Pourtant, ils adoraient aussi des idoles.\n\nLeurs paroles pendant le pèlerinage le montrent. En tournant autour de la Ka'ba, ils disaient qu'Allah n'a pas d'associé, puis ajoutaient : sauf un associé qui T'appartient. Quand ils disaient la première partie, le Prophète ﷺ leur demandait de s'arrêter là.\n\nL'ostentation, appelée « association mineure », est expliquée à la sourate 107 (107:6).",
+     "source": "Tafsir Ibn Kathir (12:106) ; Sahih Muslim (1185), d'après Ibn 'Abbas ; Coran (107:6)"
+    }
+   ],
+   "noms": []
+  },
+  "108": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Appeler en s'appuyant sur des preuves",
+     "texte": "Le mot « basîra » veut dire une vue claire. Ibn Kathir l'explique par la certitude et la preuve.\n\nLe Prophète ﷺ appelle à adorer Allah seul en s'appuyant sur des preuves, et ceux qui le suivent font de même. Ibn Kathir précise que cet appel s'adresse aux humains et aux djinns.",
+     "source": "Tafsir Ibn Kathir (12:108)"
+    }
+   ],
+   "noms": []
+  },
+  "110": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La question de 'Urwa à 'Aïcha",
+     "texte": "Un mot de ce verset peut être mal compris. 'Urwa demanda à sa tante 'Aïcha si les messagers avaient pensé que la promesse d'Allah n'était pas vraie. Elle répondit : qu'Allah nous en protège, jamais les messagers n'ont pensé cela de leur Seigneur.\n\nElle expliqua le verset ainsi : l'épreuve des croyants dura longtemps, et le secours tardait. Les messagers n'espéraient plus que ceux qui les rejetaient croient un jour. Ils craignirent même que ceux qui les suivaient ne les croient plus. Alors le secours d'Allah arriva.",
+     "source": "Sahih al-Bukhari (4695), d'après 'Aïcha ; Tafsir Ibn Kathir (12:110)"
+    }
+   ],
+   "noms": []
+  },
+  "111": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un récit vrai, pas une histoire inventée",
+     "texte": "Le mot « 'ibra » désigne une leçon que l'on tire d'un événement. Ibn Kathir explique que ces récits montrent comment Allah a sauvé les croyants. Il explique aussi que le Coran confirme ce qui est vrai dans les livres révélés avant lui, et rejette ce qui y a été changé.\n\nLa sourate s'ouvrait sur « le plus beau des récits » (12:3). Elle se termine en disant à quoi il sert.",
+     "source": "Tafsir Ibn Kathir (12:111) ; Coran (12:3)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "41": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

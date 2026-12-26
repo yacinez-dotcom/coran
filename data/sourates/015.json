@@ -1,0 +1,608 @@
+{
+ "numero": 15,
+ "nom": "Al-Hijr",
+ "sens": null,
+ "ordre": 54,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Hijr occupe la cinquante-quatrième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Yûsuf. Elle est mecquoise. Certains savants exceptent un seul verset, le 87.\n\nSon nom vient du verset 80. Al-Hijr est la région où vivait le peuple de Thamûd, entre Médine et la Syrie. Allah leur envoya le prophète Sâlih.\n\nBien des siècles après eux, le Prophète ﷺ passa par cette région. Il demanda à ses compagnons de n'entrer chez ces gens punis qu'en pleurant, par crainte de subir le même sort.\n\nÀ La Mecque, des habitants se moquent du Prophète ﷺ et le traitent de possédé (15:6). La sourate lui rappelle que les messagers d'avant ont connu les mêmes moqueries (15:10-11). Elle dit qu'Allah sait que son cœur se serre à cause de leurs paroles (15:97), et lui demande de Le glorifier et de L'adorer (15:98-99).\n\nIl est rapporté que le Prophète ﷺ appelait à l'islam discrètement, jusqu'à la révélation du verset 94, qui lui demande d'annoncer le message clairement.\n\nLa sourate contient aussi une promesse : Allah dit qu'Il garde Lui-même le Coran (15:9).\n\nElle commence par le regret de ceux qui ont refusé la vérité (1 à 5). Elle parle des moqueurs et du Coran gardé (6 à 15), puis des signes d'Allah dans le ciel et sur la terre (16 à 25). Elle raconte la création de l'homme et le refus d'Iblîs (26 à 35), puis le délai qui lui est accordé (36 à 44). Elle décrit le Paradis, et rappelle le pardon et le châtiment d'Allah (45 à 50).\n\nElle évoque ensuite les hôtes d'Ibrâhîm (Abraham) (51 à 60), puis Lût (Loth) et son peuple (61 à 77). Elle rappelle le sort des gens d'Al-Ayka et d'Al-Hijr (78 à 84). Elle se termine par les sept versets répétés (85 à 93) et l'ordre d'annoncer clairement le message (94 à 99).",
+  "sources": "Tafsir al-Qurtubi (15:1) ; Tafsir Ibn Kathir (15:80 et 15:94) ; Sahih al-Bukhari (4702) et Sahih Muslim (2980), d'après Ibn 'Umar ; Coran (15:1-99)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Le regret de ceux qui ont refusé"
+  },
+  {
+   "debut": 6,
+   "fin": 15,
+   "titre": "Les moqueurs et le Coran gardé"
+  },
+  {
+   "debut": 16,
+   "fin": 25,
+   "titre": "Des signes dans le ciel et sur la terre"
+  },
+  {
+   "debut": 26,
+   "fin": 35,
+   "titre": "La création de l'homme et le refus d'Iblîs"
+  },
+  {
+   "debut": 36,
+   "fin": 44,
+   "titre": "Le délai accordé à Iblîs"
+  },
+  {
+   "debut": 45,
+   "fin": 50,
+   "titre": "Le Paradis, le pardon et le châtiment"
+  },
+  {
+   "debut": 51,
+   "fin": 60,
+   "titre": "Les hôtes d'Ibrâhîm"
+  },
+  {
+   "debut": 61,
+   "fin": 77,
+   "titre": "Lût et son peuple"
+  },
+  {
+   "debut": 78,
+   "fin": 84,
+   "titre": "Les gens d'Al-Ayka et d'Al-Hijr"
+  },
+  {
+   "debut": 85,
+   "fin": 93,
+   "titre": "Les sept versets répétés"
+  },
+  {
+   "debut": 94,
+   "fin": 99,
+   "titre": "Annoncer clairement le message"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 87,
+   "fin": 87,
+   "contexte": "Certains le disent révélé à Médine : c'est un avis rapporté d'Al-Hasan, pour qui ce verset parle de la Fâtiha, révélée selon lui à Médine. Ibn 'Ashûr ne retient pas cet avis, car la Fâtiha est plutôt mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (15:1) ; Tafsir Ibn 'Ashûr (introduction de la sourate 15)"
+  }
+ ],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À quel moment viendra ce regret ?",
+     "texte": "Le Prophète ﷺ l'a expliqué. Des musulmans entreront au Feu à cause de leurs péchés. Les mécréants leur demanderont à quoi leur islam leur a servi. Allah ordonnera de faire sortir ces musulmans. En les voyant partir, les mécréants regretteront de ne pas avoir été musulmans. Après ces paroles, le Prophète ﷺ récita le début de cette sourate.\n\nIbn Kathir rapporte aussi d'autres avis. Pour certains, ce regret vient au moment de la mort. Pour d'autres, il vient le Jour de la Résurrection.\n\nLes lettres du début (15:1) sont présentées à la sourate 10 (10:1).",
+     "source": "As-Sunna d'Ibn Abî 'Âsim (843, jugé authentique par Al-Albani), d'après Abû Mûsâ ; Tafsir Ibn Kathir (15:2) ; Coran (10:1)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une demande déjà faite par Pharaon",
+     "texte": "Les Mecquois demandent que des anges viennent confirmer la parole du Prophète ﷺ. Ibn Kathir rapproche cette demande de celle de Pharaon, qui voulait voir des anges avec Mûsâ (Moïse) (43:53). Il cite aussi un autre verset : le jour où ces opposants verront les anges, ce ne sera pas une bonne nouvelle pour eux (25:21-22).\n\nL'accusation de folie lancée contre le Prophète ﷺ (15:6) est expliquée à la sourate 68 (68:2).",
+     "source": "Tafsir Ibn Kathir (15:7) ; Coran (25:21-22 ; 43:53 ; 68:2)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est gardé : le Coran ou le Prophète ﷺ ?",
+     "texte": "Le mot « dhikr » veut dire rappel. Ici, il désigne le Coran. Certains exégètes ont compris que la fin du verset parle du Prophète ﷺ, qu'Allah protège des gens (5:67). Ibn Kathir préfère le premier sens, car il suit mieux le contexte : Allah garde le Coran de tout changement.\n\nLa sourate 75 raconte comment Allah a fait retenir le Coran au Prophète ﷺ (75:16-17).",
+     "source": "Tafsir Ibn Kathir (15:9) ; Coran (5:67 ; 75:16-17)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même une porte du ciel ne suffirait pas",
+     "texte": "Ibn Kathir explique que ces versets montrent la force du refus des Mecquois. Ils demandaient des anges pour croire. Pourtant, même en montant au ciel, ils ne croiraient pas.\n\nLe mot « sukkirat » a plusieurs explications. Pour Mujâhid et Ad-Dahhâk, leurs yeux seraient bouchés. Pour Ibn Zayd, ils seraient comme un homme ivre, qui ne comprend plus rien.",
+     "source": "Tafsir Ibn Kathir (15:14)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole volée, passée de l'un à l'autre",
+     "texte": "Le Prophète ﷺ a décrit ce qui se passe. Quand Allah décide une chose dans le ciel, les anges battent des ailes par soumission à Sa parole. Des démons cherchent à écouter, placés les uns au-dessus des autres.\n\nParfois, la flamme atteint celui qui écoute avant qu'il transmette la parole. Parfois, il l'a déjà passée à celui qui est au-dessous de lui. Elle arrive ainsi à un magicien, qui y ajoute cent mensonges.\n\nLes devins sont présentés à la sourate 81 (81:25), et le mot « burûj » du verset 16 est expliqué à la sourate 85 (85:1).",
+     "source": "Sahih al-Bukhari (4701), d'après Abû Hurayra ; Coran (81:25 ; 85:1)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Donné avec mesure",
+     "texte": "Ibn Kathir explique qu'Allah possède toute chose et que tout Lui est facile. S'Il donne avec mesure, c'est par sagesse et par miséricorde envers Ses serviteurs.\n\nIbn Mas'ûd donne l'exemple de la pluie : Allah la partage comme Il veut, une année dans une région, une autre année ailleurs.",
+     "source": "Tafsir Ibn Kathir (15:21)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des vents qui fécondent",
+     "texte": "Le mot « lawâqih » vient d'un verbe qui veut dire féconder. Ibn Kathir explique que ces vents chargent les nuages d'eau, et qu'ils font s'ouvrir les feuilles et les bourgeons des arbres. Ibn Mas'ûd compare le nuage à une chamelle qui donne son lait.\n\nIbn Kathir ajoute qu'Allah garde cette eau dans les sources, les puits et les rivières, pour qu'elle serve toute l'année.",
+     "source": "Tafsir Ibn Kathir (15:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "al-warith",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ceux d'avant et ceux d'après",
+     "texte": "Le verset parle de deux groupes. Pour Ibn 'Abbas, Mujâhid, Qatâda et d'autres, le premier réunit tous ceux qui sont morts depuis Âdam. Le second réunit les vivants et tous ceux qui viendront jusqu'au Jour de la Résurrection. At-Tabari retient cette explication.\n\nAllah les connaît tous, et le verset suivant annonce qu'Il les rassemblera (15:25).",
+     "source": "Tafsir Ibn Kathir (15:24) ; Coran (15:25)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois mots pour une même argile",
+     "texte": "Le verset décrit la matière dont Âdam (Adam) fut créé. Pour Ibn 'Abbas, Mujâhid et Qatâda, « salsâl » désigne une terre sèche. Une autre sourate la compare à la poterie (55:14).\n\n« Hama' » veut dire la boue. « Masnûn » a deux explications : « lisse », ou « qui a changé d'odeur », selon Ibn 'Abbas, Mujâhid et Ad-Dahhâk.",
+     "source": "Tafsir Ibn Kathir (15:26) ; Coran (55:14)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les djinns, créés avant l'homme",
+     "texte": "Le mot « samûm » désigne une chaleur brûlante. Ibn 'Abbas parle d'un vent brûlant qui tue. Le Prophète ﷺ a dit que les anges ont été créés de lumière, et les djinns d'une flamme de feu.\n\nIbn Kathir explique que ce verset montre l'honneur fait à Âdam (Adam) et la noblesse de son origine.\n\nLa nature d'Iblîs, qui est un djinn et non un ange, est expliquée à la sourate 38 (38:74).",
+     "source": "Tafsir Ibn Kathir (15:27) ; Sahih Muslim (2996), d'après 'Aïcha ; Coran (38:74)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire l'expression Mon Esprit ?",
+     "texte": "Cet esprit est créé par Allah : ce n'est pas une partie de Lui. Ibn Kathir l'explique pour une expression proche, employée à propos de 'Îsâ (Jésus) (4:171) : l'esprit est rattaché à Allah pour être honoré. On dit de la même façon « la chamelle d'Allah » (7:73).\n\nLe récit complet de la création d'Âdam (Adam) se trouve sur la page Prophètes du site. La prosternation des anges est expliquée à la sourate 38 (38:75).",
+     "source": "Tafsir Ibn Kathir (4:171) ; Coran (4:171 ; 7:73 ; 38:75)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi Iblîs obtient-il un délai ?",
+     "texte": "Iblîs demande ce délai par jalousie envers Âdam (Adam) et ses descendants. Ibn Kathir explique que ce délai n'est pas un honneur : Allah laisse Iblîs aller peu à peu vers sa perte.\n\nÂdam, lui, a demandé pardon après sa faute. La sourate 7 compare les deux réactions (7:23).",
+     "source": "Tafsir Ibn Kathir (15:36) ; Coran (7:23)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est ce chemin ?",
+     "texte": "Ibn Kathir donne deux explications. Dans la première, Allah avertit Iblîs : tous reviendront à Lui, et chacun sera rétribué selon ses actes.\n\nDans la seconde, rapportée de Mujâhid, Al-Hasan et Qatâda, il s'agit du chemin de la vérité : il mène à Allah.",
+     "source": "Tafsir Ibn Kathir (15:41)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'Iblîs ne peut pas faire",
+     "texte": "Ibn Kathir explique que les serviteurs qu'Allah guide échappent au pouvoir d'Iblîs : il n'a aucun moyen de les dominer.\n\nCeux qui le suivent ne sont pas forcés non plus. Au Jour du Jugement, Iblîs dira lui-même qu'il n'avait aucun pouvoir sur eux : il les a seulement appelés, et ils lui ont répondu (14:22).",
+     "source": "Tafsir Ibn Kathir (15:42) ; Coran (14:22)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des portes ou des étages ?",
+     "texte": "Pour 'Ikrima, les sept portes sont sept niveaux. Un avis rapporté de 'Ali va dans le même sens : elles sont placées les unes au-dessus des autres.\n\nIbn Kathir explique que chacun entre par une porte selon ses actes, et se trouve à un niveau qui correspond à ce qu'il a fait.",
+     "source": "Tafsir Ibn Kathir (15:44)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Face à face, sans rancune",
+     "texte": "Le mot « ghill » désigne la rancune que l'on garde dans le cœur. Mujâhid explique l'expression « face à face » ainsi : aucun des gens du Paradis ne voit le dos de l'autre.\n\nAvant d'entrer au Paradis, les croyants règlent les injustices commises entre eux : la sourate 7 l'explique (7:43).",
+     "source": "Tafsir Ibn Kathir (15:47) ; Coran (7:43)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quatre promesses aux gens du Paradis",
+     "texte": "Le Prophète ﷺ a dit qu'un appel sera lancé aux gens du Paradis. Ils seront en bonne santé et ne tomberont plus malades. Ils vivront et ne mourront plus. Ils resteront jeunes et ne vieilliront plus. Ils seront heureux et ne connaîtront plus le malheur.\n\nIbn Kathir cite une parole proche pour expliquer la fin de ce verset : ils ne quitteront jamais ce lieu.",
+     "source": "Tafsir Ibn Kathir (15:48) ; Sahih Muslim (2837), d'après Abû Sa'îd al-Khudrî et Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entre l'espoir et la crainte",
+     "texte": "Ce verset parle du pardon, et le suivant parle du châtiment (15:50). Ibn Kathir explique que le croyant vit avec les deux : l'espoir et la crainte.\n\nLe Prophète ﷺ a dit que, si le croyant connaissait tout le châtiment d'Allah, personne n'espérerait Son Paradis. Et si le mécréant connaissait toute la miséricorde d'Allah, personne ne désespérerait de Son Paradis.\n\nDans ces deux versets, le pardon et la miséricorde sont cités en premier.",
+     "source": "Tafsir Ibn Kathir (15:49) ; Sahih Muslim (2755), d'après Abû Hurayra ; Coran (15:50)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi Ibrâhîm a-t-il peur ?",
+     "texte": "Ibn Kathir explique qu'Ibrâhîm (Abraham) avait servi un veau rôti à ses visiteurs, et qu'ils n'y touchaient pas. C'est ce qui l'inquiéta.\n\nLa sourate 11 raconte la même visite avec plus de détails, dont le salut et le repas (11:69-70). Elle donne aussi le nom de l'enfant annoncé : Ishâq (Isaac) (11:71).",
+     "source": "Tafsir Ibn Kathir (15:52) ; Coran (11:69-71)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "S'étonner n'est pas désespérer",
+     "texte": "Ibrâhîm (Abraham) s'étonne de cette nouvelle, car il est âgé et sa femme aussi. Les anges lui disent de ne pas désespérer.\n\nIbn Kathir explique la réponse d'Ibrâhîm : il ne désespère pas. Il espère un enfant malgré son âge, car il sait que la puissance et la miséricorde d'Allah sont bien plus grandes que cela.",
+     "source": "Tafsir Ibn Kathir (15:56)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Marcher derrière pour protéger",
+     "texte": "Les anges demandent à Lût (Loth) de marcher derrière sa famille. Ibn Kathir explique que c'est pour mieux la protéger.\n\nIl rappelle que le Prophète ﷺ faisait de même en voyage. Il restait à l'arrière du groupe, aidait les faibles à avancer, prenait quelqu'un avec lui sur sa monture et invoquait Allah pour eux.\n\nLût est présenté à la sourate 7 (7:80). La sourate 11 explique sa parole au sujet de ses filles (11:78).",
+     "source": "Tafsir Ibn Kathir (15:65) ; Sunan Abî Dâwûd (2639, jugé authentique par Al-Albani), d'après Jâbir ; Coran (7:80 ; 11:78)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un serment par la vie du Prophète ﷺ",
+     "texte": "Le mot « la-'amruka » veut dire « par ta vie ». Allah jure ici par la vie du Prophète ﷺ. Ibn Kathir y voit un grand honneur. Il rapporte cette parole d'Ibn 'Abbas : Allah n'a juré par la vie de personne d'autre.\n\nAllah jure par ce qu'Il veut. Le musulman, lui, ne jure que par Allah : le Prophète ﷺ l'a demandé.",
+     "source": "Tafsir Ibn Kathir (15:72) ; Sahih al-Bukhari (6646) et Sahih Muslim (1646), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Regarder et comprendre",
+     "texte": "Le mot « mutawassimîn » a plusieurs explications proches. Pour Mujâhid, ce sont ceux qui ont du discernement. Pour Ibn 'Abbas et Ad-Dahhâk, ce sont ceux qui observent. Qatâda parle de ceux qui tirent une leçon, et Mâlik de ceux qui réfléchissent.\n\nIbn Kathir explique que les traces de ce châtiment étaient visibles pour celui qui les regardait avec attention.",
+     "source": "Tafsir Ibn Kathir (15:75)"
+    }
+   ],
+   "noms": []
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sur la même route que le peuple de Lût",
+     "texte": "L'expression « imâm mubîn » désigne ici une route bien visible, selon Ibn 'Abbas, Mujâhid et Ad-Dahhâk. Ibn Kathir explique que les gens d'Al-Ayka, le peuple de Shu'ayb, vivaient près du peuple de Lût (Loth), par le lieu et par l'époque. Shu'ayb le leur avait rappelé (11:89).\n\nIbn Kathir décrit aussi leur injustice : ils adoraient d'autres qu'Allah, volaient les voyageurs et trichaient sur les mesures et les poids.\n\nLeur nom est expliqué à la sourate 26 (26:176).",
+     "source": "Tafsir Ibn Kathir (15:78) ; Coran (11:89 ; 26:176)"
+    }
+   ],
+   "noms": []
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des maisons dans la roche, sans besoin",
+     "texte": "Les gens d'Al-Hijr sont les Thamûd, le peuple du prophète Sâlih. Ibn Kathir explique qu'ils taillaient ces maisons sans en avoir besoin et sans rien craindre : ils le faisaient par orgueil. Ces maisons ne les ont pas protégés (15:84).\n\nLes Thamûd et le passage du Prophète ﷺ à Al-Hijr sont présentés à la sourate 89 (89:9). La sourate 50 explique pourquoi le verset 80 parle « des messagers » au pluriel (50:14).",
+     "source": "Tafsir Ibn Kathir (15:82) ; Coran (15:84 ; 50:14 ; 89:9)"
+    }
+   ],
+   "noms": []
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pardonner avec bienveillance",
+     "texte": "L'expression arabe est « as-safh al-jamîl ». Ibn Kathir explique qu'Allah demande au Prophète ﷺ de pardonner avec bienveillance aux polythéistes le mal qu'ils lui font.\n\nMujâhid, Qatâda et d'autres précisent que cet ordre date d'avant la permission de combattre. Ibn Kathir est d'accord : la sourate est mecquoise, et le combat n'a été prescrit qu'après l'Hégire.",
+     "source": "Tafsir Ibn Kathir (15:85)"
+    }
+   ],
+   "noms": []
+  },
+  "86": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-khallaq",
+    "al-alim"
+   ]
+  },
+  "87": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que désignent les sept versets répétés ?",
+     "texte": "Le Prophète ﷺ a dit que la Fâtiha est les sept versets répétés. Qatâda explique ce nom : on la répète dans chaque unité de prière.\n\nUn autre avis, rapporté d'Ibn Mas'ûd, d'Ibn 'Umar et d'Ibn 'Abbas, parle des sept longues sourates. Ibn Kathir explique que les deux avis ne se contredisent pas : ce nom peut convenir à la Fâtiha et aussi à d'autres parties du Coran (39:23).\n\nLa Fâtiha est expliquée à la sourate 1.",
+     "source": "Sahih al-Bukhari (4704), d'après Abû Hurayra ; Tafsir Ibn Kathir (15:87) ; Coran (39:23)"
+    }
+   ],
+   "noms": []
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Coran vaut mieux que ces biens",
+     "texte": "Ibn Kathir relie ce verset au précédent (15:87). Allah a donné le Coran au Prophète ﷺ, et ce don lui suffit. Il n'a pas à regarder les biens des riches, qui ne durent pas.\n\nUn verset semblable, accompagné d'un récit de 'Umar, se trouve à la sourate 20 (20:131).",
+     "source": "Tafsir Ibn Kathir (15:88) ; Coran (15:87 ; 20:131)"
+    }
+   ],
+   "noms": []
+  },
+  "91": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Diviser le Coran en morceaux",
+     "texte": "Le mot « 'idîn » veut dire des morceaux, des parties séparées.\n\nIbn 'Abbas explique que des gens du Livre ont cru à une partie et refusé l'autre. Mujâhid pense aux opposants qui donnaient au Coran plusieurs noms : pour les uns, c'était de la magie ; pour d'autres, la parole d'un devin ou de vieilles légendes.",
+     "source": "Sahih al-Bukhari (4705), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (15:91)"
+    }
+   ],
+   "noms": []
+  },
+  "93": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Seront-ils interrogés, oui ou non ?",
+     "texte": "Un autre verset dit que personne ne sera interrogé sur son péché (55:39). Ibn 'Abbas explique que les deux versets ne se contredisent pas. Allah ne demandera pas à ces gens s'ils ont fait telle chose, car Il le sait mieux qu'eux. Il leur demandera pourquoi ils l'ont faite.\n\nAbû al-'Âliya cite deux questions : qui adoraient-ils, et qu'ont-ils répondu aux messagers ?",
+     "source": "Tafsir Ibn Kathir (15:92) ; Coran (55:39)"
+    }
+   ],
+   "noms": []
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La fin de l'appel discret",
+     "texte": "Il est rapporté que le Prophète ﷺ appelait à l'islam discrètement jusqu'à la révélation de ce verset. Il sortit alors avec ses compagnons. Ce récit est attribué à Ibn Mas'ûd.\n\nLa page Sîra du site raconte le début de l'appel public. L'appel lancé depuis la colline d'As-Safâ est raconté à la sourate 26 (26:214).",
+     "source": "Tafsir Ibn Kathir (15:94) ; Coran (26:214)"
+    }
+   ],
+   "noms": []
+  },
+  "95": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui étaient ces moqueurs ?",
+     "texte": "Ibn 'Abbas cite cinq notables de La Mecque. Parmi eux se trouvaient Al-Walîd ibn al-Mughîra, Al-Aswad ibn 'Abd Yaghûth, Al-Aswad ibn al-Muttalib et Al-'Âs ibn Wâ'il.\n\nLe Prophète ﷺ se plaignit d'eux à l'ange Jibrîl (Gabriel), qui lui annonça qu'il en était débarrassé. Allah protégea ainsi Son Prophète ﷺ.",
+     "source": "Sahîh Dalâ'il an-Nubuwwa (225, jugé bon par Al-Wâdi'î), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (15:95)"
+    }
+   ],
+   "noms": []
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire quand le cœur se serre ?",
+     "texte": "Allah sait que les paroles des opposants font de la peine au Prophète ﷺ (15:97). Ibn Kathir explique ce que ce verset lui conseille : se rappeler Allah, Le louer, Le glorifier et prier.\n\nHudhayfa rapporte que le Prophète ﷺ priait quand une chose le préoccupait.",
+     "source": "Tafsir Ibn Kathir (15:98) ; Sunan Abî Dâwûd (1319, jugé bon par Al-Albani), d'après Hudhayfa ; Coran (15:97)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "99": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Adorer Allah toute sa vie",
+     "texte": "Le mot « yaqîn » (la certitude) désigne ici la mort, comme l'explique la sourate 74 (74:47). Ibn Kathir en tire une règle : l'adoration dure toute la vie, tant que la personne a sa raison.\n\nElle s'adapte à ce que chacun peut faire. Le Prophète ﷺ a dit à 'Imrân ibn Husayn, qui était malade, de prier debout, sinon assis, sinon couché sur le côté.\n\nCertains ont prétendu que l'adoration n'est plus obligatoire quand on connaît bien Allah. Ibn Kathir répond que c'est une erreur grave : les prophètes connaissaient Allah mieux que tous, et ils L'ont adoré jusqu'à leur mort.",
+     "source": "Tafsir Ibn Kathir (15:99) ; Sahih al-Bukhari (1117), d'après 'Imrân ibn Husayn ; Coran (74:47)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

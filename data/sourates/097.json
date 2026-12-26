@@ -1,0 +1,103 @@
+{
+ "numero": 97,
+ "nom": "Al-Qadr",
+ "sens": "La Nuit du Destin",
+ "ordre": 25,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Qadr occupe la vingt-cinquième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe comme mecquoise. Les savants divergent. Al-Qurtubi cite Ath-Tha'labi, pour qui la plupart des exégètes la disent médinoise, et Al-Mâwardi, qui rapporte l'inverse.\n\nElle parle d'une nuit du mois de Ramadan, celle où le Coran est descendu (2:185 et 44:3). Elle ramène ainsi au début de la révélation : la grotte de Hirâ et les premiers versets de la sourate 96. Le mot « qadr » a deux sens. Il désigne le décret, car les affaires de l'année sont fixées cette nuit-là (44:4). Il désigne aussi la valeur : c'est une nuit de très haut rang.\n\nIl est rapporté que le Prophète ﷺ parla d'un homme des Fils d'Israël qui porta les armes pendant mille mois dans le chemin d'Allah. Les musulmans en furent émerveillés, et la sourate fut révélée : une seule nuit vaut mieux que ces mille mois. L'authenticité de ce récit n'est pas établie.\n\nEn cinq versets, la sourate dit la grandeur de cette nuit, la descente des anges et la paix qui dure jusqu'à l'aube. Elle est un cadeau pour les croyants, qui la cherchent dans les dix dernières nuits du Ramadan.",
+  "sources": "Tafsir al-Qurtubi (97:1 et 97:3) ; Tafsir Ibn Kathir (sourate 97) ; Coran (2:185 et 44:3-4) ; Sahih al-Bukhari (2017), d'après 'Aïcha, sur les dix dernières nuits"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "La Nuit du Destin, meilleure que mille mois"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tout le Coran en une nuit ?",
+     "texte": "La révélation du Coran a duré plus de vingt ans. Comment a-t-il pu descendre en une seule nuit ? Il y a deux explications, qui ne se contredisent pas.\nIbn 'Abbas dit que le Coran descendit d'abord en une fois, de la Table gardée jusqu'à la « Maison de la Puissance » (Bayt al-'Izza), dans le ciel le plus proche. Il fut ensuite révélé peu à peu au Prophète ﷺ, selon les événements. C'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ.\nL'autre explication est que la révélation a commencé cette nuit-là, avec les premiers versets de la sourate 96.\nDans les deux cas, le Coran est la parole d'Allah : Jibrîl l'a entendu de Lui, puis l'a transmis.",
+     "source": "Tafsir Ibn Kathir (97:1) ; parole d'Ibn 'Abbas, authentifiée par Al-Hakim"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle nuit chercher ?",
+     "texte": "Le Prophète ﷺ a dit de chercher cette nuit parmi les nuits impaires des dix dernières du Ramadan : la 21e, la 23e, la 25e, la 27e ou la 29e. En islam, la nuit vient avant le jour : la 27e nuit commence donc au coucher du soleil du 26e jour.\nLaquelle est-ce ? Les savants divergent. Le compagnon Ubayy ibn Ka'b jurait que c'était la 27e, et beaucoup l'ont suivi. Ibn Kathir juge plus probable qu'elle change d'une année à l'autre, parmi ces dix nuits.\nNe pas connaître la date exacte a un avantage : on fait des efforts pendant plusieurs nuits, et non pendant une seule.",
+     "source": "Sahih al-Bukhari (2017), d'après 'Aïcha ; Sahih Muslim (762), d'après Ubayy ibn Ka'b ; Tafsir Ibn Kathir (97:5)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus de quatre-vingt-trois ans",
+     "texte": "Mille mois font un peu plus de quatre-vingt-trois ans : la durée d'une longue vie. Que veut dire le verset ? Selon Mujâhid et Qatâda, adorer Allah pendant cette nuit vaut mieux que L'adorer pendant mille mois qui ne contiennent pas la Nuit du Destin. At-Tabari retient cette explication, et Ibn Kathir dit que c'est la bonne.\nLe verset dit « meilleure que », et non « égale à » : la récompense peut donc dépasser ces mille mois.\nLa vie des hommes est courte. Allah leur offre ainsi, chaque année, une occasion de gagner en quelques heures ce qu'une vie entière ne suffirait pas à réunir.",
+     "source": "Tafsir Ibn Kathir (97:3)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire cette nuit-là ?",
+     "texte": "Le Prophète ﷺ a dit que celui qui passe la Nuit du Destin en prière, avec foi et en espérant la récompense d'Allah, voit ses péchés passés pardonnés.\n'Aïcha lui demanda quoi dire si elle savait quelle nuit c'était. Il lui apprit une invocation très courte. En voici le sens : « Ô Allah, Tu es Celui qui pardonne, Tu aimes pardonner, alors pardonne-moi. »\nOn peut aussi lire le Coran, faire une aumône et demander à Allah ce que l'on souhaite, dans sa propre langue. Même un débutant qui connaît peu de choses peut vivre pleinement cette nuit.",
+     "source": "Sahih al-Bukhari (1901) et Sahih Muslim (760), d'après Abû Hurayra ; Jami' at-Tirmidhi (3513), d'après 'Aïcha, hasan sahih"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'Esprit, et les affaires de l'année",
+     "texte": "Qui est « l'Esprit » qui descend avec les anges ? L'avis le plus connu est qu'il s'agit de Jibrîl. Il est l'un des anges, mais il est cité à part pour montrer son rang. Un autre avis parle d'une catégorie particulière d'anges.\nIls descendent « pour tout ordre ». Qatâda l'explique : pendant cette nuit, les affaires sont décidées, et les termes de vie et les subsistances sont fixés. Le verset 44:4 le dit aussi.\nCela n'est pas une nouveauté pour Allah. Tout est déjà écrit dans la Table gardée. Cette nuit-là, ce qui concerne l'année est transmis aux anges.",
+     "source": "Tafsir Ibn Kathir (97:4) ; Coran (44:4)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une nuit de paix",
+     "texte": "Le verset résume cette nuit par un mot : « salâm », la paix. Les anciens l'ont compris de plusieurs façons. Pour Qatâda et Ibn Zayd, c'est une nuit toute de bien, sans aucun mal, jusqu'à l'aube. Pour Mujâhid, elle est protégée : le diable ne peut pas y faire de mal. Ash-Sha'bi y voit le salut des anges, qui saluent les gens des mosquées jusqu'au matin.\nCes sens vont ensemble. La nuit se termine à l'apparition de l'aube, au moment de la prière du matin : on peut donc en profiter jusqu'au bout.",
+     "source": "Tafsir Ibn Kathir (97:4-5)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un signe, le lendemain matin",
+     "texte": "Peut-on reconnaître cette nuit ? Ubayy ibn Ka'b citait un signe appris du Prophète ﷺ : le matin qui la suit, le soleil se lève blanc, sans rayons.\nCe signe n'apparaît donc qu'après, quand la nuit est finie. Il ne sert pas à choisir la nuit où l'on va prier, mais il peut réjouir celui qui a veillé.\nBeaucoup d'autres signes circulent, dans les livres ou sur internet. Tous ne sont pas authentiques. Mieux vaut consacrer ces dix nuits à l'adoration qu'à la recherche de signes.",
+     "source": "Sahih Muslim (762), d'après Ubayy ibn Ka'b"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "numero": 72,
+ "nom": "Al-Jinn",
+ "sens": "Les Djinns",
+ "ordre": 40,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Jinn occupe la quarantième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, les savants s'accordent à dire qu'elle est mecquoise. Elle porte le nom des djinns, des êtres invisibles créés par Allah qui, comme les humains, peuvent croire ou refuser de croire.\n\nD'après Ibn 'Abbas, le Prophète ﷺ se rendait avec des compagnons vers le marché de 'Ukâz. Les djinns ne pouvaient plus écouter les nouvelles du ciel et cherchaient pourquoi. Un groupe d'entre eux passa par Nakhla, entre La Mecque et Tâ'if, pendant que le Prophète ﷺ dirigeait la prière de l'aube. Ils écoutèrent le Coran, y crurent et retournèrent avertir les leurs. Allah révéla alors cette sourate au Prophète ﷺ. Ibn 'Abbas précise qu'il ne les avait pas vus.\n\nLa date de cet événement est discutée. Ibn Ishâq le place au retour du voyage à Tâ'if. Ibn Kathir pense qu'il eut lieu plus tôt, au début de la révélation.\n\nLa sourate rapporte d'abord la parole des djinns qui ont cru (1 à 15). Elle appelle ensuite à suivre le droit chemin et à n'adorer qu'Allah dans les mosquées (16 à 19). Elle dit ce que le Prophète ﷺ peut et ne peut pas faire (20 à 24), puis parle de l'invisible, que seul Allah connaît (25 à 28).\n\nCes djinns croient dès qu'ils entendent le Coran, alors que beaucoup de Mecquois, qui connaissent pourtant le Prophète ﷺ, refusent son message.",
+  "sources": "Sahih al-Bukhari (773 et 4921) et Sahih Muslim (449), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (72:1) ; Tafsir Ibn Kathir (46:29)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "La foi des djinns après l'écoute du Coran"
+  },
+  {
+   "debut": 8,
+   "fin": 15,
+   "titre": "Le ciel gardé et les voies des djinns"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "Le droit chemin et le culte d'Allah seul"
+  },
+  {
+   "debut": 20,
+   "fin": 24,
+   "titre": "Le rôle et les limites du Prophète ﷺ"
+  },
+  {
+   "debut": 25,
+   "fin": 28,
+   "titre": "L'invisible, connu d'Allah seul"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ ne les avait pas vus",
+     "texte": "À Nakhla, des djinns s'arrêtent pour écouter le Coran pendant la prière de l'aube. Ibn 'Abbas précise que le Prophète ﷺ ne récitait pas pour eux et ne les vit pas. C'est la révélation qui lui apprit leur présence et leurs paroles.\n\nLa sourate 46 raconte aussi comment des djinns écoutèrent le Coran, puis avertirent les leurs (46:29-32).",
+     "source": "Sahih al-Bukhari (4921) et Sahih Muslim (449), d'après Ibn 'Abbas ; Coran (46:29-32)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est cet insensé ?",
+     "texte": "Le mot arabe est au singulier : « notre insensé ». Pour Mujâhid, 'Ikrima, Qatâda et As-Suddî, il s'agit d'Iblîs. Ibn Kathir ajoute que le mot peut aussi désigner tous ceux qui prétendent qu'Allah a une épouse ou un enfant.\n\nEn écoutant le Coran, ces djinns comprennent qu'on leur avait menti sur Allah (72:5).",
+     "source": "Tafsir Ibn Kathir (72:4) ; Coran (72:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De la peur des djinns à la protection d'Allah",
+     "texte": "Al-Qurtubi rapporte de Muqâtil que cette coutume commença chez des gens du Yémen, puis dans la tribu des Banû Hanîfa, avant de se répandre chez les Arabes. Le mot arabe « rahaq » est expliqué de deux façons : le péché, pour Ibn 'Abbas ; la peur, pour Abû al-'Âliya et Ibn Zayd. Al-Qurtubi dit que demander refuge aux djinns au lieu d'Allah est une forme d'association.\n\nLe Prophète ﷺ a enseigné autre chose. Celui qui s'arrête dans un lieu demande refuge par les paroles parfaites d'Allah contre le mal de ce qu'Il a créé : rien ne lui nuira jusqu'à son départ.",
+     "source": "Tafsir al-Qurtubi (72:6) ; Sahih Muslim (2708), d'après Khawla bint Hakîm"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qui a changé dans le ciel ?",
+     "texte": "Ibn Kathir explique que des étoiles filantes étaient déjà lancées avant, mais rarement. Quand le Prophète ﷺ reçut sa mission, le ciel fut gardé plus sévèrement. Les djinns cherchèrent la cause de ce changement, et trouvèrent le Prophète ﷺ en train de réciter le Coran.\n\nAinsi, le Coran ne pouvait pas être mêlé à des paroles volées par des djinns.",
+     "source": "Tafsir Ibn Kathir (72:8-10)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une étoile filante annonce-t-elle un grand homme ?",
+     "texte": "Une nuit, une étoile filante éclaira le ciel. Le Prophète ﷺ demanda à ses compagnons ce qu'ils en disaient avant l'islam. Ils répondirent qu'ils y voyaient la naissance ou la mort d'un grand homme.\n\nIl leur dit qu'elle n'est lancée ni pour la mort ni pour la vie de personne. Il expliqua que des djinns volent une parole du ciel, la transmettent à leurs alliés et y ajoutent des mensonges.\n\nLa sourate 81 parle aussi des devins (81:25).",
+     "source": "Sahih Muslim (2229), rapporté par Ibn 'Abbas d'après un compagnon des Ansâr (musulmans de Médine)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une parole pleine de respect",
+     "texte": "Dans le texte arabe, les djinns disent du mal qu'il « est voulu », sans nommer Allah. Pour le bien, ils disent que « leur Seigneur » le veut.\n\nIbn Kathir y voit une marque de politesse envers Allah. Il rapproche cela d'une invocation du Prophète ﷺ, où il dit que le mal n'est pas attribué à Allah. Allah a créé toute chose, et tous Ses actes sont justes et sages.",
+     "source": "Tafsir Ibn Kathir (72:10) ; Sahih Muslim (771), d'après 'Alî"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des djinns croyants et d'autres non",
+     "texte": "Ibn 'Abbas et Mujâhid expliquent ces « voies divergentes » : parmi les djinns, il y a des croyants et des mécréants. Les versets 14 et 15 le confirment.\n\nComme les hommes, les djinns sont responsables de leur choix et seront jugés. Tous les djinns ne sont donc pas des démons.",
+     "source": "Tafsir Ibn Kathir (72:11) ; Coran (72:14-15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler d'eau ?",
+     "texte": "Le texte arabe promet une eau abondante à ceux qui suivent le droit chemin. Al-Baghawi rapporte que cette eau est une image de tous les biens, car la nourriture vient de la pluie. Il cite un verset proche : si les habitants des cités avaient cru, Allah leur aurait ouvert les bénédictions du ciel et de la terre (7:96).\n\nMuqâtil relie ce verset à une période où la pluie manqua pendant sept ans.",
+     "source": "Tafsir al-Baghawi (72:16) ; Coran (7:96)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'abondance est aussi une épreuve",
+     "texte": "Le Prophète ﷺ dit à ses compagnons qu'il craignait surtout pour eux ce qu'Allah ferait sortir des bénédictions de la terre, c'est-à-dire les plaisirs de ce monde. Il expliqua que l'argent est une bonne aide pour celui qui le gagne honnêtement et le dépense bien. Celui qui le prend sans droit est comme quelqu'un qui mange sans être rassasié.\n\nLa richesse montre donc qui remercie et qui se détourne.",
+     "source": "Sahih al-Bukhari (6427), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Mosquées ou membres du corps ?",
+     "texte": "Le mot arabe « masâjid » est lié à la prosternation. Pour 'Ikrima, il désigne ici toutes les mosquées.\n\nSa'îd ibn Jubayr l'explique aussi par les parties du corps sur lesquelles on se prosterne. Un hadith en cite sept : le front avec le nez, les deux mains, les deux genoux et le bout des deux pieds. Dans les deux cas, on ne se prosterne que pour Allah.",
+     "source": "Tafsir Ibn Kathir (72:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui se presse autour du Prophète ﷺ ?",
+     "texte": "Le mot arabe « libad » décrit des groupes serrés les uns contre les autres. Al-Baghawi rapporte trois explications. D'après Ibn 'Abbas, dans une version, les djinns se pressaient pour écouter le Coran. Pour Sa'îd ibn Jubayr, les djinns décrivent aux leurs les compagnons, qui suivent le Prophète ﷺ dans la prière. Pour Al-Hasan al-Basrî et Qatâda, des hommes et des djinns s'unirent contre son message, mais Allah le fit triompher.\n\nLe verset appelle le Prophète ﷺ « serviteur d'Allah », un titre d'honneur.",
+     "source": "Tafsir al-Baghawi (72:19)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même pour sa propre fille",
+     "texte": "Quand le Prophète ﷺ reçut l'ordre d'avertir ses proches (26:214), il s'adressa à Quraysh, puis à des membres de sa famille : son oncle Al-'Abbas, sa tante Safiyya et sa fille Fâtima. Il leur dit qu'il ne pourrait rien pour eux face à Allah.\n\nÀ Fâtima, il dit de lui demander ce qu'elle voulait de ses biens, mais qu'il ne pourrait pas la protéger d'Allah. La parenté avec un prophète ne remplace ni la foi ni les actes.",
+     "source": "Sahih al-Bukhari (2753) et Sahih Muslim (206), d'après Abû Hurayra ; Coran (26:214)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Aucun refuge en dehors d'Allah",
+     "texte": "Mujâhid, Qatâda et As-Suddî expliquent le mot arabe « multahad » : un refuge. Le Prophète ﷺ lui-même doit dire qu'il n'en a pas d'autre qu'Allah.\n\nAu verset 6, des hommes cherchaient refuge auprès des djinns. Or même le meilleur des hommes n'a de refuge qu'auprès d'Allah.",
+     "source": "Tafsir Ibn Kathir (72:22) ; Coran (72:6)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Compter sur le nombre",
+     "texte": "Des chefs de La Mecque se fiaient à leur nombre et à leurs alliés, alors que les croyants étaient peu nombreux. La sourate 54 rapporte cette confiance et annonce leur défaite (54:44-45).\n\nCe verset leur répond de la même façon : le jour où ils verront la menace se réaliser, ils sauront qui était vraiment faible.",
+     "source": "Coran (72:24 ; 54:44-45)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'as-tu préparé pour l'Heure ?",
+     "texte": "Un homme demanda au Prophète ﷺ quand viendrait l'Heure. Il ne donna pas de date et lui demanda ce qu'il avait préparé pour elle. L'homme répondit : rien, sauf qu'il aimait Allah et Son messager. Le Prophète ﷺ lui dit qu'il serait avec ceux qu'il aime. Anas raconte que rien ne les avait autant réjouis que cette parole.\n\nLa question utile n'est donc pas la date, mais la préparation. La sourate 7 parle déjà de cette date inconnue (7:187).",
+     "source": "Sahih al-Bukhari (3688) et Sahih Muslim (2639), d'après Anas ; Coran (7:187)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les cinq clés de l'invisible",
+     "texte": "Le Prophète ﷺ a dit que les clés de l'invisible sont cinq, et que seul Allah les connaît : ce qui arrivera demain, ce qui se passe dans les ventres des mères, le moment où vient la pluie, la terre où chacun mourra et le moment de l'Heure.\n\nIl est donc inutile de consulter ceux qui prétendent connaître l'avenir.",
+     "source": "Sahih al-Bukhari (4697), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": [
+    "al-aalim"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des anges pour protéger la révélation",
+     "texte": "Dans une version rapportée d'Ibn 'Abbas, ces gardiens sont des anges qui se succèdent pour protéger le Prophète ﷺ contre Satan. Sa'îd ibn Jubayr parle de quatre anges, avec Jibrîl.\n\nAu début de la sourate, le ciel est gardé contre les djinns qui écoutent (72:8-9). La révélation est aussi gardée sur son chemin jusqu'aux messagers.",
+     "source": "Tafsir Ibn Kathir (72:27-28) ; Coran (72:8-9)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui doit savoir ?",
+     "texte": "Le texte arabe dit « afin qu'il sache », sans préciser de qui il s'agit. Ibn Kathir rapporte plusieurs avis. Pour Qatâda, c'est le Prophète ﷺ, qui sait ainsi que les messagers avant lui ont transmis leur message. Selon une autre lecture du mot, ce sont les gens qui le savent.\n\nIbn al-Jawzî cite aussi l'avis qu'il s'agit d'Allah : Il sait déjà toute chose, et ce qu'Il sait se réalise alors au grand jour. La science d'Allah n'a pas de début et n'augmente pas.",
+     "source": "Tafsir Ibn Kathir (72:28)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-muhit"
+   ]
+  },
+  "2": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

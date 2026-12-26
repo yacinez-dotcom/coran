@@ -1,0 +1,354 @@
+{
+ "numero": 56,
+ "nom": "Al-Wâqi'a",
+ "sens": "L'Événement",
+ "ordre": 46,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Wâqi'a occupe la quarante-sixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Tâ-Hâ. Al-Hasan et 'Ikrima la disent entièrement mecquoise. D'autres savants exceptent un ou plusieurs versets.\n\nSon nom vient du premier verset. « Al-Wâqi'a » veut dire « l'événement » : Al-Qurtubi explique qu'il s'agit du Jour de la résurrection.\n\nDes Mecquois niaient la résurrection. La sourate cite leur question : comment revivre quand on est devenu poussière et os (56:47-48) ? Elle y répond.\n\nAbû Bakr dit un jour au Prophète ﷺ que ses cheveux avaient blanchi. Le Prophète ﷺ répondit que la sourate Hûd, la sourate Al-Wâqi'a et d'autres sourates les avaient fait blanchir. Ce hadith est jugé authentique par Al-Albani.\n\nIl est rapporté que celui qui lit cette sourate chaque nuit ne connaîtra pas la pauvreté. Ce hadith est très connu, mais Al-Albani le juge faible : on ne peut pas l'attribuer au Prophète ﷺ avec certitude.\n\nLa sourate décrit d'abord le Jour où les hommes seront trois groupes (1 à 9). Elle présente les premiers, rapprochés d'Allah (10 à 26), puis les gens de la droite (27 à 40), et enfin les gens de la gauche (41 à 56). Elle pose ensuite quatre questions sur la création, les semences, l'eau et le feu (57 à 74). Viennent le serment par les étoiles et le Coran (75 à 82), puis le moment de la mort et le retour des trois groupes (83 à 96).",
+  "sources": "Tafsir al-Qurtubi (56:1) ; Sunan at-Tirmidhi (3297, jugé authentique par Al-Albani), d'après Ibn 'Abbas ; Da'îf at-Targhîb d'Al-Albani (977) ; Coran (56:1-96)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 9,
+   "titre": "Le Jour où les hommes seront trois groupes"
+  },
+  {
+   "debut": 10,
+   "fin": 26,
+   "titre": "Les premiers, rapprochés d'Allah"
+  },
+  {
+   "debut": 27,
+   "fin": 40,
+   "titre": "Les gens de la droite"
+  },
+  {
+   "debut": 41,
+   "fin": 56,
+   "titre": "Les gens de la gauche"
+  },
+  {
+   "debut": 57,
+   "fin": 74,
+   "titre": "Quatre questions pour réfléchir"
+  },
+  {
+   "debut": 75,
+   "fin": 82,
+   "titre": "Le serment par les étoiles et le Coran"
+  },
+  {
+   "debut": 83,
+   "fin": 96,
+   "titre": "Le moment de la mort"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 81,
+   "fin": 82,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine. Mais Al-Hasan et 'Ikrima disent toute la sourate mecquoise. Ibn 'Abbas relie les versets 75 à 82 à un jour de pluie, sans préciser le lieu.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 56) ; Tafsir al-Qurtubi (56:1) ; Sahih Muslim (73)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un Jour qui change les rangs",
+     "texte": "Le verset tient en deux mots arabes : « khâfida », qui abaisse, et « râfi'a », qui élève.\n\nAl-Baghawi explique que ce Jour abaisse des gens vers le Feu et en élève d'autres vers le Paradis. 'Atâ' rapporte d'Ibn 'Abbas que des gens haut placés dans ce monde seront abaissés, et que d'autres, qui étaient faibles, seront élevés.\n\nLe rang d'une personne dans ce monde ne dit pas son rang auprès d'Allah.",
+     "source": "Tafsir al-Baghawi (56:3)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les trois groupes de la sourate",
+     "texte": "Ibn Kathir décrit ces trois groupes. Les gens de la droite recevront leur livre, où leurs actes sont écrits, dans la main droite. As-Suddî dit qu'ils forment la majorité des gens du Paradis. Les gens de la gauche recevront leur livre dans la main gauche.\n\nLes premiers sont les plus proches d'Allah. Parmi eux, il y a les messagers, les prophètes et les martyrs. Ils sont moins nombreux que les gens de la droite.\n\nLa sourate décrit ensuite chaque groupe (56:10-56), puis revient à eux à la fin (56:88-94). Les gens de la droite sont aussi présentés à la sourate 74 (74:39).",
+     "source": "Tafsir Ibn Kathir (56:7) ; Coran (56:10-56 ; 56:88-94 ; 74:39)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Premiers en quoi ?",
+     "texte": "Le mot arabe « sâbiqûn » désigne ceux qui devancent les autres. Les anciens savants donnent des exemples différents. Pour Muhammad ibn Ka'b, ce sont les prophètes. Pour Al-Hasan et Qatâda, ce sont les premiers de chaque communauté. Pour Ibn Sîrîn, ce sont ceux qui ont prié vers les deux directions de prière, Jérusalem puis La Mecque.\n\nIbn Kathir accepte tous ces avis : il s'agit de ceux qui se hâtent de faire le bien qui leur est demandé. Celui qui devance les autres vers le bien dans ce monde sera parmi les premiers honorés dans l'au-delà.",
+     "source": "Tafsir Ibn Kathir (56:10)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les premières générations ?",
+     "texte": "Les versets 13 et 14 disent de quelles générations viennent ces rapprochés. Les savants les expliquent de deux façons.\n\nPremier avis, rapporté de Mujâhid et choisi par At-Tabari : les premières générations sont les communautés d'avant l'islam, et les dernières sont la communauté du Prophète ﷺ.\n\nSecond avis, rapporté d'Ibn Sîrîn : les deux versets parlent de la communauté du Prophète ﷺ, d'abord ses premières générations, puis les suivantes. Ibn Kathir préfère ce second avis, car le Coran dit que cette communauté est la meilleure (3:110).\n\nPour les gens de la droite, le Coran annonce un grand nombre dans les premières générations et aussi dans les dernières (56:39-40).",
+     "source": "Tafsir Ibn Kathir (56:13) ; Coran (3:110 ; 56:39-40)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un vin sans ses défauts",
+     "texte": "Ad-Dahhâk rapporte d'Ibn 'Abbas que le vin de ce monde a quatre défauts : l'ivresse, le mal de tête, les vomissements et l'urine. Le vin du Paradis n'en a aucun.\n\nMujâhid, Qatâda et d'autres expliquent les deux parties du verset : il ne donne pas mal à la tête, et il ne fait pas perdre la raison.\n\nIl porte le même nom que celui de ce monde, mais il n'en a pas les défauts.",
+     "source": "Tafsir Ibn Kathir (56:19)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La question d'un bédouin",
+     "texte": "Le jujubier est un arbre à petits fruits, couvert d'épines. Un bédouin, un Arabe du désert, s'étonna devant le Prophète ﷺ : comment un arbre qui blesse peut-il se trouver au Paradis ?\n\nLe Prophète ﷺ lui rappela le mot du verset, « makhdûd », qui veut dire « sans épines ». Il expliqua qu'Allah met un fruit à la place de chaque épine.\n\nIbn Kathir compare : le jujubier de ce monde a beaucoup d'épines et peu de fruits. Pour celui du Paradis, c'est le contraire : beaucoup de fruits, et aucune épine.",
+     "source": "Al-Mustadrak d'Al-Hâkim (jugé authentique par Al-Hâkim), d'après Abû Umâma ; Tafsir Ibn Kathir (56:28)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Cent ans sous un arbre",
+     "texte": "Le Prophète ﷺ a dit qu'il y a au Paradis un arbre si grand qu'un cavalier peut avancer cent ans dans son ombre sans en atteindre le bout. Dans le récit d'Abû Hurayra, cette parole est suivie d'une invitation à lire ce verset.\n\nLes premiers auditeurs vivaient dans un pays chaud et sec. Pour eux, l'ombre était un abri contre le soleil et un lieu de repos.",
+     "source": "Sahih al-Bukhari (4881) et Sahih Muslim (2826), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La vieille femme et le Paradis",
+     "texte": "Al-Hasan al-Basrî raconte qu'une vieille femme demanda au Prophète ﷺ de prier pour qu'elle entre au Paradis.\n\nIl lui répondit qu'aucune vieille femme n'y entrerait. Elle partit en pleurant. Il lui fit alors dire qu'elle n'y entrerait pas âgée, et il cita ces versets : Allah lui donnera une nouvelle jeunesse.\n\nAl-Hasan appartient à la génération après les compagnons : il n'a pas entendu ce récit du Prophète ﷺ lui-même. Al-Albani l'accepte.\n\nLe Résumé de l'Exégèse applique ces versets aux houris, les épouses du Paradis. Ce récit les applique aussi à des femmes de ce monde.",
+     "source": "Ash-Shamâ'il d'At-Tirmidhi, d'après Al-Hasan al-Basrî (récit accepté par Al-Albani, As-Silsila as-Sahîha 2987) ; Résumé de l'Exégèse (56:35)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette grande faute ?",
+     "texte": "Les mots arabes sont « al-hinth al-'azîm ». Pour Ibn 'Abbas, Mujâhid, Qatâda et d'autres, c'est le fait d'adorer autre chose avec Allah. Pour Ash-Sha'bî, c'est le faux serment, fait en sachant que l'on ment.\n\nLe verset dit qu'ils persistaient : Ibn Kathir explique qu'ils ne cherchaient pas à se repentir.\n\nLe verset 45 décrit leur vie. Selon Ibn Kathir, ces gens vivaient dans l'aisance, occupés par leurs plaisirs, et ne se souciaient pas de ce que les messagers leur apportaient.",
+     "source": "Tafsir Ibn Kathir (56:45-46)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'arbre Zaqqoum",
+     "texte": "Zaqqoum est un arbre de l'Enfer. Une autre sourate dit qu'il pousse au fond du Feu et qu'il est une épreuve pour les injustes (37:62-64).\n\nIbn Kathir donne deux explications possibles : un seul arbre dont les branches s'étendent dans tout l'Enfer, ou une espèce d'arbres.\n\nLes arbres des gens de la droite, eux, sont sans épines et chargés de fruits (56:28-29).",
+     "source": "Tafsir Ibn Kathir (37:62) ; Coran (37:62-64 ; 56:28-29)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une soif qui ne s'arrête pas",
+     "texte": "Le mot arabe est « hîm ». Pour Ibn 'Abbas, Mujâhid et Sa'îd ibn Jubayr, ce sont des chameaux assoiffés. As-Suddî parle d'une maladie des chameaux : l'animal boit sans jamais être désaltéré.\n\nCette image parlait aux Arabes. Ils vivaient avec leurs chameaux et connaissaient leur soif.",
+     "source": "Tafsir Ibn Kathir (56:55)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Semer n'est pas faire pousser",
+     "texte": "Le Prophète ﷺ a conseillé de ne pas dire « zara'tu », mais « harathtu », c'est-à-dire « j'ai labouré ». Le premier verbe peut vouloir dire « j'ai fait pousser », alors que c'est Allah qui fait pousser. Abû Hurayra, qui rapporte cette parole, cite ces versets pour l'expliquer.\n\nHujr al-Madarî, un ancien savant, répondait à la question du verset quand il le récitait : « C'est plutôt Toi, Seigneur. »\n\nL'homme travaille la terre, mais il ne donne pas la vie à la graine.",
+     "source": "As-Silsila as-Sahîha d'Al-Albani, d'après Abû Hurayra ; Tafsir Ibn Kathir (56:64)"
+    }
+   ],
+   "noms": []
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un feu qui rappelle et qui sert",
+     "texte": "Mujâhid et Qatâda expliquent que le feu de ce monde rappelle celui de l'Enfer. Le Prophète ﷺ a dit que notre feu est une partie sur soixante-dix du feu de l'Enfer.\n\nLe mot arabe « muqwîn » désigne les voyageurs pour Ibn 'Abbas, Mujâhid et Qatâda, et At-Tabari retient cet avis. D'autres savants y voient tous ceux qui profitent du feu. Ibn Kathir remarque que tout le monde en a besoin.\n\nLe feu tiré du bois vert est présenté à la sourate 36 (36:80).",
+     "source": "Sahih al-Bukhari (3265) et Sahih Muslim (2843), d'après Abû Hurayra ; Tafsir Ibn Kathir (56:73) ; Coran (36:80)"
+    }
+   ],
+   "noms": []
+  },
+  "74": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-azim"
+   ]
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelles positions des étoiles ?",
+     "texte": "Les mots arabes sont « mawâqi' an-nujûm ». Pour Mujâhid, Al-Hasan et Qatâda, il s'agit des lieux où les étoiles se lèvent et se couchent. At-Tabari retient cet avis.\n\nSelon une explication rapportée d'Ibn 'Abbas, il s'agit du Coran, descendu par parties au fil des années : le mot arabe pour « étoiles » peut aussi désigner ces parties.\n\nLa traduction du site suit le premier avis.",
+     "source": "Tafsir Ibn Kathir (56:75)"
+    }
+   ],
+   "noms": []
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les purifiés ?",
+     "texte": "Pour Ibn 'Abbas, Mujâhid, Sa'îd ibn Jubayr et d'autres, ce sont les anges, et le livre du verset 78 est celui qui est gardé au ciel.\n\nIbn Zayd explique que ce verset répond à des gens de Quraysh : ils prétendaient que des démons avaient apporté le Coran. Une autre sourate dit que les démons en sont incapables (26:210-212). Ibn Kathir trouve cette explication bonne.\n\nD'autres savants cités par Ibn Kathir tirent aussi du verset une règle pratique : être en état de pureté pour toucher le Coran écrit.",
+     "source": "Tafsir Ibn Kathir (56:79) ; Coran (26:210-212)"
+    }
+   ],
+   "noms": []
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La pluie et les étoiles",
+     "texte": "Avant l'islam, des Arabes attribuaient la pluie à certaines étoiles. Ibn 'Abbas raconte qu'un jour où il avait plu, des gens dirent que c'était une miséricorde d'Allah, et d'autres que telle étoile avait dit vrai. Il relie à ce jour la révélation des versets 75 à 82.\n\nUn autre récit se passe à Al-Hudaybiya, près de La Mecque, un matin, après une nuit de pluie. Le Prophète ﷺ rapporta une parole d'Allah : celui qui dit que la pluie vient de la grâce et de la miséricorde d'Allah croit en Lui. Celui qui l'attribue à une étoile croit en cette étoile, et non en Lui.\n\nLa pluie est un bienfait d'Allah, et c'est Lui qu'il faut remercier.",
+     "source": "Sahih Muslim (73), d'après Ibn 'Abbas ; Sahih al-Bukhari (846) et Sahih Muslim (71), d'après Zayd ibn Khâlid"
+    }
+   ],
+   "noms": []
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est plus proche du mourant ?",
+     "texte": "Ibn Kathir explique que « Nous » désigne ici les anges d'Allah : ils sont près du mourant, mais les personnes présentes ne les voient pas. Il cite une autre sourate, où des envoyés d'Allah prennent l'âme au moment de la mort (6:61).\n\nLe Résumé de l'Exégèse parle de la science d'Allah, de Son pouvoir et de Ses anges.\n\nLa même façon de parler se trouve à la sourate 50 (50:16). Ce moment est aussi décrit à la sourate 75 (75:26).",
+     "source": "Tafsir Ibn Kathir (56:85) ; Résumé de l'Exégèse (56:85) ; Coran (6:61 ; 50:16 ; 75:26)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une bonne nouvelle au moment de partir",
+     "texte": "Le verset emploie deux mots proches. « Rawh » : le repos pour Ibn 'Abbas et Mujâhid, la miséricorde pour Qatâda. « Rayhân » : la subsistance, c'est-à-dire ce qu'Allah donne pour vivre. Ibn Kathir juge ces avis proches et justes.\n\nLe Prophète ﷺ parla un jour de ceux qui aiment rencontrer Allah. 'Aïcha lui dit que personne n'aime la mort. Il répondit qu'il ne s'agissait pas de cela : quand le croyant reçoit l'annonce de la miséricorde d'Allah, de Son agrément et de Son Paradis, il aime Le rencontrer.",
+     "source": "Tafsir Ibn Kathir (56:89) ; Sahih Muslim (2684), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux paroles légères",
+     "texte": "Le verset demande de glorifier le nom du Seigneur, comme le verset 74.\n\nLe Prophète ﷺ a dit que deux paroles sont légères sur la langue, lourdes dans la balance et aimées du Tout Miséricordieux : « Subhân Allâhi wa bi-hamdih » (Gloire et louange à Allah) et « Subhân Allâhi al-'Azîm » (Gloire à Allah, l'Immense). La balance est celle où les actes seront pesés au Jour du jugement.\n\nLes formules de l'inclinaison et de la prosternation dans la prière sont présentées à la sourate 87 (87:1).",
+     "source": "Sahih al-Bukhari (6682) et Sahih Muslim (2694), d'après Abû Hurayra ; Coran (56:74 ; 87:1)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-azim"
+   ]
+  },
+  "80": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "numero": 77,
+ "nom": "Al-Mursalât",
+ "sens": "Les Envoyés",
+ "ordre": 33,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Mursalât occupe la trente-troisième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Hasan, 'Ikrima, 'Atâ' et Jâbir, elle est mecquoise. Ibn 'Abbas et Qatâda en exceptent un verset, le quarante-huitième.\n\nIbn Mas'ûd raconte qu'il était avec le Prophète ﷺ dans une grotte à Minâ quand la sourate descendit. Il l'apprenait directement de sa bouche. Un serpent surgit, et le Prophète ﷺ dit de le tuer, mais il s'échappa. Le Prophète ﷺ dit alors : il a été protégé de votre mal, comme vous avez été protégés du sien.\n\nLa sourate s'adresse à ceux qui nient la résurrection. Elle s'ouvre par des serments, puis décrit le Jour de la Décision. Elle donne ensuite des preuves : les peuples anciens détruits, la création de l'homme et la terre. Elle oppose enfin le sort des négateurs à celui des pieux. Une même menace revient dix fois, comme un refrain.\n\nBien plus tard, Umm al-Fadl entendit son fils Ibn 'Abbas réciter cette sourate. Elle lui dit que c'était la dernière qu'elle avait entendue du Prophète ﷺ, dans la prière du Maghrib.",
+  "sources": "Tafsir al-Qurtubi (77:1) ; Sahih al-Bukhari (1830) et Sahih Muslim (2234), d'après Ibn Mas'ûd ; Sahih al-Bukhari (763) et Sahih Muslim (462), d'après Umm al-Fadl"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "Des serments pour affirmer le Jour promis"
+  },
+  {
+   "debut": 8,
+   "fin": 15,
+   "titre": "Le Jour de la Décision"
+  },
+  {
+   "debut": 16,
+   "fin": 28,
+   "titre": "Trois preuves : les peuples anciens, l'homme et la terre"
+  },
+  {
+   "debut": 29,
+   "fin": 40,
+   "titre": "Le sort de ceux qui nient"
+  },
+  {
+   "debut": 41,
+   "fin": 50,
+   "titre": "Le bonheur des pieux et le dernier avertissement"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 48,
+   "fin": 48,
+   "contexte": "Il est rapporté que ce verset est médinois, selon Ibn 'Abbas et Qatâda ; pour Muqâtil, il vise la tribu de Thaqîf, qui refusait de s'incliner dans la prière.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (77:1 et 77:48)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont « les envoyés » ?",
+     "texte": "Allah jure par « les envoyés », sans dire de qui il s'agit. Les savants donnent trois explications.\n\nPour la majorité, selon Al-Qurtubi, ce sont les vents. C'est aussi le choix de la traduction et du Résumé de l'Exégèse. Pour Abû Hurayra et Masrûq, ce sont les anges. Pour Abû Sâlih, dans une version, ce sont les messagers.\n\nAu verset 3, la traduction parle des anges et le Résumé parle des vents. Ce n'est pas une erreur : les anciens savants divergeaient déjà.",
+     "source": "Tafsir al-Qurtubi (77:1) ; Tafsir Ibn Kathir (77:1)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les anges qui apportent la révélation",
+     "texte": "Pour les versets 4 et 5, il n'y a plus de divergence. Ibn Kathir dit que les savants sont d'accord : ce sont les anges. Ils descendent vers les messagers par l'ordre d'Allah. Ce qu'ils apportent sépare le vrai du faux, et le permis de l'interdit.\n\nLe verset 6 en donne le but : enlever toute excuse et avertir. Personne ne pourra dire qu'il ne savait pas. Un autre verset le dit clairement : Allah a envoyé des messagers pour que les gens n'aient plus d'argument devant Lui (4:165).",
+     "source": "Tafsir Ibn Kathir (77:4) ; Coran (4:165)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi rassembler les messagers ?",
+     "texte": "Le verbe arabe employé ici se comprend de deux façons. Pour Ibn 'Abbas, les messagers seront rassemblés. Ibn Zayd le relie au verset 5:109, qui parle du Jour où Allah les réunira. Pour Mujâhid, un moment leur a été fixé.\n\nQue feront-ils ce Jour-là ? Ils témoigneront au sujet de leurs peuples (4:41). Ceux qui les ont traités de menteurs les retrouveront donc, non plus comme des hommes dont on se moque, mais comme des témoins.",
+     "source": "Tafsir Ibn Kathir (77:11) ; Coran (4:41 ; 5:109)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une menace répétée dix fois",
+     "texte": "La même phrase revient dix fois dans la sourate : aux versets 15, 19, 24, 28, 34, 37, 40, 45, 47 et 49. Le mot « wayl » y exprime le malheur et le châtiment.\n\nAl-Qurtubi explique que ce n'est pas une simple répétition. Chaque fois, la menace vise un refus différent, et chaque refus a son propre châtiment.\n\nAinsi, le verset 19 vient après les peuples détruits, et le verset 24 après la création de l'homme. À chaque preuve refusée, un nouvel avertissement.",
+     "source": "Tafsir al-Qurtubi (77:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Première preuve : l'histoire",
+     "texte": "Des peuples anciens ont nié leurs messagers, et ils ont été détruits. Le site en a déjà présenté plusieurs : 'Âd et les Thamûd (sourate 89), et Pharaon (sourates 85 et 89).\n\nLe verset 18 montre que ce n'était pas une exception : Allah agit ainsi avec ceux qui s'obstinent dans le mal. L'avertissement valait donc aussi pour Quraysh.",
+     "source": "Coran (77:16-18 ; 89:6-13)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deuxième preuve : l'origine de l'homme",
+     "texte": "Les versets 20 à 23 rappellent à l'homme son origine : une goutte, un lieu sûr, une durée fixée. Rien n'a été laissé au hasard. Les étapes de cette création sont expliquées à la sourate 80.\n\nCelui qui a tout mesuré la première fois peut créer une seconde fois. Nier la résurrection, c'est donc oublier d'où l'on vient.",
+     "source": "Coran (77:20-23)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "al-qaadir"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Troisième preuve : la terre qui nous contient",
+     "texte": "Le mot « kifât » désigne ce qui rassemble et contient. La terre contient les vivants et les morts. Ash-Sha'bî le résume ainsi : son ventre est pour vos morts, et son dos pour vos vivants. Mujâhid ajoute qu'elle recouvre le mort, et que l'on n'en voit plus rien.\n\nLa terre porte donc l'homme toute sa vie, puis elle le garde. Mais elle ne le gardera pas toujours : Allah l'en fera sortir une nouvelle fois (20:55).",
+     "source": "Tafsir Ibn Kathir (77:26) ; Coran (20:55)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ombre qui n'en est pas une",
+     "texte": "Dans le désert, l'ombre est un soulagement. Ici, le mot désigne tout autre chose : la fumée du Feu. Ibn Kathir explique que la flamme et la fumée montent si fort qu'elles se divisent en trois branches.\n\nLe verset 31 retire tout ce que l'on attend d'une ombre : elle ne rafraîchit pas et ne protège pas des flammes. Les pieux, eux, auront de vraies ombres et des sources (verset 41).",
+     "source": "Tafsir Ibn Kathir (77:30)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des étincelles comme quoi ?",
+     "texte": "Au verset 32, les étincelles sont comparées au « qasr ». Le mot peut désigner une grande bâtisse. Ibn 'Abbas l'expliquait autrement : c'étaient les pièces de bois, d'environ trois coudées, que l'on mettait de côté pour l'hiver.\n\nAu verset 33, Mujâhid, Al-Hasan, Qatâda et Ad-Dahhâk comprennent : des chameaux noirs. At-Tabari retient cet avis. Pour Ibn 'Abbas, ce sont des cordages de navires réunis en faisceaux.\n\nToutes ces images viennent de la vie des Arabes. Elles disent la même chose : ces étincelles sont énormes.",
+     "source": "Sahih al-Bukhari (4932 et 4933), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (77:33)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se tairont-ils ou parleront-ils ?",
+     "texte": "Ce verset dit que les négateurs ne parleront pas. Pourtant, d'autres versets les montrent en train de supplier (23:106-107). Comment l'expliquer ?\n\nOn posa la question à Ibn 'Abbas. Il répondit que ce Jour est très long, et que chaque moment y est différent : ils parlent à un moment, et se taisent à un autre.\n\nAl-Hasan al-Basri répond autrement : ils parleront, mais sans aucun argument valable. Une parole qui ne sert à rien est comme un silence.",
+     "source": "Tafsir al-Qurtubi (77:35) ; Coran (23:106-107)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux ombres, deux repas",
+     "texte": "La sourate met face à face deux groupes. Les négateurs vont vers une ombre de fumée (versets 30 et 31). Les pieux ont de vraies ombres, des sources et les fruits qu'ils désirent.\n\nLes deux groupes entendent aussi la même invitation : « mangez ». Pour les pieux, c'est une récompense (verset 43). Pour les négateurs, c'est un avertissement : qu'ils profitent un peu de ce monde, car cela ne durera pas (verset 46).",
+     "source": "Coran (77:30-31 ; 77:41-46)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La tribu de Thaqîf et la prière",
+     "texte": "Il est rapporté, d'après Muqâtil, que ce verset concerne Thaqîf, la tribu de Tâ'if. Le Prophète ﷺ leur demanda de prier. Ils refusèrent de s'incliner, car ils y voyaient une humiliation. Il leur répondit qu'il n'y a pas de bien dans une religion sans inclinaison ni prosternation.\n\nCe récit va dans le sens d'Ibn 'Abbas et de Qatâda, pour qui ce verset est descendu à Médine. Les autres savants considèrent toute la sourate comme mecquoise.",
+     "source": "Tafsir al-Qurtubi (77:1 et 77:48), qui cite Muqâtil"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « s'incliner » ici ?",
+     "texte": "Pour Mujâhid, s'incliner veut dire prier. Ibn Kathir explique qu'on les appelait à prier avec les autres, et qu'ils refusaient par orgueil.\n\nUne autre explication vient d'Ibn 'Abbas : le verset parle de l'au-delà. Ce Jour-là, ils seront appelés à se prosterner et ne le pourront pas. La sourate 68 décrit cette scène (68:42-43) : ils refusaient quand ils en étaient capables.",
+     "source": "Tafsir al-Qurtubi (77:48) ; Tafsir Ibn Kathir (77:48) ; Coran (68:42-43)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une dernière question",
+     "texte": "La sourate se termine par une question. Celui que le Coran ne convainc pas, quelle parole pourrait le convaincre ? Ibn Kathir la rapproche du verset 45:6, qui pose la même.\n\nTout a été dit avant : les serments, les signes de ce Jour, les preuves et dix avertissements. Il ne reste plus au lecteur qu'à répondre.",
+     "source": "Tafsir Ibn Kathir (77:50) ; Coran (45:6)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

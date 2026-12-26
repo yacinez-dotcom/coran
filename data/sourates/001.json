@@ -1,0 +1,157 @@
+{
+ "numero": 1,
+ "nom": "Al-Fâtiha",
+ "sens": "L'Ouverture",
+ "ordre": 5,
+ "type": "MEC",
+ "intro": {
+  "texte": "Al-Fâtiha est la première sourate du mushaf, mais la cinquième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon l'avis majoritaire, rapporté notamment d'Ibn 'Abbas et de Qatada, elle a été révélée à La Mecque, au début de la mission prophétique. Cet avis s'appuie sur le verset 15:87, révélé à La Mecque, qui parle des « sept versets répétés » : le Prophète ﷺ a lui-même expliqué qu'il s'agit d'Al-Fâtiha. D'autres savants, comme Mujahid, la disent médinoise. Il est rapporté aussi qu'elle aurait été révélée deux fois, à La Mecque puis à Médine. Ibn Kathir juge le premier avis plus probable.\n\nElle porte plusieurs noms : Al-Fâtiha (l'Ouverture), car le Livre s'ouvre par elle ; Oumm al-Kitâb (la Mère du Livre), car elle réunit les grands thèmes du Coran ; As-Sab' al-Mathânî (les sept versets répétés), car on la récite à chaque unité de prière. Le Prophète ﷺ l'a appelée la plus grande sourate du Coran, et il a enseigné qu'il n'y a pas de prière pour celui qui ne la récite pas.\n\nDans un hadith qudsi authentique, Allah dit avoir partagé la prière en deux moitiés entre Lui et Son serviteur, et Il répond à celui qui récite cette sourate. Le début est une louange : Allah, Sa miséricorde, Sa souveraineté au Jour de la rétribution. Le verset 5 fait le lien : on n'adore que Lui et on ne demande l'aide que de Lui. La fin est l'invocation du serviteur, qui demande à être guidé sur la voie droite.",
+  "sources": "Sahih al-Bukhari (756, d'après 'Ubâda ibn as-Sâmit ; 4474, d'après Abû Sa'îd ibn al-Mu'allâ) ; Sahih Muslim (395, hadith qudsi d'après Abû Hurayra) ; Tafsir Ibn Kathir (introduction de la sourate 1) ; As-Sa'di (sourate 1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Louange à Allah, Sa miséricorde et Sa souveraineté au Jour de la rétribution"
+  },
+  {
+   "debut": 5,
+   "fin": 5,
+   "titre": "L'adoration et la demande d'aide, à Allah seul"
+  },
+  {
+   "debut": 6,
+   "fin": 7,
+   "titre": "La demande d'être guidé sur la voie droite"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La basmala est-elle un verset d'Al-Fâtiha ?",
+     "texte": "Tous les savants comptent sept versets dans Al-Fâtiha, mais ils ne les découpent pas de la même façon. Dans le décompte de La Mecque et de Koufa, suivi par la lecture Hafs de ce site, la basmala est le premier verset. C'est aussi l'avis de l'école shafi'ite. Dans le décompte de Médine, de Bassora et de Syrie, elle n'est pas comptée, et le dernier verset est divisé en deux. La plupart des hanafites, des malikites et des hanbalites ne la considèrent pas non plus comme un verset d'Al-Fâtiha. Cette divergence explique pourquoi, dans la prière, certains la récitent à voix haute, d'autres à voix basse, et pourquoi d'autres encore, comme les malikites, ne la récitent pas dans la prière obligatoire. Le texte de la sourate, lui, est le même pour tous.",
+     "source": "Tafsir Ibn Kathir (introduction de la sourate 1) ; Ibn 'Uthaymin, Tafsir de la sourate Al-Fâtiha."
+    }
+   ],
+   "noms": [
+    "ar-rahman",
+    "ar-rahim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Hamd et shukr, et le sens des « mondes »",
+     "texte": "En arabe, il existe une nuance entre la louange (al-hamd) et le remerciement (ash-shukr). Le remerciement répond à un bienfait reçu ; il se fait avec le cœur, la langue et les actes. La louange, elle, célèbre la perfection de celui qu'on loue, qu'il y ait eu un bienfait ou non : on loue donc Allah pour Ses noms et attributs parfaits autant que pour Ses dons. Quant à l'expression « Seigneur des mondes » (rabb al-'âlamîn), le mot « mondes » désigne tout ce qui existe en dehors d'Allah : les humains, les djinns, les anges, les animaux, les cieux et la terre. Le mot rabb réunit plusieurs sens : Celui qui crée, qui possède, qui prend soin de Ses créatures et qui dirige toutes leurs affaires.",
+     "source": "Tafsir Ibn Kathir (1:2) ; As-Sa'di (1:2)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "ar-rahman",
+    "ar-rahim"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les lectures mâlik et malik, et le Jour de la rétribution",
+     "texte": "Deux lectures authentiques existent pour le premier mot de ce verset : mâlik (le Possesseur), dans la lecture Hafs, et malik (le Roi), notamment dans la lecture Warsh. Les deux sens se complètent : Allah est le Roi qui ordonne et juge, et le Possesseur qui dispose de toute Sa création. L'expression yawm ad-dîn ne désigne pas ici le jour de la « religion », mais le Jour de la rétribution, où chacun sera jugé pour ses œuvres. Allah règne déjà sur ce monde ; ce jour est cité en particulier parce que plus personne n'y prétendra posséder le moindre pouvoir. Le Coran le dit aussi ailleurs : ce jour-là, la royauté appartiendra à Allah, l'Unique (40:16).",
+     "source": "Tafsir Ibn Kathir (1:4) ; Ibn 'Uthaymin, Tafsir de la sourate Al-Fâtiha."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Toi seul » : l'exclusivité et le passage à « Toi »",
+     "texte": "En arabe, le pronom « Toi » (iyyâka) est placé avant les verbes. Cet ordre inhabituel marque l'exclusivité : nous n'adorons que Toi, et nous ne plaçons notre confiance qu'en Toi. Demander à une personne présente un service qu'elle peut rendre reste permis ; ce qui est réservé à Allah, c'est l'adoration, l'invocation et l'aide que Lui seul peut donner. La sourate passe aussi, à ce verset, de « Il » à « Toi ». Ce procédé de la langue arabe s'appelle iltifât. Ibn Kathir l'explique ainsi : après avoir loué Allah, c'est comme si le serviteur s'était rapproché et se tenait devant Lui ; il peut alors s'adresser à Lui directement.",
+     "source": "Tafsir Ibn Kathir (1:5) ; Ibn 'Uthaymin, Tafsir de la sourate Al-Fâtiha."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi l'adoration vient-elle avant la demande d'aide ?",
+     "texte": "L'adoration est citée en premier parce qu'elle est le but : c'est pour elle que les humains et les djinns ont été créés (51:56). L'aide d'Allah est le moyen d'y parvenir, car personne ne peut L'adorer comme il faut sans Son soutien. Les savants voient dans ce verset le résumé de toute la religion. La première moitié écarte l'associationnisme : on n'adore rien d'autre qu'Allah. La seconde écarte la prétention de se suffire à soi-même : on reconnaît que toute force vient de Lui. Dans le hadith qudsi, Allah dit d'ailleurs de ce verset qu'il est partagé entre Lui et Son serviteur : l'adoration est pour Allah, et l'aide est pour le serviteur.",
+     "source": "Tafsir Ibn Kathir (1:5) ; As-Sa'di (1:5) ; Sahih Muslim (395), d'après Abû Hurayra."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le croyant demande-t-il encore la guidée ?",
+     "texte": "Le croyant répète cette demande à chaque unité de prière, alors qu'il est déjà musulman. Les savants l'expliquent par deux besoins permanents. D'abord, la guidée a plusieurs degrés : celui qui connaît la vérité a encore besoin de mieux la comprendre, de la mettre en pratique avec sincérité et de faire le bon choix dans chaque situation. Ensuite, le cœur humain peut changer : il a besoin qu'Allah le garde ferme sur le droit chemin jusqu'à la mort. La guidée n'est donc pas acquise une fois pour toutes par nos seuls efforts. C'est un don d'Allah, que l'on demande chaque jour.",
+     "source": "Tafsir Ibn Kathir (1:6) ; As-Sa'di (1:6)."
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont « ceux que Tu as comblés » ?",
+     "texte": "Le Coran s'explique souvent par lui-même. L'expression « ceux que Tu as comblés de Tes grâces » est précisée dans la sourate An-Nisâ' (4:69), qui cite quatre groupes : les prophètes, les véridiques (ceux dont la foi et la sincérité sont complètes), les martyrs et les vertueux. Ils ont en commun de connaître la vérité et de la mettre en pratique. En demandant à suivre leur voie, le croyant ne cherche pas un chemin nouveau : il demande à marcher sur celui des meilleurs serviteurs d'Allah, et le verset 4:69 promet d'être en leur compagnie à qui obéit à Allah et au Messager.",
+     "source": "Coran (4:69) ; Tafsir Ibn Kathir (1:7)."
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux voies à éviter : savoir sans agir, agir sans savoir",
+     "texte": "Le verset met en garde contre deux déviations. La première est de connaître la vérité et de refuser de la suivre : elle attire la colère d'Allah. La seconde est de s'égarer en adorant Allah sans science. Dans un hadith rapporté par 'Adî ibn Hâtim, le Prophète ﷺ a cité les juifs pour la première et les chrétiens pour la seconde. Les savants expliquent que cela vise une attitude religieuse, et non l'origine des gens : 'Adî, à qui ces mots furent adressés, était lui-même chrétien et devint un compagnon. L'avertissement concerne aussi les musulmans : celui qui sait sans agir, ou qui adore sans savoir, tombe dans le même travers. Le Coran rappelle d'ailleurs que les Gens du Livre ne sont pas tous pareils (3:113).",
+     "source": "Jami' at-Tirmidhi (2953, 2954), d'après 'Adî ibn Hâtim, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (1:7) ; Ibn 'Uthaymin, Tafsir de la sourate Al-Fâtiha."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dire « âmîn » après Al-Fâtiha",
+     "texte": "Il est recommandé de dire « âmîn » après avoir récité Al-Fâtiha, dans la prière comme en dehors. Ce mot ne fait pas partie du Coran : il signifie « Ô Allah, exauce ! » et appuie la demande des versets 6 et 7. Le Prophète ﷺ a demandé à ceux qui prient derrière l'imam de dire « âmîn » en même temps que lui, et il a annoncé que celui dont le « âmîn » coïncide avec celui des anges voit ses péchés passés pardonnés. Les écoles juridiques diffèrent seulement sur certains détails, par exemple le dire à voix haute ou à voix basse.",
+     "source": "Sahih al-Bukhari (780) et Sahih Muslim (410), d'après Abû Hurayra ; Tafsir Ibn Kathir (1:7)."
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  }
+ }
+}

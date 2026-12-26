@@ -1,0 +1,194 @@
+{
+ "numero": 91,
+ "nom": "Ash-Shams",
+ "sens": "Le Soleil",
+ "ordre": 26,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ash-Shams occupe la vingt-sixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, tous les savants la considèrent comme mecquoise. Aucune cause de révélation précise n'est connue. Elle s'adresse à des gens qui entendent le message du Prophète ﷺ et le rejettent.\n\nLa sourate avance en trois temps. Elle commence par la plus longue série de serments du Coran : le soleil, la lune, le jour, la nuit, le ciel, la terre et l'âme humaine (91:1-7). Vient ensuite ce que ces serments annoncent : Allah a montré à l'âme le bien et le mal. Celui qui la purifie réussit, celui qui la corrompt se perd (91:8-10). La sourate donne enfin un exemple réel, celui des Thamûd (91:11-15). Ils ont traité leur prophète Sâlih de menteur, tué la chamelle qu'Allah leur avait donnée comme signe, et ils ont été détruits. Quraysh est ainsi avertie : elle traite elle aussi son prophète de menteur.\n\nLe Prophète ﷺ a conseillé cette sourate pour la prière en groupe. Mu'âdh ibn Jabal récitait de très longues sourates, et un homme s'en plaignit. Le Prophète ﷺ lui dit de réciter plutôt des sourates comme Al-A'lâ (87), Ash-Shams ou Al-Layl (92), car il y a derrière lui des personnes âgées, des faibles et des gens occupés.",
+  "sources": "Tafsir al-Qurtubi (91:1) ; Tafsir Ibn Kathir (sourate 91) ; Sahih al-Bukhari (705) et Sahih Muslim (465), d'après Jâbir"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 10,
+   "titre": "Les serments, et l'âme que l'on purifie ou que l'on corrompt"
+  },
+  {
+   "debut": 11,
+   "fin": 15,
+   "titre": "L'exemple des Thamûd et de la chamelle"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une longue suite de serments",
+     "texte": "La sourate enchaîne onze serments avant d'arriver à son message. En arabe, le serment sert à attirer l'attention : plus il est long, plus ce qui suit est important. Ici, tout prépare les versets 9 et 10, qui parlent de la réussite et de la perte de l'âme.\nLe premier serment porte sur le soleil et son « duhâ ». Les anciens expliquent ce mot de plusieurs façons : sa lumière et son éclat pour Mujâhid, sa splendeur pour Qatâda, sa chaleur pour As-Suddi.\nLes serments vont souvent par deux : le soleil et la lune, le jour et la nuit, le ciel et la terre. L'âme aussi a deux chemins.",
+     "source": "Tafsir al-Qurtubi (91:1)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un petit mot, deux lectures",
+     "texte": "Dans les versets 5, 6 et 7, le même petit mot arabe revient : « mâ ». Il peut se comprendre de deux façons.\nPour Mujâhid, il désigne Allah : « par le ciel et Celui qui l'a construit ». Pour Qatâda, il désigne l'action : « par le ciel et sa construction ». Ibn Kathir juge que les deux sens vont ensemble : admirer la construction conduit à Celui qui l'a faite.\nC'est pourquoi vous voyez une différence sur cette page. La traduction suit la première lecture, et le Résumé de l'Exégèse suit la seconde pour ce verset.",
+     "source": "Tafsir Ibn Kathir (91:5)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Chacun reconnaît le bien et le mal",
+     "texte": "Allah a montré à l'âme ce qui la corrompt et ce qui la protège. Le Coran le dit aussi ailleurs : Il a indiqué à l'homme les deux voies (90:10), et le chemin, qu'il soit reconnaissant ou ingrat (76:3).\nCela rejoint un enseignement du Prophète ﷺ : tout enfant naît selon la « fitra », une nature saine, tournée vers son Créateur. Ce sont ensuite ses parents qui lui transmettent une autre religion.\nL'être humain ne part donc pas de rien. Quand il fait le mal, quelque chose en lui le sait. La révélation vient éclairer et compléter cette connaissance.",
+     "source": "Sahih al-Bukhari (1385) et Sahih Muslim (2658), d'après Abû Hurayra ; Coran (76:3 et 90:10)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Si tout est décrété, pourquoi agir ?",
+     "texte": "Deux hommes de la tribu de Muzayna demandèrent au Prophète ﷺ si les actes des gens étaient déjà décrétés. Il répondit que oui, et récita les versets 7 et 8 de cette sourate.\nUn autre hadith complète la réponse. Des compagnons demandèrent s'il fallait alors cesser d'agir. Le Prophète ﷺ leur dit d'agir, car à chacun est facilité ce pour quoi il a été créé, et il récita les versets 92:5-10.\nAllah sait tout et a tout décrété. Mais l'homme ne connaît pas ce décret : il choisit, il agit réellement, et il répond de ses actes.",
+     "source": "Sahih Muslim (2650), d'après 'Imrân ibn Husayn ; Sahih al-Bukhari (4949) et Sahih Muslim (2647), d'après 'Ali"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui purifie l'âme : l'homme ou Allah ?",
+     "texte": "La phrase arabe permet deux lectures.\nSelon la première, celui qui réussit est l'homme qui purifie son âme : il obéit à Allah et s'éloigne des mauvais comportements. C'est la lecture suivie par la traduction et par le Résumé de l'Exégèse.\nSelon la seconde, rapportée d'Ibn 'Abbas, réussit celui dont Allah a purifié l'âme. Al-Baghawi l'explique ainsi : Allah l'a rendue meilleure, l'a lavée de ses péchés et l'a aidée à obéir.\nLes deux se complètent. Le croyant fait l'effort, et c'est Allah qui lui permet d'y arriver.",
+     "source": "Tafsir Ibn Kathir (91:9-10) ; Tafsir al-Baghawi (91:9)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une invocation pour son âme",
+     "texte": "Le Prophète ﷺ faisait lui-même cette demande. Zayd ibn Arqam rapporte son invocation, dont voici le sens : « Ô Allah, accorde à mon âme sa piété et purifie-la : Tu es le meilleur à pouvoir la purifier. Tu es son Protecteur et son Maître. »\nLes mots sont proches de ceux de la sourate : la piété du verset 8, la purification du verset 9.\nOn peut dire cette invocation à tout moment, en français si l'on ne connaît pas l'arabe. Elle rappelle que l'on ne change pas par ses seules forces.",
+     "source": "Sahih Muslim (2722), d'après Zayd ibn Arqam"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Enterrer son âme",
+     "texte": "Le verbe arabe « dassâ » contient une image : cacher, enfouir, comme on enterre une chose dans le sol. Ibn Kathir explique que celui qui agit ainsi étouffe son âme et la rabaisse. Il la détourne de la bonne voie, jusqu'à commettre des péchés et abandonner l'obéissance.\nLe verset 9 utilise l'image contraire. Le verbe « zakkâ » veut dire purifier, et aussi faire grandir, comme une plante. L'un fait pousser son âme vers la lumière, l'autre la met sous terre.\nRien n'est perdu tant que l'on vit : le repentir permet toujours de la faire ressortir.",
+     "source": "Tafsir Ibn Kathir (91:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ traverse la région des Thamûd",
+     "texte": "Les Thamûd et leur prophète Sâlih sont présentés dans la sourate 89. Bien des siècles après eux, le Prophète ﷺ traversa leur région, Al-Hijr, pendant l'expédition de Tabûk.\nIl dit à ses compagnons de n'entrer dans ces demeures qu'en pleurant, de peur de subir le même sort. Puis il se couvrit la tête et pressa sa monture. Les gens avaient pris de l'eau des puits et préparé de la pâte. Il leur ordonna de verser cette eau, de donner la pâte aux chameaux, et de puiser seulement au puits où venait boire la chamelle.\nCes ruines n'étaient pas pour lui un lieu de promenade, mais un avertissement.",
+     "source": "Sahih al-Bukhari (3379 et 3380) et Sahih Muslim (2980 et 2981), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'homme qui se leva pour tuer la chamelle",
+     "texte": "Dans un sermon, le Prophète ﷺ parla de la chamelle et de celui qui la tua. Il récita ce verset, puis décrivit l'homme : puissant, violent, et protégé par son clan. Pour que ses auditeurs se le représentent, il le compara à Abû Zam'a, un homme connu à La Mecque.\nLe hadith ne donne pas son nom. Les exégètes, dont Ibn Kathir, l'appellent Qudâr ibn Sâlif.\nLe Coran l'appelle « le plus misérable ». Aux yeux de son peuple, il était pourtant respecté. Sa position lui faisait croire que rien ne pouvait lui arriver.",
+     "source": "Sahih al-Bukhari (4942) et Sahih Muslim (2855), d'après 'Abdullah ibn Zam'a ; Tafsir Ibn Kathir (91:12)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une annonce faite à 'Ali",
+     "texte": "'Ammâr ibn Yâsir raconte que 'Ali et lui dormaient sous des palmiers, pendant une expédition. Le Prophète ﷺ les réveilla et leur parla des deux hommes les plus misérables : celui des Thamûd qui tua la chamelle, et celui qui frapperait 'Ali à la tête, jusqu'à ce que sa barbe soit mouillée de sang.\nC'est ce qui arriva environ quarante ans après l'Hégire : 'Ali, devenu calife, fut assassiné par Ibn Muljam, un homme du groupe des Kharijites.\nLa chaîne de ce récit a une faiblesse, car deux de ses rapporteurs sont peu connus. Des spécialistes comme Shu'ayb al-Arna'ût le jugent bon (hasan) grâce à d'autres récits qui l'appuient.",
+     "source": "Musnad Ahmad (18321), d'après 'Ammâr ibn Yâsir ; jugé hasan par ses appuis par Al-Arna'ût"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « la chamelle d'Allah » ?",
+     "texte": "Toutes les créatures appartiennent à Allah. Dire « la chamelle d'Allah » est donc une façon de l'honorer, comme on dit « la maison d'Allah » pour la Ka'ba. Elle était un signe, donné aux Thamûd pour confirmer la mission de Sâlih.\nAllah leur imposa une règle simple : l'eau était partagée. La chamelle avait son jour pour boire, et eux avaient le leur (26:155 et 54:28). Il leur était interdit de lui faire du mal.\nC'était une épreuve facile à respecter. Ils ne manquaient pas de preuve, ils ont refusé d'obéir.",
+     "source": "Coran (7:73, 26:155-156 et 54:27-28) ; Tafsir Ibn Kathir (91:13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un seul a frappé, tous sont coupables",
+     "texte": "Un seul homme tua la chamelle : le verset 54:29 dit que les gens appelèrent leur compagnon, et qu'il la tua. Pourtant, ce verset accuse tout le peuple. C'est qu'ils l'avaient encouragé, ou avaient approuvé son geste.\nSâlih leur annonça alors qu'il ne leur restait que trois jours dans leurs maisons (11:65). Allah sauva Sâlih et ceux qui avaient cru avec lui. Un cri terrible saisit les autres, et au matin ils étaient morts chez eux (11:66-67).\nLa leçon dépasse cette histoire : approuver une injustice, c'est déjà y prendre part.",
+     "source": "Coran (11:65-67 et 54:29) ; Tafsir Ibn Kathir (91:14)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui ne craint pas les conséquences ?",
+     "texte": "Le verset ne dit pas clairement de qui il parle, et il y a deux lectures.\nSelon Ibn 'Abbas, Mujâhid et Al-Hasan al-Basri, il s'agit d'Allah. Un roi qui punit un peuple craint toujours une vengeance ou une révolte. Allah, Lui, ne craint rien de personne, et nul ne peut Lui demander de comptes. Ibn Kathir préfère cette lecture, car le verset précédent parle de Lui.\nSelon Ad-Dahhâk et As-Suddi, il s'agit de l'homme qui tua la chamelle : il a agi sans penser aux suites de son acte.",
+     "source": "Tafsir Ibn Kathir (91:15)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

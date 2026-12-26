@@ -1,0 +1,340 @@
+{
+ "numero": 54,
+ "nom": "Al-Qamar",
+ "sens": "La Lune",
+ "ordre": 37,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Qamar occupe la trente-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, la plupart des savants la considèrent comme entièrement mecquoise.\n\nElle s'ouvre sur un événement qui eut lieu à La Mecque, avant l'Hégire. Anas raconte que les Mecquois demandèrent un signe au Prophète ﷺ, et qu'il leur montra la lune fendue. Ibn Mas'ûd raconte que la lune se fendit en deux parties et que le Prophète ﷺ dit : « Soyez témoins. » Des Mecquois refusèrent pourtant de croire et parlèrent de magie (54:2).\n\nLa sourate annonce que l'Heure approche et décrit la sortie des tombes. Elle rappelle ensuite cinq peuples qui ont rejeté les avertissements : le peuple de Nûh, les 'Ad, les Thamûd, le peuple de Lût, puis Pharaon et les siens. La même question revient quatre fois (versets 17, 22, 32 et 40) : le Coran a été rendu facile, qui veut en tirer une leçon ?\n\nElle demande alors aux Mecquois s'ils valent mieux que ces peuples. Elle rappelle que toute chose est créée selon un décret, puis oppose la fin des coupables à celle des pieux. Des années plus tard, le jour de Badr, le Prophète ﷺ récita le verset 45, qui annonce la défaite des mécréants. C'est Ibn 'Abbas qui le rapporte.",
+  "sources": "Tafsir al-Qurtubi (54:1) ; Sahih al-Bukhari (3637), d'après Anas ; Sahih al-Bukhari (3636) et Sahih Muslim (2800), d'après Ibn Mas'ûd ; Sahih al-Bukhari (4875), d'après Ibn 'Abbas"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "L'Heure approche et la lune se fend"
+  },
+  {
+   "debut": 9,
+   "fin": 17,
+   "titre": "Le peuple de Nûh et le déluge"
+  },
+  {
+   "debut": 18,
+   "fin": 22,
+   "titre": "Le châtiment du peuple des 'Ad"
+  },
+  {
+   "debut": 23,
+   "fin": 32,
+   "titre": "Les Thamûd et le cri destructeur"
+  },
+  {
+   "debut": 33,
+   "fin": 42,
+   "titre": "Le peuple de Lût et Pharaon"
+  },
+  {
+   "debut": 43,
+   "fin": 55,
+   "titre": "La fin des coupables et des pieux"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 44,
+   "fin": 46,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine, mais Al-Qurtubi attribue cet avis à Muqâtil et ne le retient pas. De plus, 'Aïcha dit que le verset 46 fut révélé à La Mecque, quand elle était une enfant qui jouait.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (54:1) ; Sahih al-Bukhari (4876), d'après 'Aïcha"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La lune s'est-elle déjà fendue ?",
+     "texte": "Al-Qurtubi rapporte que, pour la majorité des savants, la lune s'est fendue à La Mecque, avant l'Hégire. Plusieurs Compagnons le racontent, dont Ibn Mas'ûd, Anas, Ibn 'Umar et Ibn 'Abbas. Dans le récit d'Anas, on voyait le mont Hirâ' entre les deux parties.\n\nQuelques avis disent autre chose. Pour Al-Hasan, cela arrivera à la fin des temps. D'autres y voient une image. Al-Qurtubi retient que l'événement a eu lieu, car des rapporteurs dignes de confiance l'ont transmis.",
+     "source": "Tafsir al-Qurtubi (54:1) ; Sahih al-Bukhari (3868), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une magie qui passe ?",
+     "texte": "Le mot arabe « mustamirr » a ici deux sens possibles. La traduction du site choisit : une magie qui continue. Pour Mujâhid et Qatâda, il veut dire « qui passe, qui disparaît » : les Mecquois prétendent que ce signe est une illusion sans lendemain.\n\nDans les deux cas, ils voient le signe et refusent d'y croire.",
+     "source": "Tafsir Ibn Kathir (54:2)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Les voyageurs interrogés",
+     "texte": "Il est rapporté que des gens de Quraysh parlèrent de magie, puis décidèrent d'interroger les voyageurs qui arrivaient. Ceux-ci confirmèrent avoir vu la même chose.\n\nCe récit est attribué à Ibn Mas'ûd. At-Tabari et Al-Bayhaqi le transmettent. Il n'a pas le même degré que les récits de Bukhari et Muslim sur la lune fendue.",
+     "source": "Tafsir Ibn Kathir (54:1)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi Nûh demande-t-il de l'aide ?",
+     "texte": "Nûh avait appelé son peuple pendant très longtemps (29:14). Allah lui révéla ensuite que plus personne ne croirait, en dehors de ceux qui avaient déjà cru (11:36).\n\nLa sourate 71 rapporte aussi son invocation contre les mécréants (71:26-27). Nûh s'en remet à Allah, au lieu de se venger lui-même.",
+     "source": "Coran (11:36 ; 29:14 ; 71:26-27)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des planches et des clous",
+     "texte": "Le verset n'emploie pas le mot « arche ». Il décrit le navire par ce qui le compose.\n\nLe mot arabe « dusur » est discuté. Pour Ibn 'Abbas, Sa'îd ibn Jubayr et Qatâda, ce sont les clous : At-Tabari retient cet avis. Pour Mujâhid, ce sont les côtes du navire. Pour 'Ikrima et Al-Hasan, c'est l'avant, qui frappe les vagues.",
+     "source": "Tafsir Ibn Kathir (54:13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "al-aynayn"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel signe est resté ?",
+     "texte": "Les savants ont deux explications. Pour Qatâda, Allah a conservé l'arche de Nûh jusqu'à ce que les premiers musulmans la voient.\n\nIbn Kathir comprend plutôt qu'il s'agit des bateaux en général : chaque navire rappelle comment Allah a sauvé Nûh et les croyants. Il s'appuie sur d'autres versets (36:41-42 et 69:11-12).",
+     "source": "Tafsir Ibn Kathir (54:15) ; Coran (36:41-42 ; 69:11-12)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "En quoi le Coran est-il facile ?",
+     "texte": "Ibn Kathir explique qu'Allah a rendu ses mots faciles et son sens accessible à celui qui le veut. Pour Mujâhid, c'est sa lecture qui est rendue facile. Matar al-Warrâq comprend ainsi la question du verset : y a-t-il quelqu'un qui cherche la science, pour qu'il y soit aidé ?\n\nCette phrase revient quatre fois dans la sourate (versets 17, 22, 32 et 40), à la fin des récits sur Nûh, les 'Ad, les Thamûd et Lût. Chaque histoire est donc racontée pour qu'on en tire une leçon.",
+     "source": "Tafsir Ibn Kathir (54:17) ; Coran (54:17, 22, 32 et 40)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jour porte-t-il malheur ?",
+     "texte": "Le mot arabe « sarsar » désigne un vent très froid, selon Ibn Kathir. Un autre verset précise que ce vent souffla sept nuits et huit jours (69:7).\n\nIbn Kathir explique que ce jour fut néfaste pour eux, c'est-à-dire pour les 'Ad. Il ajoute que leur malheur a continué, car le châtiment de ce monde a rejoint celui de l'au-delà.\n\nLe verset parle du châtiment de ce peuple. Il ne dit pas qu'un jour de la semaine ou du mois porte malheur.",
+     "source": "Tafsir Ibn Kathir (54:19) ; Coran (69:6-7)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des troncs de palmiers arrachés",
+     "texte": "Ibn Kathir explique que le vent soulevait les hommes, puis les jetait au sol, la tête la première. Le Coran compare leurs corps à des troncs de palmiers arrachés. Une autre sourate reprend presque la même image, avec des troncs creux (69:7).\n\nLes 'Ad se vantaient de leur force et demandaient qui était plus fort qu'eux (41:15). Un vent suffit à les détruire.",
+     "source": "Tafsir Ibn Kathir (54:20) ; Coran (41:15 ; 69:7)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même objection à La Mecque",
+     "texte": "Les Thamûd refusent de croire que la révélation soit descendue sur Sâlih plutôt que sur un autre. Les chefs de Quraysh ont fait la même objection au sujet du Prophète ﷺ (38:8).\n\nCe rapprochement aide à comprendre pourquoi cette histoire est racontée aux Mecquois : ils pouvaient y reconnaître leur propre attitude.",
+     "source": "Coran (38:8 ; 54:25)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jour l'eau, un jour le lait",
+     "texte": "L'eau était partagée : un jour pour les gens, un jour pour la chamelle (26:155).\n\nMujâhid explique ainsi la fin du verset : quand la chamelle était absente, les gens venaient prendre l'eau ; quand elle venait, ils prenaient son lait. Selon cette explication, ils profitaient donc aussi de la chamelle.",
+     "source": "Tafsir Ibn Kathir (54:28) ; Coran (26:155)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Comme de l'herbe sèche",
+     "texte": "L'image vient de la vie des éleveurs arabes. Ibn Zayd explique que les Arabes entouraient leurs chameaux et leurs troupeaux d'un enclos fait d'épines sèches. As-Suddî parle de plantes du désert, desséchées puis dispersées par le vent.\n\nDans les deux cas, il s'agit de végétaux secs qui tombent en miettes. Après un seul cri, il ne resta rien de la force des Thamûd.",
+     "source": "Tafsir Ibn Kathir (54:31)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui étaient les hôtes de Lût ?",
+     "texte": "C'étaient des anges, envoyés par Allah. Lût ne le savait pas à leur arrivée, et il s'inquiéta pour eux (11:77). Les gens de la ville accoururent chez lui avec de mauvaises intentions (11:78).\n\nLes visiteurs lui apprirent alors qu'ils étaient des messagers de son Seigneur, et que ces gens ne pourraient pas l'atteindre. Ils lui dirent de partir avec sa famille pendant la nuit (11:81).",
+     "source": "Coran (11:77-81)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Comment ont-ils perdu la vue ?",
+     "texte": "Il est rapporté que l'ange Jibrîl sortit et frappa leurs yeux du bout de son aile. Ibn Kathir raconte ce détail dans son tafsir.\n\nLe Coran dit seulement que ces hommes furent privés de la vue. Il ne précise pas comment : ce détail vient des exégètes.",
+     "source": "Tafsir Ibn Kathir (54:37) ; Coran (54:37)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quels signes Pharaon a-t-il reniés ?",
+     "texte": "Le Coran dit ailleurs que Mûsâ reçut neuf signes évidents (17:101). Parmi les épreuves envoyées aux gens de Pharaon, il cite l'inondation, les sauterelles, les poux, les grenouilles et le sang (7:133). Ils persistèrent dans leur orgueil, puis furent noyés (7:136).\n\nCette sourate parle de Pharaon en deux versets seulement. D'autres sourates racontent son histoire en détail.",
+     "source": "Coran (7:133-136 ; 17:101)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-muqtadir"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question posée à Quraysh",
+     "texte": "Ibn Kathir explique que ce verset s'adresse aux polythéistes de Quraysh. La sourate vient de citer cinq peuples détruits. Elle leur demande donc s'ils valent mieux qu'eux, ou s'ils ont reçu d'Allah un écrit qui les protège du châtiment.\n\nLa réponse attendue est non. Les récits précédents deviennent un avertissement direct.",
+     "source": "Tafsir Ibn Kathir (54:43)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le verset récité à Badr",
+     "texte": "Ibn 'Abbas rapporte que, le jour de Badr, le Prophète ﷺ était sous une tente. Il invoquait Allah et Lui demandait d'accomplir Sa promesse. Abû Bakr lui prit la main et lui dit que cela suffisait. Le Prophète ﷺ sortit alors, vêtu de son armure, en récitant ce verset.\n\nLa sourate est mecquoise pour la plupart des savants. Le verset annonçait donc cette défaite des années à l'avance.",
+     "source": "Sahih al-Bukhari (4875), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (54:1)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une dispute sur le destin",
+     "texte": "Abû Hurayra rapporte que des polythéistes de Quraysh vinrent se disputer avec le Prophète ﷺ au sujet du destin. Les versets 48 et 49 furent alors révélés.\n\nLe mot arabe « qadar » désigne le destin : Allah connaît et a décrété toute chose avant qu'elle n'arrive. L'homme garde pourtant un vrai choix et répond de ses actes, comme l'explique la sourate 81 (81:28-29).",
+     "source": "Sahih Muslim (2656), d'après Abû Hurayra ; Coran (81:28-29)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les petites fautes comptent aussi",
+     "texte": "Ibn Kathir explique que tout est écrit dans les registres, sans oublier aucune action, petite ou grande.\n\nIl cite une parole du Prophète ﷺ à 'Aïcha : il lui dit de prendre garde aux péchés que l'on juge petits, car Allah en demandera compte.",
+     "source": "Tafsir Ibn Kathir (54:53) ; Sunan Ibn Majah (4243), d'après 'Aïcha, authentifié par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une place auprès du Roi",
+     "texte": "Ibn Kathir explique que ce lieu est la demeure où Allah honore les pieux, avec Son agrément et Sa grâce.\n\nIl cite un hadith : ceux qui sont justes seront auprès d'Allah sur des chaires de lumière, à la droite du Tout Miséricordieux, et Ses deux mains sont droites. Ce sont ceux qui sont justes dans leurs jugements, avec leur famille et dans ce dont ils ont la charge.",
+     "source": "Tafsir Ibn Kathir (54:55) ; Sahih Muslim (1827), d'après 'Abdullâh ibn 'Amr"
+    }
+   ],
+   "noms": [
+    "al-maliik",
+    "al-muqtadir"
+   ]
+  }
+ }
+}

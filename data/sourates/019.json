@@ -1,0 +1,722 @@
+{
+ "numero": 19,
+ "nom": "Maryam",
+ "sens": "Marie",
+ "ordre": 44,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Maryam occupe la quarante-quatrième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Fâtir. Al-Qurtubi rapporte que les savants sont d'accord pour la classer comme mecquoise.\n\nSon nom vient de l'histoire de Maryam, la mère de 'Îsâ (Jésus), racontée aux versets 16 à 34. C'est la seule sourate du Coran qui porte le nom d'une femme.\n\nDes musulmans persécutés à La Mecque s'étaient réfugiés en Abyssinie, chez un roi chrétien appelé le Négus. Umm Salama, qui était avec eux, raconte que Quraysh envoya deux hommes pour les ramener. Ja'far ibn Abî Tâlib récita alors au Négus le début de cette sourate. Le Négus pleura, et dit que ces paroles et celles que Mûsâ avait apportées venaient de la même lumière. Il refusa de livrer les musulmans.\n\nLa sourate commence par le récit de Zakariyyâ et de son fils Yahyâ (1 à 15). Elle raconte ensuite l'histoire de Maryam et la naissance de 'Îsâ (16 à 40), puis celle d'Ibrâhîm et de son père (41 à 50). Elle cite d'autres prophètes (51 à 58), puis parle de ceux qui sont venus après eux et de la promesse du Paradis (59 à 65). Viennent ensuite la résurrection (66 à 72) et les réponses aux riches Mecquois qui se moquaient (73 à 87). La sourate se termine par le rejet de l'idée qu'Allah aurait un enfant (88 à 98).\n\nLe nom Ar-Rahmân, « le Tout Miséricordieux », revient souvent dans la sourate. Le verset 58 est un verset de prosternation.",
+  "sources": "Tafsir al-Qurtubi (19:1) ; Tafsir Ibn Kathir (19:1) ; Musnad Ahmad (1740), d'après Umm Salama ; Coran (19:16-34 ; 19:58)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 15,
+   "titre": "Zakariyyâ et la naissance de Yahyâ"
+  },
+  {
+   "debut": 16,
+   "fin": 26,
+   "titre": "Maryam et la naissance de 'Îsâ"
+  },
+  {
+   "debut": 27,
+   "fin": 40,
+   "titre": "'Îsâ parle au berceau"
+  },
+  {
+   "debut": 41,
+   "fin": 50,
+   "titre": "Ibrâhîm et son père"
+  },
+  {
+   "debut": 51,
+   "fin": 58,
+   "titre": "Mûsâ, Ismâ'îl, Idrîs et les autres prophètes"
+  },
+  {
+   "debut": 59,
+   "fin": 65,
+   "titre": "La prière négligée et la promesse du Paradis"
+  },
+  {
+   "debut": 66,
+   "fin": 72,
+   "titre": "La résurrection et le passage au-dessus du Feu"
+  },
+  {
+   "debut": 73,
+   "fin": 87,
+   "titre": "Ceux qui comptent sur leurs richesses"
+  },
+  {
+   "debut": 88,
+   "fin": 98,
+   "titre": "Allah n'a pas d'enfant"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 58,
+   "fin": 58,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine. Mais Al-Qurtubi rapporte que les savants sont d'accord pour dire la sourate mecquoise, sans citer d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 19) ; Tafsir al-Qurtubi (19:1)"
+  },
+  {
+   "debut": 71,
+   "fin": 71,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine. Mais Al-Qurtubi rapporte que les savants sont d'accord pour dire la sourate mecquoise, sans citer d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 19) ; Tafsir al-Qurtubi (19:1)"
+  }
+ ],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui est Zakariyyâ ?",
+     "texte": "Zakariyyâ (Zacharie) est un prophète des Enfants d'Israël. Le Prophète ﷺ a dit qu'il était charpentier : il vivait donc du travail de ses mains.\n\nLe Coran raconte ailleurs que c'est lui qui prit en charge Maryam quand elle était enfant (3:37).\n\nSon histoire prépare celle de Maryam, qui commence au verset 16.",
+     "source": "Sahih Muslim (2379), d'après Abû Hurayra ; Coran (3:37)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi prier en secret ?",
+     "texte": "Ibn Kathir rapporte deux explications. Pour certains, Zakariyyâ ne voulait pas qu'on le juge déraisonnable de demander un enfant à son âge. Pour d'autres, il a prié à voix basse parce qu'Allah aime davantage l'invocation discrète.\n\nQatâda dit à ce sujet qu'Allah connaît le cœur pieux et entend la voix basse.",
+     "source": "Tafsir Ibn Kathir (19:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Hériter de quoi ?",
+     "texte": "Zakariyyâ demande un enfant qui hérite de lui. Les anciens savants expliquent ce mot de plusieurs façons : pour Mujâhid, il s'agit de la science ; pour d'autres, de la prophétie. At-Tabari préfère l'avis qui réunit les biens de Zakariyyâ et la prophétie de la famille de Ya'qûb. La note de la traduction retient la mission de prophète.\n\nAu verset 5, Zakariyyâ dit son inquiétude : que feront ses proches après lui ?",
+     "source": "Tafsir Ibn Kathir (19:6) ; Coran (19:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois jours sans pouvoir parler aux gens",
+     "texte": "Zakariyyâ demande un signe. Pour Ibn 'Abbas, Mujâhid, 'Ikrima et Qatâda, sa langue fut retenue sans qu'il soit malade.\n\nUn autre verset précise qu'il ne parla aux gens que par gestes, et qu'il devait beaucoup évoquer Allah (3:41). Une autre explication dit qu'il pouvait réciter et glorifier Allah, mais pas parler à son peuple.",
+     "source": "Tafsir Ibn Kathir (19:10) ; Coran (3:41)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois moments où l'homme est seul",
+     "texte": "Sufyân ibn 'Uyayna, un ancien savant, explique le choix de ces trois jours. À la naissance, l'homme quitte ce qu'il connaissait. À la mort, il voit des êtres qu'il n'avait jamais vus. À la résurrection, il se trouve dans une foule immense.\n\nAllah a honoré Yahyâ en lui donnant la paix dans ces trois moments. 'Îsâ parle des trois mêmes jours au verset 33.",
+     "source": "Tafsir Ibn Kathir (19:15) ; Coran (19:33)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'Esprit envoyé à Maryam est un ange",
+     "texte": "Le verset parle de « Notre Esprit ». Pour Mujâhid, Ad-Dahhâk, Qatâda et d'autres, il s'agit de l'ange Jibrîl. Ibn Kathir dit que c'est le sens apparent du Coran, et cite un autre passage où Jibrîl est appelé « l'Esprit digne de confiance » (26:193-194).\n\nL'ange prend ici l'apparence d'un homme. Maryam, qui ne le connaît pas, demande la protection d'Allah (19:18).",
+     "source": "Tafsir Ibn Kathir (19:17) ; Coran (26:193-194 ; 19:18)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La détresse de Maryam",
+     "texte": "Selon l'avis le plus connu, cité par Ibn Kathir, la naissance eut lieu à Bethléem, mais il ajoute qu'Allah sait mieux.\n\nIbn Kathir explique que Maryam savait quelle épreuve l'attendait : les gens ne la croiraient pas et l'accuseraient. Sa parole exprime cette détresse. Le Prophète ﷺ a interdit de souhaiter la mort à cause d'un malheur.\n\nMaryam n'est pas laissée seule. Elle reçoit des paroles de réconfort, de l'eau et de la nourriture (19:24-26).",
+     "source": "Tafsir Ibn Kathir (19:23) ; Sahih al-Bukhari (5671) et Sahih Muslim (2680), d'après Anas ; Coran (19:24-26)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui parle à Maryam ?",
+     "texte": "Le verset ne nomme pas la voix. Pour Ibn 'Abbas, Sa'îd ibn Jubayr, Qatâda et d'autres, c'est l'ange Jibrîl, et Ibn Kathir trouve cet avis plus clair. Pour Mujâhid et Al-Hasan, c'est l'enfant, 'Îsâ : c'est l'avis que suit le Résumé de l'Exégèse.\n\nLe verset parle aussi d'un « sariyy ». Pour la plupart des savants cités, ce mot désigne un petit cours d'eau.",
+     "source": "Tafsir Ibn Kathir (19:24) ; Résumé de l'Exégèse (19:24)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jeûne de paroles",
+     "texte": "Le texte arabe emploie le mot « sawm », qui veut dire d'habitude le jeûne. Ibn 'Abbas, Anas, Ad-Dahhâk et Qatâda expliquent qu'il désigne ici le silence. Dans la loi de ce peuple, le jeûne interdisait la nourriture et la parole.\n\nIbn Mas'ûd demanda à un homme qui avait juré de ne parler à personne de reprendre la parole et de saluer les gens. Il expliqua que le silence de Maryam avait une raison : personne ne l'aurait crue.",
+     "source": "Tafsir Ibn Kathir (19:26)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « sœur de Hârûn » ?",
+     "texte": "Des chrétiens de Najrân, une région du sud de l'Arabie, posèrent une question à Al-Mughîra ibn Shu'ba. Mûsâ et son frère Hârûn ont vécu bien avant 'Îsâ : comment Maryam peut-elle être la sœur de Hârûn ?\n\nAl-Mughîra interrogea le Prophète ﷺ. Il répondit que les gens de cette époque portaient les noms des prophètes et des pieux qui les avaient précédés.\n\nIl ne s'agit donc pas du frère de Mûsâ, mais d'un autre homme qui portait ce nom.",
+     "source": "Sahih Muslim (2135), d'après Al-Mughîra ibn Shu'ba ; Tafsir Ibn Kathir (19:28)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ses premiers mots",
+     "texte": "Maryam ne répond pas elle-même : elle montre l'enfant.\n\nLes premiers mots de 'Îsâ sont pour dire qu'il est le serviteur d'Allah. Il dit ensuite qu'il est prophète, et parle de la prière, de l'aumône et de la bonté envers sa mère (19:31-32).\n\nSa parole innocente sa mère. Elle dit aussi dès le début qui il est : un serviteur et un prophète.",
+     "source": "Coran (19:29-32)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des avis opposés sur 'Îsâ",
+     "texte": "Ibn Kathir rapporte de Qatâda que les gens se divisèrent au sujet de 'Îsâ. Certains dirent qu'il était Dieu, d'autres qu'il était Son fils, d'autres qu'il était l'un de trois. D'autres dirent qu'il était le serviteur et le messager d'Allah. D'autres encore l'ont rejeté.\n\nDans un hadith, le Prophète ﷺ donne la croyance de l'islam : attester qu'il n'y a de divinité qu'Allah, que Muhammad est Son serviteur et Son messager, que 'Îsâ est Son serviteur et Son messager, Sa parole envoyée à Maryam et un esprit venant de Lui, et que le Paradis et le Feu sont vrais. Allah fera entrer au Paradis celui qui l'atteste, avec les œuvres qu'il aura faites.\n\n« Sa parole » veut dire que 'Îsâ a été créé, sans père, par la parole « Sois » (19:35). « Un esprit venant de Lui » veut dire un esprit qu'Allah a créé.",
+     "source": "Tafsir Ibn Kathir (19:37) ; Sahih al-Bukhari (3435) et Sahih Muslim (28), d'après 'Ubâda ibn as-Sâmit ; Coran (19:35)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le jour où la mort n'existera plus",
+     "texte": "Le Prophète ﷺ a dit que la mort sera amenée sous la forme d'un bélier. On demandera aux gens du Paradis, puis aux gens du Feu, s'ils la reconnaissent, et ils diront oui. Elle sera alors égorgée.\n\nOn annoncera à chaque groupe qu'il restera pour toujours là où il est, sans mort. Le Prophète ﷺ récita ensuite ce verset.\n\nLe verset avertit les gens tant qu'ils peuvent encore agir.",
+     "source": "Sahih al-Bukhari (4730) et Sahih Muslim (2849), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quatre fois « mon père »",
+     "texte": "Dans le texte arabe, Ibrâhîm commence quatre phrases de suite par « yâ abati », une façon tendre et respectueuse de dire « ô mon père » (versets 42 à 45). Il ne l'insulte pas et ne lui dit pas qu'il est ignorant : il dit qu'il a reçu une science que son père n'a pas eue (19:43). Il dit aussi qu'il a peur pour lui (19:45).\n\nOn peut donc dire la vérité à ses parents tout en gardant le respect.",
+     "source": "Coran (19:42-45)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Répondre à la menace par la paix",
+     "texte": "Son père le menace et le chasse. Ibrâhîm répond « paix sur toi ». Ibn Kathir explique : il l'assure qu'il ne lui fera aucun mal, par respect pour son père.\n\nIl promet aussi de demander pardon à Allah pour lui. Le Coran explique la suite : quand il comprit que son père restait l'ennemi d'Allah, il cessa de le faire (9:114). C'est pourquoi le Coran donne Ibrâhîm en exemple aux croyants, sauf sur ce point (60:4).",
+     "source": "Tafsir Ibn Kathir (19:47) ; Coran (9:114 ; 60:4)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hafi"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un beau souvenir chez les hommes",
+     "texte": "Le texte arabe parle d'une « langue de vérité » élevée. Ibn 'Abbas, As-Suddî et Mâlik ibn Anas expliquent cette expression : c'est la bonne renommée. At-Tabari ajoute que les différentes communautés font l'éloge de ces prophètes.\n\nLe verset 49 explique ce qui précède : Ibrâhîm a quitté les siens pour Allah, et il a reçu une famille de prophètes, Ishâq puis son petit-fils Ya'qûb.",
+     "source": "Tafsir Ibn Kathir (19:50) ; Coran (19:49)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah appelle Mûsâ près de la montagne",
+     "texte": "Al-Baghawi situe la scène : Mûsâ revenait de Madyan (une région au nord-ouest de l'Arabie) quand il vit un feu, et Allah l'appela. At-Tûr est une montagne entre l'Égypte et Madyan. « Du côté droit » veut dire à la droite de Mûsâ.\n\nLe mot « najiyy » désigne celui à qui l'on parle en privé. Ibn 'Abbas dit qu'Allah l'a rapproché et lui a fait entendre Sa parole.",
+     "source": "Tafsir al-Baghawi (19:52)"
+    }
+   ],
+   "noms": [
+    "an-nida",
+    "al-kalam"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La plus belle demande pour un frère",
+     "texte": "Mûsâ avait demandé à Allah que son frère Hârûn l'aide dans sa mission (28:34). Ibn Kathir explique que la prophétie de Hârûn est la réponse à cette demande.\n\nIl cite un ancien savant : personne, dans ce monde, n'a fait pour un autre une demande plus grande que celle de Mûsâ pour son frère.",
+     "source": "Tafsir Ibn Kathir (19:53) ; Coran (28:34)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un homme qui tient parole",
+     "texte": "Ibn Jurayj, un ancien savant, dit qu'Ismâ'îl n'a jamais fait une promesse à Allah sans la tenir. D'autres savants relient cet éloge à une parole précise : il avait promis à son père d'être patient dans l'épreuve (37:102), et il le fut.\n\nIsmâ'îl est l'ancêtre des Arabes du Hijâz, la région de La Mecque : les Mecquois entendaient donc parler de leur propre ancêtre.",
+     "source": "Tafsir Ibn Kathir (19:54) ; Coran (37:102)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "ar-rida"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un rang élevé ou un lieu élevé ?",
+     "texte": "L'expression arabe peut parler d'un rang ou d'un lieu. Certains savants comprennent le rang de prophète : c'est l'avis que suit le Résumé de l'Exégèse.\n\nD'autres comprennent un lieu élevé. Anas rapporte que le Prophète ﷺ, lors de son ascension au ciel, a vu Idrîs au quatrième ciel.\n\nLe Coran et ce hadith ne racontent pas comment Idrîs y a été élevé.",
+     "source": "Sunan at-Tirmidhi (3157) et Sahih Muslim (162), d'après Anas ; Résumé de l'Exégèse (19:57)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une même famille de prophètes",
+     "texte": "As-Suddî et At-Tabari relient chaque groupe du verset à des prophètes de la sourate. De la descendance d'Âdam : Idrîs. De ceux portés avec Nûh : Ibrâhîm. De la descendance d'Ibrâhîm : Ishâq, Ya'qûb et Ismâ'îl. De la descendance d'Israël, c'est-à-dire Ya'qûb : Mûsâ, Hârûn, Zakariyyâ, Yahyâ et 'Îsâ.\n\nLes savants sont d'accord : il est prescrit de se prosterner à la lecture de ce verset, pour suivre l'exemple des prophètes.",
+     "source": "Tafsir Ibn Kathir (19:58)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire négliger la prière ?",
+     "texte": "Les anciens savants ont deux avis. Pour certains, ces gens ont abandonné la prière : c'est l'avis que préfère At-Tabari. Pour Ibn Mas'ûd, Masrûq et 'Umar ibn 'Abd al-'Azîz, ils la faisaient encore, mais ils laissaient passer son heure.\n\nLe mot « ghayy », à la fin du verset, a plusieurs explications. Pour Ibn 'Abbas, c'est une perte. Pour Ibn Mas'ûd, c'est une vallée du Feu.\n\nLe verset 60 rappelle que la porte du repentir reste ouverte.",
+     "source": "Tafsir Ibn Kathir (19:59) ; Coran (19:60)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Matin et soir, sans nuit",
+     "texte": "Al-Baghawi rapporte l'explication des exégètes : au Paradis, il n'y a pas de nuit. Ses habitants sont toujours dans la lumière. Leur nourriture leur vient à un rythme comparable à celui du matin et du soir dans ce monde.\n\nAl-Hasan al-Basrî explique le choix de ces mots. Pour les Arabes, la vie la plus agréable était d'avoir un repas le matin et un repas le soir. Allah leur parle donc du Paradis avec ce qu'ils connaissent.",
+     "source": "Tafsir al-Baghawi (19:62) ; Tafsir at-Tabari (19:62)"
+    }
+   ],
+   "noms": []
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi ne viens-tu pas plus souvent ?",
+     "texte": "Ibn 'Abbas raconte que le Prophète ﷺ demanda à Jibrîl ce qui l'empêchait de lui rendre visite plus souvent. Ce verset fut alors révélé : les anges ne descendent que sur l'ordre d'Allah. C'est pour cela que le verset change de sujet : ici, ce sont les anges qui parlent.\n\nIbn Kathir rapproche la fin du verset de la sourate 93 (93:3) : Allah n'a pas oublié Son Prophète ﷺ.",
+     "source": "Sahih al-Bukhari (4731), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (19:64) ; Coran (93:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Personne ne Lui ressemble",
+     "texte": "Le mot arabe « samiyy » peut vouloir dire celui qui porte le même nom, ou celui qui est semblable. Ibn 'Abbas, Mujâhid, Sa'îd ibn Jubayr et Qatâda comprennent : connais-tu quelqu'un qui Lui ressemble ? Dans un autre avis rapporté d'Ibn 'Abbas, le sens est que personne d'autre ne porte le nom Ar-Rahmân.\n\nLe même mot est employé pour Yahyâ au verset 7. La traduction le comprend ainsi : personne avant lui n'avait porté ce nom.",
+     "source": "Tafsir Ibn Kathir (19:65) ; Coran (19:7)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La réponse est dans notre propre naissance",
+     "texte": "L'homme du verset 66 trouve impossible de revivre après la mort. La réponse est simple : avant de naître, il n'était rien.\n\nIbn Kathir cite un autre verset : recommencer la création est encore plus facile pour Allah (30:27).\n\nUn hadith sur le même sujet est présenté à la sourate 112 (112:3).",
+     "source": "Tafsir Ibn Kathir (19:67) ; Coran (19:66 ; 30:27 ; 112:3)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Passer par le Feu ou au-dessus ?",
+     "texte": "Le mot arabe « wârid » a été compris de deux façons. Pour Ibn 'Abbas, tous y entreront, puis les pieux seront sauvés. Pour Qatâda, il s'agit de passer au-dessus. 'Abd ar-Rahmân ibn Zayd précise que les croyants passeront sur le Pont dressé au-dessus du Feu : c'est l'avis que suit le Résumé de l'Exégèse.\n\nLe Prophète ﷺ dit un jour que ceux qui lui avaient prêté serment sous l'arbre, à Al-Hudaybiya, n'entreraient pas au Feu, si Allah le veut. Son épouse Hafsa cita alors ce verset. Il lui répondit par le verset suivant : Allah sauvera ceux qui Le craignaient (19:72).\n\nCe verset se lit donc avec celui qui le suit.",
+     "source": "Tafsir Ibn Kathir (19:71) ; Résumé de l'Exégèse (19:71) ; Sahih Muslim (2496), d'après Umm Mubashshir ; Coran (19:72)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Juger la vérité à la richesse",
+     "texte": "Le mot arabe « nadiyy » désigne le lieu où les hommes se réunissent pour parler. Ibn Kathir explique la moquerie des Mecquois : leurs assemblées étaient belles et pleines de monde, alors que les croyants se cachaient dans la maison d'Al-Arqam et dans d'autres maisons. Ils en concluaient qu'ils avaient raison.\n\nIbn Kathir rapproche cette attitude de celle du peuple de Nûh, qui refusait de croire parce que des gens de basse condition le suivaient (26:111).\n\nLe nombre et la richesse ne prouvent pas qu'on a raison.",
+     "source": "Tafsir Ibn Kathir (19:73) ; Coran (26:111)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La dette du forgeron",
+     "texte": "Khabbâb ibn al-Aratt était forgeron à La Mecque. Al-'Âs ibn Wâ'il, un notable, lui devait de l'argent. Khabbâb vint le réclamer. Al-'Âs refusa de payer tant qu'il ne renierait pas le Prophète ﷺ. Khabbâb répondit qu'il ne le renierait pas, pas avant qu'Al-'Âs ne meure et ne soit ressuscité. C'était une façon de dire : jamais.\n\nAl-'Âs se moqua : s'il était ressuscité, il aurait là-bas des biens et des enfants, et il le paierait à ce moment-là. Ces versets furent révélés à ce sujet.\n\nLe verset 80 répond : il viendra seul, sans biens ni enfants.",
+     "source": "Sahih al-Bukhari (2091) et Sahih Muslim (2795), d'après Khabbâb ; Coran (19:80)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des invités d'honneur",
+     "texte": "Ibn Kathir explique le mot « wafd » : une délégation qui arrive sur des montures, et non à pied. Les gens pieux seront donc reçus avec honneur par le Tout Miséricordieux.\n\nLe verset 86 emploie un autre mot pour les coupables, « wird ». Ibn 'Abbas, Mujâhid, Al-Hasan et Qatâda l'expliquent : des gens assoiffés.\n\nDeux mots suffisent à montrer la différence entre les deux groupes.",
+     "source": "Tafsir Ibn Kathir (19:85-86)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "87": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est cet engagement ?",
+     "texte": "L'intercession, c'est demander à Allah le bien d'une autre personne, le Jour du Jugement. Le verset parle de ceux qui ont pris un engagement auprès d'Allah. Ibn 'Abbas l'explique : c'est l'attestation qu'il n'y a de divinité qu'Allah. Ibn Kathir ajoute : en respectant ce qu'elle demande.\n\nLes versets 81 et 82 montrent l'inverse : les polythéistes comptaient sur leurs idoles, mais elles les renieront.",
+     "source": "Tafsir Ibn Kathir (19:87) ; Coran (19:81-82)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entendre cela, et continuer à donner",
+     "texte": "Le Prophète ﷺ a dit que personne n'est plus patient qu'Allah face aux paroles blessantes qu'Il entend : des gens Lui attribuent un enfant, et pourtant Il leur donne la santé et leur nourriture.\n\nLes croyances visées par ce verset sont présentées à la sourate 112 (112:3).\n\nLe verset est sévère envers cette parole, et le hadith montre qu'Allah laisse aux gens le temps de revenir à Lui.",
+     "source": "Sahih al-Bukhari (7378) et Sahih Muslim (2804), d'après Abû Mûsâ al-Ash'arî ; Coran (112:3)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "90": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La création réagit",
+     "texte": "Ibn 'Abbas explique que les cieux, la terre et les montagnes s'effraient de cette parole, au point de presque disparaître, à cause de la grandeur d'Allah.\n\nCes créatures immenses reconnaissent la grandeur de leur Créateur, alors que des hommes parlent sans mesurer leurs paroles.",
+     "source": "Tafsir Ibn Kathir (19:90)"
+    }
+   ],
+   "noms": []
+  },
+  "91": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "92": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "93": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aimé au ciel, puis sur la terre",
+     "texte": "Le Prophète ﷺ a dit que, quand Allah aime un serviteur, Il appelle Jibrîl et lui dit de l'aimer. Jibrîl l'aime, puis l'annonce aux habitants du ciel, qui l'aiment à leur tour. Ce serviteur est ensuite bien accueilli sur la terre.\n\nSa'îd ibn Jubayr explique le verset : Allah les aime et les fait aimer des croyants.\n\nCet amour vient de la foi et des bonnes œuvres, et non de la recherche de la célébrité.",
+     "source": "Sahih al-Bukhari (3209) et Sahih Muslim (2637), d'après Abû Hurayra ; Tafsir Ibn Kathir (19:96)"
+    }
+   ],
+   "noms": [
+    "ar-rahman",
+    "al-mahabba"
+   ]
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pas même un murmure",
+     "texte": "Le dernier mot de la sourate est « rikz ». Ibn 'Abbas et d'autres l'expliquent par « un son ». Ibn Kathir précise qu'à l'origine, il s'agit d'un son très faible.\n\nAux versets 73 et 74, les Mecquois étaient fiers de leurs assemblées pleines de monde. Des peuples plus riches qu'eux ont disparu, et on n'entend plus rien d'eux.",
+     "source": "Tafsir Ibn Kathir (19:98) ; Coran (19:73-74)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "48": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "76": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

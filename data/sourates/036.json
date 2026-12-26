@@ -1,0 +1,553 @@
+{
+ "numero": 36,
+ "nom": "Yâ-Sîn",
+ "sens": "Yâ-Sîn",
+ "ordre": 41,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Yâ-Sîn occupe la quarante et unième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Jinn. Al-Qurtubi dit qu'elle est mecquoise de l'avis de tous.\n\nElle porte le nom des deux lettres arabes qui l'ouvrent, yâ' et sîn. Comme pour les autres lettres isolées, les savants en ont donné plusieurs explications.\n\nDes Mecquois refusent de croire au Prophète ﷺ. Ils le traitent de poète (36:69) et nient la résurrection (36:78). La sourate répond à ces refus.\n\nElle affirme d'abord que le Prophète ﷺ est bien un messager (1 à 12), puis donne l'exemple d'une cité qui rejette ses messagers (13 à 32). Elle montre les signes d'Allah dans la terre, la nuit, le soleil, la lune et les bateaux (33 à 44). Elle parle ensuite du refus des Mecquois et du Jour de la résurrection (45 à 68). Enfin, elle rappelle que le Coran n'est pas de la poésie, et que Celui qui a créé la première fois peut redonner la vie (69 à 83).\n\nCette sourate est très récitée par les musulmans. Il est rapporté que le Prophète ﷺ l'a appelée « le cœur du Coran » et qu'il a demandé de la réciter auprès des mourants. Les spécialistes jugent ces deux hadiths faibles. La réciter reste un bien, comme pour tout le Coran.",
+  "sources": "Tafsir al-Qurtubi (36:1) ; Coran (36:69 ; 36:78) ; Sunan at-Tirmidhi (2887, faible), d'après Anas ; Sunan Abî Dâwud (3121, faible), d'après Ma'qil ibn Yasâr"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 12,
+   "titre": "La mission du Prophète ﷺ et l'avertissement"
+  },
+  {
+   "debut": 13,
+   "fin": 19,
+   "titre": "Une cité rejette ses messagers"
+  },
+  {
+   "debut": 20,
+   "fin": 32,
+   "titre": "Le croyant de la cité et les négateurs"
+  },
+  {
+   "debut": 33,
+   "fin": 44,
+   "titre": "Les signes d'Allah dans la création"
+  },
+  {
+   "debut": 45,
+   "fin": 54,
+   "titre": "Le refus des Mecquois et la résurrection"
+  },
+  {
+   "debut": 55,
+   "fin": 68,
+   "titre": "Les gens du Paradis et de l'Enfer"
+  },
+  {
+   "debut": 69,
+   "fin": 76,
+   "titre": "Le Coran n'est pas de la poésie"
+  },
+  {
+   "debut": 77,
+   "fin": 83,
+   "titre": "Celui qui a créé peut ressusciter"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 45,
+   "fin": 45,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine. Mais Al-Qurtubi dit que la sourate est mecquoise de l'avis de tous, et il ne cite pas ce verset parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien d'Al-Azhar (1924) ; Tafsir al-Qurtubi (36:1)"
+  }
+ ],
+ "versets": {
+  "5": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un message pour les Arabes seulement ?",
+     "texte": "Ibn Kathir explique que ce peuple sans avertisseur désigne les Arabes. Il précise que les citer n'exclut pas les autres : le Prophète ﷺ est envoyé à tous les hommes, comme le dit la sourate 7 (7:158).\n\nSon message commence par son peuple, puis s'adresse à tous.",
+     "source": "Tafsir Ibn Kathir (36:6) ; Coran (7:158)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'image des carcans",
+     "texte": "Ibn Kathir explique que c'est une image : ces gens ressemblent à un homme dont les mains sont attachées au cou, et qui garde la tête levée. Pour Ibn 'Abbas, dans une version, leurs mains ne peuvent plus se tendre vers le bien. Mujâhid dit de même qu'ils sont empêchés de faire tout bien.\n\nCe blocage répond à leur refus : ils ont d'abord rejeté la vérité.",
+     "source": "Tafsir Ibn Kathir (36:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Récité la nuit du départ de La Mecque",
+     "texte": "Il est rapporté que des hommes de Quraysh, dont Abû Jahl, attendaient la nuit devant la maison du Prophète ﷺ pour le tuer. Il sortit en récitant les premiers versets de cette sourate, jusqu'à celui-ci, et jeta de la terre sur leurs têtes. Ils ne le virent pas.\n\nCe récit vient du biographe Ibn Ishâq. La sourate avait été révélée avant cette nuit : le Prophète ﷺ la récite, elle ne descend pas à ce moment-là.",
+     "source": "Tafsir Ibn Kathir (36:9), d'après Ibn Ishâq"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des œuvres qui continuent après nous",
+     "texte": "Le Prophète ﷺ a dit que celui qui lance une bonne pratique en islam a sa récompense, et celle de tous ceux qui la suivent après lui, sans que leur propre récompense diminue. De même, celui qui lance une mauvaise pratique en porte la charge, avec celle de ceux qui la suivent.\n\nIl l'a dit après qu'un homme eut donné le premier une aumône pour des gens pauvres, et que les autres l'eurent imité.",
+     "source": "Sahih Muslim (1017), d'après Jarîr ibn 'Abdillâh"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chaque pas vers la mosquée est écrit",
+     "texte": "À Médine, la tribu des Banû Salima voulait déménager pour se rapprocher de la mosquée. Le Prophète ﷺ leur dit de rester chez eux : leurs pas étaient écrits.\n\nCertains récits disent que ce verset fut révélé à cette occasion. Ibn Kathir trouve cela étrange, car toute la sourate est mecquoise. Le hadith de Jâbir, lui, ne parle pas de révélation.",
+     "source": "Sahih Muslim (665), d'après Jâbir ibn 'Abdillâh ; Tafsir Ibn Kathir (36:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Quelle est cette cité ?",
+     "texte": "Il est rapporté que cette cité serait Antioche, une ville ancienne située aujourd'hui en Turquie. Beaucoup d'exégètes, dont 'Ikrima et Qatâda, le disent, et la note de la traduction suit cet avis.\n\nIbn Kathir en doute pour deux raisons. Antioche est connue pour avoir vite accepté les envoyés de 'Îsâ (Jésus), et aucun récit ne dit qu'elle fut détruite ainsi. Il pense plutôt à une autre cité, et dit qu'Allah sait mieux.\n\nLe Coran ne nomme pas la cité : la leçon compte plus que le lieu.",
+     "source": "Tafsir Ibn Kathir (36:13 et 36:29)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un reproche connu à La Mecque",
+     "texte": "Les habitants reprochent aux messagers d'être des hommes comme eux. Les Mecquois disent la même chose du Prophète ﷺ (21:3). Le peuple de Nûh l'avait déjà dit (7:63).\n\nCet exemple montre aux Mecquois à qui ils ressemblent. Il rappelle aussi au Prophète ﷺ qu'il n'est pas le premier à être rejeté.",
+     "source": "Coran (36:15 ; 21:3 ; 7:63)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Leur malheur vient d'eux-mêmes",
+     "texte": "Les habitants accusent les messagers de porter malheur. Qatâda explique la réponse : ce sont vos actes qui sont avec vous.\n\nIbn Kathir rapproche ce passage de deux autres peuples. Les gens de Pharaon accusèrent Mûsâ (7:131), et les Thamûd accusèrent Sâlih (27:47). Le mot arabe est expliqué au verset 7:131.",
+     "source": "Tafsir Ibn Kathir (36:19) ; Coran (7:131 ; 27:47)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Qui est cet homme ?",
+     "texte": "Il est rapporté que cet homme s'appelait Habîb. Les récits anciens ne sont pas d'accord sur son métier.\n\nLe Coran ne donne pas son nom. Il retient trois choses : il vient du bout de la ville, il se presse, et il prend la parole pour défendre les messagers. Le Coran ne le présente ni comme un chef ni comme un messager : il agit selon ce qu'il sait.",
+     "source": "Tafsir Ibn Kathir (36:20) ; Coran (36:20-25)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une façon douce de conseiller",
+     "texte": "L'homme ne demande pas d'abord à son peuple pourquoi il n'adore pas Allah. Il parle de lui-même : pourquoi n'adorerait-il pas Celui qui l'a créé ? Puis il s'adresse à eux, en leur rappelant qu'ils retourneront à Allah.\n\nCette manière de parler invite à réfléchir sans humilier.",
+     "source": "Coran (36:22-25)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il conseille son peuple, même après sa mort",
+     "texte": "Ibn 'Abbas remarque que cet homme a conseillé son peuple pendant sa vie, en l'appelant à suivre les messagers, puis après sa mort, en souhaitant qu'il sache comment Allah l'avait honoré. Qatâda en tire une leçon : le croyant est sincère envers les autres, il ne les trompe pas.\n\nL'homme ne demande pas vengeance contre ceux qui l'ont tué.",
+     "source": "Tafsir Ibn Kathir (36:26-27)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De qui vient ce regret ?",
+     "texte": "Pour Ibn 'Abbas, l'expression arabe veut dire : malheur aux serviteurs. Pour Qatâda, elle parle du regret des hommes envers eux-mêmes, pour avoir négligé l'ordre d'Allah. Ibn Kathir explique que ce regret viendra au Jour de la résurrection, quand ils verront le châtiment.\n\nLa traduction du site suit le premier sens, et sa note en signale un autre.",
+     "source": "Tafsir Ibn Kathir (36:30)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse à ceux qui nient la résurrection",
+     "texte": "Le verset 32 annonce que tous comparaîtront devant Allah. Le verset 33 en donne aussitôt une preuve visible : la terre morte reprend vie.\n\nÀ la fin de la sourate, un homme demande qui peut redonner vie à des os (36:78). La réponse est déjà ici. La sourate 50 utilise la même comparaison (50:11).",
+     "source": "Coran (36:32-33 ; 36:78 ; 50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Où va le soleil ?",
+     "texte": "Au coucher du soleil, le Prophète ﷺ demanda à Abû Dharr s'il savait où il allait. Puis il lui dit que le soleil va se prosterner sous le Trône, et il cita ce verset. Nous croyons à cette prosternation parce que le Prophète ﷺ l'a annoncée, même si nous ne la voyons pas.\n\nIbn Kathir donne aussi un autre sens au mot arabe : un terme dans le temps, le Jour où sa course s'arrêtera. Qatâda le comprend ainsi.",
+     "source": "Sahih al-Bukhari (4802) et Sahih Muslim (159), d'après Abû Dharr ; Tafsir Ibn Kathir (36:38)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une image prise dans les palmeraies",
+     "texte": "Le mot arabe « 'urjûn » désigne, pour Ibn 'Abbas, la base de la grappe de dattes. Mujâhid parle de la grappe desséchée. En vieillissant, cette tige devient mince et courbée.\n\nIbn Kathir explique que la lune commence fine, grandit jusqu'à la quatorzième nuit, puis diminue jusqu'à lui ressembler. Les Arabes connaissaient bien les palmiers : l'image leur était familière.",
+     "source": "Tafsir Ibn Kathir (36:39)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des bateaux ou des chameaux ?",
+     "texte": "Le texte arabe parle de choses semblables à l'Arche, que les hommes montent. Pour Qatâda et Ad-Dahhâk, ce sont des bateaux. Selon un avis rapporté d'Ibn 'Abbas, ce sont les chameaux, qui traversent le désert comme les bateaux traversent la mer.\n\nLa traduction du site choisit les bateaux.",
+     "source": "Tafsir al-Baghawi (36:42)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une excuse pour ne pas donner",
+     "texte": "Ibn Kathir explique que les croyants demandaient aux mécréants de dépenser pour des musulmans pauvres. Ils répondaient que, si Allah l'avait voulu, Il aurait Lui-même enrichi et nourri ces pauvres. Ils prétendaient ainsi suivre la volonté d'Allah.\n\nLeur raisonnement est faux. La richesse et la pauvreté sont une épreuve, et la volonté d'Allah n'est pas une excuse pour désobéir à Son ordre.",
+     "source": "Tafsir Ibn Kathir (36:47)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Surpris au milieu de leurs occupations",
+     "texte": "Le Prophète ﷺ donne des exemples. L'Heure viendra alors que deux hommes auront déplié un tissu entre eux : ils ne finiront pas leur vente et ne le replieront pas. Un homme aura trait sa chamelle et ne boira pas le lait. Un autre aura levé sa bouchée vers sa bouche et ne la mangera pas.\n\nCe ne sera pas le moment de commencer à se préparer.",
+     "source": "Sahih al-Bukhari (6506), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entre les deux souffles",
+     "texte": "Le Prophète ﷺ a dit qu'il y a quarante entre les deux souffles dans la Corne. On demanda à Abû Hurayra s'il s'agissait de jours, de mois ou d'années : il refusa de préciser.\n\nEnsuite, Allah fera descendre de l'eau du ciel, et les hommes pousseront comme poussent les plantes. Tout le corps se décompose, sauf un petit os au bas du dos, à partir duquel il sera reconstitué.",
+     "source": "Sahih al-Bukhari (4935) et Sahih Muslim (2955), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Dormaient-ils vraiment dans leurs tombes ?",
+     "texte": "Ibn Kathir explique que ce mot, « sommeil », ne nie pas le châtiment de la tombe : il leur paraîtra léger à côté de ce qui les attend. Qatâda parle d'un sommeil entre les deux souffles.\n\nQui dit ensuite que les messagers avaient raison ? Pour plusieurs anciens, ce sont les croyants. Pour Al-Hasan, ce sont les anges. Ibn Kathir dit que ces deux avis peuvent se réunir.",
+     "source": "Tafsir Ibn Kathir (36:52)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trop heureux pour penser à autre chose",
+     "texte": "Le mot arabe « shughul » veut dire une occupation. Mujâhid et Qatâda expliquent que les gens du Paradis sont dans un bonheur qui les occupe entièrement. Pour Ibn 'Abbas, le mot « fâkihûn » veut dire joyeux.\n\nSur terre, une occupation fatigue ; là-bas, elle est une joie.",
+     "source": "Tafsir Ibn Kathir (36:55)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le salut d'Allah aux gens du Paradis",
+     "texte": "Ce salut est une parole d'Allah Lui-même, adressée aux gens du Paradis. Ibn Kathir rapproche ce verset d'un autre, où les croyants sont accueillis par le mot « paix » le jour où ils rencontrent leur Seigneur (33:44).\n\n« Salâm » est aussi le salut des musulmans entre eux. Il signifie la paix et la sécurité.",
+     "source": "Tafsir Ibn Kathir (36:58) ; Coran (33:44)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-kalam",
+    "ar-rahim"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on adorer Satan sans se prosterner devant lui ?",
+     "texte": "Peu de gens disent adorer Satan. Le Résumé de l'Exégèse explique ce mot par l'obéissance : le suivre dans la mécréance et le péché. Le verset 62 rappelle qu'il a égaré beaucoup de monde. La sourate 7 raconte comment il a trompé Âdam et son épouse (7:20-22).\n\nL'ordre d'adorer Allah seul, au verset 61, concerne donc aussi l'obéissance.",
+     "source": "Résumé de l'Exégèse (36:60) ; Coran (36:61-62 ; 7:20-22)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trahi par ses propres membres",
+     "texte": "Le Prophète ﷺ rit un jour en pensant au dialogue d'un homme avec son Seigneur. L'homme dira qu'il n'accepte contre lui qu'un témoin venu de lui-même. On scellera alors sa bouche, et on dira à ses membres de parler. Ils raconteront ses actes.\n\nQuand il pourra de nouveau parler, il leur fera des reproches : c'est pour eux qu'il se défendait. La sourate 75 parle aussi du témoignage contre soi-même (75:14).",
+     "source": "Sahih Muslim (2969), d'après Anas ; Coran (75:14)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi l'accuser d'être poète ?",
+     "texte": "Les Arabes connaissaient bien la poésie. En traitant le Prophète ﷺ de poète, des Mecquois voulaient présenter le Coran comme une parole humaine.\n\nIbn Kathir explique qu'il ne composait pas de poésie : ce n'était pas dans sa nature. Quand il citait un vers, il lui arrivait d'en changer l'ordre. Ceux qui le connaissaient savaient donc que l'accusation était fausse.",
+     "source": "Tafsir Ibn Kathir (36:69) ; Coran (36:69)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase rimée à la bataille de Hunayn",
+     "texte": "Des années plus tard, à Hunayn, des musulmans reculèrent. Le Prophète ﷺ resta face à l'ennemi, sur sa mule blanche, en disant qu'il était vraiment le Prophète et le petit-fils de 'Abd al-Muttalib. En arabe, cette phrase a le rythme d'un vers. Ibn Kathir explique qu'elle lui est venue sans intention de composer un poème.\n\nLa poésie n'est pas interdite en elle-même : le Prophète ﷺ a dit que certains poèmes contiennent de la sagesse.",
+     "source": "Sahih al-Bukhari (2864) et Sahih Muslim (1776), d'après Al-Barâ' ibn 'Âzib ; Sahih al-Bukhari (6145), d'après Ubayy ibn Ka'b ; Tafsir Ibn Kathir (36:69)"
+    }
+   ],
+   "noms": []
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des animaux plus forts que nous",
+     "texte": "Un chameau est bien plus fort qu'un homme, et pourtant il se laisse conduire. Les versets 71 à 73 rappellent que cette obéissance est un bienfait d'Allah : transport, nourriture et boisson. Pour des Mecquois qui vivaient du commerce des caravanes, l'exemple était très concret.\n\nLe verset 73 demande donc la reconnaissance.",
+     "source": "Coran (36:71-73)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui défend qui ?",
+     "texte": "Pour Qatâda et Al-Hasan al-Basrî, ce sont les polythéistes qui défendent leurs idoles dans ce monde, alors qu'elles ne leur apportent aucun bien. Ibn Kathir juge cet avis bon. Pour Mujâhid, il s'agit du Jour du jugement : les idoles seront amenées quand on jugera ceux qui les adoraient, ce qui augmentera leur tristesse.\n\nDans le premier avis, tout est renversé : ils cherchaient une protection, et ce sont eux qui protègent des statues.",
+     "source": "Tafsir Ibn Kathir (36:75)"
+    }
+   ],
+   "noms": []
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'homme qui écrasa un os",
+     "texte": "Ibn 'Abbas raconte qu'Al-'As ibn Wâ'il, un notable de La Mecque, vint voir le Prophète ﷺ avec un vieil os. Il l'écrasa et demanda si Allah ressusciterait cela. Le Prophète ﷺ répondit que oui : Allah le fera mourir, le ressuscitera, puis le fera entrer en Enfer. Les versets 77 à 83 furent alors révélés.\n\nD'autres récits, cités par Al-Baghawi, nomment Ubayy ibn Khalaf. La réponse vaut pour tous ceux qui nient la résurrection.",
+     "source": "Al-Mustadrak d'Al-Hâkim (3606), qui le juge authentique, d'après Ibn 'Abbas ; Tafsir al-Baghawi (36:77)"
+    }
+   ],
+   "noms": []
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'homme qui voulait disparaître",
+     "texte": "Le Prophète ﷺ raconte qu'un homme d'un peuple ancien avait commis beaucoup de péchés. Avant de mourir, il demanda à ses fils de le brûler, de le broyer et de disperser ses restes dans le vent et la mer, car il craignait le châtiment. Allah ordonna à la terre de rendre ce qu'elle avait pris, et l'homme fut debout. Allah lui demanda pourquoi il avait fait cela. Il répondit : par crainte de Toi. Allah lui pardonna.\n\nAucun reste, même dispersé, n'échappe à Celui qui connaît toute Sa création. Cet homme fut pardonné pour sa crainte d'Allah, pas pour cette demande : l'islam demande d'enterrer les morts.",
+     "source": "Sahih al-Bukhari (3481) et Sahih Muslim (2756), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Du feu avec du bois vert",
+     "texte": "Ibn Kathir cite deux arbres du Hijâz (l'ouest de l'Arabie), le markh et le 'afâr. On frottait leurs branches vertes l'une contre l'autre, et le feu en sortait. Les Mecquois connaissaient donc cet exemple.\n\nCelui qui fait sortir le feu d'un bois humide peut faire sortir la vie de la mort.",
+     "source": "Tafsir Ibn Kathir (36:80)"
+    }
+   ],
+   "noms": []
+  },
+  "81": {
+   "interet": [],
+   "noms": [
+    "al-khallaq",
+    "al-alim"
+   ]
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une seule parole suffit",
+     "texte": "La sourate se termine sur la puissance d'Allah : quand Il veut une chose, Il lui dit d'être, et elle est. Créer la première fois ou ressusciter ne Lui demande aucun effort. La sourate 50 dit de même que la création des cieux et de la terre ne L'a pas fatigué (50:38).\n\nVoilà la réponse à celui qui demandait, au verset 78, qui redonnerait vie aux os.",
+     "source": "Coran (36:78 ; 36:82-83 ; 50:38)"
+    }
+   ],
+   "noms": [
+    "al-kalam",
+    "al-irada"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "numero": 93,
+ "nom": "Ad-Duha",
+ "sens": "Le Jour montant",
+ "ordre": 11,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ad-Duha est mecquoise et occupe la onzième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle descend au début de la mission, quand les croyants sont encore peu nombreux et que des notables de Quraysh se moquent du Prophète ﷺ.\n\nSa circonstance de révélation est connue par un récit authentique. Le Prophète ﷺ tomba malade et ne se leva pas pour prier pendant deux ou trois nuits. Une femme vint lui dire, par moquerie, que son « démon » l'avait sans doute abandonné. Des polythéistes affirmèrent aussi que son Seigneur l'avait délaissé. Allah fit alors descendre cette sourate pour leur répondre. Cette courte pause ne doit pas être confondue avec la longue interruption de la révélation (fatrat al-wahy) qui suivit les premiers versets de la sourate Al-'Alaq : Ibn Hajar précise qu'il s'agit de deux événements différents.\n\nLa sourate s'ouvre sur un serment par la clarté du jour et le calme de la nuit : Allah n'a ni abandonné ni détesté Son Messager ﷺ. Elle lui annonce que l'au-delà sera meilleur pour lui que ce monde, et qu'il recevra de quoi être satisfait. Elle rappelle ensuite trois bienfaits : orphelin, il a été recueilli ; il a reçu la guidée ; pauvre, il a été mis à l'abri du besoin. Elle se termine par trois recommandations : ne pas maltraiter l'orphelin, ne pas repousser celui qui demande et proclamer les bienfaits d'Allah.",
+  "sources": "Sahih al-Bukhari (4950) et Sahih Muslim (1797), d'après Jundub ibn 'Abdillah ; Ibn Hajar, Fath al-Bari (commentaire de la sourate 93) ; Tafsir Ibn Kathir (sourate 93) ; Tafsir As-Sa'di (sourate 93)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Serment de réconfort et promesses d'Allah au Prophète ﷺ"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Rappel des bienfaits passés d'Allah envers Son Messager"
+  },
+  {
+   "debut": 9,
+   "fin": 11,
+   "titre": "Trois recommandations : l'orphelin, le mendiant et la reconnaissance"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi jurer par le jour et par la nuit ?",
+     "texte": "Allah jure par deux moments opposés. Ad-duha est le moment où le soleil monte et répand sa lumière. Le verbe sajâ, au verset 2, décrit la nuit quand elle devient calme et que son obscurité s'installe. Un serment du Coran attire l'attention sur la vérité qui le suit : ici, Allah n'a pas abandonné Son Messager ﷺ. Ibn al-Qayyim relève un lien très beau entre les deux. La lumière du matin arrive après l'obscurité de la nuit ; de même, la lumière de la révélation est revenue après une pause, alors que les adversaires du Prophète ﷺ le disaient délaissé.",
+     "source": "Tafsir Ibn Kathir (93:1-3) ; Ibn al-Qayyim, At-Tibyan fi Aqsam al-Qur'an (serment de la sourate 93)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une courte pause et la moquerie d'une femme",
+     "texte": "Le Prophète ﷺ tomba malade et resta deux ou trois nuits sans se lever pour prier. Une femme vint alors lui dire qu'elle espérait que son « démon » l'avait quitté, puisqu'elle ne l'avait pas vu près de lui depuis deux ou trois nuits. Ibn Hajar l'identifie : c'était Umm Jamîl, l'épouse d'Abû Lahab, dont parle la sourate 111. D'autres polythéistes dirent que Muhammad ﷺ avait été abandonné. Ces versets furent révélés pour leur répondre. Il ne faut pas confondre cette courte pause avec la longue interruption qui suivit les premiers versets de la sourate 96.",
+     "source": "Sahih al-Bukhari (4950) et Sahih Muslim (1797), d'après Jundub ibn 'Abdillah ; Ibn Hajar, Fath al-Bari (sourate 93)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Le récit du chiot sous le lit",
+     "texte": "Il est rapporté, d'après Khawla, une servante du Prophète ﷺ, qu'un chiot entra dans la maison et mourut sous le lit. La révélation s'arrêta plusieurs jours. En balayant, Khawla trouva le chiot et le sortit ; la sourate 93 serait alors descendue. Ibn Hajar explique que la chaîne de ce récit contient des personnes inconnues. Il ajoute que l'histoire de l'ange Jibrîl retardé par la présence d'un chien est bien connue, mais qu'en faire la cause de cette sourate est un avis isolé et rejeté, car il contredit le récit authentique de Jundub.",
+     "source": "At-Tabarani, d'après Khawla ; Ibn Hajar, Fath al-Bari (sourate 93)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Nous te satisferons au sujet de ta communauté »",
+     "texte": "Que recevra le Prophète ﷺ ? Ibn Kathir cite les honneurs de l'au-delà, dont le fleuve Al-Kawthar, et ce qu'il recevra pour sa communauté. Al-Hasan al-Basri y voit l'intercession. Un hadith éclaire ce verset. Le Prophète ﷺ récita les paroles d'Ibrâhîm (14:36) et de 'Îsâ (5:118) au sujet de leurs peuples. Il leva alors les mains, dit : « Ô Allah, ma communauté, ma communauté ! » et pleura. Allah envoya Jibrîl lui demander pourquoi il pleurait, alors qu'Il le savait mieux que quiconque. Puis Il lui fit dire : « Nous te satisferons au sujet de ta communauté et Nous ne te ferons pas de peine. »",
+     "source": "Sahih Muslim (202), d'après 'Abdullah ibn 'Amr ibn al-'As ; Tafsir Ibn Kathir (93:4-5)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'orphelin protégé : ce qui est établi",
+     "texte": "Le Coran affirme lui-même que le Prophète ﷺ a grandi orphelin et qu'Allah lui a donné un refuge. Sahih Muslim mentionne que son père était déjà mort quand sa mère, Âmina, le mit au monde. Il perdit aussi sa mère : des années plus tard, il se rendit sur sa tombe et pleura, au point de faire pleurer ceux qui l'entouraient. Son oncle Abû Tâlib prit soin de lui. Même après le début de la révélation, il continua à le défendre contre Quraysh, sans pourtant devenir musulman.",
+     "source": "Sahih Muslim (1771, parole d'Ibn Shihab ; 976, d'après Abû Hurayra) ; Sahih al-Bukhari (3883), d'après Al-'Abbas."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Son enfance dans les livres de sîra",
+     "texte": "Il est rapporté que sa mère mourut à Al-Abwâ', entre La Mecque et Médine, quand il avait environ six ans. Son grand-père 'Abd al-Muttalib le recueillit, puis mourut deux ans plus tard en le confiant à Abû Tâlib. On raconte aussi que ce grand-père avait un tapis à l'ombre de la Ka'ba, où ses fils n'osaient pas s'asseoir. L'enfant s'y installait, et 'Abd al-Muttalib empêchait ses oncles de l'en écarter, en disant qu'il aurait un grand avenir. Ces détails sont célèbres et souvent repris, mais ils viennent des livres de sîra, sans chaîne continue solidement établie.",
+     "source": "Ibn Hisham, As-Sira an-Nabawiyya ; Al-Mubarakfuri, Le Nectar cacheté (chapitres sur l'enfance)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire dâllan ?",
+     "texte": "Le mot arabe dâllan se traduit souvent par « égaré », ce qui peut troubler. Il ne veut pas dire ici que le Prophète ﷺ aurait adoré des idoles. Ibn Kathir l'explique par un autre verset du Coran : avant la révélation, il ne savait pas ce qu'était le Livre ni la foi (42:52). Il ne connaissait donc pas encore la Loi et les détails de la foi, que personne ne peut découvrir par sa seule réflexion. Allah les lui a enseignés par le Coran, puis a fait de lui un guide pour les autres.",
+     "source": "Coran (42:52) ; Tafsir Ibn Kathir (93:7) ; Tafsir As-Sa'di (93:7)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Le récit où il se serait perdu enfant",
+     "texte": "Il est rapporté que le verset parlerait d'un événement précis : tout petit, le Prophète ﷺ se serait perdu dans les vallées de La Mecque, avant d'être retrouvé. Selon une autre version, il se serait écarté du chemin, une nuit, pendant un voyage vers la Syrie avec son oncle, et l'ange Jibrîl l'aurait ramené à la caravane. Al-Baghawi mentionne ces récits et Ibn Kathir les cite d'après lui, sans donner de chaîne de transmission. Ils ne suffisent donc pas à expliquer le verset. Le sens tiré du Coran lui-même (42:52) est plus solide.",
+     "source": "Tafsir al-Baghawi (93:7) ; Tafsir Ibn Kathir (93:7)."
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle richesse Allah lui a-t-Il donnée ?",
+     "texte": "Le Prophète ﷺ n'avait pas hérité d'une fortune. Les livres de sîra racontent qu'il fit du commerce avec les biens de Khadîja, une femme noble et aisée de Quraysh, puis qu'il l'épousa. Il vécut pourtant simplement toute sa vie. C'est pourquoi des exégètes comprennent aussi cette richesse comme celle du cœur : être content de ce qu'Allah donne. Le Prophète ﷺ a dit que la richesse ne vient pas de l'abondance des biens, mais que la vraie richesse est celle de l'âme. On peut donc posséder beaucoup et se sentir toujours pauvre, ou avoir peu et ne manquer de rien.",
+     "source": "Sahih al-Bukhari (6446) et Sahih Muslim (1051), d'après Abû Hurayra ; Tafsir Ibn Kathir (93:8) ; Al-Mubarakfuri, Le Nectar cacheté (chapitre sur le mariage avec Khadîja)."
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les orphelins avant l'islam",
+     "texte": "Dans la société d'avant l'islam, un enfant sans père n'avait souvent personne pour défendre ses droits. Le Coran dénonce plusieurs fois ce que des gens faisaient : repousser l'orphelin avec dureté (107:2), mêler ses biens aux leurs pour les manger (4:2). Ce verset répond au verset 6 : tu as été orphelin et Allah t'a donné un refuge, alors n'opprime pas l'orphelin. Qatâda résume cette attitude en une phrase : sois pour l'orphelin comme un père plein de miséricorde. Celui qui a connu une épreuve est ainsi invité à être le premier à soulager ceux qui la vivent.",
+     "source": "Coran (4:2, 107:2) ; Tafsir Ibn Kathir (93:9)."
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "As-sâ'il : qui est « celui qui demande » ?",
+     "texte": "Le mot arabe as-sâ'il veut dire « celui qui demande ». Pour At-Tabari, c'est la personne dans le besoin. Qatâda conseille, si l'on ne peut rien lui donner, de lui répondre avec miséricorde et douceur. Pour Al-Hasan al-Basri, c'est celui qui cherche la science. Ibn Kathir retient aussi ce sens et le relie au verset 7 : Allah t'a guidé, alors ne repousse pas celui qui demande à être guidé. As-Sa'di réunit les deux : le verset concerne celui qui demande de l'argent et celui qui pose une question. Personne ne doit donc avoir honte de poser une question sur sa religion.",
+     "source": "At-Tabari (93:10) ; Tafsir al-Baghawi (93:10) ; Tafsir Ibn Kathir (93:10) ; Tafsir As-Sa'di (93:10)."
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Parler des bienfaits d'Allah sans se vanter",
+     "texte": "Proclamer un bienfait, c'est dire qu'il vient d'Allah et L'en remercier. Se vanter, c'est se l'attribuer à soi-même. La différence est donc dans l'intention. Cette reconnaissance se voit aussi dans la façon de vivre. Un homme se présenta un jour mal habillé devant le Prophète ﷺ, alors qu'il possédait des chameaux, des moutons et des chevaux. Le Prophète ﷺ lui dit que, si Allah lui avait donné des biens, la trace de ce bienfait devait se voir sur lui. Il a dit aussi : « Allah aime voir la trace de Son bienfait sur Son serviteur. »",
+     "source": "Abû Dawud (4063) et An-Nasâ'î (5224), d'après Abû al-Ahwas, de son père ; At-Tirmidhi (2819, hasan), d'après 'Amr ibn Shu'ayb, de son père, de son grand-père."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Dire « Allahu akbar » entre les dernières sourates",
+     "texte": "Il est rapporté, par la voie du lecteur mecquois Al-Bazzî, que le Prophète ﷺ aurait ordonné de dire « Allahu akbar » à partir de cette sourate, entre les dernières sourates du Coran. Al-Bazzî était un maître de la récitation. Mais Ibn Kathir l'exégète précise qu'il est seul à transmettre ce hadith, et qu'Abû Hâtim ar-Râzî et Al-'Uqaylî le jugeaient faible dans ce domaine. On raconte aussi que le Prophète ﷺ aurait dit ce takbîr de joie quand la révélation reprit : selon Ibn Kathir, cela n'est rapporté avec aucune chaîne que l'on puisse évaluer. Certains récitateurs gardent cet usage, surtout dans la lecture mecquoise. Il ne fait pas partie du texte du Coran.",
+     "source": "Tafsir Ibn Kathir (introduction de la sourate 93) ; Al-Hakim, Al-Mustadrak."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "numero": 53,
+ "nom": "An-Najm",
+ "sens": "L'Étoile",
+ "ordre": 23,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate An-Najm est mecquoise et occupe la vingt-troisième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle descend à une époque où Quraysh accuse le Prophète ﷺ d'inventer ce qu'il récite, et refuse de croire à la résurrection.\n\nSa récitation à La Mecque a marqué les esprits. Ibn Mas'ûd raconte que le Prophète ﷺ la récita et se prosterna, et que ceux qui étaient avec lui se prosternèrent aussi. Un seul homme refusa : il porta à son front une poignée de cailloux ou de terre et dit que cela lui suffisait. Une autre version du récit le nomme : Umayya ibn Khalaf, un chef de Quraysh. Dans un récit distinct, Ibn 'Abbas dit que les musulmans, les polythéistes, les djinns et les hommes se prosternèrent avec le Prophète ﷺ.\n\nLa sourate affirme d'abord que le Prophète ﷺ ne parle pas selon ses désirs : il transmet une révélation que l'ange Jibrîl lui apporte. 'Aïcha rapporte qu'il a vu Jibrîl deux fois sous sa vraie forme. La seconde vision est liée à l'Ascension (Mi'râj), dont la date est discutée.\n\nLa sourate rejette ensuite le culte d'Al-Lât, d'Al-'Uzzâ et de Manât, et rappelle que même les anges n'intercèdent qu'avec la permission d'Allah. Elle enseigne enfin que chacun répond de ses propres actes, évoque les peuples détruits et se termine par un ordre : se prosterner devant Allah et L'adorer.",
+  "sources": "Sahih al-Bukhari (1067 et 4863), d'après Ibn Mas'ûd ; Sahih al-Bukhari (1071), d'après Ibn 'Abbas ; Sahih Muslim (177), d'après 'Aïcha ; Tafsir al-Qurtubi et Tafsir Ibn Kathir (sourate 53)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 18,
+   "titre": "La révélation et les deux visions de Jibrîl"
+  },
+  {
+   "debut": 19,
+   "fin": 30,
+   "titre": "Les idoles et la fausse intercession"
+  },
+  {
+   "debut": 31,
+   "fin": 32,
+   "titre": "La rétribution des œuvres et le pardon d'Allah"
+  },
+  {
+   "debut": 33,
+   "fin": 41,
+   "titre": "Chacun répond de ses actes : le rappel des anciennes Écritures"
+  },
+  {
+   "debut": 42,
+   "fin": 54,
+   "titre": "Allah, Maître de la vie, de la mort et du sort des peuples"
+  },
+  {
+   "debut": 55,
+   "fin": 62,
+   "titre": "L'avertissement final et l'appel à la prosternation"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 32,
+   "fin": 32,
+   "contexte": "Le Mushaf égyptien le signale comme médinois, selon un avis rapporté d'Ibn 'Abbas et de Qatâda ; pour Al-Hasan, 'Ikrima, 'Atâ' et Jâbir, toute la sourate est mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf d'Al-Azhar (1924) ; Tafsir al-Qurtubi (sourate 53)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette étoile ?",
+     "texte": "La sourate s'ouvre par un serment. Allah jure par ce qu'Il veut de Sa création, pour attirer l'attention sur ce qui suit. L'être humain, lui, ne doit jurer que par Allah.\nDe quelle étoile s'agit-il ? Selon Ibn 'Abbas et Mujâhid, ce sont les Pléiades (ath-Thurayyâ), un groupe d'étoiles bien connu des Arabes, au moment où elles se couchent à l'aube. At-Tabari retient cet avis. Pour Ad-Dahhâk, il s'agit des étoiles lancées contre les diables. Une autre parole de Mujâhid y voit le Coran, quand il descend : le mot « najm » peut aussi désigner une partie du Coran, révélé peu à peu.",
+     "source": "Tafsir Ibn Kathir (53:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Il n'en sort que la vérité »",
+     "texte": "Les versets 3 et 4 disent que le Prophète ﷺ ne parle pas selon ses envies. Cela vaut pour le Coran, et aussi pour ce qu'il enseigne de la religion : la Sunna.\nUn jeune compagnon, 'Abdullah ibn 'Amr, écrivait tout ce qu'il entendait de lui, pour le retenir. Des gens de Quraysh le lui reprochèrent : le Prophète ﷺ est un être humain, disaient-ils, il parle dans la colère comme dans la joie. 'Abdullah cessa d'écrire et lui en parla. Le Prophète ﷺ montra alors sa bouche du doigt et lui dit d'écrire, en jurant qu'il n'en sortait que la vérité.",
+     "source": "Sunan Abî Dawud (3646), d'après 'Abdullah ibn 'Amr, authentifié par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui s'approche est Jibrîl",
+     "texte": "Les versets 5 à 10 ne nomment pas celui qui enseigne au Prophète ﷺ. Il s'agit de l'ange Jibrîl, qui lui apporte la révélation d'Allah.\nIbn Mas'ûd explique ces versets ainsi : le Prophète ﷺ a vu Jibrîl avec six cents ailes. 'Aïcha rapporte de son côté que sa grandeur remplissait l'espace entre le ciel et la terre. C'est la première des deux fois où il l'a vu sous sa vraie forme. La sourate 81 y fait aussi allusion (81:23).\nLes versets répondent ainsi à Quraysh : celui qui transmet le Coran au Prophète ﷺ est un ange puissant, et non un homme ou un diable.",
+     "source": "Sahih al-Bukhari (4857) et Sahih Muslim (174), d'après Ibn Mas'ûd ; Sahih Muslim (177), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« À deux longueurs d'arc »",
+     "texte": "L'arc était une arme de tous les jours chez les Arabes. Ils s'en servaient aussi pour mesurer une courte distance, comme nous disons « à deux pas ». L'expression indique donc une grande proximité.\nLes anciens l'ont expliquée de plusieurs façons. Pour Mujâhid, c'est l'écart entre l'arc et sa corde. Pour d'autres, dont Ibn Mas'ûd, c'est une distance d'environ deux coudées. L'idée reste la même : Jibrîl s'est approché tout près du Prophète ﷺ pour lui transmettre la révélation. Il n'y a donc eu ni voix lointaine ni confusion possible.",
+     "source": "Tafsir al-Baghawi (53:9)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui le Prophète ﷺ a-t-il vu ? La réponse de 'Aïcha",
+     "texte": "Masrûq, un élève de 'Aïcha, l'entendit dire que celui qui prétend que Muhammad ﷺ a vu son Seigneur dit un grand mensonge sur Allah. Il lui cita alors ce verset et le verset 81:23, qui parlent d'une vision.\n'Aïcha répondit qu'elle avait été la première à interroger le Prophète ﷺ à ce sujet. Il lui avait dit qu'il s'agissait de Jibrîl, et qu'il ne l'avait vu sous la forme dans laquelle Allah l'a créé que ces deux fois. Elle cita aussi le verset 6:103, qui dit que les regards ne peuvent saisir Allah.\nLa seconde vision eut lieu près du Lotus de la limite, pendant l'Ascension (Mi'râj).",
+     "source": "Sahih Muslim (177), d'après 'Aïcha"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La parole d'Ibn 'Abbas : une vision par le cœur",
+     "texte": "Ibn 'Abbas commentait les versets 11 et 13 en disant que le Prophète ﷺ L'a vu deux fois avec son cœur. Il parlait de son Seigneur. C'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ.\nContredit-elle celle de 'Aïcha ? Des savants comme Ibn Taymiyya les concilient : 'Aïcha nie une vision par les yeux, et Ibn 'Abbas parle d'une vision par le cœur.\nLa vision d'Allah par les croyants dans l'au-delà est un autre sujet. Elle est affirmée par le Coran (75:22-23) et par des hadiths authentiques : les croyants verront réellement leur Seigneur.",
+     "source": "Sahih Muslim (176), d'après Ibn 'Abbas ; Ibn Taymiyya, Majmû' al-Fatâwâ"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Lotus de la limite",
+     "texte": "Le « Lotus de la limite » (Sidrat al-Muntahâ) est un arbre immense, dans les cieux. Le Prophète ﷺ y arriva pendant l'Ascension (Mi'râj).\nPourquoi « de la limite » ? Ibn Mas'ûd l'explique : c'est là que s'arrête ce qui monte de la terre, et là que s'arrête ce qui descend d'au-dessus. Il le situe au sixième ciel. Dans le récit d'Anas, le Prophète ﷺ y arrive après le septième ciel. Des savants concilient les deux : ses racines seraient au sixième ciel et ses branches au septième.\nLe verset 16 dit que quelque chose le recouvrait. Ibn Mas'ûd précise : des papillons d'or. C'est là que le Prophète ﷺ reçut les cinq prières.",
+     "source": "Sahih Muslim (173), d'après Ibn Mas'ûd ; Sahih Muslim (162), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Al-Lât et Al-'Uzzâ",
+     "texte": "Ces deux noms désignent de grandes idoles des Arabes avant l'islam.\nAl-Lât se trouvait à Tâ'if, une ville proche de La Mecque. C'était un rocher blanc gravé, abrité dans un bâtiment couvert de tentures, avec ses gardiens. La tribu de Thaqîf la vénérait et en était fière.\nAl-'Uzzâ se trouvait à Nakhla, entre La Mecque et Tâ'if. C'était un lieu planté d'arbres, avec un bâtiment et des tentures. Quraysh la vénérait beaucoup.\nLeurs adorateurs croyaient à un seul Créateur, mais ils pensaient que ces idoles les rapprochaient de Lui. Le Coran cite cette excuse au verset 39:3 et la rejette.",
+     "source": "Tafsir Ibn Kathir (53:19) ; Coran (39:3)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Al-Lât, à l'origine un homme ?",
+     "texte": "Ibn 'Abbas explique qu'Al-Lât était un homme qui préparait le « sawîq » des pèlerins. Le sawîq est une farine de céréales grillées, que l'on mélange à un liquide pour la manger. Le nom viendrait du verbe arabe « latta », qui veut dire mélanger. C'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ.\nD'autres récits ajoutent qu'après sa mort, les gens se recueillirent sur sa tombe, puis l'adorèrent. Ce détail ne figure pas dans la version d'Al-Bukhari.\nAt-Tabari donne une autre origine : les Arabes auraient formé ce nom à partir de celui d'Allah, en le mettant au féminin.",
+     "source": "Sahih al-Bukhari (4859), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (53:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Manât et le parcours entre Safâ et Marwa",
+     "texte": "Manât se trouvait à Al-Mushallal, près de Qudayd, entre La Mecque et Médine. Les Aws et les Khazraj, les deux grandes tribus de Médine, la vénéraient avant l'islam.\n'Aïcha raconte que ceux qui se mettaient en état de pèlerinage pour Manât ne faisaient pas le parcours entre les collines de Safâ et de Marwa, par respect pour leur idole. Devenus musulmans, ils interrogèrent le Prophète ﷺ sur ce parcours. Le verset 2:158 fut alors révélé : Safâ et Marwa font partie des rites d'Allah. Ce parcours est resté un rite du pèlerinage.",
+     "source": "Sahih al-Bukhari (4861), d'après 'Aïcha ; Tafsir Ibn Kathir (53:20)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Khâlid ibn al-Walîd détruit Al-'Uzzâ",
+     "texte": "Après la conquête de La Mecque, en l'an 8 de l'Hégire, le Prophète ﷺ envoya Khâlid ibn al-Walîd à Nakhla, où se trouvait Al-'Uzzâ. Khâlid coupa les arbres du lieu et démolit le bâtiment, puis revint l'informer. Le Prophète ﷺ lui dit d'y retourner, car il n'avait encore rien fait.\nQuand les gardiens le virent revenir, ils s'enfuirent dans la montagne en appelant leur idole au secours. Elle ne put rien pour eux. Khâlid acheva sa mission, et ce culte prit fin.\nLa sourate An-Najm avait annoncé, des années plus tôt, que ces idoles n'étaient que des noms sans réalité (53:23).",
+     "source": "An-Nasâ'i, As-Sunan al-Kubrâ, d'après Abû at-Tufayl ; jugé hasan par Al-Wadi'i"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La fin d'Al-Lât et de Manât",
+     "texte": "Il est rapporté, dans la sîra d'Ibn Ishâq, qu'Al-Lât fut démolie par Al-Mughîra ibn Shu'ba et Abû Sufyân, envoyés à Tâ'if par le Prophète ﷺ. Une mosquée fut construite à sa place.\nPour Manât, les récits ne donnent pas tous le même nom. Ibn Ishâq cite Abû Sufyân, puis signale qu'on parle aussi de 'Ali ibn Abî Tâlib. D'autres livres de sîra citent Sa'd ibn Zayd al-Ashhali.\nCes détails viennent des historiens, sans chaîne authentique établie. Le fait général est connu : après la conquête, les grands lieux d'idolâtrie d'Arabie furent détruits l'un après l'autre.",
+     "source": "Ibn Ishâq, cité par Ibn Kathir (53:19-20) ; Al-Mubarakfuri, Le Nectar cacheté (chapitre sur les expéditions après la conquête)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des filles pour Allah, des garçons pour eux",
+     "texte": "Des polythéistes disaient que les anges étaient les filles d'Allah. Or, dans leur société, beaucoup préféraient avoir des garçons, qui défendaient la tribu et portaient son nom. Le Coran décrit leur réaction à la naissance d'une fille : le visage s'assombrit, et le père se cache des gens (16:58-59).\nLe verset montre donc leur contradiction : ils attribuaient à Allah ce qu'ils refusaient pour eux-mêmes. Il ne dit pas que les filles valent moins que les garçons : c'est leur mépris que le Coran condamne. Et Allah n'a ni fille ni fils (sourate 112).",
+     "source": "Coran (16:57-59 et 37:149-153) ; Tafsir Ibn Kathir (53:21-22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Si même les anges ont besoin d'une permission…",
+     "texte": "L'intercession, c'est demander à Allah un bien pour quelqu'un. Elle est expliquée dans la sourate 74 (74:48).\nLes polythéistes comptaient sur leurs idoles pour intercéder en leur faveur. Le verset leur répond par une comparaison. Les anges sont nombreux, proches d'Allah et ne Lui désobéissent pas. Pourtant, aucun d'eux ne peut intercéder sans Sa permission, ni pour quelqu'un qu'Il n'agrée pas.\nQue peuvent alors des pierres et des arbres ? Le croyant s'adresse donc directement à Allah, sans intermédiaire.",
+     "source": "Tafsir Ibn Kathir (53:26) ; Tafsir as-Sa'di (53:26)"
+    }
+   ],
+   "noms": [
+    "ar-rida"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La supposition ne remplace pas la vérité",
+     "texte": "Le mot arabe « zann » désigne ici une simple supposition, sans preuve. Les polythéistes disaient que les anges étaient des filles, mais aucun ne les avait vus être créés, et aucun livre ne le leur avait appris. Une croyance ne peut pas reposer sur une idée aussi fragile.\nLe Prophète ﷺ a aussi mis en garde contre la supposition dans la vie de tous les jours. Il l'a appelée la parole la plus mensongère. Dans ce hadith, il s'agit surtout des soupçons envers les autres, car il interdit ensuite d'espionner les gens et de se détester.",
+     "source": "Sahih al-Bukhari (6066) et Sahih Muslim (2563), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-alim"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que sont les petites fautes (al-lamam) ?",
+     "texte": "Le mot « al-lamam » vient d'un verbe qui veut dire s'approcher d'une chose sans s'y attarder. Il désigne les petites fautes, commises sans y persister.\nIbn 'Abbas disait ne rien connaître qui leur ressemble plus que ce qu'Abû Hurayra rapporte du Prophète ﷺ : chacun a sa part de tentation dans les relations interdites. Les yeux y participent par le regard, la langue par la parole, et le cœur par le désir. C'est l'acte lui-même qui le confirme ou non.\nUne petite faute n'est pas une faute permise : le croyant l'évite, et demande pardon s'il y tombe.",
+     "source": "Sahih al-Bukhari (6243) et Sahih Muslim (2657), d'après Ibn 'Abbas et Abû Hurayra"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les grands péchés, et ce qui efface les petits",
+     "texte": "Le Prophète ﷺ a mis en garde contre sept péchés destructeurs : associer quelqu'un à Allah, pratiquer la sorcellerie, tuer injustement, prendre l'usure, manger les biens de l'orphelin, fuir le jour du combat et accuser faussement une femme chaste. Cette liste n'est pas complète : d'autres hadiths citent d'autres grands péchés.\nCelui qui les évite voit ses petites fautes effacées : c'est la promesse du verset 4:31. Le Prophète ﷺ a dit aussi que les cinq prières et la prière du vendredi effacent ce qui a été commis entre elles, tant que l'on évite les grands péchés. Pour ces derniers, il faut se repentir.",
+     "source": "Sahih al-Bukhari (2766) et Sahih Muslim (89) ; Sahih Muslim (233) ; les deux d'après Abû Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Barra, devenue Zaynab",
+     "texte": "La fin du verset demande de ne pas vanter sa propre pureté. Un récit montre comment le Prophète ﷺ l'appliquait.\nUn homme avait appelé sa fille Barra, un prénom qui veut dire « pieuse, pleine de bonté ». Zaynab bint Abî Salama, élevée dans la maison du Prophète ﷺ, lui dit qu'il avait interdit ce prénom. Elle-même l'avait porté. Le Prophète ﷺ avait dit alors : ne vantez pas votre propre pureté, Allah sait mieux qui sont les gens de bien parmi vous. On lui demanda comment l'appeler, et il choisit Zaynab.",
+     "source": "Sahih Muslim (2142), d'après Zaynab bint Abî Salama"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-wasi",
+    "al-alim"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme qui paie pour échapper au châtiment",
+     "texte": "Il est rapporté que ce passage vise Al-Walîd ibn al-Mughîra, un riche chef de Quraysh. C'est ce que dit Mujâhid. Il aurait été attiré par le message du Prophète ﷺ, puis un polythéiste le lui aurait reproché.\nIbn Zayd raconte une histoire proche, sans donner de nom. Un homme devient musulman, et on lui reproche d'avoir quitté la religion des anciens. Il répond qu'il craint le châtiment d'Allah. L'autre lui propose de porter ce châtiment à sa place, contre de l'argent. L'homme en donne une partie, puis s'arrête.\nLa leçon vaut pour toute personne qui se détourne de la vérité : personne ne peut porter le châtiment d'un autre.",
+     "source": "Tafsir at-Tabari (53:33), d'après Mujâhid et Ibn Zayd"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'image du puits et de la roche",
+     "texte": "Le verbe arabe « akdâ » vient du travail des puisatiers. Quand un homme creuse un puits et tombe sur une roche très dure, appelée « kudya », il ne peut plus avancer. Il abandonne avant d'avoir trouvé l'eau. Les Arabes disent alors de lui : « akdâ ».\nLe mot s'est ensuite appliqué à celui qui commence une bonne action et ne la termine pas. 'Ikrima et Sa'îd ibn Jubayr donnent cette image pour expliquer le verset. L'homme dont il est question donne un peu, puis s'arrête net, comme si son cœur était devenu une roche.",
+     "source": "Tafsir Ibn Kathir (53:34)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ibrâhîm, celui qui a tout accompli",
+     "texte": "Le verset loue le prophète Ibrâhîm d'un seul mot : « waffâ », il s'est pleinement acquitté. De quoi ? Les anciens répondent de façon proche. Pour Ibn 'Abbas, il a transmis le message d'Allah en entier. Pour Sa'îd ibn Jubayr, il a fait tout ce qui lui était ordonné. Pour Qatâda, il a obéi à Allah et transmis Son message aux hommes.\nIbn Kathir relie ce verset au verset 2:124 : Allah éprouva Ibrâhîm par des ordres, et il les accomplit tous. Allah fit alors de lui un modèle pour les hommes.\nL'homme des versets 33 et 34 donne un peu et s'arrête ; Ibrâhîm, lui, est allé jusqu'au bout.",
+     "source": "Tafsir Ibn Kathir (53:37)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et celui qui entraîne les autres vers le mal ?",
+     "texte": "Personne ne portera le péché d'un autre le Jour du Jugement. Pourtant, le verset 16:25 dit que ceux qui égarent les gens porteront aussi une part de leurs fautes. Est-ce une contradiction ?\nNon. Le Prophète ﷺ l'a expliqué : celui qui lance une mauvaise pratique porte son péché, et l'équivalent du péché de ceux qui la suivent, sans que leur propre faute diminue. Il ne porte pas la faute d'un autre à sa place : il répond de son propre acte, celui d'avoir montré le chemin du mal.\nLa règle vaut aussi pour le bien : celui qui lance une bonne pratique reçoit l'équivalent de la récompense de ceux qui la suivent.",
+     "source": "Sahih Muslim (1017), d'après Jarîr ibn 'Abdillâh ; Coran (16:25)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui profite à une personne après sa mort",
+     "texte": "Chacun n'a droit qu'au fruit de ses propres efforts. Certaines œuvres continuent pourtant après la mort. Le Prophète ﷺ en a cité trois : une aumône dont le bien dure, une science utile et un enfant pieux qui prie pour son parent. Elles viennent en effet de ce que la personne a fait de son vivant.\nUn homme dit aussi au Prophète ﷺ que sa mère était morte subitement, et qu'elle aurait sans doute donné une aumône si elle avait pu parler. Aurait-elle une récompense s'il donnait pour elle ? Le Prophète ﷺ répondit que oui.\nQuant à la récitation du Coran offerte à un mort, les savants divergent.",
+     "source": "Sahih Muslim (1631), d'après Abû Hurayra ; Sahih al-Bukhari (1388) et Sahih Muslim (1004), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pleurer un mort",
+     "texte": "Après la mort du calife 'Umar, on parla à 'Aïcha d'un hadith qu'il rapportait : le mort est châtié à cause des pleurs de sa famille. 'Aïcha pensait qu'il y avait une erreur, et cita la règle du Coran : nul ne porte le péché d'un autre (35:18). Ibn 'Abbas ajouta alors, avec les mots de ce verset, que c'est Allah qui fait rire et pleurer.\nLe hadith de 'Umar est lui aussi authentique. Beaucoup de savants l'expliquent ainsi : il vise celui qui a demandé que l'on se lamente sur lui, ou qui a laissé faire. Quant aux larmes de tristesse, sans cris ni plaintes contre le destin, elles sont permises : le Prophète ﷺ a lui-même pleuré ses proches.",
+     "source": "Sahih al-Bukhari (1288) et Sahih Muslim (929), d'après Ibn 'Abbas et 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un verbe rare : « aqnâ »",
+     "texte": "Le verset emploie deux verbes. Le premier, « aghnâ », veut dire enrichir. Le second, « aqnâ », n'apparaît qu'ici dans le Coran, et les anciens l'ont expliqué de plusieurs façons.\nSelon Ibn 'Abbas, Allah donne, puis rend la personne satisfaite de ce qu'elle a reçu. Selon d'autres, Il donne des biens qui restent et que l'on garde. Ibn Zayd comprend au contraire : Il enrichit qui Il veut et appauvrit qui Il veut. Ibn Kathir juge ce dernier sens éloigné du mot lui-même.\nLa première explication porte une belle leçon : la richesse vient d'Allah, et le contentement aussi.",
+     "source": "Tafsir Ibn Kathir (53:48)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sirius, l'étoile adorée",
+     "texte": "« Ash-Shi'râ » est Sirius, l'étoile la plus brillante de la nuit. Des Arabes l'adoraient avant l'islam. Al-Baghawi précise qu'il s'agissait de la tribu de Khuzâ'a, et que le premier à lancer ce culte fut un notable nommé Abû Kabsha.\nIl ajoute un détail : des Mecquois surnommaient le Prophète ﷺ « le fils d'Abû Kabsha ». Ils voulaient dire qu'il avait quitté la religion de son peuple, comme cet homme avant lui.\nLe verset rappelle que cette étoile a un Seigneur. Elle est une créature, et c'est son Créateur qu'il faut adorer.",
+     "source": "Tafsir al-Baghawi (53:49) ; Tafsir Ibn Kathir (53:49)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « les premiers » 'Ad ?",
+     "texte": "Les 'Ad étaient le peuple du prophète Hûd. Ils sont présentés dans la sourate 89, avec les Thamûd, le peuple de Sâlih.\nPourquoi le Coran parle-t-il ici des « premiers » 'Ad ? Al-Baghawi l'explique : ce peuple fut détruit par un vent violent, mais il laissa une descendance, que l'on appela « les seconds 'Ad ». Le verset parle donc du peuple d'origine.\nQuraysh connaissait ces histoires, et passait près de certaines ruines pendant ses voyages. Ces peuples étaient plus puissants qu'elle, et leur force ne les a pas sauvés.",
+     "source": "Tafsir al-Baghawi (53:50) ; Coran (30:9 et 69:6)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le peuple de Nûh, avant tous les autres",
+     "texte": "Le peuple de Nûh a vécu avant les 'Ad et les Thamûd. Le verset le dit plus injuste et plus rebelle encore.\nNûh resta pourtant parmi eux neuf cent cinquante ans (29:14). La sourate 71 raconte comment il les appelait nuit et jour, en public et en privé, et comment ils se bouchaient les oreilles pour ne pas l'entendre. Peu de gens crurent en lui (11:40). Allah les noya par le déluge, et sauva Nûh et les croyants dans l'arche.\nCe rappel soutient aussi le Prophète ﷺ : d'autres avant lui ont été rejetés longtemps, et ont patienté.",
+     "source": "Coran (11:40, 29:14 et 71:5-9) ; Tafsir Ibn Kathir (53:52)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les cités renversées du peuple de Lût",
+     "texte": "« Al-Mu'tafika » veut dire « la renversée ». Le mot désigne les cités du peuple du prophète Lût (Loth). Leurs habitants commettaient des actes immoraux que personne n'avait commis avant eux (7:80), et ils menacèrent Lût de l'expulser.\nAllah fit sauver Lût et les siens, sauf sa femme. Puis les cités furent retournées de fond en comble, et une pluie de pierres d'argile s'abattit sur elles (11:82). C'est ce que le verset 54 évoque, sans le décrire : ce qui les a recouvertes est laissé à l'imagination, tant c'était terrible.",
+     "source": "Coran (7:80, 11:81-82 et 15:73-74) ; Tafsir Ibn Kathir (53:53)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Comment les cités furent-elles soulevées ?",
+     "texte": "Il est rapporté, d'après des élèves des compagnons comme Mujâhid et Qatâda, que l'ange Jibrîl souleva ces cités de son aile. Il les aurait élevées si haut que les habitants du ciel entendirent les cris de leurs animaux, puis il les aurait retournées. Des livres citent aussi le nom de la plus grande : Sodome.\nAucun hadith authentique du Prophète ﷺ ne confirme ces détails, et une partie peut venir de traditions plus anciennes. Ce qui est certain est ce que dit le Coran : ces cités ont été renversées, et il a plu sur elles des pierres.",
+     "source": "Tafsir Ibn Kathir (11:82)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Al-Âzifa », celle qui approche",
+     "texte": "« Al-Âzifa » est l'un des noms du Jour du Jugement. Il vient d'un verbe qui veut dire être proche. Le nom porte donc un avertissement : ce jour paraît loin, mais il arrive.\nLe compagnon Sahl ibn Sa'd a vu le Prophète ﷺ montrer deux doigts, l'index et le majeur, en disant qu'il avait été envoyé avec l'Heure « comme ces deux-là ». Il est en effet le dernier des prophètes : aucun autre ne viendra entre lui et l'Heure.\nQuant à la date exacte, Allah seul la connaît. C'est ce que rappelle le verset suivant.",
+     "source": "Sahih al-Bukhari (4936 et 6503) et Sahih Muslim (2950), d'après Sahl ibn Sa'd"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « sâmidûn » ?",
+     "texte": "Ce mot rare décrit l'attitude de ceux qui entendaient le Coran et s'en moquaient. Les avis diffèrent sur son sens.\nSelon une parole d'Ibn 'Abbas, il vient de la langue du Yémen et veut dire chanter : ils chantaient au lieu d'écouter. D'autres paroles rapportées de lui l'expliquent par le fait de se détourner, ou par l'orgueil. Mujâhid dit aussi : ils se détournent. Pour Al-Hasan al-Basri, ils sont insouciants.\nCes sens décrivent une même attitude : on entend un avertissement grave, et l'on fait comme s'il ne nous concernait pas.",
+     "source": "Tafsir Ibn Kathir (53:61)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi des polythéistes se sont-ils prosternés ?",
+     "texte": "À La Mecque, des polythéistes se prosternèrent avec le Prophète ﷺ quand il récita cette sourate (voir l'introduction). Le fait est authentique, mais le hadith n'en donne pas la raison.\nAl-Alûsi, un exégète du 19e siècle, propose une explication : ils furent saisis de peur et de stupeur. Ils venaient d'entendre le sort des 'Ad, des Thamûd et des peuples de Nûh et de Lût. Ils craignirent de subir la même chose, et se prosternèrent sans croire pour autant.\nUn autre récit montre l'effet de cette scène. Al-Muttalib ibn Abî Wadâ'a, encore polythéiste, refusa ce jour-là de se prosterner. Devenu musulman, il se prosterna chaque fois qu'il entendait quelqu'un réciter cette sourate.",
+     "source": "Sahih al-Bukhari (1067 et 1071) ; Al-Alûsi, Rûh al-Ma'âni ; Musnad Ahmad, cité par Ibn Kathir (53:62)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faut-il se prosterner à ce verset ?",
+     "texte": "Le Prophète ﷺ s'est prosterné à La Mecque en récitant cette sourate. Mais Zayd ibn Thâbit raconte qu'il la récita un jour devant lui, et que le Prophète ﷺ ne se prosterna pas.\nBeaucoup de savants, dont les shafiites et les hanbalites, en déduisent que cette prosternation est recommandée, sans être obligatoire. Les hanafites la jugent obligatoire. Selon l'avis connu des malikites, il n'y a pas de prosternation de récitation dans cette sourate.\nCelui qui se prosterne le fait une seule fois, puis reprend sa lecture.",
+     "source": "Sahih al-Bukhari (1072 et 1073) et Sahih Muslim (577), d'après Zayd ibn Thâbit"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

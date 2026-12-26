@@ -1,0 +1,219 @@
+{
+ "numero": 87,
+ "nom": "Al-A'lâ",
+ "sens": "Le Très-Haut",
+ "ordre": 8,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-A'lâ est mecquoise et occupe la huitième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle appartient aux débuts de la prédication, quand le Prophète ﷺ et ses premiers compagnons faisaient face au rejet des polythéistes de Quraysh. Un récit authentique confirme qu'elle est antérieure à l'Hégire : Al-Barâ' ibn 'Âzib, un compagnon de Médine, raconte qu'il l'avait déjà apprise, avec d'autres sourates courtes, avant l'arrivée du Prophète ﷺ dans sa ville. Il est rapporté que les versets 14 et 15 parleraient de l'aumône de la rupture du jeûne et de la prière de la fête, deux pratiques instituées plus tard à Médine ; cet avis est discuté.\n\nLa sourate s'ouvre sur l'ordre de glorifier le Très-Haut, qui a créé, formé et guidé Ses créatures. Elle rassure ensuite le Prophète ﷺ : il n'oubliera pas ce qui lui est révélé, sauf ce qu'Allah voudra. Elle lui demande de poursuivre le rappel, puis oppose celui qui en tire profit à celui qui s'en détourne. Elle se termine en rappelant que l'au-delà vaut mieux que cette vie, une vérité déjà présente dans les feuillets d'Ibrâhîm et de Mûsâ.\n\nCette sourate tient une place particulière dans la prière : le Prophète ﷺ la récitait à la prière du vendredi et à celle des deux fêtes, avec la sourate 88, ainsi que dans la prière du witr.",
+  "sources": "Sahih al-Bukhari (4941), d'après Al-Barâ' ibn 'Âzib ; Sahih Muslim (878), d'après An-Nu'mân ibn Bashîr (vendredi et fêtes) ; Jami' at-Tirmidhi (462), d'après Ibn 'Abbas (witr) ; Tafsir Ibn Kathir (sourate 87) ; Al-Baghawi (87:14-15)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Glorifier Allah, qui a créé et guidé"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "La promesse faite au Prophète ﷺ de ne pas oublier la révélation"
+  },
+  {
+   "debut": 9,
+   "fin": 13,
+   "titre": "Le rappel : celui qui en profite et celui qui s'en détourne"
+  },
+  {
+   "debut": 14,
+   "fin": 15,
+   "titre": "La réussite de celui qui se purifie, mentionne son Seigneur et prie"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "L'au-delà est meilleur : le rappel des feuillets d'Ibrâhîm et de Mûsâ"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 14,
+   "fin": 15,
+   "contexte": "Il est rapporté, notamment d'Abû Sa'îd al-Khudrî, que ces versets parlent de l'aumône de la rupture du jeûne et de la prière de la fête, ce qui a conduit certains à les rattacher à Médine. Mais la sourate est mecquoise, et ces deux pratiques n'existaient pas encore à La Mecque. Al-Baghawi répond que des versets peuvent être révélés avant la règle qu'ils annoncent. D'autres exégètes y voient, plus largement, la purification de l'âme et la prière.",
+   "fiabilite": "FAIBLE",
+   "source": "Al-Baghawi (87:14-15) ; Tafsir Ibn Kathir (87:14-15)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La formule dite en prosternation",
+     "texte": "Le nom Al-A'lâ, « le Très-Haut », est celui que le musulman répète à chaque prosternation : « Subhâna Rabbiya al-A'lâ », c'est-à-dire « Gloire à mon Seigneur le Très-Haut ». Hudhayfa, qui a prié une nuit derrière le Prophète ﷺ, rapporte l'avoir entendu dire cette formule en se prosternant. Glorifier Allah (tasbîh) signifie affirmer qu'Il est exempt de tout défaut. Le moment choisi est parlant : le croyant pose son front au sol, dans la position la plus basse, et proclame que son Seigneur est au-dessus de tout. Il est aussi rapporté d'Ibn 'Abbas et de 'Ali qu'ils disaient cette même formule après avoir récité ce verset.",
+     "source": "Sahih Muslim (772), d'après Hudhayfa ; Tafsir Ibn Kathir (87:1)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "« Placez-la dans votre prosternation »",
+     "texte": "Il est rapporté que, lorsque ce verset fut révélé, le Prophète ﷺ dit à ses compagnons : « Placez-la dans votre prosternation. » Il aurait donné un ordre semblable pour l'inclinaison, à la révélation du verset 56:74, qui demande de glorifier le nom du Seigneur, l'Immense. Ce récit de 'Uqba ibn 'Âmir expliquerait l'origine des deux formules de la prière. Les spécialistes ne sont pas d'accord sur sa chaîne : Ibn Khuzayma, Ibn Hibbân et Al-Hâkim l'acceptent, tandis qu'Al-Albani la juge faible. La formule elle-même ne dépend pas de ce récit : elle est établie par un hadith de Sahih Muslim.",
+     "source": "Sunan Abi Dawud (869) et Sunan Ibn Majah (887), d'après 'Uqba ibn 'Âmir ; Tafsir Ibn Kathir (87:1)."
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ala",
+    "al-uluw"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Décréter, puis guider",
+     "texte": "Deux verbes courts résument ici une grande idée. Le premier, qaddara, signifie « déterminer avec mesure » : Allah a fixé ce qui concerne chaque créature. Un hadith précise qu'Il a écrit les destinées cinquante mille ans avant de créer les cieux et la terre. Le second, hadâ, signifie « guider ». Mujahid l'explique par deux exemples : l'être humain est guidé vers le chemin du bonheur ou celui du malheur, et les bêtes sont guidées vers leurs pâturages. Mûsâ dit la même chose à Pharaon : notre Seigneur a donné à chaque chose sa nature, puis l'a guidée (20:50). Un oiseau qui sait construire son nid sans l'avoir appris en est un exemple simple.",
+     "source": "Sahih Muslim (2653), d'après 'Abdullah ibn 'Amr ; Tafsir Ibn Kathir (87:3)."
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Du pâturage vert au foin noirci",
+     "texte": "Le mot arabe ghuthâ' désigne les débris de plantes sèches, comme ceux que charrient les crues. Ahwâ indique une couleur sombre, celle de l'herbe noircie par la sécheresse. Les habitants de l'Arabie connaissaient bien cette image : après la pluie, le désert verdit en quelques jours, puis tout sèche et le vent l'emporte. Certains spécialistes de la langue ont voulu lire la phrase dans un autre ordre : un pâturage vert foncé, devenu sec ensuite. At-Tabari écarte cette lecture, contraire à l'explication des premiers exégètes. L'image prépare aussi la fin de la sourate : ce qui est beau ici-bas ne dure pas, alors que l'au-delà est « plus durable » (87:17).",
+     "source": "At-Tabari (87:5) ; Tafsir Ibn Kathir (87:4-5)."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La crainte d'oublier la révélation",
+     "texte": "Recevoir la révélation était une épreuve intense pour le Prophète ﷺ. Ibn 'Abbas raconte qu'il remuait les lèvres pour suivre l'ange Jibrîl, par hâte de retenir ses paroles. Les versets 75:16-19 lui ont alors demandé d'écouter d'abord : c'est Allah qui se charge de rassembler le Coran dans son cœur. Le verset 87:6 contient la même promesse, et At-Tabari rapproche les deux passages. Il cite aussi Mujahid, selon qui le Prophète ﷺ se répétait le Coran de peur de l'oublier. Cette promesse est d'autant plus frappante que le Prophète ﷺ ne savait ni lire ni écrire : il ne pouvait pas compter sur des notes pour s'en souvenir.",
+     "source": "Sahih al-Bukhari (5), d'après Ibn 'Abbas (sur 75:16-19) ; At-Tabari (87:6)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « sauf ce qu'Allah voudra » ?",
+     "texte": "Cette exception peut surprendre juste après une promesse. Qatada l'explique simplement : le Prophète ﷺ n'oubliait rien, sauf ce qu'Allah voulait. At-Tabari, suivi par Ibn Kathir, précise ce sens : il s'agit de versets qu'Allah a voulu retirer de la récitation, en les abrogeant et en les faisant oublier. L'abrogation (naskh) est le remplacement ou le retrait d'un verset ou d'une règle par Allah, selon Sa sagesse ; le verset 2:106 en parle aussi. D'autres exégètes comprennent « oublier » au sens de « délaisser » : tu ne cesseras d'appliquer que ce qui sera abrogé. Dans tous les cas, rien ne s'est perdu par accident : le Coran est parvenu tel qu'Allah l'a voulu.",
+     "source": "At-Tabari (87:7) ; Tafsir Ibn Kathir (87:6-7)."
+    }
+   ],
+   "noms": [
+    "al-irada",
+    "al-alim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Faut-il rappeler seulement si c'est utile ?",
+     "texte": "Mot à mot, le verset dit : « Rappelle, si le rappel est utile. » Ibn Kathir comprend : rappelle là où le rappel est utile. Il en tire une règle pour l'enseignement : on ne transmet pas une connaissance à quelqu'un qui n'est pas prêt à la recevoir. Il cite dans ce sens 'Ali ibn Abî Tâlib, qui conseillait de parler aux gens selon ce qu'ils peuvent comprendre, pour ne pas les pousser à rejeter la parole d'Allah et de Son Messager. As-Sa'di ajoute que le rappel reste demandé tant qu'il est écouté, même s'il n'obtient qu'une partie de l'effet espéré. Il ne s'agit donc pas de se taire au premier refus, mais de choisir le bon moment et les bons mots.",
+     "source": "Sahih al-Bukhari (127), parole de 'Ali ; Tafsir Ibn Kathir (87:9) ; As-Sa'di (87:9)."
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « le plus grand feu » ?",
+     "texte": "L'expression arabe an-nâr al-kubrâ signifie « le plus grand feu ». Al-Baghawi l'explique par une comparaison : le feu de l'Enfer est plus immense et plus brûlant que celui de ce monde. Un hadith donne une idée de l'écart : le Prophète ﷺ a dit que notre feu n'est qu'une partie sur soixante-dix de celui de l'Enfer. Ses compagnons remarquèrent que le feu d'ici-bas suffisait déjà. Il répondit que l'autre le dépasse de soixante-neuf parties, chacune aussi chaude que lui. Le verset part ainsi d'une chose que tout le monde connaît et redoute pour faire comprendre une réalité que personne n'a encore vue.",
+     "source": "Sahih al-Bukhari (3265) et Sahih Muslim (2843), d'après Abû Hurayra ; Al-Baghawi (87:12)."
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni mourir ni vivre",
+     "texte": "La formule paraît contradictoire. Ibn Kathir l'explique ainsi : le damné ne meurt pas, ce qui le soulagerait, et il ne vit pas non plus d'une vie qui lui profite. Le Coran emploie les mêmes mots en 20:74. Un hadith précise de qui il s'agit : ceux qui resteront en Enfer pour toujours. Le cas des croyants punis pour leurs péchés est différent. Le Prophète ﷺ annonce qu'Allah les y fera mourir, puis que l'intercession sera permise en leur faveur. Ils seront portés près des fleuves du Paradis et reprendront vie, comme une graine qui pousse dans le limon laissé par une crue.",
+     "source": "Sahih Muslim (185), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (87:13)."
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se purifier : l'âme, les actes ou les biens ?",
+     "texte": "Le verbe arabe tazakkâ vient d'une racine qui évoque à la fois la pureté et la croissance. Le mot zakât, l'aumône obligatoire, a la même origine. Les premiers exégètes l'ont donc compris de plusieurs façons. Pour Ibn 'Abbas, il s'agit de se purifier du polythéisme. Pour Al-Hasan al-Basri, de celui dont les actes sont purs. Qatada parle aussi de celui qui purifie ses biens en donnant l'aumône. At-Tabari retient le sens le plus large : se purifier du polythéisme et des péchés, et accomplir ce qu'Allah a ordonné. L'aumône y trouve sa place, car elle purifie le cœur de l'avarice. On retrouve la même idée en 91:9.",
+     "source": "At-Tabari (87:14) ; Tafsir Ibn Kathir (87:14)."
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quelle prière s'agit-il ?",
+     "texte": "Selon Ibn 'Abbas, la prière mentionnée ici désigne les cinq prières quotidiennes, et At-Tabari retient cet avis. Au moment de la révélation de cette sourate, les musulmans priaient déjà, mais les cinq prières n'ont été rendues obligatoires que plus tard, lors du Voyage nocturne et de l'Ascension. Le verset peut donc s'appliquer à la prière des débuts, puis à celle que nous connaissons. L'ordre des mots est aussi instructif : se purifier, se souvenir de son Seigneur, puis prier. La prière n'est pas un simple mouvement du corps : elle naît d'un cœur qui se souvient d'Allah. Le verset 20:14 relie lui aussi la prière au souvenir d'Allah.",
+     "source": "Tafsir Ibn Kathir (87:15) ; Sahih al-Bukhari (349), sur l'obligation des cinq prières."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les feuillets d'Ibrâhîm et de Mûsâ",
+     "texte": "Le mot suhuf, « feuillets », désigne des écrits révélés à des prophètes avant le Coran. Ceux d'Ibrâhîm et de Mûsâ sont aussi cités en 53:36-37. Qu'est-ce qui s'y trouvait déjà ? Pour 'Ikrima, le contenu de toute cette sourate. Pour Qatada et Ibn Zayd, seulement les versets 14 à 17 : la réussite de celui qui se purifie et prie, et la supériorité de l'au-delà. At-Tabari choisit cet avis, qu'Ibn Kathir juge bon et solide. Le message est clair pour les Mecquois, qui se réclamaient d'Ibrâhîm : le Prophète ﷺ n'apporte pas une croyance inventée, il rappelle celle des prophètes venus avant lui.",
+     "source": "Tafsir Ibn Kathir (87:18-19) ; At-Tabari (87:18-19)."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

@@ -1,0 +1,918 @@
+{
+ "numero": 37,
+ "nom": "As-Sâffât",
+ "sens": "Ceux qui sont en rangs",
+ "ordre": 56,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate As-Sâffât occupe la cinquante-sixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-An'âm. Al-Qurtubi indique que tous les savants la considèrent comme mecquoise.\n\nSon nom vient du premier verset. « As-Sâffât » veut dire « ceux qui sont en rangs ». Qatâda explique qu'il s'agit des anges, en rangs dans le ciel.\n\nÀ La Mecque, des habitants se moquent du Prophète ﷺ et nient la résurrection (37:12-17). Ils le traitent de poète possédé (37:36). Certains affirment que les anges sont les filles d'Allah (37:149-157). La sourate répond à ces paroles.\n\nIbn 'Umar rapporte que le Prophète ﷺ demandait de ne pas faire durer la prière trop longtemps, et qu'il la dirigeait en récitant As-Sâffât. Al-Albani juge ce hadith authentique.\n\nCette sourate est la seule qui raconte le rêve d'Ibrâhîm (Abraham), où il se voit sacrifier son fils (37:102-107).\n\nElle s'ouvre sur les anges en rangs et le ciel gardé (1 à 10). Elle parle des moqueurs qui nient la résurrection (11 à 21), puis des chefs et de ceux qui les suivaient, devant le Feu (22 à 39).\n\nElle décrit ensuite la récompense des serviteurs élus (40 à 49). Un homme du Paradis se souvient d'un ancien compagnon (50 à 61). La sourate présente aussi l'arbre Zaqqoum, un arbre de l'Enfer (62 à 74).\n\nPlusieurs prophètes sont évoqués : Nûh (Noé) (75 à 82), puis Ibrâhîm et les idoles (83 à 98). Viennent le sacrifice et l'annonce d'Ishâq (Isaac) (99 à 113). La sourate cite ensuite Mûsâ (Moïse) et Hârûn (Aaron) (114 à 122), Ilyâs (Élie) (123 à 132), Lût (Loth) (133 à 138) et Yûnus (Jonas) (139 à 148).\n\nElle répond à ceux qui attribuent des filles à Allah (149 à 157). Elle rappelle que les djinns et les anges ne sont que des serviteurs (158 à 166). Elle parle de ceux qui réclamaient un livre, puis l'ont refusé (167 à 170). Elle se termine par la victoire promise aux messagers (171 à 182).",
+  "sources": "Tafsir al-Qurtubi (37:1) ; Tafsir Ibn Kathir (37:1) ; Sunan an-Nasâ'i (826, jugé authentique par Al-Albani), d'après Ibn 'Umar ; Coran (37:1-182)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 10,
+   "titre": "Les anges en rangs et le ciel gardé"
+  },
+  {
+   "debut": 11,
+   "fin": 21,
+   "titre": "Ils se moquent de la résurrection"
+  },
+  {
+   "debut": 22,
+   "fin": 39,
+   "titre": "Les chefs et leurs suiveurs devant le Feu"
+  },
+  {
+   "debut": 40,
+   "fin": 49,
+   "titre": "La récompense des serviteurs élus"
+  },
+  {
+   "debut": 50,
+   "fin": 61,
+   "titre": "Un ancien compagnon retrouvé"
+  },
+  {
+   "debut": 62,
+   "fin": 74,
+   "titre": "L'arbre Zaqqoum"
+  },
+  {
+   "debut": 75,
+   "fin": 82,
+   "titre": "Nûh, sauvé avec les siens"
+  },
+  {
+   "debut": 83,
+   "fin": 98,
+   "titre": "Ibrâhîm et les idoles"
+  },
+  {
+   "debut": 99,
+   "fin": 113,
+   "titre": "Le sacrifice et l'annonce d'Ishâq"
+  },
+  {
+   "debut": 114,
+   "fin": 122,
+   "titre": "Mûsâ et Hârûn"
+  },
+  {
+   "debut": 123,
+   "fin": 132,
+   "titre": "Ilyâs et l'idole Baal"
+  },
+  {
+   "debut": 133,
+   "fin": 138,
+   "titre": "Lût et les ruines sur la route"
+  },
+  {
+   "debut": 139,
+   "fin": 148,
+   "titre": "Yûnus et le poisson"
+  },
+  {
+   "debut": 149,
+   "fin": 157,
+   "titre": "Des filles pour Allah ?"
+  },
+  {
+   "debut": 158,
+   "fin": 166,
+   "titre": "Ni les djinns ni les anges ne sont à adorer"
+  },
+  {
+   "debut": 167,
+   "fin": 170,
+   "titre": "Ils réclamaient un livre"
+  },
+  {
+   "debut": 171,
+   "fin": 182,
+   "titre": "La victoire promise aux messagers"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des rangs comme ceux des anges",
+     "texte": "Le Prophète ﷺ demanda à ses compagnons pourquoi ils ne se mettaient pas en rangs comme les anges devant leur Seigneur. Ils lui demandèrent comment font les anges. Il répondit qu'ils complètent les premiers rangs et se tiennent serrés les uns contre les autres.\n\nDans un autre hadith, il dit que les rangs des musulmans ont été rendus semblables à ceux des anges. C'est un des bienfaits accordés à sa communauté.",
+     "source": "Sahih Muslim (430), d'après Jâbir ibn Samura ; Sahih Muslim (522), d'après Hudhayfa ; Tafsir Ibn Kathir (37:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que font ces anges ?",
+     "texte": "Les versets 2 et 3 donnent deux autres descriptions. Pour As-Suddî, « az-zâjirât » désigne les anges qui poussent les nuages. Ar-Rabî' ibn Anas donne une autre explication : ce sont les interdictions d'Allah dans le Coran.\n\n« At-tâliyât » désigne ceux qui récitent. Pour Ibn 'Abbas, Mujâhid, Qatâda et d'autres, ce sont les anges. As-Suddî précise qu'ils apportent la parole d'Allah aux hommes.",
+     "source": "Tafsir Ibn Kathir (37:2-3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "al-ilah",
+    "al-wahid"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi plusieurs orients ?",
+     "texte": "Le mot « orients » est au pluriel, car le soleil ne se lève pas au même endroit toute l'année. Ibn Kathir compare ce verset à deux autres. L'un parle des orients et des occidents (70:40). L'autre parle de deux orients et de deux occidents (55:17) : ceux de l'été et ceux de l'hiver.\n\nIci, les occidents ne sont pas cités, mais le mot « orients » suffit à y faire penser.",
+     "source": "Tafsir Ibn Kathir (37:5) ; Coran (55:17 ; 70:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot saisi au vol",
+     "texte": "Le mot « khatfa » désigne une chose prise très vite. Ibn Kathir explique qu'il s'agit d'une parole du ciel qu'un démon entend et passe à celui qui est au-dessous de lui. Parfois, la flamme touche le démon avant qu'il ait transmis cette parole. Parfois, la parole arrive jusqu'à un devin.\n\nLe hadith qui décrit cette scène est présenté à la sourate 15 (15:18). La garde du ciel est expliquée à la sourate 72 (72:8).",
+     "source": "Tafsir Ibn Kathir (37:10) ; Coran (15:18 ; 72:8)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une argile qui colle",
+     "texte": "Le mot « lâzib » décrit une argile qui colle. Qatâda dit que c'est celle qui colle à la main.\n\nIbn Kathir explique l'argument du verset. Ces hommes reconnaissent que les cieux et la terre sont une création plus grande qu'eux. Pourquoi Celui qui les a créés ne pourrait-Il pas leur redonner la vie ? Un autre verset rappelle que la création des cieux et de la terre est plus grande que celle des hommes (40:57).\n\nD'autres mots pour cette argile sont expliqués à la sourate 15 (15:26).",
+     "source": "Tafsir Ibn Kathir (37:11) ; Coran (15:26 ; 40:57)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il s'étonne, et ils se moquent",
+     "texte": "Qatâda résume ce verset ainsi : le Prophète ﷺ s'est étonné, et les égarés se sont moqués.\n\nIbn Kathir explique que le Prophète ﷺ est certain de ce qu'Allah lui a appris : les corps seront recréés. Il s'étonne que des gens le nient. Eux font le contraire : ils refusent d'y croire et tournent ses paroles en dérision.",
+     "source": "Tafsir Ibn Kathir (37:12)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un seul appel suffit",
+     "texte": "Les moqueurs trouvaient la résurrection impossible. Le verset répond qu'un seul cri suffira. Ibn Kathir explique qu'il s'agit d'un seul ordre d'Allah. Aussitôt, les hommes seront debout devant Lui et regarderont ce qui se passe ce Jour-là.\n\nLe Résumé de l'Exégèse précise qu'il s'agit du second souffle dans la Corne. Les deux souffles sont présentés à la sourate 36 (36:51).",
+     "source": "Tafsir Ibn Kathir (37:19) ; Résumé de l'Exégèse (37:19) ; Coran (36:51)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Rassemblés avec leurs semblables",
+     "texte": "Le mot « azwâj » peut désigner des épouses. Ici, 'Umar ibn al-Khattâb, Ibn 'Abbas, Mujâhid et d'autres l'expliquent autrement : ce sont leurs semblables, ceux qui agissaient comme eux. Ibn Kathir retient ce sens. Un autre récit attribue à Ibn 'Abbas le sens d'épouses, mais Ibn Kathir le trouve isolé.\n\nLa sourate 81 parle aussi de personnes réunies avec leurs semblables (81:7).",
+     "source": "Tafsir Ibn Kathir (37:22) ; Coran (81:7)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Arrêtés pour rendre des comptes",
+     "texte": "Ibn 'Abbas explique cet ordre : retenez-les, car ils vont rendre des comptes. Ibn Kathir précise qu'ils seront interrogés sur leurs actes et leurs paroles dans ce monde.\n\nLe verset suivant leur demande pourquoi ils ne s'entraident plus (37:25). Le Résumé de l'Exégèse rappelle qu'ils comptaient autrefois les uns sur les autres, et sur leurs idoles.",
+     "source": "Tafsir Ibn Kathir (37:24) ; Résumé de l'Exégèse (37:25) ; Coran (37:25)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire venir par la droite ?",
+     "texte": "Des savants anciens ont donné plusieurs explications. Pour Mujâhid, « la droite » est une image de la vérité. Pour Qatâda, c'est une image du bien : on les en a détournés. Un avis rapporté d'Ibn 'Abbas y voit la force : les puissants dominaient les faibles.\n\nIls ne sont pas non plus d'accord sur ceux qui parlent. Pour le Résumé de l'Exégèse, les suiveurs s'adressent à leurs chefs. Pour Qatâda, des hommes s'adressent aux djinns.",
+     "source": "Tafsir Ibn Kathir (37:28) ; Résumé de l'Exégèse (37:28)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le même message que les messagers d'avant",
+     "texte": "Des Mecquois appelaient le Prophète ﷺ un poète possédé. Le verset répond en deux points : il apporte la vérité, et il confirme les messagers venus avant lui. Ibn Kathir explique qu'il dit d'Allah et de Ses ordres ce que ces messagers en avaient dit. Un autre verset le rappelle (41:43).\n\nL'accusation d'être un poète est expliquée à la sourate 36 (36:69).",
+     "source": "Tafsir Ibn Kathir (37:37) ; Coran (36:69 ; 41:43)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une exception qui change tout",
+     "texte": "Les versets d'avant parlent du châtiment. Celui-ci fait une exception pour les serviteurs élus. Ibn Kathir explique ce qui leur est promis : leurs fautes, s'ils en ont, sont pardonnées. Leurs bonnes actions sont multipliées de dix à sept cents fois, et plus encore.\n\nIl rapproche ce verset d'autres passages construits de la même façon, dans les sourates 95 (95:4-6) et 103 (103:1-3). Ces passages commencent par une parole sur les hommes, puis font une exception pour ceux qui croient et font le bien.",
+     "source": "Tafsir Ibn Kathir (37:40) ; Coran (95:4-6 ; 103:1-3)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un vin qui ne fait aucun mal",
+     "texte": "Le mot « ghawl » est expliqué de plusieurs façons. Pour Mujâhid et Qatâda, c'est un mal de ventre. Un avis rapporté d'Ibn 'Abbas parle d'un mal de tête. Ibn Kathir retient l'explication de Mujâhid. Sa'îd ibn Jubayr dit simplement qu'il n'y a ni mal ni gêne.\n\nLe mot « yunzafûn » veut dire que leur raison ne s'en va pas, selon Ibn 'Abbas, Mujâhid et d'autres.\n\nLes défauts du vin de ce monde sont cités à la sourate 56 (56:19).",
+     "source": "Tafsir Ibn Kathir (37:47) ; Coran (56:19)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une image de ce que l'on protège",
+     "texte": "L'expression « bayd maknûn » a plusieurs explications. Ibn 'Abbas parle de perles bien gardées. As-Suddî parle de l'œuf, protégé dans son nid. Une autre explication d'As-Suddî est la couleur de l'œuf sans sa coquille, et At-Tabari la retient.\n\nAl-Hasan al-Basrî insiste sur l'idée de protection : c'est l'image d'une chose qu'aucune main n'a touchée.",
+     "source": "Tafsir Ibn Kathir (37:49)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui était ce compagnon ?",
+     "texte": "Le mot « qarîn » veut dire un compagnon proche. Un avis rapporté d'Ibn 'Abbas dit qu'il s'agit d'un polythéiste, ami d'un croyant dans ce monde. Mujâhid dit qu'il s'agit d'un démon.\n\nIbn Kathir ne voit pas de contradiction : une mauvaise influence peut venir d'un djinn, qui souffle dans le cœur, ou d'un homme, dont on entend les paroles. La sourate 114 parle aussi des deux (114:6).",
+     "source": "Tafsir Ibn Kathir (37:51) ; Coran (114:6)"
+    }
+   ],
+   "noms": []
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il ne se félicite pas lui-même",
+     "texte": "Cet homme ne dit pas qu'il a été sauvé par sa propre force. Ibn Kathir explique qu'il parle de la grâce d'Allah, qui l'a guidé vers la foi.\n\nIl rapproche ce verset d'un autre : les gens du Paradis disent qu'ils n'auraient pas trouvé le bon chemin si Allah ne les avait pas guidés (7:43).",
+     "source": "Tafsir Ibn Kathir (37:57) ; Coran (7:43)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question pleine de joie",
+     "texte": "Ibn Kathir explique que c'est le croyant qui parle. Il se réjouit de vivre pour toujours au Paradis, sans châtiment.\n\nAl-Hasan al-Basrî explique cette joie. Les gens du Paradis savaient que, dans ce monde, tout bienfait est interrompu par la mort. Ils demandent s'ils mourront encore, et on leur répond que non.\n\nD'autres promesses qui leur sont faites sont présentées à la sourate 15 (15:48).",
+     "source": "Tafsir Ibn Kathir (37:58) ; Coran (15:48)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui prononce cette phrase ?",
+     "texte": "Pour Qatâda, ce sont les gens du Paradis. Pour At-Tabari, c'est Allah qui parle : que ceux qui agissent dans ce monde travaillent pour obtenir cette récompense dans l'au-delà.",
+     "source": "Tafsir Ibn Kathir (37:61)"
+    }
+   ],
+   "noms": []
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un arbre dans le feu ?",
+     "texte": "Il est rapporté que des Mecquois se moquèrent en entendant parler de cet arbre. Ils demandaient comment un arbre pouvait pousser dans le feu, qui brûle les arbres. Abû Jahl aurait dit que le zaqqoum n'était que des dattes et du beurre, et qu'il en mangeait.\n\nCes récits viennent de Qatâda et de Mujâhid, deux savants venus après les compagnons.\n\nL'arbre Zaqqoum est présenté à la sourate 56 (56:52).",
+     "source": "Tafsir Ibn Kathir (37:63) ; Coran (56:52)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Comparer à ce que personne n'a vu",
+     "texte": "Personne n'a vu la tête d'un démon. Pourquoi cette comparaison ? Ibn Kathir répond que tout le monde s'imagine les démons laids. L'image suffit à faire comprendre que cet arbre est repoussant.\n\nD'autres explications parlent d'une sorte de serpent, ou d'une plante au fruit très laid. Ibn Kathir ne les retient pas.",
+     "source": "Tafsir Ibn Kathir (37:65)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Courir derrière ses ancêtres",
+     "texte": "Le verbe « yuhra'ûn » décrit une marche rapide. Mujâhid l'explique ainsi : ils se pressent sur les traces de leurs ancêtres, presque en courant. Pour Sa'îd ibn Jubayr, ce mot veut dire qu'ils agissent sans réfléchir.\n\nLe Résumé de l'Exégèse précise qu'ils les ont suivis par imitation, sans preuve.",
+     "source": "Tafsir Ibn Kathir (37:70) ; Résumé de l'Exégèse (37:69)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un appel après une très longue patience",
+     "texte": "Ibn Kathir rappelle que Nûh (Noé) resta neuf cent cinquante ans parmi son peuple (29:14). Peu de gens crurent en lui. Plus il les appelait, plus ils refusaient. Il demanda alors l'aide de son Seigneur.\n\nL'histoire de l'arche est racontée dans la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (37:75) ; Coran (29:14)"
+    }
+   ],
+   "noms": [
+    "al-mujib"
+   ]
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les hommes descendent de Nûh",
+     "texte": "Qatâda explique ce verset : tous les hommes descendent de Nûh (Noé).\n\nLe Résumé de l'Exégèse rappelle qu'Allah a sauvé la famille de Nûh et les croyants qui le suivaient, et que ceux de son peuple qui refusaient de croire ont disparu.",
+     "source": "Tafsir Ibn Kathir (37:77) ; Résumé de l'Exégèse (37:77)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Les trois fils de Nûh",
+     "texte": "Il est rapporté que les peuples de la terre descendent de trois fils de Nûh (Noé) : Sâm (Sem), Hâm (Cham) et Yâfith (Japhet).\n\nUn hadith les cite, d'après Samura ibn Jundub. At-Tirmidhi le juge bon, mais Al-Albani le juge faible. Le Coran ne donne pas leurs noms.",
+     "source": "Sunan at-Tirmidhi (3231), d'après Samura ibn Jundub ; Tafsir Ibn Kathir (37:77)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un nom que l'on cite en bien",
+     "texte": "Ibn 'Abbas explique que les générations suivantes parlent de Nûh (Noé) en bien. Pour Ad-Dahhâk, il s'agit de la paix qui lui est adressée au verset suivant (37:79). Mujâhid dit que tous les prophètes ont reçu ce bon renom.\n\nLa même phrase revient dans cette sourate pour Ibrâhîm (Abraham), Mûsâ (Moïse) et Hârûn (Aaron), puis Ilyâs (Élie) (37:108 ; 37:119 ; 37:129).",
+     "source": "Tafsir Ibn Kathir (37:78) ; Coran (37:79 ; 37:108 ; 37:119 ; 37:129)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sur la même voie que Nûh",
+     "texte": "Le mot « shî'a » veut dire ici un groupe qui suit la même voie. Ibn 'Abbas explique qu'Ibrâhîm (Abraham) était de la même religion que Nûh (Noé). Mujâhid dit qu'il suivait son chemin et son exemple.\n\nLe verset 84 parle de son cœur sain. Cette expression est expliquée à la sourate 26 (26:89).",
+     "source": "Tafsir Ibn Kathir (37:83) ; Coran (26:89 ; 37:84)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Était-il vraiment malade ?",
+     "texte": "Le peuple d'Ibrâhîm (Abraham) partait à une fête pour ses idoles, et Ibrâhîm voulait rester. Sa'îd ibn al-Musayyab explique sa réponse : il était peiné pour sa religion. D'autres disent que son cœur souffrait de voir ces idoles adorées.\n\nLe Prophète ﷺ a cité cette parole parmi trois phrases d'Ibrâhîm qui semblaient contraires à la vérité. Ibn Kathir explique qu'il ne s'agit pas d'un vrai mensonge : ce sont des paroles à double sens, dites pour un but religieux juste.",
+     "source": "Tafsir Ibn Kathir (37:89) ; Sahih al-Bukhari (3358) et Sahih Muslim (2371), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux sens pour un petit mot",
+     "texte": "Le mot « mâ » peut se comprendre de deux façons. Dans la première, Allah vous a créés, vous et vos actes. Dans la seconde, Allah vous a créés, vous et les objets que vous fabriquez, comme ces idoles. Ibn Kathir trouve la première plus claire, et ajoute que les deux sens vont ensemble. Le Résumé de l'Exégèse suit la seconde.\n\nLa suite de l'histoire, les idoles brisées et le feu, est racontée dans la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (37:96) ; Résumé de l'Exégèse (37:96)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "99": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tout quitter pour son Seigneur",
+     "texte": "Ibn Kathir explique qu'Ibrâhîm (Abraham) quitte son peuple après avoir perdu l'espoir de le voir croire. Il leur avait pourtant montré des signes clairs. Le Résumé de l'Exégèse précise qu'il part pour pouvoir adorer Allah.\n\nLoin des siens, il demande un enfant vertueux (37:100).",
+     "source": "Tafsir Ibn Kathir (37:99) ; Résumé de l'Exégèse (37:99-100) ; Coran (37:100)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hidayah"
+   ]
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ismâ'îl ou Ishâq ?",
+     "texte": "Le Coran ne nomme pas cet enfant. Des compagnons et des savants anciens ont pensé à Ishâq (Isaac), et At-Tabari retient cet avis. D'autres, comme Ibn 'Umar, Sa'îd ibn al-Musayyab et Muhammad ibn Ka'b, disent que c'est Ismâ'îl (Ismaël). Les deux avis sont rapportés d'Ibn 'Abbas.\n\nIbn Kathir est certain qu'il s'agit d'Ismâ'îl, et donne deux raisons. La naissance d'Ishâq est annoncée après le récit du sacrifice (37:112). Et Ishâq fut annoncé avec son propre fils, Ya'qûb (Jacob) : il devait donc grandir (11:71).",
+     "source": "Tafsir Ibn Kathir (37:101 et 37:107) ; Coran (11:71 ; 37:112)"
+    }
+   ],
+   "noms": []
+  },
+  "102": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un rêve de prophète",
+     "texte": "'Ubayd ibn 'Umayr, un savant ancien, disait que les rêves des prophètes sont une révélation, et il citait ce verset. Cela ne concerne que les prophètes : le rêve d'une autre personne n'est jamais un ordre d'Allah.\n\nLe mot « sa'y » indique l'âge de l'enfant. Pour Ibn 'Abbas, Mujâhid et d'autres, il avait assez grandi pour marcher et travailler avec son père.\n\nIbn Kathir explique pourquoi Ibrâhîm (Abraham) en parle à son fils : pour que l'épreuve soit moins lourde pour l'enfant, et pour voir sa patience.",
+     "source": "Sahih al-Bukhari (859), parole de 'Ubayd ibn 'Umayr ; Tafsir Ibn Kathir (37:102)"
+    }
+   ],
+   "noms": []
+  },
+  "103": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tous les deux acceptent",
+     "texte": "Le verbe « aslamâ » est au duel : il parle de deux personnes. Mujâhid, Qatâda et d'autres expliquent qu'Ibrâhîm (Abraham) se soumit à l'ordre d'Allah, et que son fils se soumit à Allah et obéit à son père.\n\nL'enfant fut couché le visage vers le sol. Ibn 'Abbas et Mujâhid l'expliquent ainsi : Ibrâhîm ne voyait pas le visage de son fils, et l'épreuve était moins dure pour le père.",
+     "source": "Tafsir Ibn Kathir (37:103)"
+    }
+   ],
+   "noms": []
+  },
+  "105": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'enfant est sauvé",
+     "texte": "Ibn Kathir explique que le but du rêve était atteint quand Ibrâhîm (Abraham) coucha son fils : il avait obéi. Allah l'appela alors, et l'enfant ne fut pas sacrifié. L'ordre servait à montrer la patience et la détermination d'Ibrâhîm, et à le récompenser.\n\nIbn Kathir rapproche la fin du verset d'un autre : Allah donne une issue à ceux qui Le craignent (65:2-3).",
+     "source": "Tafsir Ibn Kathir (37:105) ; Coran (65:2-3)"
+    }
+   ],
+   "noms": []
+  },
+  "107": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des cornes gardées dans la Ka'ba",
+     "texte": "Pour la plupart des savants, l'animal offert à la place de l'enfant était un bélier. Ibn Kathir retient cet avis.\n\nUn hadith raconte que le Prophète ﷺ vit deux cornes dans la Ka'ba. Il demanda ensuite à 'Uthmân ibn Talha, qui gardait la Ka'ba, de les couvrir, car rien ne doit distraire celui qui prie. Dans la version du Musnad Ahmad, ce sont les cornes du bélier. Ibn Kathir y voit une preuve de plus pour Ismâ'îl (Ismaël), car Quraysh se les transmettait de génération en génération.",
+     "source": "Sunan Abî Dâwûd (2030, jugé authentique par Al-Albani), d'après 'Uthmân ibn Talha ; Musnad Ahmad (23221) ; Tafsir Ibn Kathir (37:107)"
+    }
+   ],
+   "noms": []
+  },
+  "115": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quoi furent-ils sauvés ?",
+     "texte": "Ibn Kathir rappelle ce que Pharaon faisait subir aux fils d'Israël. Il tuait leurs garçons, laissait vivre leurs filles et leur imposait les travaux les plus durs.\n\nAllah sauva Mûsâ (Moïse), Hârûn (Aaron) et ceux qui croyaient avec eux. Il leur donna ensuite la victoire sur leurs ennemis (37:116). Leur histoire est racontée dans la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (37:114-117) ; Coran (37:116)"
+    }
+   ],
+   "noms": []
+  },
+  "117": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un livre pour les deux frères",
+     "texte": "Ce livre est la Torah. Ibn Kathir précise qu'elle fut révélée à Mûsâ (Moïse). Le verset cite les deux frères. Hârûn (Aaron) était prophète lui aussi.\n\nIbn Kathir rapproche ce verset d'un autre, où Allah dit avoir donné à Mûsâ et à Hârûn une lumière et un livre qui sépare le vrai du faux (21:48). Il explique aussi le droit chemin du verset 118 : être droit dans ses paroles et dans ses actes.",
+     "source": "Tafsir Ibn Kathir (37:114-117) ; Coran (21:48 ; 37:118)"
+    }
+   ],
+   "noms": []
+  },
+  "118": {
+   "interet": [],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "123": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui était Ilyâs ?",
+     "texte": "Les savants anciens ont deux avis sur Ilyâs (Élie). Pour Qatâda, Ad-Dahhâk et Ibn Ishâq, Ilyâs est un autre nom du prophète Idrîs. Pour Wahb ibn Munabbih, c'est un autre prophète, envoyé aux fils d'Israël. Il serait un descendant de Hârûn (Aaron).\n\nLe Résumé de l'Exégèse suit le second avis : il dit que son peuple était israélite. Le Coran ne donne pas sa lignée.",
+     "source": "Tafsir Ibn Kathir (37:123) ; Résumé de l'Exégèse (37:124)"
+    }
+   ],
+   "noms": []
+  },
+  "125": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire Baal ?",
+     "texte": "Pour Ibn 'Abbas, Mujâhid et d'autres, le mot « ba'l » veut dire « seigneur ». Qatâda et 'Ikrima précisent que c'est un mot de la langue des gens du Yémen.\n\nPour Ad-Dahhâk, c'est le nom d'une idole. Zayd ibn Aslam dit qu'elle était adorée par les habitants de Baalbek, une ville à l'ouest de Damas. Le Résumé de l'Exégèse y voit aussi une idole.",
+     "source": "Tafsir Ibn Kathir (37:125) ; Résumé de l'Exégèse (37:125)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "130": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un nom prononcé autrement",
+     "texte": "Au verset 123, le prophète est appelé Ilyâs. Ici, on lit « Il Yâsîn ». Ibn Kathir explique qu'un même nom peut avoir plusieurs formes en arabe. Il donne un exemple : une tribu arabe disait « Ismâ'în » pour Ismâ'îl (Ismaël).\n\nUne autre lecture du Coran dit « Âl Yâsîn », ce qui veut dire « la famille de Yâsîn ». Des savants l'ont comprise comme la famille du Prophète ﷺ.\n\nLe Résumé de l'Exégèse dit que ce salut est adressé à Ilyâs (Élie).",
+     "source": "Tafsir Ibn Kathir (37:130) ; Résumé de l'Exégèse (37:130) ; Coran (37:123)"
+    }
+   ],
+   "noms": []
+  },
+  "137": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des ruines sur la route des Mecquois",
+     "texte": "Le verset parle aux habitants de La Mecque. Le Résumé de l'Exégèse précise qu'ils passaient près de ces lieux pendant leurs voyages vers la Syrie. Ibn Kathir explique que ces ruines se trouvaient sur une route toujours utilisée, où les voyageurs passaient de jour comme de nuit.\n\nUn autre verset parle de cette route (15:76). Les Mecquois sont invités à réfléchir à ce qu'ils ont sous les yeux.\n\nLes cités renversées sont présentées à la sourate 53 (53:53). La femme de Lût (Loth), citée au verset 135, n'est pas sauvée : la raison est expliquée à la sourate 7 (7:83).",
+     "source": "Tafsir Ibn Kathir (37:137) ; Résumé de l'Exégèse (37:137) ; Coran (7:83 ; 15:76 ; 37:135 ; 53:53)"
+    }
+   ],
+   "noms": []
+  },
+  "139": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un prophète à respecter",
+     "texte": "Avant de raconter l'épreuve de Yûnus (Jonas), la sourate rappelle qu'il est un messager. Le Prophète ﷺ a dit que personne ne doit se déclarer meilleur que Yûnus ibn Mattâ.\n\nSon histoire est racontée dans la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (37:139) ; Sahih al-Bukhari (3395) et Sahih Muslim (2377), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "141": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Le sort tomba trois fois",
+     "texte": "Il est rapporté que les vagues frappaient le bateau de tous côtés, et que les passagers étaient en danger. Ils tirèrent au sort, et le nom de Yûnus (Jonas) sortit trois fois. Les passagers ne voulaient pas le voir jeté à la mer.\n\nLe Coran parle du tirage au sort, mais ne dit pas qu'il eut lieu trois fois. Le mot « sâhama » veut dire ici « participer à un tirage au sort ».",
+     "source": "Tafsir Ibn Kathir (37:141)"
+    }
+   ],
+   "noms": []
+  },
+  "143": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui l'a sauvé",
+     "texte": "Le mot « musabbihîn » désigne ceux qui disent la gloire d'Allah. Les savants l'expliquent de trois façons. Pour Abû al-'Âliya, Qatâda et d'autres, il s'agit du bien que Yûnus (Jonas) faisait avant l'épreuve, et At-Tabari retient cet avis. Pour Ibn 'Abbas et d'autres, il était de ceux qui prient. Pour Sa'îd ibn Jubayr et d'autres, il s'agit des mots qu'il a dits dans le ventre du poisson (21:87).\n\nLe Résumé de l'Exégèse réunit deux de ces sens : ce qu'il disait avant l'épreuve, et ce qu'il a dit dans le poisson.",
+     "source": "Tafsir Ibn Kathir (37:143) ; Résumé de l'Exégèse (37:143) ; Coran (21:87)"
+    }
+   ],
+   "noms": []
+  },
+  "146": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une plante pour le protéger",
+     "texte": "Le mot « yaqtîn » désigne la courge, selon Ibn Mas'ûd, Ibn 'Abbas, Mujâhid et beaucoup d'autres. Ibn Kathir cite ce que des savants disent de cette plante : elle pousse vite, ses grandes feuilles donnent de l'ombre, et son fruit nourrit.\n\nLe Prophète ﷺ aimait la courge. Anas ibn Mâlik le vit en chercher les morceaux dans un plat, chez un tailleur qui l'avait invité. Depuis ce jour, Anas l'aima aussi.",
+     "source": "Tafsir Ibn Kathir (37:146) ; Sahih al-Bukhari (2092) et Sahih Muslim (2041), d'après Anas ibn Mâlik"
+    }
+   ],
+   "noms": []
+  },
+  "147": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Cent mille personnes, ou plus",
+     "texte": "Le mot arabe « aw » veut souvent dire « ou ». Allah connaît leur nombre exact : ce mot n'exprime pas un doute. Ibn Kathir explique qu'ils n'étaient pas moins de cent mille, et qu'ils étaient peut-être plus. Les savants anciens ont proposé plusieurs nombres, mais le Coran ne donne pas le total exact.\n\nYûnus (Jonas) fut-il envoyé avant ou après le poisson ? Mujâhid dit avant. Un avis rapporté d'Ibn 'Abbas dit après. Ibn Kathir réunit les deux : il fut envoyé à son peuple, puis renvoyé vers lui après l'épreuve.\n\nLa foi de ce peuple est expliquée à la sourate 10 (10:98).",
+     "source": "Tafsir Ibn Kathir (37:147) ; Coran (10:98)"
+    }
+   ],
+   "noms": []
+  },
+  "150": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Étaient-ils là pour le voir ?",
+     "texte": "Des polythéistes disaient que les anges étaient des filles. Le verset leur demande s'ils ont assisté à la création des anges. Ibn Kathir le rapproche d'un autre verset, qui pose la même question et ajoute que leur témoignage sera écrit et qu'ils seront interrogés (43:19).\n\nLes versets 156 et 157 leur demandent ensuite une preuve. Le Résumé de l'Exégèse précise qu'elle devrait venir d'un livre ou d'un messager.\n\nLa croyance aux « filles d'Allah » et le mépris de ces hommes pour les filles sont expliqués à la sourate 53 (53:21).",
+     "source": "Tafsir Ibn Kathir (37:150) ; Résumé de l'Exégèse (37:156-157) ; Coran (43:19 ; 53:21)"
+    }
+   ],
+   "noms": []
+  },
+  "158": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des djinns ou des anges ?",
+     "texte": "Le mot arabe « jinna » a deux explications ici. Pour certains savants, il désigne les djinns : des polythéistes leur inventaient un lien de famille avec Allah. Pour d'autres, il désigne les anges, que ces polythéistes appelaient « filles d'Allah ». Le Résumé de l'Exégèse suit ce second avis.\n\nAllah n'a ni famille ni enfant. Ibn Kathir explique la fin du verset : ceux qui ont inventé ce mensonge seront amenés pour en rendre compte et être châtiés.",
+     "source": "Tafsir Ibn Kathir (37:158) ; Résumé de l'Exégèse (37:158)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La question d'Abû Bakr",
+     "texte": "Il est rapporté que des polythéistes disaient que les anges étaient les filles d'Allah. Abû Bakr leur demanda qui étaient alors leurs mères. Ils répondirent : les filles des chefs des djinns.\n\nCe récit vient de Mujâhid, un savant venu après les compagnons. Il n'a pas assisté à la scène.",
+     "source": "Tafsir Ibn Kathir (37:158)"
+    }
+   ],
+   "noms": []
+  },
+  "164": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À chaque ange sa place",
+     "texte": "Ce sont les anges qui parlent. Ibn Kathir explique que chacun a une place précise dans les cieux pour adorer Allah, et qu'il ne la dépasse pas. Il y voit une réponse à ceux qui les appelaient « filles d'Allah ».\n\nLe Prophète ﷺ a dit qu'il n'y a pas dans le ciel un espace de quatre doigts sans un ange prosterné devant Allah.\n\nLes rangs des anges, cités au verset 165, sont présentés au début de la sourate (37:1).",
+     "source": "Tafsir Ibn Kathir (37:164) ; Sunan at-Tirmidhi (2312, jugé bon par At-Tirmidhi), d'après Abû Dharr ; Coran (37:1 ; 37:165)"
+    }
+   ],
+   "noms": []
+  },
+  "168": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un souhait exaucé, puis refusé",
+     "texte": "Ibn Kathir explique ce que des Mecquois souhaitaient avant l'envoi du Prophète ﷺ. Ils voulaient quelqu'un qui leur rappelle l'ordre d'Allah, leur raconte l'histoire des peuples anciens et leur apporte un livre.\n\nLe Coran leur a apporté tout cela, et ils l'ont refusé. Ibn Kathir voit dans le verset 170 un avertissement ferme.\n\nLeur serment, fait avant l'islam, est expliqué à la sourate 35 (35:42).",
+     "source": "Tafsir Ibn Kathir (37:168 et 37:170) ; Coran (35:42 ; 37:170)"
+    }
+   ],
+   "noms": []
+  },
+  "171": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse déjà écrite",
+     "texte": "Ibn Kathir explique que cette promesse est écrite depuis longtemps : à la fin, le succès revient aux messagers et à ceux qui les suivent, dans ce monde et dans l'au-delà. Il cite deux versets qui disent la même chose (40:51 ; 58:21).\n\nLe verset 173 parle de victoire. Ibn Kathir précise qu'il s'agit de la fin de l'histoire. Les messagers cités dans cette sourate ont d'abord traversé des épreuves.",
+     "source": "Tafsir Ibn Kathir (37:171 et 37:173) ; Coran (37:173 ; 40:51 ; 58:21)"
+    }
+   ],
+   "noms": []
+  },
+  "174": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Attendre jusqu'à quand ?",
+     "texte": "Ibn Kathir explique cet ordre : le Prophète ﷺ doit supporter le mal qu'on lui fait et attendre un moment fixé par Allah. Des savants disent que ce moment est la bataille de Badr. Le Résumé de l'Exégèse dit que seul Allah connaît cette durée.\n\nLa même demande revient au verset 178. La bataille de Badr est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (37:174) ; Résumé de l'Exégèse (37:174) ; Coran (37:178)"
+    }
+   ],
+   "noms": []
+  },
+  "177": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mauvais matin",
+     "texte": "Le mot « sâha » désigne la place ou la cour devant les maisons. As-Suddî explique qu'il s'agit ici de leurs demeures. L'image est celle d'un malheur qui arrive au matin, chez des gens qui avaient été avertis.\n\nLe verset 176 dit que ces Mecquois demandaient que le châtiment vienne plus vite. Une demande semblable est expliquée à la sourate 38 (38:16).",
+     "source": "Tafsir Ibn Kathir (37:177) ; Coran (37:176 ; 38:16)"
+    }
+   ],
+   "noms": []
+  },
+  "182": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Gloire, paix et louange",
+     "texte": "La sourate se termine par trois paroles : la gloire d'Allah (37:180), la paix sur les messagers (37:181) et la louange à Allah (37:182).\n\nIbn Kathir explique pourquoi la gloire et la louange vont souvent ensemble dans le Coran. Dire la gloire d'Allah (« tasbîh »), c'est dire qu'Il n'a aucun défaut. Dire Sa louange (« hamd »), c'est dire qu'Il a toutes les perfections.\n\nIl explique aussi les mots « Seigneur de la puissance » du verset 180 : personne ne peut vaincre Allah.",
+     "source": "Tafsir Ibn Kathir (37:180-182) ; Coran (37:180-181)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "31": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "84": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "87": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "100": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "126": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "180": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

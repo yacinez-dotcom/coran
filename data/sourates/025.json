@@ -1,0 +1,563 @@
+{
+ "numero": 25,
+ "nom": "Al-Furqân",
+ "sens": "Le Discernement",
+ "ordre": 42,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Furqân occupe la quarante-deuxième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Yâ-Sîn. Al-Qurtubi dit que, pour la majorité des savants, elle est entièrement mecquoise.\n\nSon nom vient du premier verset. « Al-Furqân » désigne ici le Coran, car il sépare le vrai du faux.\n\nAl-Qurtubi explique que cette sourate montre la grandeur du Coran et répond aux accusations des Mecquois. Ils disent que le Prophète ﷺ l'a inventé (25:4). Ils s'étonnent qu'il mange et aille au marché comme tout le monde (25:7). Ils demandent pourquoi le Coran n'est pas descendu en une seule fois (25:32).\n\nLa sourate répond d'abord à ces accusations (1 à 20). Elle décrit les regrets des négateurs au Jour de la résurrection, puis explique pourquoi le Coran descend peu à peu (21 à 34). Elle rappelle les peuples anciens qui ont rejeté leurs messagers (35 à 44) et montre les signes d'Allah dans la création (45 à 62). Elle se termine par les qualités des serviteurs du Tout Miséricordieux (63 à 77). Le verset 60 est un verset de prosternation.\n\n'Umar ibn al-Khattâb entendit un jour Hishâm ibn Hakîm réciter cette sourate autrement qu'il ne l'avait apprise. Il l'amena au Prophète ﷺ, qui les fit réciter l'un après l'autre et dit à chacun que la sourate avait été révélée ainsi. Il expliqua que le Coran a été révélé selon sept « ahruf » (sept façons de le réciter), et qu'il faut réciter ce qui est facile.",
+  "sources": "Tafsir al-Qurtubi (25:1) ; Coran (25:4 ; 25:7 ; 25:32) ; Sahih al-Bukhari (5041) et Sahih Muslim (818), d'après 'Umar"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Le Coran et les accusations des Mecquois"
+  },
+  {
+   "debut": 7,
+   "fin": 16,
+   "titre": "Un messager qui mange et va au marché"
+  },
+  {
+   "debut": 17,
+   "fin": 20,
+   "titre": "Les faux dieux désavouent leurs adorateurs"
+  },
+  {
+   "debut": 21,
+   "fin": 29,
+   "titre": "Les regrets au Jour de la résurrection"
+  },
+  {
+   "debut": 30,
+   "fin": 34,
+   "titre": "Pourquoi le Coran descend peu à peu"
+  },
+  {
+   "debut": 35,
+   "fin": 44,
+   "titre": "Les peuples anciens et les moqueurs"
+  },
+  {
+   "debut": 45,
+   "fin": 62,
+   "titre": "Les signes d'Allah dans la création"
+  },
+  {
+   "debut": 63,
+   "fin": 77,
+   "titre": "Les serviteurs du Tout Miséricordieux"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 68,
+   "fin": 70,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine, et cet avis est rapporté d'Ibn 'Abbas et de Qatâda. Mais pour la majorité des savants, toute la sourate est mecquoise, et dans un hadith sûr, Ibn 'Abbas dit lui-même que le verset 68 est mecquois.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (25:1) ; Sahih Muslim (3023), d'après Sa'îd ibn Jubayr"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un verbe qui dit : peu à peu",
+     "texte": "Ibn Kathir remarque que le verbe arabe « nazzala » indique une descente répétée, étape par étape. Le Coran est descendu par groupes de versets, alors que les Livres précédents sont descendus en une fois.\n\nCe détail prépare la réponse du verset 32, où des Mecquois demandent pourquoi il n'est pas descendu d'un seul coup.",
+     "source": "Tafsir Ibn Kathir (25:1) ; Coran (25:32)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Son serviteur, un titre d'honneur",
+     "texte": "Le verset n'appelle pas le Prophète ﷺ par son nom : il dit « Son serviteur ». Ibn Kathir explique que c'est un éloge. Le Coran emploie le même mot à des moments élevés : le voyage de nuit (17:1) et la prière où il invoque Allah (72:19).\n\nPlus un homme adore Allah, plus il est honoré.",
+     "source": "Tafsir Ibn Kathir (25:1) ; Coran (17:1 ; 72:19)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui lançait cette accusation ?",
+     "texte": "Al-Baghawi cite An-Nadr ibn Al-Hârith et ses compagnons. Ils prétendaient que d'autres personnes aidaient le Prophète ﷺ à composer le Coran. Les exégètes ne sont pas d'accord sur les personnes visées.\n\nL'accusation est faible : si des hommes pouvaient le composer, ses opposants, maîtres de la langue arabe, auraient pu produire un texte semblable. Le Coran les a mis au défi de le faire (10:38), et ils ne l'ont pas fait.",
+     "source": "Tafsir al-Baghawi (25:4) ; Coran (10:38)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils le connaissaient depuis quarante ans",
+     "texte": "Ibn Kathir répond à l'idée qu'il recopiait des légendes : le Prophète ﷺ n'écrivait pas, ni au début ni à la fin de sa vie, et c'était connu de tous. Il avait grandi parmi eux, et ils l'appelaient Al-Amîn, « le digne de confiance ».\n\nAprès la révélation, ils changèrent de discours : tantôt magicien, tantôt poète, tantôt fou. Des accusations qui changent sans cesse montrent leur embarras.",
+     "source": "Tafsir Ibn Kathir (25:5)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trop ordinaire pour être un messager ?",
+     "texte": "Pour des Mecquois, un messager devait être accompagné d'un ange, ou au moins être un homme riche que tout distingue des autres. Le verset 20 leur répondra : tous les messagers mangeaient et allaient au marché.\n\nLe Prophète ﷺ a dit aussi que tous les prophètes avaient gardé des moutons. Lui-même gardait ceux des Mecquois contre un salaire. Un messager qui vit comme les gens peut leur servir d'exemple.",
+     "source": "Coran (25:7-8 ; 25:20) ; Sahih al-Bukhari (2262), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qu'un palais pour Quraysh ?",
+     "texte": "Le mot arabe est « qasr ». Mujâhid explique que Quraysh appelait ainsi toute maison de pierre, grande ou petite.\n\nLe verset répond à leur demande d'un jardin et d'un trésor (25:8). Allah peut donner bien plus, mais la richesse n'est pas la preuve qu'un homme est un messager.",
+     "source": "Tafsir Ibn Kathir (25:10) ; Coran (25:8)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un lieu étroit",
+     "texte": "'Abdullâh ibn 'Amr compare cette étroitesse à la pointe de fer serrée au bout d'une lance. Abû Sâlih explique que ces gens auront les bras attachés.\n\nLe verset 15 demande aussitôt de comparer : ce lieu étroit, ou le Paradis éternel, où chacun aura ce qu'il désire (25:16) ?",
+     "source": "Tafsir Ibn Kathir (25:13) ; Coran (25:15-16)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui Allah pose-t-Il cette question ?",
+     "texte": "Mujâhid cite 'Îsâ (Jésus), 'Uzayr et les anges : des gens les ont adorés, alors qu'ils ne l'ont jamais demandé. Ibn Kathir rapproche ce verset d'un autre passage, où Allah demande à 'Îsâ s'il a dit aux gens de l'adorer avec sa mère. 'Îsâ répond qu'il ne l'a jamais dit (5:116-117).\n\nLa question ne les accuse pas : elle montre l'erreur de ceux qui les ont adorés.",
+     "source": "Tafsir Ibn Kathir (25:17) ; Coran (5:116-117)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une épreuve les uns pour les autres",
+     "texte": "Dans un hadith, Allah dit au Prophète ﷺ qu'Il l'a envoyé pour l'éprouver et pour éprouver les autres par lui. Ibn Kathir explique que cette épreuve montre qui obéit et qui désobéit.\n\nAllah aurait pu donner à Ses messagers une richesse qui attire tout le monde, mais les gens auraient alors suivi la richesse, pas la vérité. La question du verset demande la patience, et rappelle qu'Allah voit tout.",
+     "source": "Sahih Muslim (2865), d'après 'Iyâd ibn Himâr ; Tafsir Ibn Kathir (25:20)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les anges qu'ils voulaient voir",
+     "texte": "Des Mecquois demandaient à voir les anges (25:21). Ibn Kathir explique qu'ils les verront à leur mort et au Jour de la résurrection, mais que ce ne sera pas une bonne nouvelle.\n\nL'expression arabe « hijran mahjûrâ » annonce une interdiction. Pour la plupart des exégètes, dont Mujâhid et Qatâda, ce sont les anges qui la prononcent. La note de la traduction signale aussi un autre avis.",
+     "source": "Tafsir Ibn Kathir (25:22) ; Coran (25:21)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que deviennent leurs bonnes actions ?",
+     "texte": "'Aïcha interrogea le Prophète ﷺ sur 'Abdullâh ibn Jud'ân, un notable de La Mecque mort avant l'islam : il aidait sa famille et nourrissait les pauvres. Cela lui servirait-il ? Il répondit que non, car il n'avait jamais demandé à son Seigneur de lui pardonner au Jour du jugement.\n\nIbn Kathir en tire une leçon pour les croyants : une action est acceptée si elle est faite pour Allah seul et si elle suit ce qu'Il a prescrit.",
+     "source": "Sahih Muslim (214), d'après 'Aïcha ; Tafsir Ibn Kathir (25:23)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [],
+   "noms": [
+    "al-malik",
+    "ar-rahman"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "L'homme qui céda à son ami",
+     "texte": "Il est rapporté que 'Uqba ibn Abî Mu'ayt, un notable de La Mecque, invita le Prophète ﷺ à un repas. Le Prophète ﷺ refusa de manger tant qu'il n'attesterait pas sa foi, et 'Uqba prononça l'attestation. Son ami Ubayy ibn Khalaf le lui reprocha. Pour lui plaire, 'Uqba se retourna contre le Prophète ﷺ et l'insulta gravement.\n\nIbn Kathir précise que le verset vise tout injuste, qu'il ait été révélé au sujet de 'Uqba ou d'un autre.",
+     "source": "Tafsir al-Baghawi (25:27) ; Tafsir Ibn Kathir (25:27)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Choisir ses amis",
+     "texte": "Le Prophète ﷺ compare le bon compagnon à un vendeur de musc (un parfum) : il t'en donne, tu lui en achètes, ou tu profites de la bonne odeur. Le mauvais compagnon ressemble au forgeron qui souffle sur son feu : il brûle tes vêtements, ou tu sens une mauvaise odeur.\n\nLe regret décrit par le verset viendra trop tard. C'est donc maintenant qu'il faut choisir ses amis.",
+     "source": "Sahih al-Bukhari (5534) et Sahih Muslim (2628), d'après Abû Mûsâ al-Ash'arî"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Délaisser le Coran, de plusieurs façons",
+     "texte": "Les Mecquois faisaient du bruit pour ne pas entendre le Coran. Ibn Kathir explique que l'abandon du Coran peut prendre d'autres formes : ne pas y croire, ne pas chercher à le comprendre, ne pas appliquer ses ordres, ou lui préférer toujours autre chose.\n\nCe verset peut aussi amener un croyant à se demander quelle place il donne au Coran.",
+     "source": "Tafsir Ibn Kathir (25:30)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Vingt-trois ans pour affermir un cœur",
+     "texte": "Ibn Kathir explique que le Coran est descendu en vingt-trois ans, selon les événements et les besoins. À chaque épreuve, une parole d'Allah venait soutenir le Prophète ﷺ et les croyants. Qatâda explique la fin du verset : Allah l'a rendu clair.\n\nCette descente progressive aidait aussi à apprendre le Coran et à l'appliquer peu à peu.",
+     "source": "Tafsir Ibn Kathir (25:32)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment marcher sur le visage ?",
+     "texte": "Un homme demanda au Prophète ﷺ comment le mécréant pourrait être rassemblé sur son visage. Il répondit que Celui qui l'a fait marcher sur ses deux pieds dans ce monde est capable de le faire marcher sur son visage au Jour de la résurrection.\n\nLa question porte sur ce qui paraît impossible à l'homme, et la réponse porte sur la puissance d'Allah.",
+     "source": "Sahih al-Bukhari (4760) et Sahih Muslim (2806), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des ruines sur la route des caravanes",
+     "texte": "Les Mecquois passaient près des restes de la cité de Lût quand ils allaient commercer vers le Shâm (la région de la Syrie et de la Palestine). Une autre sourate leur rappelle qu'ils passent devant matin et soir (37:137-138).\n\nVoir ne suffit pas : le verset dit qu'ils n'en tirent pas de leçon, car ils n'attendent pas la résurrection.\n\nLes gens d'Ar-Rass, cités au verset 38, sont présentés à la sourate 50 (50:12).",
+     "source": "Résumé de l'Exégèse (25:40) ; Coran (37:137-138 ; 25:38 ; 50:12)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se moquer pour ne pas répondre",
+     "texte": "Les moqueurs parlent du Prophète ﷺ avec mépris. Pourtant, au verset suivant (25:42), ils avouent qu'il a presque réussi à les détourner de leurs idoles.\n\nC'est une contradiction : on ne craint pas l'influence d'un homme qu'on dit sans valeur. Leur moquerie cache donc leur crainte.",
+     "source": "Coran (25:41-42)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Changer de dieu pour une plus belle pierre",
+     "texte": "Ibn 'Abbas raconte qu'avant l'islam, un homme adorait une pierre blanche pendant un temps. S'il en voyait une plus belle, il laissait la première et adorait la seconde.\n\nSon vrai maître était donc son désir : il choisissait lui-même son dieu, selon son goût. Ibn Kathir étend cette leçon à toute personne qui juge bon ce qui lui plaît, au lieu de suivre la vérité.",
+     "source": "Tafsir Ibn Kathir (25:43)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Lutter, avec le Coran",
+     "texte": "Le texte arabe emploie un mot de la famille de « jihâd », qui veut dire un effort, une lutte. Ibn 'Abbas précise l'outil : le Coran.\n\nÀ La Mecque, les musulmans n'avaient pas reçu l'ordre de combattre par les armes. La lutte consistait à transmettre, à expliquer et à patienter. Le verset appelle « grande » cette lutte par la parole.",
+     "source": "Tafsir Ibn Kathir (25:52) ; Résumé de l'Exégèse (25:52)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelles sont ces deux eaux ?",
+     "texte": "Ibn Kathir explique qu'il s'agit de l'eau douce, celle des fleuves, des sources et des puits, et de l'eau salée, celle des mers. La barrière qui les sépare est la terre. Chacune garde ainsi son goût et son utilité.\n\nLe Prophète ﷺ a dit au sujet de l'eau de mer qu'elle est pure et purifie, et que ce qui y meurt est permis à manger.",
+     "source": "Tafsir Ibn Kathir (25:53), qui cite ce hadith d'après Mâlik, Ash-Shâfi'î, Ahmad et les Sunan, avec une bonne chaîne"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [],
+   "noms": [
+    "al-hayy",
+    "al-khabir"
+   ]
+  },
+  "59": {
+   "interet": [],
+   "noms": [
+    "al-istiwa",
+    "ar-rahman",
+    "al-khabir"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un nom d'Allah qu'ils refusaient",
+     "texte": "Des Mecquois refusaient le nom Ar-Rahmân, « le Tout Miséricordieux ». Ibn Kathir rapproche ce refus d'un événement bien plus tardif : au traité d'Al-Hudaybiya, l'envoyé de Quraysh refusa qu'on écrive ce nom en tête du document. Le Coran répond qu'on peut L'appeler Allah ou Ar-Rahmân (17:110).\n\nCelui qui récite ce verset ou l'écoute est invité à se prosterner : c'est l'inverse du refus des Mecquois.",
+     "source": "Tafsir Ibn Kathir (25:60) ; Coran (17:110)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une deuxième chance chaque jour",
+     "texte": "Le mot arabe « khilfa » dit que la nuit et le jour se remplacent. Ibn 'Abbas et Al-Hasan en tirent une leçon : ce qu'on a manqué la nuit peut se rattraper le jour, et inversement.\n\nLe Prophète ﷺ a dit que celui qui dort sans avoir récité sa part habituelle de Coran, puis la récite entre l'aube et midi, a la même récompense que s'il l'avait récitée la nuit.\n\nMujâhid et Qatâda donnent un autre sens au mot : le jour et la nuit sont différents, l'un clair, l'autre sombre.",
+     "source": "Tafsir Ibn Kathir (25:62) ; Sahih Muslim (747), d'après 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Marcher avec calme, répondre avec calme",
+     "texte": "Al-Baghawi explique le mot arabe « hawnan » : marcher avec calme, dignité et humilité. Pour Mujâhid, leur réponse à l'ignorant est une parole juste. Pour Al-Hasan al-Basrî, ils patientent et ne répondent pas à l'ignorance par l'ignorance.\n\nAu verset 60, des Mecquois demandaient qui est le Tout Miséricordieux. La sourate répond ici en décrivant Ses serviteurs.",
+     "source": "Tafsir al-Baghawi (25:63) ; Coran (25:60)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni gaspiller, ni se priver",
+     "texte": "Ibn Kathir explique que ces serviteurs ne dépensent pas plus que nécessaire, et qu'ils ne privent pas leur famille de ce qui lui revient.\n\nUne autre sourate donne le même conseil avec l'image de la main, ni attachée au cou, ni grande ouverte (17:29). Al-Hasan al-Basrî précise que dépenser pour la cause d'Allah n'est pas du gaspillage.",
+     "source": "Tafsir Ibn Kathir (25:67) ; Coran (17:29)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est le plus grand péché ?",
+     "texte": "Ibn Mas'ûd posa cette question au Prophète ﷺ. Il répondit : donner un égal à Allah, alors qu'Il t'a créé ; puis tuer ton enfant de peur qu'il ne mange avec toi ; puis commettre l'adultère avec la femme de ton voisin.\n\nCe verset fut révélé pour confirmer cette parole. Ces trois fautes touchent la foi, la vie et la famille.",
+     "source": "Sahih al-Bukhari (4477 et 6001) et Sahih Muslim (86), d'après Ibn Mas'ûd ; Coran (25:68)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des péchés changés en bonnes actions",
+     "texte": "Le verset demande trois choses : se repentir, croire et faire de bonnes œuvres. Les anciens savants expliquent la suite de deux façons. Pour Ibn 'Abbas et d'autres, la personne change de vie : là où elle faisait le mal, elle fait le bien. Pour d'autres, comme Makhûl et Sa'îd ibn al-Musayyib, les péchés passés deviennent eux-mêmes des bonnes actions grâce au repentir sincère.\n\nUn hadith va dans ce sens. On montrera ses petits péchés au dernier homme qui entrera au Paradis, et on lui dira qu'à la place de chaque mauvaise action, il a une bonne action. Il dira alors qu'il a fait d'autres choses, qu'il ne voit pas là. En le racontant, le Prophète ﷺ rit.",
+     "source": "Tafsir Ibn Kathir (25:70) ; Sahih Muslim (190), d'après Abû Dharr"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas être témoin du faux",
+     "texte": "Le mot arabe « zûr » veut dire le faux, le mensonge. Ibn Kathir rapporte plusieurs avis. Le plus probable pour lui : ils n'assistent pas à ce qui est faux ou blâmable, et s'en éloignent avec dignité.\n\nLa note de la traduction cite aussi le faux témoignage. Le Prophète ﷺ l'a compté parmi les plus grands péchés, et il répéta cet avertissement plusieurs fois.",
+     "source": "Tafsir Ibn Kathir (25:72) ; Sahih al-Bukhari (2654) et Sahih Muslim (87), d'après Abû Bakra"
+    }
+   ],
+   "noms": []
+  },
+  "74": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La fraîcheur des yeux",
+     "texte": "L'expression arabe parle de « la fraîcheur des yeux ». Al-Baghawi explique que les Arabes liaient la fraîcheur à la joie, et les larmes chaudes à la tristesse. Al-Qurazî dit que rien ne réjouit plus un croyant que de voir son épouse et ses enfants obéir à Allah.\n\nPour la fin du verset, Al-Hasan al-Basrî explique : suivre les pieux, et être suivi par les pieux. Cette invocation demande donc le bien pour soi et pour sa famille.",
+     "source": "Tafsir al-Baghawi (25:74)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "31": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "54": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "64": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "65": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "77": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

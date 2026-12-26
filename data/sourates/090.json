@@ -1,0 +1,221 @@
+{
+ "numero": 90,
+ "nom": "Al-Balad",
+ "sens": "La Cité",
+ "ordre": 35,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Balad occupe la trente-cinquième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Al-Qurtubi indique que tous les savants la considèrent comme mecquoise.\n\nElle s'ouvre par un serment sur une cité : La Mecque. Cette ville était un territoire sacré, où l'on ne devait pas verser le sang. Pourtant, à cette époque, des croyants y étaient persécutés.\n\nLa sourate rappelle que la vie de l'homme est faite d'efforts et de difficultés. Elle parle de celui qui se croit intouchable et se vante de ses dépenses. Elle lui rappelle ce qu'Allah lui a donné : des yeux, une langue, des lèvres et la connaissance des deux voies. Elle montre ensuite la « pente difficile » : affranchir un esclave, nourrir l'orphelin et le pauvre. Elle se termine par les gens de la droite et les gens de la gauche.\n\nIl est rapporté que les versets 5 à 7 parlent d'un homme précis, connu pour sa force : Abû al-Ashaddayn. D'autres citent Al-Walîd ibn al-Mughîra. Al-Qurtubi, lui, comprend le verset 5 de l'être humain en général.",
+  "sources": "Tafsir al-Qurtubi (90:1 ; 90:5) ; Tafsir al-Baghawi (90:5)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Le serment par La Mecque"
+  },
+  {
+   "debut": 5,
+   "fin": 10,
+   "titre": "L'homme orgueilleux et les dons d'Allah"
+  },
+  {
+   "debut": 11,
+   "fin": 20,
+   "titre": "La pente difficile"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « licite » ici ?",
+     "texte": "Le mot arabe « hill » a plusieurs explications. Pour Sa'îd ibn Jubayr, 'Atâ', Qatâda et d'autres, il annonce que le Prophète ﷺ aura le droit de combattre à La Mecque. Al-Hasan al-Basrî précise : pendant une heure d'un seul jour. Selon une autre parole de Qatâda, le Prophète ﷺ vit dans cette cité sans faute ni reproche.\n\nLa première explication renvoie à la conquête de La Mecque. Ce jour-là, le Prophète ﷺ a dit que le combat n'y avait été permis à personne avant lui, et qu'il ne lui avait été permis que pendant une heure d'un jour. Selon cet avis, le verset annonce donc un événement qui aura lieu des années plus tard.",
+     "source": "Tafsir Ibn Kathir (90:2) ; Sahih al-Bukhari (1834) et Sahih Muslim (1353), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont le père et ses enfants ?",
+     "texte": "Pour Mujâhid, Qatâda, Al-Hasan al-Basrî et d'autres, il s'agit d'Adam et de sa descendance. Ibn Kathir juge cet avis bon et solide : après avoir juré par la cité, Allah jure par ceux qui y habitent.\n\nAbû 'Imrân al-Jawnî comprend qu'il s'agit d'Ibrâhîm et de sa descendance. Pour At-Tabari, le serment englobe tout père et ses enfants, car le verset ne nomme personne.",
+     "source": "Tafsir Ibn Kathir (90:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une vie faite d'efforts",
+     "texte": "Le mot arabe « kabad » désigne la peine et la difficulté. C'est l'avis que retient At-Tabari. Qatâda précise que l'homme peine pour les affaires de ce monde et pour celles de l'au-delà.\n\nD'autres savants, comme Ibrâhîm an-Nakha'î et Ad-Dahhâk, comprennent que l'homme a été créé debout, bien droit.\n\nLa suite de la sourate montre quel effort vaut la peine d'être fait (90:11-16).",
+     "source": "Tafsir at-Tabari (90:4) ; Coran (90:11-16)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme connu pour sa force ?",
+     "texte": "Il est rapporté que ce verset parle d'un homme précis. Al-Baghawi cite Abû al-Ashaddayn, un homme qui se fiait à sa force. Un autre avis, rapporté sans nom d'auteur, cite Al-Walîd ibn al-Mughîra. Ces noms ne sont pas sûrs.\n\nAl-Qurtubi comprend ce verset de l'être humain en général. La leçon concerne donc toute personne qui se croit hors d'atteinte.",
+     "source": "Tafsir al-Baghawi (90:5) ; Tafsir al-Qurtubi (90:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se vanter de ses dépenses",
+     "texte": "Le mot arabe « lubad » veut dire « en grande quantité », selon Mujâhid, Al-Hasan et Qatâda. L'homme est fier d'avoir beaucoup dépensé. Le verset 7 lui répond : croit-il qu'Allah ne le voit pas ? C'est ainsi que Mujâhid l'explique.\n\nLa suite de la sourate montre à quoi l'argent peut servir : libérer un esclave, nourrir un orphelin ou un pauvre (90:13-16).",
+     "source": "Tafsir Ibn Kathir (90:6-7) ; Coran (90:13-16)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les deux voies",
+     "texte": "Le mot arabe « najd » désigne un chemin en hauteur, bien visible. Pour Ibn Mas'ûd, 'Ali, Ibn 'Abbas, Mujâhid et d'autres, les deux voies sont celle du bien et celle du mal. At-Tabari et Ibn Kathir retiennent cet avis. Ibn Kathir le rapproche d'un autre verset : Allah a montré le chemin à l'homme, qu'il soit reconnaissant ou ingrat (76:3).\n\nUn autre avis, rapporté aussi d'Ibn 'Abbas, y voit les deux seins de la mère, vers lesquels le nouveau-né est guidé.",
+     "source": "Tafsir Ibn Kathir (90:10) ; Coran (76:3)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette pente ?",
+     "texte": "Le mot arabe « 'aqaba » désigne un chemin de montagne, dur à monter. Les savants l'expliquent de deux façons.\n\nPour Ibn Zayd et d'autres, c'est une image : donner son argent pour libérer un esclave ou nourrir un pauvre demande un effort, comme une montée.\n\nPour Al-Hasan et Qatâda, il s'agit d'une vraie pente dans le Feu, avant le Pont. On la franchit en obéissant à Allah.",
+     "source": "Tafsir al-Baghawi (90:11) ; Tafsir al-Qurtubi (90:11)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Libérer un esclave",
+     "texte": "L'esclavage était très répandu à cette époque, y compris à La Mecque. Dans cette sourate mecquoise, libérer un esclave est la première bonne action citée pour franchir la pente. Plus tard, le Coran en fait aussi un moyen de réparer certaines fautes, comme un serment non tenu (5:89).\n\nLe Prophète ﷺ a dit que si quelqu'un affranchit un esclave musulman, Allah libère du Feu un membre de son corps pour chaque membre de cet esclave.",
+     "source": "Coran (5:89 ; 90:13) ; Sahih al-Bukhari (6715) et Sahih Muslim (1509), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Donner quand la nourriture manque",
+     "texte": "Le mot arabe « masghaba » veut dire la faim. Selon Ibn 'Abbas, il s'agit d'un jour de disette. Ibrâhîm an-Nakha'î précise : un jour où la nourriture est rare et précieuse.\n\nDonner ce jour-là coûte plus, car on peut en avoir besoin soi-même.",
+     "source": "Tafsir Ibn Kathir (90:14)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi un orphelin de la famille ?",
+     "texte": "Le verset parle d'un orphelin qui est aussi un proche parent. Une parole du Prophète ﷺ aide à comprendre ce choix. L'aumône donnée à un pauvre compte comme une aumône. Donnée à un proche, elle compte double : c'est une aumône, et c'est aussi un lien de famille entretenu.",
+     "source": "Sunan at-Tirmidhi (658), d'après Salmân ibn 'Âmir, authentifié par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un pauvre collé à la poussière",
+     "texte": "L'expression arabe est liée au mot « turâb », la poussière. Pour Ibn 'Abbas, elle désigne celui qui vit dehors, sans maison, sans rien qui le protège de la poussière.\n\nPour 'Ikrima, c'est le pauvre endetté. Pour Sa'îd ibn Jubayr, c'est celui qui n'a personne. Ibn Kathir dit que ces explications sont proches.",
+     "source": "Tafsir Ibn Kathir (90:16)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La foi, la patience et la miséricorde",
+     "texte": "Ibn Kathir explique que ces bonnes actions doivent venir d'un croyant qui en espère la récompense auprès d'Allah. Les croyants s'encouragent aussi à supporter le mal que leur font les gens, et à être miséricordieux envers eux.\n\nLe Prophète ﷺ a dit que le Tout Miséricordieux fait miséricorde à ceux qui sont miséricordieux. Il a demandé d'être miséricordieux envers ceux qui sont sur la terre : Celui qui est au ciel, au-dessus de toute la création, le sera envers nous.",
+     "source": "Tafsir Ibn Kathir (90:17) ; Sunan at-Tirmidhi (1924), d'après 'Abdullâh ibn 'Amr, authentifié par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un Feu fermé",
+     "texte": "Le mot arabe « mu'sada » veut dire refermé. Ibn 'Abbas précise : fermé par des portes. Mujâhid explique que Quraysh employait ce verbe pour dire « fermer la porte ». Les Mecquois comprenaient donc l'image tout de suite.\n\nLe même mot est employé à la sourate 104 (104:8). Le verset 19 dit de qui il s'agit : ceux qui ont renié les signes d'Allah.",
+     "source": "Tafsir Ibn Kathir (90:20) ; Coran (90:19 ; 104:8)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

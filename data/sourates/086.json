@@ -1,0 +1,192 @@
+{
+ "numero": 86,
+ "nom": "At-Târiq",
+ "sens": "L'Astre nocturne",
+ "ordre": 36,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate At-Târiq occupe la trente-sixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Al-Qurtubi la classe comme mecquoise. À cette époque, des Mecquois niaient la résurrection et complotaient contre le message du Prophète ﷺ. La sourate répond à ces deux points (versets 8 et 15 à 17).\n\nElle s'ouvre par un serment par le ciel et par l'étoile qui apparaît la nuit : un ange veille sur chaque personne. Elle appelle ensuite l'homme à regarder de quoi il a été créé. Allah, qui l'a créé une première fois, peut le ramener à la vie, le Jour où les secrets seront dévoilés. Enfin, elle affirme que le Coran est une parole sérieuse et que les complots des mécréants échoueront.\n\nIl est rapporté que Khâlid al-'Adwânî vit le Prophète ﷺ à Tâ'if, venu chercher le soutien de la tribu de Thaqîf. Il l'entendit réciter cette sourate et la retint par cœur, alors qu'il n'était pas encore musulman. Les spécialistes ne sont pas d'accord sur la solidité de ce récit.\n\nIl est rapporté aussi, dans un récit différent, que la sourate fut révélée après qu'une étoile filante eut effrayé Abû Tâlib, assis avec le Prophète ﷺ. Al-Qurtubi transmet ce récit sans dire s'il est sûr.",
+  "sources": "Musnad Ahmad (18958) ; Tafsir al-Qurtubi (86:1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Le serment et l'ange gardien"
+  },
+  {
+   "debut": 5,
+   "fin": 10,
+   "titre": "La création et la résurrection"
+  },
+  {
+   "debut": 11,
+   "fin": 17,
+   "titre": "La parole sérieuse et l'échec des complots"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « le visiteur de la nuit » ?",
+     "texte": "Le mot arabe « târiq » s'emploie pour celui qui arrive la nuit. Selon Qatâda et d'autres, l'étoile porte ce nom parce qu'on la voit la nuit et qu'elle disparaît le jour.\n\nIbn Kathir rapproche ce mot d'un hadith authentique où le même verbe est employé : le Prophète ﷺ a interdit qu'un homme rentre chez sa famille à l'improviste pendant la nuit.",
+     "source": "Tafsir Ibn Kathir (86:2)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une étoile qui perce",
+     "texte": "Le mot arabe « thâqib » veut dire « qui perce ». Pour Ibn 'Abbas, l'étoile est lumineuse. Pour As-Suddî, elle perce les démons quand elle est lancée contre eux. 'Ikrima réunit les deux idées : elle est lumineuse et elle brûle le démon.\n\nLe Coran dit aussi ailleurs que des astres servent à chasser les démons (67:5).",
+     "source": "Tafsir Ibn Kathir (86:3) ; Coran (67:5)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que fait cet ange ?",
+     "texte": "Les savants donnent deux explications.\n\nAl-Baghawi rapporte d'Ibn 'Abbas qu'il s'agit des anges qui gardent les actes de chacun et comptent le bien et le mal. La sourate 50 explique ce qu'ils notent (50:18).\n\nIbn Kathir explique que chaque personne a un gardien, envoyé par Allah, qui la protège des malheurs. Il s'appuie sur un autre verset, qui parle d'anges placés devant et derrière l'homme pour le protéger (13:11).",
+     "source": "Tafsir al-Baghawi (86:4) ; Tafsir Ibn Kathir (86:4) ; Coran (13:11)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mots difficiles",
+     "texte": "Le mot arabe « sulb » désigne le dos, la colonne vertébrale. Le sens du mot « tarâ'ib » est plus discuté.\n\nAt-Tabari retient l'avis d'Ibn 'Abbas, 'Ikrima et Sa'îd ibn Jubayr : c'est le haut de la poitrine de la femme, là où se porte le collier. Selon cet avis, le verset parle de l'homme et de la femme.\n\nPour Qatâda, les deux mots parlent de l'homme seul : son dos et le haut de sa poitrine. Quel que soit l'avis, le verset rappelle à l'homme son origine modeste.",
+     "source": "Tafsir at-Tabari (86:7) ; Tafsir Ibn Kathir (86:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel retour parle le verset ?",
+     "texte": "Les savants ont deux explications principales. Pour Mujâhid et 'Ikrima, Allah peut faire revenir ce liquide là d'où il est sorti. Pour Qatâda, Allah peut ramener l'homme à la vie après sa mort.\n\nAt-Tabari retient ce second avis, car le verset suivant parle du Jour de la résurrection. Ibn Kathir rappelle l'argument : Celui qui a pu créer une première fois peut recommencer.",
+     "source": "Tafsir at-Tabari (86:8) ; Tafsir Ibn Kathir (86:8)"
+    }
+   ],
+   "noms": [
+    "al-qaadir"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand les secrets deviennent publics",
+     "texte": "Ibn Kathir explique que ce Jour-là, ce qui était caché sera visible de tous.\n\nIl cite un hadith. Le Prophète ﷺ annonce qu'au Jour de la résurrection, un étendard sera dressé pour chaque traître. On dira alors : voici la trahison d'untel, fils d'untel.\n\nUne trahison se prépare en secret. Ce Jour-là, elle sera connue de tous.",
+     "source": "Tafsir Ibn Kathir (86:9) ; Sahih al-Bukhari (6178) et Sahih Muslim (1735), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qui revient du ciel ?",
+     "texte": "Le mot arabe « raj' » veut dire le retour. Pour Ibn 'Abbas, il désigne la pluie. Qatâda explique que le ciel fait revenir chaque année la subsistance des hommes : sans cela, ils périraient avec leurs troupeaux. Pour Ibn Zayd, ce sont les étoiles, le soleil et la lune qui reviennent.\n\nLe verset 12 montre la suite : la terre s'ouvre et les plantes sortent. La sourate 50 emploie la même image pour prouver la résurrection (50:11).",
+     "source": "Tafsir Ibn Kathir (86:11-12) ; Coran (50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une parole qui tranche",
+     "texte": "Le mot arabe « fasl » évoque ce qui sépare et ce qui tranche. Pour Ibn 'Abbas et Qatâda, le sens est que le Coran est vrai. Un autre avis, rapporté sans nom d'auteur, comprend : un jugement juste.\n\nLe verset 14 complète cette idée : le Coran n'est pas une plaisanterie, il se lit donc avec sérieux.",
+     "source": "Tafsir Ibn Kathir (86:13) ; Coran (86:14)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui complote ?",
+     "texte": "Al-Baghawi explique que ce verset parle des polythéistes de La Mecque. Ils craignaient le Prophète ﷺ et lui montraient autre chose que ce qu'ils pensaient vraiment.\n\nUn autre verset cite leurs projets contre lui : l'emprisonner, le tuer ou l'expulser (8:30). Il a été révélé plus tard, à Médine.",
+     "source": "Tafsir al-Baghawi (86:15) ; Coran (8:30)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La réponse d'Allah aux complots",
+     "texte": "Les versets 15 et 16 emploient le même mot arabe, « kayd », pour les mécréants et pour la réponse d'Allah. Le kayd des mécréants est injuste. Celui d'Allah est juste : il répond à leurs complots. Al-Baghawi l'explique ainsi : Allah les mène peu à peu vers leur perte, sans qu'ils s'en rendent compte.\n\nCet attribut est affirmé comme le Coran le mentionne, en réponse aux ennemis de la vérité. On n'en fait pas un nom d'Allah. La sourate 68 explique déjà cette idée (68:44-45).",
+     "source": "Tafsir al-Baghawi (86:16) ; Coran (68:44-45)"
+    }
+   ],
+   "noms": [
+    "al-makr"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un court délai",
+     "texte": "Al-Baghawi rapporte d'Ibn 'Abbas que ce verset est une menace d'Allah contre les mécréants. Le délai est court, et le Prophète ﷺ est invité à la patience.\n\nAl-Baghawi ajoute qu'Allah les a ensuite frappés le jour de Badr, la première grande bataille entre les musulmans et Quraysh, en l'an 2 de l'Hégire. La sourate est mecquoise : Badr aura donc lieu des années plus tard.",
+     "source": "Tafsir al-Baghawi (86:17)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

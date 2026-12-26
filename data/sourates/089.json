@@ -1,0 +1,266 @@
+{
+ "numero": 89,
+ "nom": "Al-Fajr",
+ "sens": "L'Aube",
+ "ordre": 10,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Fajr est mecquoise et occupe la dixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Une opinion isolée la dit médinoise, mais les savants s'accordent presque tous sur son origine mecquoise. Aucun récit authentique ne donne de circonstance de révélation pour l'ensemble de la sourate. Son contenu correspond aux débuts de la prédication à La Mecque : le Prophète ﷺ et ses compagnons, peu nombreux, font face à des notables de Quraysh fiers de leur richesse, qui rejettent la résurrection.\n\nLa sourate s'ouvre sur des serments par l'aube, dix nuits, le pair et l'impair, et la nuit qui s'écoule. Elle rappelle ensuite la fin de trois puissances du passé : les 'Ad, les Thamûd et Pharaon. L'avertissement est clair : aucune force ne protège du châtiment d'Allah. Elle corrige alors une erreur répandue : la richesse n'est pas une preuve d'honneur, ni la pauvreté une humiliation ; les deux sont des épreuves. Elle dénonce aussi le mépris de l'orphelin et du pauvre. Elle se termine par le Jour du Jugement, où l'impie regrettera trop tard, tandis que l'âme apaisée sera accueillie au Paradis.\n\nIl est rapporté que les derniers versets seraient descendus au sujet de 'Uthmân ou de Hamza. Ibn Kathir cite ces avis, mais il comprend que ces paroles s'adressent à toute âme croyante. Le Prophète ﷺ a aussi conseillé à Mu'âdh, qui allongeait trop la prière en groupe, de réciter des sourates comme celle-ci.",
+  "sources": "Tafsir Ibn Kathir (89:1, 89:15-16, 89:27-30) ; An-Nasâ'î, d'après Jâbir (conseil à Mu'âdh)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Les serments : l'aube, les dix nuits, le pair et l'impair"
+  },
+  {
+   "debut": 6,
+   "fin": 14,
+   "titre": "La fin des puissants : 'Ad, Thamûd et Pharaon"
+  },
+  {
+   "debut": 15,
+   "fin": 20,
+   "titre": "La richesse et la pauvreté sont des épreuves"
+  },
+  {
+   "debut": 21,
+   "fin": 26,
+   "titre": "Le Jour du Jugement et le regret tardif"
+  },
+  {
+   "debut": 27,
+   "fin": 30,
+   "titre": "L'accueil de l'âme apaisée"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelles sont ces dix nuits ?",
+     "texte": "Le verset ne précise pas de quelles nuits il s'agit. Pour Ibn 'Abbas, Ibn az-Zubayr et Mujahid, ce sont les dix premiers jours de Dhû al-Hijja, le mois du grand pèlerinage. C'est l'avis que retient Ibn Kathir. Il s'appuie sur un hadith authentique : le Prophète ﷺ a dit qu'aucun jour ne voit de bonnes œuvres plus aimées d'Allah que celles de ces dix jours. D'autres savants ont pensé au début du mois de Muharram ou à des nuits du Ramadan. Chaque année, beaucoup de musulmans profitent de ces dix jours pour jeûner, donner et se souvenir davantage d'Allah, même s'ils ne font pas le pèlerinage.",
+     "source": "Sahih al-Bukhari (969), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (89:2)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que sont « le pair et l'impair » ?",
+     "texte": "Les premiers exégètes ont donné de nombreuses réponses. Selon un avis rapporté d'Ibn 'Abbas, 'Ikrima et Ad-Dahhâk, l'impair est le jour de 'Arafa, le neuvième de Dhû al-Hijja, et le pair est le jour du Sacrifice, le dixième. Ce sens va bien avec les dix nuits du verset précédent. Selon Mujahid, toute la création va par paires, comme le ciel et la terre ou le mâle et la femelle, alors qu'Allah est l'Unique. Un hadith dit en effet qu'Allah est Impair (Witr) et qu'Il aime l'impair. D'autres y voient les prières, dont certaines ont un nombre pair d'unités et d'autres un nombre impair. Aucun de ces avis ne s'impose avec certitude.",
+     "source": "Sahih al-Bukhari (6410), d'après Abû Hurayra ; Tafsir Ibn Kathir (89:3)."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Hijr » : la raison qui retient",
+     "texte": "Le texte arabe s'adresse à celui qui possède un hijr. Ce mot désigne ici la raison, mais son sens premier est celui d'une barrière. La raison porte ce nom parce qu'elle retient l'homme : elle l'empêche de dire ou de faire ce qui est indigne de lui. Ibn Kathir rapproche ce mot du Hijr de la Ka'ba, l'espace délimité par un muret à côté d'elle. La question du verset n'attend pas de réponse : pour une personne qui réfléchit, ces serments suffisent. Les versets suivants montrent justement des peuples puissants que rien n'a retenus, et ce qu'ils sont devenus.",
+     "source": "Tafsir Ibn Kathir (89:5)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Iram : une tribu ou une ville ?",
+     "texte": "Pour Ibn Kathir, Iram n'est pas une ville : c'est le nom des premiers 'Ad, un peuple qui descendait d'un ancêtre appelé Iram. Le texte arabe les dit dhât al-'imâd, « aux colonnes ». On l'explique par les hauts piliers de leurs demeures ou de leurs tentes, ou par leur grande taille ; la traduction suit ce dernier sens. Ils vivaient à Al-Ahqâf, dans le sud de l'Arabie. Allah leur envoya le prophète Hûd, mais ils se vantèrent de leur force et demandèrent : « Qui est plus fort que nous ? » (41:15). Un vent violent les détruisit pendant sept nuits et huit jours (69:6-7).",
+     "source": "Tafsir Ibn Kathir (89:6-8) ; Coran (41:15, 46:21, 69:6-7)."
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "La légende de la ville d'or",
+     "texte": "Il est rapporté qu'Iram était une ville merveilleuse, construite en briques d'or et d'argent, avec des palais ornés de perles et de pierres précieuses. On raconte même qu'un homme parti chercher ses chameaux dans le désert l'aurait découverte à l'époque du calife Mu'âwiya. Ibn Kathir rejette ces histoires : il les considère comme des inventions issues des isra'iliyyat, et juge que leurs chaînes ne sont pas fiables. Il est utile de les connaître, car elles circulent encore beaucoup aujourd'hui, mais elles n'expliquent pas le verset. Le Coran parle d'un peuple puissant et de sa fin, pas d'un trésor caché dans le sable.",
+     "source": "Tafsir Ibn Kathir (89:7)."
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les Thamûd et la vallée d'Al-Hijr",
+     "texte": "Les Thamûd vivaient après les 'Ad, à Al-Hijr, dans le nord-ouest de l'Arabie. Ils taillaient leurs maisons dans la montagne. Allah leur envoya le prophète Sâlih, avec un signe : une chamelle qui avait son jour pour boire, et qu'il ne fallait pas toucher. Le plus misérable d'entre eux la tua, avec l'accord des autres (91:12-14). Neuf hommes complotèrent ensuite pour tuer Sâlih lui-même (27:48-49). Trois jours plus tard, le châtiment les frappa ; Sâlih et les croyants furent sauvés (11:65-67). En passant par ce lieu, le Prophète ﷺ demanda à ses compagnons de n'y entrer qu'en pleurant, par crainte de subir le même sort.",
+     "source": "Sahih al-Bukhari (433) et Sahih Muslim (2980), d'après Ibn 'Umar ; Ibn Kathir, L'Histoire des prophètes (chapitre sur Sâlih)."
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pharaon, « l'homme aux pieux »",
+     "texte": "Mot à mot, le texte arabe appelle Pharaon dhû al-awtâd, « l'homme aux pieux ». Selon un avis rapporté d'Ibn 'Abbas, ces pieux désignent ses soldats, qui tenaient son royaume comme les piquets tiennent une tente. La traduction suit cette idée : un pouvoir « fermement établi ». Pour Mujahid et Sa'îd ibn Jubayr, il s'agit de vrais pieux, auxquels il attachait les gens pour les torturer. At-Tabari préfère entendre le mot dans son sens le plus connu, celui de pieux de bois ou de fer. Les deux explications décrivent le même homme : un tyran qui se croyait invincible, et que la mer a englouti avec son armée (10:90-92).",
+     "source": "At-Tabari (89:10) ; Tafsir Ibn Kathir (89:10)."
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être riche, est-ce être aimé d'Allah ?",
+     "texte": "Des notables de La Mecque voyaient dans leur fortune une preuve de leur valeur. Le Coran rapporte ailleurs leurs paroles : ils affirmaient avoir plus de biens et d'enfants, et en concluaient qu'ils ne seraient pas châtiés (34:35). Les versets 15 et 16 décrivent cette erreur, et le « Non ! » du verset 17 la rejette. Ibn Kathir l'explique : Allah donne la richesse à ceux qu'Il aime et à d'autres, et Il restreint aussi la part des uns et des autres. L'aisance et la gêne sont deux épreuves. Le riche est attendu sur sa reconnaissance, le pauvre sur sa patience. Un compte en banque ne dit donc rien de la place de quelqu'un auprès d'Allah.",
+     "source": "Tafsir Ibn Kathir (89:15-17) ; Coran (34:35)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La place de l'orphelin en islam",
+     "texte": "Le texte arabe ne dit pas seulement de nourrir l'orphelin : il reproche de ne pas l'honorer. L'orphelin a besoin de pain, mais aussi de respect et d'affection. Le Prophète ﷺ, lui-même orphelin de père avant sa naissance, a donné à celui qui s'en occupe une promesse très haute. Il a dit : « Moi et celui qui prend en charge l'orphelin serons ainsi au Paradis », en montrant son index et son majeur rapprochés. Le verset 18 va plus loin encore : il ne suffit pas de donner soi-même au pauvre, il faut s'encourager les uns les autres à le faire.",
+     "source": "Sahih al-Bukhari (6005), d'après Sahl ibn Sa'd ; Tafsir Ibn Kathir (89:17-18)."
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'héritage confisqué aux plus faibles",
+     "texte": "Mot à mot, le verset dit : « Vous mangez l'héritage d'une bouchée avide. » Le mot lamman évoque quelqu'un qui ramasse tout ce qui se trouve sur la table, sans rien laisser. Ibn Zayd explique la coutume visée : avant l'islam, on ne donnait pas d'héritage aux femmes ni aux jeunes enfants, et leurs parents prenaient tout, sans se demander si c'était permis. Ce verset mecquois dénonce déjà cette injustice. Plus tard, à Médine, le Coran fixera une part pour les hommes et une part pour les femmes (4:7), puis détaillera les parts de chacun (4:11-12).",
+     "source": "At-Tabari (89:19) ; Coran (4:7, 4:11-12, 4:127)."
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand le Jugement commencera-t-il ?",
+     "texte": "Ibn Kathir relie ce verset à un hadith célèbre. Au Jour de la Résurrection, l'attente sera si dure que les hommes chercheront quelqu'un pour demander à Allah de commencer le Jugement. Ils iront voir de grands prophètes, l'un après l'autre, et chacun les enverra vers un autre. Ils arriveront enfin auprès de Muhammad ﷺ, qui répondra que cette tâche lui revient. Il se prosternera, et Allah acceptera son intercession. Allah viendra alors pour juger entre Ses créatures, tandis que les anges se tiendront en rangs. Les salaf affirment cette venue comme le verset l'annonce : elle est réelle, elle convient à Sa majesté, et nul ne sait comment elle se fera.",
+     "source": "Sahih al-Bukhari (7510) et Sahih Muslim (193), d'après Anas ; Tafsir Ibn Kathir (89:22)."
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-maji"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment l'Enfer sera-t-il amené ?",
+     "texte": "Le verset dit que la Géhenne sera « amenée » ce Jour-là. Un hadith décrit la scène : elle aura soixante-dix mille brides, et chaque bride sera tirée par soixante-dix mille anges. Ces nombres donnent une idée de sa taille et de la force des anges. En la voyant, l'homme se souviendra enfin de ce qu'il a négligé. Mais se souvenir ne lui servira plus : le temps d'agir est terminé. Le verset 24 rapporte son regret : il aurait voulu préparer sa vie, c'est-à-dire la vraie vie, celle de l'au-delà. Tant que l'on est sur terre, ce regret peut encore devenir un repentir.",
+     "source": "Sahih Muslim (2842), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (89:23-24)."
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Des compagnons cités à propos de ce verset",
+     "texte": "Il est rapporté que ces versets seraient descendus au sujet de Hamza, l'oncle du Prophète ﷺ, d'après Burayda, ou de 'Uthmân ibn 'Affân, d'après Ad-Dahhâk, qui l'attribue à Ibn 'Abbas. Un autre récit raconte qu'Abû Bakr, en entendant ces paroles, les trouva très belles, et que le Prophète ﷺ lui annonça que l'ange les lui dirait à sa mort. Ce dernier récit vient de Sa'îd ibn Jubayr, qui n'a pas connu le Prophète ﷺ : sa chaîne est donc interrompue. Aucun de ces récits n'est solidement établi. Le sens reste général : ces paroles s'adressent à toute âme croyante que la foi a apaisée.",
+     "source": "Tafsir Ibn Kathir (89:27-30), qui cite Ibn Abî Hâtim."
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où et quand l'âme retourne-t-elle ?",
+     "texte": "Les exégètes se posent deux questions. D'abord, où l'âme retourne-t-elle ? Pour Ibn 'Abbas, 'Ikrima et Ad-Dahhâk, elle retourne à son corps, lors de la Résurrection : le mot rabb peut en effet désigner aussi un maître ou un possesseur. Ibn Kathir préfère le sens le plus direct : elle retourne vers Allah et vers ce qu'Il lui a préparé. Ensuite, quand entend-elle ces paroles ? Au moment de la mort, puis de nouveau au Jour de la Résurrection. L'âme est « satisfaite » de ce qu'elle reçoit et « agréée » par Allah. Cette satisfaction d'Allah est un attribut réel, que les salaf affirment sans le comparer à celle des créatures.",
+     "source": "At-Tabari (89:28) ; Tafsir Ibn Kathir (89:27-30)."
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "ar-rida"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

@@ -1,0 +1,768 @@
+{
+ "numero": 20,
+ "nom": "Tâ-Hâ",
+ "sens": null,
+ "ordre": 45,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Tâ-Hâ occupe la quarante-cinquième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Maryam. Al-Qurtubi dit que tous les savants la classent comme mecquoise. Ibn Mas'ûd la comptait parmi les sourates qu'il avait apprises dès les premiers temps.\n\nSon nom vient des deux lettres du premier verset, « Tâ » et « Hâ ».\n\nLa sourate commence par rassurer le Prophète ﷺ : le Coran n'est pas descendu pour l'accabler (20:2). Elle raconte ensuite longuement l'histoire de Mûsâ, qui a lui aussi reçu une mission difficile face à un homme puissant.\n\nIl est rapporté que 'Umar ibn al-Khattâb, encore opposé à l'islam, entra chez sa sœur, qui était devenue musulmane avec son mari. Il lut le début de cette sourate, en fut touché, et devint musulman. La chaîne de ce récit est discutée.\n\nLa sourate parle d'abord du Coran et de Celui qui l'a révélé (1 à 8). Elle raconte Mûsâ dans la vallée sainte et sa mission (9 à 41), puis Mûsâ et Hârûn devant Pharaon et les magiciens (42 à 76). Viennent ensuite la sortie d'Égypte et le veau (77 à 98), puis le Jour de la résurrection (99 à 114). La sourate revient sur l'histoire d'Âdam et de l'arbre (115 à 127). Elle se termine par un appel à la patience et à la prière (128 à 135).",
+  "sources": "Tafsir al-Qurtubi (20:1) ; Sahih al-Bukhari (4739), d'après Ibn Mas'ûd ; Ibn Ishâq et Ad-Dâraqutnî, cités par Al-Qurtubi (20:1) ; Coran (20:1-2)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "Un rappel, et non un fardeau"
+  },
+  {
+   "debut": 9,
+   "fin": 24,
+   "titre": "Mûsâ dans la vallée sainte"
+  },
+  {
+   "debut": 25,
+   "fin": 41,
+   "titre": "La demande de Mûsâ et son enfance"
+  },
+  {
+   "debut": 42,
+   "fin": 56,
+   "titre": "Mûsâ et Hârûn devant Pharaon"
+  },
+  {
+   "debut": 57,
+   "fin": 76,
+   "titre": "Les magiciens deviennent croyants"
+  },
+  {
+   "debut": 77,
+   "fin": 82,
+   "titre": "La sortie d'Égypte"
+  },
+  {
+   "debut": 83,
+   "fin": 98,
+   "titre": "Le Sâmirî et le veau"
+  },
+  {
+   "debut": 99,
+   "fin": 114,
+   "titre": "Le Jour de la résurrection"
+  },
+  {
+   "debut": 115,
+   "fin": 127,
+   "titre": "Âdam, l'arbre et le repentir"
+  },
+  {
+   "debut": 128,
+   "fin": 135,
+   "titre": "La patience et la prière"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 130,
+   "fin": 131,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine. Mais Al-Qurtubi dit que tous les savants classent la sourate comme mecquoise, sans citer d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 20) ; Tafsir al-Qurtubi (20:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veulent dire ces deux lettres ?",
+     "texte": "Al-Qurtubi rapporte plusieurs avis. Pour certains savants, ce sont des lettres séparées, comme au début d'autres sourates. Pour Ibn 'Abbas et Al-Hasan, « Tâ-Hâ » veut dire « ô homme » dans certains parlers.\n\nLes lettres placées au début de certaines sourates sont expliquées à la sourate 68 (68:1).",
+     "source": "Tafsir al-Qurtubi (20:1) ; Coran (68:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une moquerie de Quraysh",
+     "texte": "Il est rapporté d'Ad-Dahhâk que, quand le Coran descendait, le Prophète ﷺ et ses compagnons se levaient pour prier en le récitant.\n\nDes polythéistes de Quraysh dirent alors que ce Coran n'était descendu que pour le rendre malheureux. Ce verset leur répond.",
+     "source": "Tafsir Ibn Kathir (20:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une religion qui n'accable pas",
+     "texte": "Mujâhid raconte que des compagnons s'attachaient avec des cordes pour rester debout pendant les longues prières de la nuit. Il rapproche ce verset d'un autre, qui leur dit de réciter ce qui leur est facile (73:20).\n\nQatâda dit que le Coran n'est pas une cause de malheur : c'est une miséricorde, une lumière et un guide vers le Paradis.",
+     "source": "Tafsir Ibn Kathir (20:2) ; Coran (73:20)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "ar-rahman",
+    "al-istiwa"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Plus caché qu'un secret",
+     "texte": "Qu'y a-t-il de plus caché qu'un secret ? Ibn 'Abbas explique : le secret, c'est ce que l'homme garde en lui. Ce qui est plus caché, c'est ce qu'il fera plus tard et qu'il ne sait pas encore lui-même.\n\nSa'îd ibn Jubayr le dit ainsi : tu sais ce que tu caches aujourd'hui, mais tu ne sais pas ce que tu cacheras demain. Allah connaît les deux.\n\nOn peut donc parler à Allah à voix basse : Il entend et Il sait.",
+     "source": "Tafsir Ibn Kathir (20:7)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Il cherchait du feu et son chemin",
+     "texte": "Ibn Kathir situe la scène. Après plus de dix ans d'absence, Mûsâ quitte Madyan avec sa famille et retourne vers l'Égypte. La nuit est froide et sombre, et il n'arrive pas à allumer un feu. Un autre verset dit qu'il voulait de quoi se réchauffer (28:29).\n\nIbn 'Abbas déduit du verset que Mûsâ avait perdu son chemin.\n\nIl cherchait un guide pour sa route, et Allah fit de lui un guide pour son peuple.",
+     "source": "Tafsir Ibn Kathir (20:10) ; Coran (28:29)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [],
+   "noms": [
+    "an-nida",
+    "al-kalam"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi enlever ses sandales ?",
+     "texte": "Les anciens savants donnent plusieurs raisons. Pour certains, c'était par respect pour ce lieu saint : Sa'îd ibn Jubayr compare ce geste à celui de l'homme qui se déchausse pour entrer dans la Ka'ba. Pour d'autres, les sandales étaient faites d'une peau impure. D'autres disent que Mûsâ devait toucher cette terre bénie de ses pieds nus.\n\n« Tuwâ » est le nom de la vallée, selon Ibn 'Abbas et d'autres. Ibn Kathir retient cet avis.",
+     "source": "Tafsir Ibn Kathir (20:12)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand on a oublié une prière",
+     "texte": "Le Prophète ﷺ a dit que celui qui oublie une prière doit la faire dès qu'il s'en souvient, et qu'il n'a rien d'autre à faire pour la réparer. Il cita ensuite ce verset.\n\nLes mots arabes de la fin du verset peuvent se comprendre de deux façons : accomplir la prière pour évoquer Allah, ou l'accomplir quand on s'en souvient.",
+     "source": "Sahih al-Bukhari (597) et Sahih Muslim (684), d'après Anas ; Tafsir Ibn Kathir (20:14)"
+    }
+   ],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un simple bâton de berger",
+     "texte": "Mûsâ décrit l'usage de son bâton. L'imam Mâlik explique le geste : accrocher une branche avec le bout du bâton et la secouer, pour faire tomber les feuilles sans casser le bois.\n\nIbn Kathir précise que ce bâton n'avait rien d'extraordinaire avant ce jour : sinon, Mûsâ n'aurait pas eu peur en le voyant devenir un serpent (20:21).\n\nLe pouvoir ne vient pas du bâton, il vient d'Allah.",
+     "source": "Tafsir Ibn Kathir (20:18) ; Coran (20:21)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Juste assez pour être compris",
+     "texte": "Mûsâ avait une difficulté à parler. Ibn Kathir remarque qu'il ne demande pas une guérison complète, mais seulement ce qu'il faut pour que les gens le comprennent (20:28). Al-Hasan al-Basrî dit que s'il avait demandé plus, il l'aurait reçu.\n\nPharaon se moqua plus tard de sa façon de parler (43:52).",
+     "source": "Tafsir Ibn Kathir (20:27) ; Coran (20:28 ; 43:52)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Le récit de la braise",
+     "texte": "Il est rapporté que, quand Mûsâ était enfant, on plaça devant lui une datte et une braise. Il prit la braise et la posa sur sa langue. Sa difficulté à parler viendrait de là.\n\nNi le Coran ni un hadith sûr ne raconte cela. On ne peut donc ni l'affirmer, ni bâtir une leçon dessus.",
+     "source": "Tafsir Ibn Kathir (20:27)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Élevé dans la maison de son ennemi",
+     "texte": "Pharaon faisait tuer les garçons nouveau-nés des Enfants d'Israël. Le fleuve porta le coffre jusqu'à son palais, et c'est là que l'enfant fut recueilli et nourri.\n\nSalama ibn Kuhayl explique « un amour venant de Moi » : Allah l'a fait aimer de Ses serviteurs. Qatâda et Abû 'Imrân al-Jawnî expliquent la fin du verset : il a été nourri et élevé sous le regard et la protection d'Allah.",
+     "source": "Tafsir Ibn Kathir (20:39)"
+    }
+   ],
+   "noms": [
+    "al-mahabba",
+    "al-aynayn"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rien n'était dû au hasard",
+     "texte": "Le verset résume une longue période : la sœur qui suit le coffre, l'enfant rendu à sa mère, l'homme tué, la fuite, les années à Madyan. Le Coran raconte ces événements en détail à la sourate 28 (28:7-28).\n\nMûsâ n'avait pas voulu tuer cet homme. Il demanda pardon à Allah, qui lui pardonna (28:15-16).\n\nLa fin du verset veut dire qu'il est arrivé dans cette vallée au moment qu'Allah avait fixé.",
+     "source": "Coran (28:7-28) ; Tafsir Ibn Kathir (20:40)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [],
+   "noms": [
+    "an-nafs"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Parler avec douceur, même à un tyran",
+     "texte": "Pharaon était l'un des hommes les plus injustes. Pourtant, Allah demande à Mûsâ et à Hârûn de lui parler avec douceur.\n\nYazîd ar-Raqâshî, un ancien savant, en était touché : si Allah demande cette douceur envers Son ennemi, que dire de celui qui L'aime et L'invoque ? Al-Hasan al-Basrî explique le contenu de cette parole : lui rappeler qu'il a un Seigneur, et qu'il y a après cette vie un Paradis et un Feu.\n\nLa douceur dans les mots n'empêche pas de dire la vérité.",
+     "source": "Tafsir Ibn Kathir (20:44)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "al-maiyya",
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse courte à une grande question",
+     "texte": "Pharaon demande qui est leur Seigneur. Mûsâ répond par ce que Pharaon peut voir autour de lui.\n\nMujâhid explique : Allah a donné à chaque chose sa forme. Sa'îd ibn Jubayr explique : chaque créature a reçu ce qui lui convient pour vivre et se nourrir. D'autres savants rapprochent ce verset de la sourate 87 : Allah a tout fixé avec mesure, puis Il a guidé (87:3).\n\nPharaon se disait dieu, mais il n'avait rien créé.",
+     "source": "Tafsir Ibn Kathir (20:50) ; Coran (87:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De la terre à la terre",
+     "texte": "Le verset résume en trois temps le chemin de chaque être humain : il vient de la terre, il y retourne, il en ressort.\n\nIbn Kathir le rapproche d'une parole dite à Âdam et à son épouse quand ils descendirent sur terre : ils y vivraient, y mourraient et en seraient sortis (7:25).\n\nLa tombe n'est donc pas la fin du chemin.",
+     "source": "Tafsir Ibn Kathir (20:55) ; Coran (7:25)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi un jour de fête, en pleine lumière ?",
+     "texte": "Le texte arabe parle du « jour de la parure ». Pour As-Suddî, Qatâda et Ibn Zayd, c'était leur jour de fête. Pour Sa'îd ibn Jubayr, c'était leur jour de marché.\n\nIbn Kathir explique le choix de Mûsâ : tout le monde serait là, et la matinée permet de bien voir. Il ajoute que la mission des prophètes est claire : ils n'ont rien à cacher.",
+     "source": "Tafsir Ibn Kathir (20:59)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quoi Mûsâ a-t-il eu peur ?",
+     "texte": "Ibn Kathir explique que Mûsâ craignait pour les gens : ils pouvaient être trompés par cette magie avant qu'il ne jette son bâton. Allah le rassure au verset suivant (20:68).\n\nLa ruse des cordes et des bâtons est expliquée à la sourate 7 (7:116).",
+     "source": "Tafsir Ibn Kathir (20:67) ; Coran (20:68 ; 7:116)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus rien à perdre",
+     "texte": "Avant l'épreuve, ces hommes demandaient une récompense à Pharaon s'ils gagnaient (7:113). Maintenant, il menace de les mutiler et de les tuer, et ils lui répondent qu'il ne peut décider que pour cette vie.\n\nQu'est-ce qui a changé ? Ils connaissaient la magie mieux que personne, et ils ont vu que le signe de Mûsâ n'en était pas.\n\nLa suite de leur histoire est présentée à la sourate 7 (7:120-126).",
+     "source": "Coran (20:71-73 ; 7:113 ; 7:120-126)"
+    }
+   ],
+   "noms": []
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un jour que l'on jeûne encore",
+     "texte": "Quand le Prophète ﷺ arriva à Médine, il vit que les Juifs jeûnaient le jour de 'Âshûrâ', le dixième jour du mois de muharram. Ils lui expliquèrent qu'Allah avait sauvé ce jour-là les Enfants d'Israël de leur ennemi, et que Mûsâ l'avait jeûné.\n\nLe Prophète ﷺ dit qu'il était plus proche de Mûsâ qu'eux. Il jeûna ce jour et demanda de le jeûner.\n\nCe jeûne est resté recommandé après l'obligation du jeûne de ramadan.",
+     "source": "Sahih al-Bukhari (2004) et Sahih Muslim (1130), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La manne et les cailles",
+     "texte": "Ibn Kathir explique les deux nourritures du verset. La manne était une nourriture sucrée qui descendait du ciel. Les cailles sont des oiseaux qui venaient jusqu'à eux. Chacun prenait ce qu'il lui fallait pour la journée.\n\nIl explique aussi le rendez-vous près d'At-Tûr : c'est là qu'Allah parla à Mûsâ et lui donna la Torah.",
+     "source": "Tafsir Ibn Kathir (20:80)"
+    }
+   ],
+   "noms": []
+  },
+  "81": {
+   "interet": [],
+   "noms": [
+    "al-ghadab"
+   ]
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quatre pas pour revenir",
+     "texte": "Ibn Kathir explique les quatre conditions du verset : revenir de son péché, croire avec le cœur, agir avec le corps, puis « suivre la bonne voie ».\n\nLes anciens savants expliquent cette dernière condition de façon proche. Pour Qatâda, c'est rester attaché à l'islam jusqu'à la mort. Pour Ibn 'Abbas, c'est ne pas avoir de doute.\n\nJuste après l'avertissement sur Sa colère (20:81), Allah rappelle qu'Il pardonne.",
+     "source": "Tafsir Ibn Kathir (20:82) ; Coran (20:81)"
+    }
+   ],
+   "noms": [
+    "al-ghaffar"
+   ]
+  },
+  "84": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "ar-rida"
+   ]
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a oublié ?",
+     "texte": "À la fin du verset, un seul mot arabe veut dire « il a oublié ». De qui s'agit-il ? Ibn Kathir rapporte plusieurs avis.\n\nDans l'un, ce sont les adorateurs du veau qui parlent de Mûsâ : il aurait oublié que son dieu était ici. Dans un autre, il s'agit d'As-Sâmirî, qui a abandonné sa foi. Les deux avis sont rapportés d'Ibn 'Abbas.\n\nLe veau et son mugissement sont présentés à la sourate 7 (7:148).",
+     "source": "Tafsir Ibn Kathir (20:88) ; Coran (7:148)"
+    }
+   ],
+   "noms": []
+  },
+  "90": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "ar-rahman"
+   ]
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Fils de ma mère",
+     "texte": "Hârûn et Mûsâ avaient le même père et la même mère. Ibn Kathir explique pourquoi Hârûn dit « fils de ma mère » : ces mots parlent de tendresse et adoucissent son frère.\n\nHârûn donne ensuite sa raison. Il avait averti le peuple (20:90), mais il craignait de le diviser en partant avec ceux qui l'écoutaient.\n\nMûsâ demanda ensuite pardon pour lui-même et pour son frère (7:151).",
+     "source": "Tafsir Ibn Kathir (20:94) ; Coran (20:90 ; 7:151)"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La trace du messager",
+     "texte": "As-Sâmirî dit avoir pris une poignée de la trace du messager. Le verset n'en dit pas plus. Pour la majorité des exégètes, dont Mujâhid, ce messager est l'ange Jibrîl, et il s'agit de la terre foulée par son cheval.\n\nUne chose est sûre, car le verset la dit : As-Sâmirî reconnaît que c'est son âme qui lui a présenté cet acte comme une bonne chose.",
+     "source": "Tafsir Ibn Kathir (20:96)"
+    }
+   ],
+   "noms": []
+  },
+  "97": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Seul, et sans son idole",
+     "texte": "Ibn Kathir explique la sanction d'As-Sâmirî : dans cette vie, il ne devait toucher personne, et personne ne devait le toucher. Il avait réuni les gens autour d'une idole, et il finit seul.\n\nL'idole fut brûlée puis dispersée dans la mer. Ce qui peut être brûlé et dispersé n'était pas un dieu.",
+     "source": "Tafsir Ibn Kathir (20:97)"
+    }
+   ],
+   "noms": []
+  },
+  "98": {
+   "interet": [],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "102": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui a plusieurs sens",
+     "texte": "Le mot arabe « zurq » veut dire bleu. Ibn Kathir l'explique par leurs yeux, à cause des terreurs de ce Jour. La note de la traduction donne d'autres sens : aveugles, ou assoiffés.\n\nLa Corne dans laquelle l'ange soufflera est présentée à la sourate 36 (36:49-51).",
+     "source": "Tafsir Ibn Kathir (20:102) ; note de la traduction (20:102)"
+    }
+   ],
+   "noms": []
+  },
+  "108": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le silence de ce Jour",
+     "texte": "Le mot « hams » désigne un bruit très faible. Pour Ibn 'Abbas, c'est une voix basse. Pour Sa'îd ibn Jubayr, ce peut être aussi le bruit des pas.\n\nIbn Kathir retient les deux sens : les gens marcheront en silence vers le lieu du rassemblement, en suivant celui qui les appelle.",
+     "source": "Tafsir Ibn Kathir (20:108)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "109": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "111": {
+   "interet": [],
+   "noms": [
+    "al-hayy",
+    "al-qayyum"
+   ]
+  },
+  "112": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Rien en trop, rien en moins",
+     "texte": "Le verset emploie deux mots proches : « zulm » et « hadm ». Ibn 'Abbas, Mujâhid, Al-Hasan et Qatâda les distinguent.\n\nLe premier, c'est se voir ajouter des fautes que l'on n'a pas commises. Le second, c'est perdre une part de ses bonnes actions. Le croyant n'aura à craindre ni l'un ni l'autre.",
+     "source": "Tafsir Ibn Kathir (20:112)"
+    }
+   ],
+   "noms": []
+  },
+  "114": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander toujours plus de science",
+     "texte": "Al-Baghawi explique le début de l'ordre : le Prophète ﷺ récitait en même temps que Jibrîl, de peur d'oublier. Ce sujet est présenté à la sourate 75 (75:16).\n\nLe verset enseigne ensuite une invocation : demander à Allah plus de science. Ibn Mas'ûd la récitait en y ajoutant la foi et la certitude.\n\nMême celui qui recevait la révélation devait demander à apprendre encore.",
+     "source": "Tafsir al-Baghawi (20:114) ; Coran (75:16)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-malik",
+    "al-haqq"
+   ]
+  },
+  "115": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Âdam a-t-il oublié ou laissé ?",
+     "texte": "Le mot arabe du verset a deux sens : oublier, ou laisser de côté. Mujâhid et Al-Hasan choisissent le second : il a laissé l'ordre reçu. Le Résumé de l'Exégèse choisit le premier : il a oublié.\n\nLe mot « 'azm » désigne une résolution ferme. Pour Al-Hasan, le verset dit qu'Âdam n'a pas eu la patience de se tenir loin de l'interdit.\n\nL'histoire de l'arbre est racontée à la sourate 7 (7:19-25).",
+     "source": "Tafsir Ibn Kathir (20:115) ; Tafsir al-Baghawi (20:115) ; Résumé de l'Exégèse (20:115)"
+    }
+   ],
+   "noms": []
+  },
+  "122": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand Mûsâ parla à Âdam",
+     "texte": "Le Prophète ﷺ raconte un échange entre Mûsâ et Âdam. Mûsâ lui dit : tu es notre père, et tu nous as fait sortir du Paradis. Âdam lui répondit : me reproches-tu une chose qu'Allah avait décrétée pour moi quarante ans avant de me créer ? Le Prophète ﷺ dit qu'Âdam eut le dernier mot.\n\nAllah avait accepté son repentir et l'avait choisi, comme le dit ce verset. On ne reproche plus un péché à celui qui s'en est repenti.\n\nPersonne ne peut utiliser le décret d'Allah pour excuser ses propres péchés. Âdam, lui, a reconnu sa faute (7:23).",
+     "source": "Sahih al-Bukhari (6614) et Sahih Muslim (2652), d'après Abû Hurayra ; Coran (7:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "124": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une vie serrée",
+     "texte": "Le mot arabe « dank » veut dire étroit, serré. Ibn Kathir explique : une personne peut être riche et bien logée, et avoir pourtant le cœur serré et inquiet, loin de la guidée. Le compagnon Abû Sa'îd al-Khudrî l'explique par la tombe, qui se resserre sur celui qui s'est détourné. Le Résumé de l'Exégèse réunit les deux sens.\n\nUne épreuve n'est pas le signe qu'Allah rejette quelqu'un, car les prophètes aussi ont été éprouvés.\n\nCelui qui suit la guidée d'Allah ne s'égare pas et n'est pas malheureux (20:123).",
+     "source": "Tafsir Ibn Kathir (20:124) ; Résumé de l'Exégèse (20:124) ; Coran (20:123)"
+    }
+   ],
+   "noms": []
+  },
+  "130": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des moments pour prier",
+     "texte": "Le verset cite plusieurs moments de la journée et de la nuit. Ibn Kathir explique : avant le lever du soleil, c'est la prière de l'aube ; avant son coucher, c'est la prière de l'après-midi.\n\nPour les heures de la nuit, il pense aux prières de la nuit. D'autres savants pensent aux prières du coucher du soleil et du soir. Le Résumé de l'Exégèse y voit les cinq prières.\n\nFace aux paroles blessantes, Allah donne deux appuis : la patience et la prière.",
+     "source": "Tafsir Ibn Kathir (20:130) ; Résumé de l'Exégèse (20:130)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "131": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La natte et les marques",
+     "texte": "'Umar ibn al-Khattâb entra un jour chez le Prophète ﷺ, qui était allongé sur une natte. Elle avait laissé des marques sur son côté. La pièce ne contenait presque rien.\n\n'Umar pleura : l'empereur de Perse et celui de Byzance vivaient dans l'abondance, et le Messager d'Allah vivait ainsi. Le Prophète ﷺ lui répondit : n'es-tu pas satisfait que nous ayons l'au-delà et qu'ils aient ce monde ?\n\nLe Prophète ﷺ vivait ce que ce verset lui avait demandé.",
+     "source": "Sahih al-Bukhari (2468) et Sahih Muslim (1479), d'après 'Umar"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "132": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Prier en famille",
+     "texte": "Il est rapporté que 'Umar ibn al-Khattâb réveillait sa famille pour prier la nuit, et qu'il récitait ce verset.\n\nAl-Qurtubi, qui cite ce récit, explique que l'ordre s'adresse au Prophète ﷺ et concerne aussi toute sa communauté. La recherche de la subsistance ne doit pas faire négliger la prière, car c'est Allah qui nourrit.",
+     "source": "Tafsir al-Qurtubi (20:132)"
+    }
+   ],
+   "noms": []
+  },
+  "133": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils demandaient un miracle, ils en avaient un",
+     "texte": "Les Mecquois réclamaient un signe. Ibn Kathir explique la réponse : le Coran est ce signe. Le Coran raconte ce que contenaient les Livres anciens, alors que le Prophète ﷺ ne savait ni lire ni écrire. Une autre sourate leur dit que ce Livre devrait leur suffire (29:50-51).\n\nLe Prophète ﷺ a dit que chaque prophète a reçu des signes qui ont amené des gens à croire. Lui a reçu une révélation, et il espérait être celui qui aurait le plus de fidèles au Jour de la résurrection.",
+     "source": "Tafsir Ibn Kathir (20:133) ; Sahih al-Bukhari (4981) et Sahih Muslim (152), d'après Abû Hurayra ; Coran (29:50-51)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "47": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "49": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "52": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "70": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "74": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "86": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "105": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "121": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "125": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "127": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "129": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "134": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

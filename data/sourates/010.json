@@ -1,0 +1,792 @@
+{
+ "numero": 10,
+ "nom": "Yûnus",
+ "sens": "Jonas",
+ "ordre": 51,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Yûnus occupe la cinquante et unième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Isrâ'. Elle est mecquoise. Des savants exceptent quelques versets, mais ils ne sont pas d'accord sur lesquels.\n\nSon nom est celui du prophète Yûnus (Jonas). Il n'est cité qu'une seule fois dans la sourate (10:98). Son peuple crut avant que le châtiment ne le frappe, et il fut épargné. Ibn Kathir dit que sa cité était Ninive.\n\nDans l'ordre de révélation, c'est la première des cinq sourates qui commencent par les lettres Alif, Lâm, Râ (10, 11, 12, 14 et 15).\n\nIl est rapporté que des Arabes s'étonnaient qu'Allah envoie un homme comme messager (10:2). Des Mecquois demandèrent aussi un autre Coran, ou qu'il soit changé (10:15). La sourate leur répond et les met au défi de produire une seule sourate semblable (10:38).\n\nLa sourate commence par le choix d'un messager parmi les hommes (1 à 2), puis présente le Créateur et Ses signes (3 à 6). Elle oppose deux chemins et deux fins (7 à 10), parle de l'homme dans l'épreuve (11 à 14) et de ceux qui réclament un autre Coran (15 à 20). Elle évoque ensuite la tempête en mer (21 à 23), ce monde et la Demeure de la paix (24 à 30), puis rappelle qui nourrit les hommes (31 à 36).\n\nViennent alors le défi d'une seule sourate (37 à 44), une promesse qui viendra à son heure (45 à 56), puis une guérison et une miséricorde (57 à 60). La sourate parle des alliés d'Allah (61 à 65) et rappelle qu'Allah n'a pas d'enfant (66 à 70).\n\nElle raconte l'histoire de Nûh face à son peuple (71 à 74), celle de Mûsâ et des magiciens de Pharaon (75 à 82), l'invocation de Mûsâ avec les croyants d'Égypte (83 à 89) et la noyade de Pharaon (90 à 93). Enfin, elle évoque le peuple de Yûnus (94 à 100) et appelle à suivre la révélation et à patienter (101 à 109).",
+  "sources": "Tafsir Ibn Kathir (10:1 ; 10:2 ; 10:98) ; Tafsir al-Qurtubi (10:1) ; Tafsir al-Marâghî (sourate 10) ; Coran (10:1-109)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 2,
+   "titre": "Un messager choisi parmi les hommes"
+  },
+  {
+   "debut": 3,
+   "fin": 6,
+   "titre": "Le Créateur et Ses signes"
+  },
+  {
+   "debut": 7,
+   "fin": 10,
+   "titre": "Deux chemins, deux fins"
+  },
+  {
+   "debut": 11,
+   "fin": 14,
+   "titre": "L'homme dans l'épreuve"
+  },
+  {
+   "debut": 15,
+   "fin": 20,
+   "titre": "Ils réclament un autre Coran"
+  },
+  {
+   "debut": 21,
+   "fin": 23,
+   "titre": "La tempête en mer"
+  },
+  {
+   "debut": 24,
+   "fin": 30,
+   "titre": "Ce monde et la Demeure de la paix"
+  },
+  {
+   "debut": 31,
+   "fin": 36,
+   "titre": "Qui vous nourrit ?"
+  },
+  {
+   "debut": 37,
+   "fin": 44,
+   "titre": "Le défi d'une seule sourate"
+  },
+  {
+   "debut": 45,
+   "fin": 56,
+   "titre": "Une promesse qui viendra à son heure"
+  },
+  {
+   "debut": 57,
+   "fin": 60,
+   "titre": "Une guérison et une miséricorde"
+  },
+  {
+   "debut": 61,
+   "fin": 65,
+   "titre": "Les alliés d'Allah"
+  },
+  {
+   "debut": 66,
+   "fin": 70,
+   "titre": "Allah n'a pas d'enfant"
+  },
+  {
+   "debut": 71,
+   "fin": 74,
+   "titre": "Nûh face à son peuple"
+  },
+  {
+   "debut": 75,
+   "fin": 82,
+   "titre": "Mûsâ et les magiciens de Pharaon"
+  },
+  {
+   "debut": 83,
+   "fin": 89,
+   "titre": "Les croyants d'Égypte et l'invocation de Mûsâ"
+  },
+  {
+   "debut": 90,
+   "fin": 93,
+   "titre": "La noyade de Pharaon"
+  },
+  {
+   "debut": 94,
+   "fin": 100,
+   "titre": "Le peuple de Yûnus"
+  },
+  {
+   "debut": 101,
+   "fin": 109,
+   "titre": "Suivre la révélation et patienter"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 40,
+   "fin": 40,
+   "contexte": "Al-Marâghî le signale comme une exception à cette sourate mecquoise, et Al-Kalbî dit qu'il fut révélé à Médine. Ibn Kathir, lui, dit que la sourate est mecquoise et ne signale pas d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 10) ; Tafsir al-Qurtubi (10:1) ; Tafsir Ibn Kathir (10:1)"
+  },
+  {
+   "debut": 94,
+   "fin": 96,
+   "contexte": "Al-Marâghî les signale comme une exception à cette sourate mecquoise, et Al-Qurtubi rapporte cet avis d'Ibn 'Abbas. Ibn Kathir, lui, dit que la sourate est mecquoise et ne signale pas d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 10) ; Tafsir al-Qurtubi (10:1) ; Tafsir Ibn Kathir (10:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois lettres pour ouvrir cinq sourates",
+     "texte": "La sourate commence par trois lettres arabes, que l'on récite une par une : Alif, Lâm, Râ. Cinq sourates s'ouvrent ainsi : 10, 11, 12, 14 et 15. Dans les cinq, le verset 1 parle aussitôt du Livre.\n\nCes lettres séparées sont présentées à la sourate 68 (68:1). Allah seul connaît leur sens exact.",
+     "source": "Coran (10:1 ; 11:1 ; 12:1 ; 14:1 ; 15:1 ; 68:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme peut-il être messager ?",
+     "texte": "Il est rapporté que des Arabes refusèrent le message : pour eux, Allah était trop grand pour envoyer un homme comme messager. Ce verset fut alors révélé. Ce récit est attribué à Ibn 'Abbas.\n\nIbn Kathir rapproche cette réaction de celle d'autres peuples, comme celui de Hûd (7:69).",
+     "source": "Tafsir Ibn Kathir (10:2) ; Coran (7:69)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un pied de vérité ?",
+     "texte": "Mot à mot, « qadama sidq » veut dire « un pied de vérité ». En arabe, le pied peut désigner ce que l'on a envoyé devant soi. Pour Mujâhid, ce sont les bonnes actions accomplies, comme la prière, le jeûne et l'aumône. At-Tabari retient ce sens.\n\nDans un avis d'Ibn 'Abbas, c'est le bonheur déjà décidé pour les croyants. Pour Zayd ibn Aslam, c'est le Prophète ﷺ, qui intercédera pour eux.",
+     "source": "Tafsir Ibn Kathir (10:2)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Six jours comme les nôtres ?",
+     "texte": "Ibn Kathir rapporte deux avis des savants sur les six jours de la création : des jours comme les nôtres, ou des jours de mille ans chacun. Le verset ne précise pas leur durée.\n\nLa sourate 50 répond à ceux qui disaient qu'Allah S'était ensuite reposé (50:38). Les conditions de l'intercession, citée à la fin du verset, sont présentées à la sourate 74 (74:48).",
+     "source": "Tafsir Ibn Kathir (10:3) ; Coran (50:38 ; 74:48)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-istiwa",
+    "at-tadbir"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Compter le temps avec le ciel",
+     "texte": "Le verset emploie deux mots différents : « diyâ' » pour la lumière du soleil et « nûr » pour celle de la lune. Ibn Kathir explique que cette différence évite de les confondre.\n\nLes « manâzil » sont les étapes de la lune : elle est d'abord un mince croissant, grandit, devient pleine, puis diminue. Le soleil fait connaître les jours, et la lune les mois et les années. Les mois de l'islam, comme Ramadan, suivent la lune.",
+     "source": "Tafsir Ibn Kathir (10:5)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Guidés par leur foi",
+     "texte": "Pour Mujâhid, la foi des croyants deviendra une lumière avec laquelle ils marcheront.\n\nLe Résumé de l'Exégèse parle aussi de cette vie : Allah guide les croyants vers d'autres bonnes actions, puis les fait entrer au Paradis.",
+     "source": "Tafsir Ibn Kathir (10:9) ; Résumé de l'Exégèse (10:9)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hidayah"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Louer Allah comme on respire",
+     "texte": "Le Prophète ﷺ a dit que les habitants du Paradis glorifieront et loueront Allah comme on respire. Ce ne sera donc ni un effort ni une fatigue.\n\nLeur salut sera un mot de paix, et leurs invocations se termineront par la louange d'Allah.",
+     "source": "Sahih Muslim (2835), d'après Jâbir ; Tafsir Ibn Kathir (10:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des successeurs mis à l'épreuve",
+     "texte": "Le mot « khalâ'if » veut dire « des successeurs » : des gens qui viennent après d'autres et prennent leur place.\n\nLe Prophète ﷺ a dit que ce monde est doux et vert, et qu'Allah y place les hommes comme successeurs pour regarder comment ils agissent. Ibn Kathir cite ce hadith à propos de ce verset. Allah sait déjà tout : Il met les hommes à l'épreuve et les jugera sur leurs actes.\n\nL'invocation faite contre soi-même, au verset 11, est présentée à la sourate 17 (17:11).",
+     "source": "Tafsir Ibn Kathir (10:14) ; Sahih Muslim (2742), d'après Abû Sa'îd al-Khudrî ; Coran (17:11)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même son adversaire l'a reconnu",
+     "texte": "Ce verset rappelle aux Mecquois que le Prophète ﷺ a vécu longtemps parmi eux avant la révélation. Ils connaissaient donc son honnêteté.\n\nIbn Kathir cite à ce sujet un échange qui eut lieu des années plus tard. Héraclius, l'empereur de Byzance, demanda à Abû Sufyân, encore adversaire du Prophète ﷺ, si on accusait celui-ci de mensonge avant sa mission. Abû Sufyân répondit que non. Héraclius en conclut qu'un homme qui ne ment pas aux gens ne va pas mentir sur Allah.\n\nCette rencontre est racontée sur la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (10:16) ; Sahih al-Bukhari (7) et Sahih Muslim (1773), d'après Abû Sufyân"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des idoles comme intermédiaires",
+     "texte": "Les Mecquois de cette époque ne disaient pas que leurs idoles avaient créé le monde : ils reconnaissaient qu'Allah dirige tout (10:31). Ils les adoraient en espérant qu'elles parleraient en leur faveur auprès de Lui. Le Coran cite aussi leur argument ailleurs : elles devaient les rapprocher d'Allah (39:3).\n\nIbn Kathir explique que ces idoles ne peuvent ni nuire ni être utiles, et que cette intercession n'aura pas lieu.",
+     "source": "Tafsir Ibn Kathir (10:18) ; Coran (10:31 ; 39:3)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dix générations d'accord",
+     "texte": "Ibn 'Abbas explique qu'entre Âdam et Nûh (Noé), il y eut dix générations, toutes sur la vraie religion. Puis les gens se divisèrent, et Allah envoya les prophètes.\n\nLe mot arabe « qarn » peut vouloir dire une génération ou un siècle. L'apparition des idoles, au temps de Nûh, est racontée à la sourate 7 (7:59).",
+     "source": "Al-Mustadrak d'Al-Hâkim, parole d'Ibn 'Abbas (jugée authentique par Al-Hâkim) ; Tafsir Ibn Kathir (10:19) ; Coran (7:59)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "al-makr"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'injustice revient à son auteur",
+     "texte": "Le mot arabe « baghy » désigne ici l'injustice et le fait de dépasser les limites. Le verset rappelle que ce mal se retourne contre celui qui le commet.\n\nIbn Kathir cite à ce sujet un hadith. Le Prophète ﷺ a dit qu'aucun péché ne mérite plus d'être puni dès ce monde, en plus de l'au-delà, que l'injustice et la rupture des liens de famille.\n\nL'histoire de 'Ikrima, pris dans une tempête en mer, est racontée à la sourate 17 (17:67).",
+     "source": "Tafsir Ibn Kathir (10:23) ; Sunan Abî Dâwûd (4902), d'après Abû Bakra (jugé authentique par Al-Albani) ; Coran (17:67)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une maison, un repas et une invitation",
+     "texte": "La « Demeure de la paix » (dâr as-salâm) désigne le Paradis. Ibn Kathir explique ce nom : il n'y a là-bas ni malheur ni défaut.\n\nJâbir rapporte que des anges vinrent auprès du Prophète ﷺ pendant qu'il dormait, et donnèrent une image. Un homme construit une maison, y prépare un repas et envoie quelqu'un inviter les gens. Celui qui répond entre et mange. Celui qui ne répond pas n'entre pas.\n\nLes anges expliquèrent cette image : la maison est le Paradis, et celui qui invite est le Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (10:25) ; Sahih al-Bukhari (7281), d'après Jâbir"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est ce surplus ?",
+     "texte": "Le mot « ziyâda » veut dire « un surplus », quelque chose en plus du Paradis. Ibn Kathir explique que c'est la vision d'Allah. Il cite pour cet avis plusieurs Compagnons, dont Abû Bakr, Hudhayfa et Ibn 'Abbas.\n\nLe Prophète ﷺ a annoncé que rien ne sera plus cher aux gens du Paradis que de regarder leur Seigneur, puis il a récité ce verset. Ce moment est raconté à la sourate 50 (50:35).",
+     "source": "Tafsir Ibn Kathir (10:26) ; Sahih Muslim (181), d'après Suhayb ; Coran (50:35)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "al-mawla",
+    "al-haqq"
+   ]
+  },
+  "31": {
+   "interet": [],
+   "noms": [
+    "at-tadbir",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "32": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-haqq"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Suivre celui qui a besoin d'un guide ?",
+     "texte": "Ce verset demande aux Mecquois qui mérite d'être suivi : Celui qui guide vers la vérité, ou une idole qui ne peut même pas se guider elle-même.\n\nIbn Kathir rapproche cet argument des paroles d'Ibrâhîm (Abraham). Il demanda à son père pourquoi il adorait ce qui n'entend pas et ne voit pas (19:42). Il demanda aussi aux gens de son peuple s'ils adoraient ce qu'ils avaient eux-mêmes sculpté (37:95).",
+     "source": "Tafsir Ibn Kathir (10:35) ; Coran (19:42 ; 37:95)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un défi de plus en plus petit",
+     "texte": "Ibn Kathir présente ce défi en trois niveaux : produire un livre semblable au Coran entier (17:88), puis dix sourates (11:13), puis une seule sourate, comme ici.\n\nIl rappelle que les Arabes de cette époque étaient connus pour leur éloquence, c'est-à-dire l'art de bien parler, et pour leur poésie. Le défi portait donc sur ce qu'ils faisaient de mieux.\n\nUn autre verset présente le Coran comme le grand signe donné au Prophète ﷺ : il est expliqué à la sourate 20 (20:133).",
+     "source": "Tafsir Ibn Kathir (10:38) ; Coran (11:13 ; 17:88 ; 20:133)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À chacun ses actes",
+     "texte": "Ce verset donne au Prophète ﷺ une réponse pour ceux qui le traitent de menteur : chacun répond de ce qu'il fait. Ibn Kathir la rapproche de la fin de la sourate Al-Kâfirûn (109:6).\n\nCette réponse ne dit pas que toutes les croyances se valent : elle marque une séparation nette avec l'adoration des idoles.",
+     "source": "Tafsir Ibn Kathir (10:41) ; Coran (109:1-6)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une vie qui paraîtra courte",
+     "texte": "L'expression arabe parle d'« une heure du jour ». Ibn Kathir explique que, au Jour de la résurrection, les gens auront l'impression d'être restés très peu de temps dans ce monde.\n\nIl ajoute que les enfants reconnaîtront leurs parents, et que les proches se reconnaîtront entre eux, comme dans ce monde. Mais chacun sera occupé par son propre sort.",
+     "source": "Tafsir Ibn Kathir (10:45)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Chaque peuple avec son messager",
+     "texte": "Le Résumé de l'Exégèse applique ce verset aux peuples du passé, dans ce monde. Mujâhid l'applique au Jour de la résurrection : chaque peuple sera jugé en présence de son messager. Ibn Kathir retient ce sens et ajoute que le registre des actes sera présent.\n\nLe Prophète ﷺ a dit de sa communauté qu'elle est la dernière venue, mais qu'elle sera la première ce jour-là.",
+     "source": "Tafsir Ibn Kathir (10:47) ; Résumé de l'Exégèse (10:47) ; Sahih al-Bukhari (876) et Sahih Muslim (855), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois serments par son Seigneur",
+     "texte": "Les Mecquois demandent si cette promesse est vraie. Allah ordonne au Prophète ﷺ de répondre oui, en jurant par son Seigneur.\n\nIbn Kathir remarque que cet ordre ne se trouve que dans trois versets : ici, en 34:3 et en 64:7. Les trois affirment l'au-delà.",
+     "source": "Tafsir Ibn Kathir (10:53) ; Coran (34:3 ; 64:7)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "56": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quoi se réjouir ?",
+     "texte": "Le verset parle de la grâce d'Allah et de Sa miséricorde. Al-Baghawi rapporte plusieurs explications. Pour Mujâhid et Qatâda, la grâce est la foi, et la miséricorde est le Coran. Pour Abû Sa'îd al-Khudrî, la grâce est le Coran, et la miséricorde est de faire partie de ses gens. Pour Ibn 'Umar, la grâce est l'islam, et la miséricorde est de le rendre beau dans le cœur.\n\nDans tous ces avis, cette joie vaut mieux que les richesses amassées.\n\nLe Coran comme guérison, au verset 57, est présenté à la sourate 17 (17:82).",
+     "source": "Tafsir al-Baghawi (10:58) ; Coran (10:57 ; 17:82)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des chameaux interdits sans raison",
+     "texte": "Ibn 'Abbas, Mujâhid et d'autres expliquent que ce verset vise des polythéistes qui s'interdisaient eux-mêmes certains animaux. La « bahîra » était une chamelle dont le lait était réservé aux idoles : personne ne la trayait. La « sâ'iba » était une bête laissée libre pour les idoles : on ne lui faisait rien porter.\n\nLe verset leur demande si Allah le leur a permis : déclarer une chose permise ou interdite revient à Lui seul.",
+     "source": "Tafsir Ibn Kathir (10:59) ; Sahih al-Bukhari (4623), explication de Sa'îd ibn al-Musayyib"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Adorer comme si on Le voyait",
+     "texte": "Ibn Kathir explique que rien n'échappe à Allah, pas même le poids d'une toute petite chose. Il cite à ce sujet la réponse du Prophète ﷺ à l'ange Jibrîl (Gabriel), qui l'interrogeait sur l'excellence dans l'adoration (al-ihsân).\n\nLe Prophète ﷺ lui répondit qu'il s'agit d'adorer Allah comme si on Le voyait, car si on ne Le voit pas, Lui nous voit.",
+     "source": "Tafsir Ibn Kathir (10:61) ; Sahih Muslim (8), d'après 'Umar"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les alliés d'Allah ?",
+     "texte": "Le mot « awliyâ' » veut dire « les alliés, les proches ». Le verset suivant les définit : ceux qui croient et qui craignent Allah (10:63). Ce n'est donc pas un groupe secret ou réservé à quelques-uns.\n\n'Umar rapporte que le Prophète ﷺ a parlé de gens qui s'aiment pour Allah, sans lien de famille et sans échange d'argent. Ils n'auront pas peur quand les autres auront peur. Puis il a récité ce verset.",
+     "source": "Coran (10:62-63) ; Sunan Abî Dâwûd (3527), d'après 'Umar (jugé authentique par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une bonne nouvelle dès ce monde",
+     "texte": "« Al-bushrâ » veut dire « la bonne nouvelle ». Ibn Kathir rapporte de plusieurs Compagnons qu'il s'agit, dans ce monde, du bon rêve que voit le croyant. Le Prophète ﷺ a dit que, de la prophétie, il ne reste que les bonnes nouvelles, c'est-à-dire les bons rêves. Un rêve ne crée pourtant aucune règle et n'ajoute rien à la religion.\n\nOn interrogea aussi le Prophète ﷺ sur une personne qui fait le bien et que les gens louent pour cela. Il répondit que c'est une bonne nouvelle reçue en avance.",
+     "source": "Tafsir Ibn Kathir (10:64) ; Sahih al-Bukhari (6990), d'après Abû Hurayra ; Sahih Muslim (2642), d'après Abû Dharr"
+    }
+   ],
+   "noms": [
+    "al-kalam"
+   ]
+  },
+  "65": {
+   "interet": [],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui n'a besoin de rien",
+     "texte": "Des gens disaient qu'Allah S'est donné un enfant. Le verset leur répond par un nom d'Allah : Al-Ghaniyy, Celui qui n'a besoin de rien ni de personne. Ibn Kathir explique que tout ce qui est dans les cieux et sur la terre Lui appartient déjà. Il ajoute que ceux qui disent cela n'ont aucune preuve.\n\nLes groupes qui attribuaient un enfant à Allah sont présentés à la sourate 112 (112:3). La sourate 19 en parle aussi (19:88-95).",
+     "source": "Tafsir Ibn Kathir (10:68) ; Coran (19:88-95 ; 112:3)"
+    }
+   ],
+   "noms": [
+    "al-ghani"
+   ]
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Nûh était-il musulman ?",
+     "texte": "Le mot « muslim » veut dire « celui qui se soumet à Allah ». Ibn Kathir explique que l'islam, dans ce sens, est la religion de tous les prophètes : adorer Allah seul. Leurs lois étaient parfois différentes.\n\nIl cite d'autres versets où ce mot est employé pour des prophètes ou des croyants d'avant : Ibrâhîm et Ya'qûb, c'est-à-dire Abraham et Jacob (2:131-132), Yûsuf, ou Joseph (12:101), et Mûsâ (Moïse) parlant à son peuple, dans cette sourate (10:84).\n\nLe Prophète ﷺ a comparé les prophètes à des frères qui ont le même père et des mères différentes : leur religion est une.\n\nL'histoire de Nûh (Noé) est racontée sur la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (10:72) ; Sahih al-Bukhari (3443) et Sahih Muslim (2365), d'après Abû Hurayra ; Coran (2:131-132 ; 10:84 ; 12:101)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La peur de perdre le pouvoir",
+     "texte": "Les gens de Pharaon ne répondent pas aux preuves de Mûsâ (Moïse). Ils avancent deux autres raisons. La première est la religion de leurs ancêtres. La seconde est le pouvoir : le mot « kibriyâ' » veut dire ici la grandeur et l'autorité dans le pays, selon Ibn Kathir. Ils accusent à tort Mûsâ et Hârûn (Aaron) de vouloir prendre ce pouvoir.\n\nL'épreuve face aux magiciens est racontée à la sourate 7, avec la différence entre leur illusion et le signe de Mûsâ (7:116).",
+     "source": "Tafsir Ibn Kathir (10:78) ; Coran (7:116)"
+    }
+   ],
+   "noms": []
+  },
+  "82": {
+   "interet": [],
+   "noms": [
+    "al-kalam"
+   ]
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a cru malgré la peur ?",
+     "texte": "Le mot « dhurriyya » veut dire « une descendance ». Pour Ibn 'Abbas et Qatâda, il désigne ici un petit nombre de gens.\n\nMais de quel peuple s'agit-il ? Pour Mujâhid, ce sont des Enfants d'Israël. At-Tabari retient cet avis.\n\nDans un autre avis d'Ibn 'Abbas, ce sont des gens du peuple de Pharaon, comme la femme de Pharaon et un croyant de sa famille. Ibn Kathir préfère ce sens, car pour lui les Enfants d'Israël avaient tous cru en Mûsâ (Moïse).",
+     "source": "Tafsir Ibn Kathir (10:83)"
+    }
+   ],
+   "noms": []
+  },
+  "87": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Prier chez soi quand on a peur",
+     "texte": "Le mot « qibla » désigne la direction de la prière. Les savants expliquent de plusieurs façons l'ordre donné ici aux croyants.\n\nPour Ibn 'Abbas, ils devaient faire de leurs maisons des lieux de prière, car ils avaient peur de prier devant les gens de Pharaon. Pour Sa'îd ibn Jubayr, leurs maisons devaient se faire face.\n\nPour Mujâhid et d'autres, cet ordre les invitait à prier davantage pendant l'épreuve.",
+     "source": "Tafsir Ibn Kathir (10:87)"
+    }
+   ],
+   "noms": []
+  },
+  "91": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trop tard pour croire",
+     "texte": "Pharaon dit qu'il croit au moment où il se noie. Ibn Kathir explique que cette foi ne lui sert plus à rien, car elle arrive trop tard.\n\nLe Prophète ﷺ a dit qu'Allah accepte le repentir du serviteur tant que son âme n'est pas arrivée à la gorge, c'est-à-dire tant qu'il n'est pas en train de mourir. La porte reste donc ouverte pendant toute la vie.",
+     "source": "Tafsir Ibn Kathir (10:90) ; Sunan at-Tirmidhi (3537), d'après Ibn 'Umar (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "92": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le corps rejeté par la mer",
+     "texte": "Ibn 'Abbas et d'autres expliquent que des Enfants d'Israël doutaient de la mort de Pharaon. Allah fit sortir son corps de la mer, sur un endroit élevé, pour qu'ils en soient sûrs.\n\nLe mot « badan » veut dire « corps ». Certains savants pensent aussi à son armure, que l'on reconnaissait. Ibn Kathir dit que ces explications ne se contredisent pas.\n\nLe jeûne de 'Âchoûrâ', lié au jour où Allah sauva Mûsâ, est présenté sur la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (10:92)"
+    }
+   ],
+   "noms": []
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ n'a pas douté",
+     "texte": "La phrase commence par le mot « si » : elle ne dit pas que le doute a existé. Ibn 'Abbas, Sa'îd ibn Jubayr et Al-Hasan al-Basrî disent que le Prophète ﷺ n'a pas douté et n'a pas posé la question.\n\nIbn Kathir explique que ce verset affermit les croyants : la description du Prophète ﷺ se trouvait dans les livres révélés avant lui.",
+     "source": "Tafsir Ibn Kathir (10:94)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La cité qui crut à temps",
+     "texte": "Ibn Kathir explique que le peuple de Yûnus (Jonas) vivait à Ninive, près de Mossoul. Ces gens virent les signes du châtiment, crurent et supplièrent Allah. Le châtiment fut alors écarté.\n\nLes savants se demandent si cela vaut aussi pour l'au-delà. Ibn Kathir pense que oui, car un autre passage dit que ce peuple a cru (37:147-148).\n\nL'histoire de Yûnus est racontée sur la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (10:98) ; Coran (37:147-148)"
+    }
+   ],
+   "noms": []
+  },
+  "99": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on forcer quelqu'un à croire ?",
+     "texte": "Le verset pose cette question au Prophète ﷺ, et la réponse attendue est non. Ibn Kathir explique que ce n'est pas à lui d'imposer la foi : guider les cœurs appartient à Allah.\n\nIl cite d'autres versets, dont ceux qui disent au Prophète ﷺ qu'il est là pour rappeler, pas pour contraindre (88:21-22). Un autre verset dit qu'il n'y a pas de contrainte en religion (2:256).",
+     "source": "Tafsir Ibn Kathir (10:99) ; Coran (2:256 ; 88:21-22)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "107": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Si tous s'unissaient contre toi",
+     "texte": "Ibn Kathir explique que le bien et le mal qui touchent une personne viennent d'Allah seul. C'est pourquoi Lui seul mérite d'être adoré.\n\nLe Prophète ﷺ enseigna la même idée à Ibn 'Abbas, encore jeune. Si tous les gens s'unissaient pour lui être utiles, ils ne lui apporteraient que ce qu'Allah a écrit pour lui. S'ils s'unissaient pour lui nuire, ils ne lui feraient que ce qu'Allah a écrit.\n\nLe verset se termine par deux noms qui rassurent : Celui qui pardonne et le Miséricordieux.",
+     "source": "Tafsir Ibn Kathir (10:107) ; Sunan at-Tirmidhi (2516), d'après Ibn 'Abbas (jugé authentique par At-Tirmidhi)"
+    }
+   ],
+   "noms": [
+    "al-irada",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "15": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "33": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "85": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "88": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "93": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "96": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "108": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

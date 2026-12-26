@@ -1,0 +1,142 @@
+{
+ "numero": 94,
+ "nom": "Ash-Sharh",
+ "sens": "L'Ouverture de la poitrine",
+ "ordre": 12,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ash-Sharh est mecquoise et occupe la douzième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle descend au début de la mission, quand le Prophète ﷺ et les premiers croyants rencontrent l'opposition de Quraysh.\n\nAucun récit authentique ne rapporte d'incident précis à l'origine de cette sourate. Son contenu prolonge celui de la sourate 93 (Ad-Duha), révélée juste avant. Celle-ci rappelait au Prophète ﷺ qu'Allah ne l'avait ni abandonné ni détesté, et qu'Il l'avait recueilli, guidé et mis à l'abri du besoin. La sourate 94 continue ce rappel avec d'autres bienfaits, qui touchent cette fois son cœur, sa charge et son renom.\n\nLa sourate avance en trois temps. D'abord, Allah rappelle trois faveurs accordées à Son Messager ﷺ : Il a ouvert sa poitrine, Il l'a soulagé du fardeau qui pesait sur lui et Il a élevé son renom. Ensuite, Il énonce une promesse, répétée deux fois, qui encourage aussi tous les croyants dans l'épreuve : avec la difficulté vient la facilité. Enfin, Il invite Son Prophète ﷺ à se consacrer à l'adoration dès qu'il est libre de ses occupations, et à tourner son espérance vers son Seigneur seul.",
+  "sources": "Tafsir Ibn Kathir (sourate 94) ; Tafsir As-Sa'di (sourate 94) ; Al-Mukhtasar fi at-Tafsir (sourate 94)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Les trois bienfaits accordés au Prophète ﷺ"
+  },
+  {
+   "debut": 5,
+   "fin": 8,
+   "titre": "La promesse de facilité et l'appel à la constance"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « ouvrir la poitrine » ?",
+     "texte": "Dans le texte arabe, Allah dit avoir « ouvert la poitrine » du Prophète ﷺ. En arabe, une poitrine qui s'ouvre est un cœur qui devient large et paisible, à l'inverse d'une poitrine serrée par l'angoisse. Ibn Kathir explique qu'Allah a rempli ce cœur de lumière et l'a rendu vaste. As-Sa'di ajoute qu'il a été élargi pour la religion, l'appel des gens et les nobles comportements : le Prophète ﷺ pouvait ainsi supporter les difficultés de sa mission. Le Coran emploie la même image pour tout croyant : Allah ouvre à l'islam la poitrine de celui qu'Il veut guider (6:125).",
+     "source": "Tafsir Ibn Kathir (94:1) ; Tafsir As-Sa'di (94:1) ; Coran (6:125)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sa poitrine ouverte pendant l'enfance",
+     "texte": "La poitrine du Prophète ﷺ a aussi été ouverte réellement, et plus d'une fois. La première eut lieu dans son enfance. Il jouait avec d'autres garçons quand l'ange Jibrîl vint, le coucha et ouvrit sa poitrine. Il sortit son cœur, en retira un caillot et dit que c'était la part de Satan en lui. Puis il lava le cœur dans une bassine d'or, avec de l'eau de Zamzam, et le remit à sa place. Les enfants coururent prévenir sa nourrice en criant que Muhammad avait été tué. On le trouva vivant, le visage pâle. Anas disait avoir vu la trace de la couture sur sa poitrine.",
+     "source": "Sahih Muslim (162), d'après Anas ibn Mâlik."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sa poitrine ouverte la nuit du Voyage nocturne",
+     "texte": "Des années plus tard, à La Mecque, l'événement se reproduisit la nuit du Voyage nocturne. Jibrîl descendit, ouvrit la poitrine du Prophète ﷺ et la lava avec de l'eau de Zamzam. Il apporta une bassine d'or pleine de sagesse et de foi, la versa dans sa poitrine, puis la referma. Il le prit ensuite par la main et l'éleva vers le ciel. Des exégètes ont relié cette nuit au verset. Pour Ibn Kathir, les deux sens ne se contredisent pas : l'ouverture réelle de la poitrine fait partie de cette ouverture du cœur. Ce n'est pas pour autant la cause de révélation de la sourate.",
+     "source": "Sahih al-Bukhari (349) et Sahih Muslim (163), d'après Anas ibn Mâlik, d'Abû Dharr ; Tafsir Ibn Kathir (94:1)."
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel était ce fardeau ?",
+     "texte": "Le mot arabe wizr désigne une charge lourde, et souvent le poids d'une faute. Les premiers exégètes, comme Mujahid, l'ont compris dans ce second sens. Ibn Kathir rapproche donc ce verset de 48:2, où Allah annonce au Prophète ﷺ le pardon complet, pour le passé et pour l'avenir. Ce pardon est un honneur : il n'indique ni grand péché, ni faute dans la transmission du message, dont les prophètes sont préservés. Al-Baghawi cite un autre avis : il s'agirait des lourdes charges de la prophétie, qu'Allah a rendues plus légères. Dans les deux cas, le verset 3 montre l'image d'un dos accablé, qu'Allah soulage.",
+     "source": "At-Tabari (94:2) ; Tafsir Ibn Kathir (94:2-3) ; Tafsir al-Baghawi (94:2) ; Coran (48:2)."
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un nom prononcé partout, chaque jour",
+     "texte": "À La Mecque, des notables voulaient faire taire le Prophète ﷺ. Allah lui annonce au contraire que son nom sera élevé. Mujahid explique comment : on ne mentionne pas Allah dans l'attestation de foi sans mentionner aussi Son Messager. Qatâda ajoute que celui qui fait un sermon, celui qui atteste sa foi et celui qui prie prononcent tous ces deux attestations. L'appel à la prière les répète aussi, cinq fois par jour. Comme l'heure de la prière change d'un pays à l'autre, ce nom est prononcé presque sans interruption sur la terre. Ce rang ne fait pas de lui un être à adorer : l'attestation dit qu'il est le serviteur et le messager d'Allah.",
+     "source": "At-Tabari (94:4) et Tafsir Ibn Kathir (94:4), paroles de Mujahid et de Qatâda."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "« Tu es mentionné avec Moi »",
+     "texte": "Il est rapporté que Jibrîl vint demander au Prophète ﷺ, de la part d'Allah, comment son nom avait été élevé. Il répondit qu'Allah le savait mieux que lui. Allah aurait alors dit : « Quand Je suis mentionné, tu es mentionné avec Moi. » Ibn Hibbân a retenu ce récit dans son recueil de hadiths authentiques. Mais sa chaîne passe par Darrâj, d'après Abû al-Haytham, une voie que plusieurs spécialistes, dont l'imam Ahmad, jugent faible. On ne peut donc pas attribuer ces mots à Allah avec certitude. Le sens du verset, lui, est bien établi par les paroles de Mujahid et de Qatâda.",
+     "source": "At-Tabari (94:4), Abû Ya'lâ et Ibn Hibbân, d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (94:4)."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une difficulté, deux facilités",
+     "texte": "Pourquoi la promesse est-elle répétée ? D'abord pour la rendre plus certaine dans les cœurs. Mais l'arabe contient aussi un détail que la traduction ne peut pas montrer. Le mot « difficulté » (al-'usr) porte un article : dans les deux versets, c'est donc la même. Le mot « facilité » (yusr) n'en a pas : la seconde est donc différente de la première. Ibn Kathir en conclut qu'il y a une seule difficulté pour plusieurs facilités. De plus, le texte dit « avec » (ma'a) et non « après » : le soulagement est déjà proche au cœur de l'épreuve. Le Prophète ﷺ l'a enseigné au jeune Ibn 'Abbas : la victoire vient avec la patience, le soulagement avec la détresse, et la facilité avec la difficulté.",
+     "source": "Tafsir Ibn Kathir (94:5-6) ; Tafsir As-Sa'di (94:5-6) ; Musnad Ahmad (2803, sahih), d'après Ibn 'Abbas."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "« Une difficulté ne vaincra pas deux facilités »",
+     "texte": "Il est rapporté que le Prophète ﷺ sortit un jour, joyeux et souriant, en disant : « Une difficulté ne vaincra jamais deux facilités. » Ce récit vient d'Al-Hasan al-Basri, qui n'a pas connu le Prophète ﷺ : sa chaîne est donc interrompue. Une autre version, d'après Jâbir, est faible elle aussi. La même phrase est attribuée à des compagnons. 'Umar l'aurait écrite à Abû 'Ubayda, menacé par une grande armée ; Ibn Hajar relève que la chaîne du Muwatta' est interrompue, alors qu'Al-Hakim juge cette parole authentique. Ibn Hajar considère en revanche comme bonne une chaîne qui remonte à Ibn Mas'ûd. C'est donc une belle parole des premiers musulmans, plutôt qu'un hadith établi.",
+     "source": "At-Tabari (94:5-6), d'après Al-Hasan ; Al-Muwatta' de Mâlik (lettre de 'Umar) ; Ibn Hajar, Fath al-Bari (sourate 94)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Libre de quoi, et pour faire quoi ?",
+     "texte": "Le verset ne précise pas de quelles occupations il s'agit. Les premiers exégètes ont proposé plusieurs réponses. Pour Mujahid, c'est quand on a fini ses affaires de ce monde : on se lève alors pour prier. Pour Ibn 'Abbas et Qatâda, c'est après la prière : on s'applique à invoquer Allah. Pour Al-Hasan al-Basri, c'est au retour d'une expédition : on se consacre à l'adoration. At-Tabari ne choisit pas un seul cas, car le verset est général : chaque moment libre est une occasion de se tourner vers Allah. Le verbe fansab évoque d'ailleurs un effort qui fatigue, et non une simple pause.",
+     "source": "At-Tabari (94:7) ; Tafsir Ibn Kathir (94:7)."
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

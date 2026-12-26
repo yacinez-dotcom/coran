@@ -1,0 +1,849 @@
+{
+ "numero": 26,
+ "nom": "Ash-Shu'arâ'",
+ "sens": "Les Poètes",
+ "ordre": 47,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ash-Shu'arâ' occupe la quarante-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Wâqi'a. Al-Qurtubi dit que la majorité des savants la classent comme mecquoise. Certains exceptent quelques versets.\n\nSon nom veut dire « Les Poètes ». Il vient du verset 224.\n\nDes Mecquois refusaient de croire, et le Prophète ﷺ en était attristé (26:3). La sourate raconte l'histoire de sept prophètes, dont les peuples ont souvent refusé le message.\n\nDeux versets reviennent huit fois, presque comme un refrain. Ils disent qu'il y a là un signe, et que le Seigneur est le Tout-Puissant, le Très Miséricordieux (la première fois : 26:8-9).\n\nQuand le verset 214 demanda au Prophète ﷺ d'avertir ses proches, il monta sur la colline d'As-Safâ, à La Mecque, et appela les clans de Quraysh.\n\nLa sourate s'ouvre sur le refus des Mecquois et le signe de la terre (1 à 9). Viennent ensuite les récits de Mûsâ, de Pharaon et de la mer (10 à 68), puis d'Ibrâhîm et de son peuple (69 à 104). Les récits de Nûh, Hûd, Sâlih, Lût et Shu'ayb suivent (105 à 191). La fin parle du Coran apporté par l'ange Jibrîl (192 à 212), de l'ordre d'avertir les proches (213 à 220), puis des démons et des poètes (221 à 227).",
+  "sources": "Tafsir al-Qurtubi (26:1) ; Sahih al-Bukhari (4770) et Sahih Muslim (208), d'après Ibn 'Abbas ; Coran (26:1-227)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 9,
+   "titre": "Le refus des Mecquois et le signe de la terre"
+  },
+  {
+   "debut": 10,
+   "fin": 33,
+   "titre": "Mûsâ répond à Pharaon"
+  },
+  {
+   "debut": 34,
+   "fin": 51,
+   "titre": "Les magiciens choisissent la foi"
+  },
+  {
+   "debut": 52,
+   "fin": 68,
+   "titre": "La mer s'ouvre devant Mûsâ"
+  },
+  {
+   "debut": 69,
+   "fin": 89,
+   "titre": "Ibrâhîm et les idoles de son peuple"
+  },
+  {
+   "debut": 90,
+   "fin": 104,
+   "titre": "Les regrets des égarés"
+  },
+  {
+   "debut": 105,
+   "fin": 122,
+   "titre": "Nûh et son peuple"
+  },
+  {
+   "debut": 123,
+   "fin": 140,
+   "titre": "Hûd et les 'Ad"
+  },
+  {
+   "debut": 141,
+   "fin": 159,
+   "titre": "Sâlih et les Thamûd"
+  },
+  {
+   "debut": 160,
+   "fin": 175,
+   "titre": "Lût et son peuple"
+  },
+  {
+   "debut": 176,
+   "fin": 191,
+   "titre": "Shu'ayb et les gens d'Al-Ayka"
+  },
+  {
+   "debut": 192,
+   "fin": 212,
+   "titre": "Le Coran, apporté par l'Esprit fidèle"
+  },
+  {
+   "debut": 213,
+   "fin": 220,
+   "titre": "Avertir d'abord ses proches"
+  },
+  {
+   "debut": 221,
+   "fin": 227,
+   "titre": "Les démons et les poètes"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 197,
+   "fin": 197,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine, et Muqâtil le dit aussi. Mais Al-Qurtubi rapporte que la majorité des savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 26) ; Tafsir al-Qurtubi (26:1)"
+  },
+  {
+   "debut": 224,
+   "fin": 227,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine. Cet avis est rapporté d'Ibn 'Abbas et de Qatâda. Mais Al-Qurtubi rapporte que la majorité des savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (sourate 26) ; Tafsir al-Qurtubi (26:1)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une tristesse que le Coran apaise",
+     "texte": "Le verset emploie le mot arabe « bâkhi' ». Mujâhid, Qatâda, Al-Hasan et d'autres savants expliquent cette expression par le fait de se tuer de chagrin.\n\nIbn Kathir dit qu'Allah console ici le Prophète ﷺ, attristé de voir des gens refuser la foi. Il rapproche ce passage de deux autres versets qui le consolent de la même façon (35:8 ; 18:6).\n\nSon rôle est de transmettre le message, pas de forcer les cœurs.",
+     "source": "Tafsir Ibn Kathir (26:3) ; Coran (35:8 ; 18:6)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un signe sous leurs pieds",
+     "texte": "Le verset utilise les mots « zawj karîm », qui désignent une espèce belle et utile. Ibn Kathir cite les plantes, les fruits et les animaux.\n\nIl rapporte aussi une parole d'Ash-Sha'bî, un ancien savant : les hommes viennent eux aussi de la terre, et celui qui entre au Paradis est noble.\n\nLe verset 4 parle d'un signe qui descendrait du ciel. Or la terre en montre déjà un.",
+     "source": "Tafsir Ibn Kathir (26:7) ; Coran (26:4)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "10": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "an-nida"
+   ]
+  },
+  "15": {
+   "interet": [],
+   "noms": [
+    "al-maiyya"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Avant d'être prophète",
+     "texte": "Pharaon rappelle à Mûsâ l'homme qu'il a tué et le traite d'ingrat (26:19). Mûsâ reconnaît l'acte.\n\nIbn 'Abbas, Mujâhid, Qatâda et d'autres expliquent le mot de sa réponse, « dâllîn » : il était alors parmi ceux qui ne savaient pas. Ibn Kathir précise que cela se passa avant qu'il ne reçoive la révélation et la prophétie.\n\nMûsâ n'avait pas voulu tuer cet homme. Cet épisode est présenté à la sourate 20 (20:40).",
+     "source": "Tafsir Ibn Kathir (26:19-20) ; Coran (20:40)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un bienfait qui n'efface pas l'injustice",
+     "texte": "Pharaon rappelle à Mûsâ qu'il l'a élevé chez lui.\n\nIbn Kathir explique la réponse de Mûsâ : ce bienfait fait à un seul homme ne pèse rien à côté du mal fait à tout son peuple, réduit en esclavage. La traduction du site suit ce sens.\n\nLe Résumé de l'Exégèse comprend ce verset autrement : Mûsâ reconnaît ce bienfait, mais dit qu'il ne l'empêche pas de transmettre le message.",
+     "source": "Tafsir Ibn Kathir (26:22) ; Résumé de l'Exégèse (26:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question pour nier, pas pour apprendre",
+     "texte": "Ibn Kathir explique que Pharaon ne cherche pas à connaître Allah : il nie qu'il y ait un Seigneur au-dessus de lui. Il disait à son peuple qu'il ne lui connaissait pas d'autre dieu que lui-même (28:38).\n\nMûsâ répond en parlant de ce qu'Allah a créé et dirige. As-Suddî rapproche cet échange de celui de la sourate 20 (20:49-50).",
+     "source": "Tafsir Ibn Kathir (26:23) ; Coran (28:38 ; 20:49-50)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le soleil n'obéit pas à Pharaon",
+     "texte": "Ibn Kathir explique l'argument de Mûsâ : Allah fait lever les astres d'un côté et les fait coucher de l'autre. Si Pharaon est vraiment un dieu, qu'il inverse cet ordre.\n\nIbrâhîm avait utilisé un argument semblable face à un homme qui discutait au sujet de son Seigneur (2:258).\n\nÀ court de réponse, Pharaon menace Mûsâ de la prison (26:29).",
+     "source": "Tafsir Ibn Kathir (26:28) ; Coran (2:258 ; 26:29)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un choix fait d'avance",
+     "texte": "Avant l'épreuve, les gens disent qu'ils suivront les magiciens si ceux-ci gagnent.\n\nIbn Kathir remarque ce qu'ils ne disent pas : qu'ils suivront la vérité, qu'elle vienne des magiciens ou de Mûsâ. Il l'explique ainsi : un peuple suit la religion de son roi.\n\nLes magiciens, eux, changèrent d'avis quand ils virent le signe de Mûsâ, et ils crurent en Allah (26:45-48).",
+     "source": "Tafsir Ibn Kathir (26:40) ; Coran (26:45-48)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les premiers de leur peuple à croire",
+     "texte": "Ibn Kathir explique l'espoir des magiciens : qu'Allah leur pardonne leurs fautes et la magie que Pharaon les avait forcés à pratiquer (20:73). Ils sont les premiers de leur peuple, les Coptes, c'est-à-dire les habitants de l'Égypte, à avoir cru.\n\nLeur ruse est expliquée à la sourate 7 (7:116), ainsi que ce que les anciens savants disent de leur mort (7:126).",
+     "source": "Tafsir Ibn Kathir (26:51) ; Coran (20:73 ; 7:116 ; 7:126)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La mer devant, l'armée derrière",
+     "texte": "Mûsâ et son peuple sont arrivés au bord de la mer, et l'armée de Pharaon approche. Ses compagnons se croient perdus (26:61). Ibn Kathir explique la réponse de Mûsâ : rien de ce qu'ils craignent n'arrivera, car c'est Allah qui lui a ordonné de les conduire là, et Allah ne manque pas à Sa promesse.\n\nCette réponse fait penser à une parole du Prophète ﷺ. Dans la grotte, pendant l'Hégire (son départ de La Mecque vers Médine), il dit à son compagnon de ne pas s'attrister, car Allah était avec eux (9:40).",
+     "source": "Tafsir Ibn Kathir (26:62) ; Coran (26:61 ; 9:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-maiyya"
+   ]
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des chemins au milieu de la mer",
+     "texte": "Le mot arabe « tawd » veut dire « grande montagne », selon Ibn Mas'ûd, Ibn 'Abbas, Qatâda et d'autres. L'eau se dressait de chaque côté du passage.\n\nIbn 'Abbas dit qu'il y avait douze chemins, un pour chaque tribu des Enfants d'Israël. Le Résumé de l'Exégèse le dit aussi. Le verset, lui, ne donne pas de nombre.\n\nLe jour de 'Âshûrâ', où le Prophète ﷺ jeûna en souvenir de cette délivrance, est présenté à la sourate 20 (20:77).",
+     "source": "Tafsir Ibn Kathir (26:63) ; Résumé de l'Exégèse (26:63) ; Coran (20:77)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une politesse dans les mots",
+     "texte": "Ibrâhîm dit qu'Allah l'a créé, le guide et le nourrit. Mais quand il parle de la maladie, il ne dit pas qu'Allah le rend malade : il dit seulement qu'il est malade, et qu'Allah le guérit.\n\nIbn Kathir explique que la maladie aussi est décrétée par Allah. Ibrâhîm parle ainsi par politesse envers Lui.\n\nIbn Kathir rapproche ces mots de ceux des djinns, à la sourate 72 : ils nomment leur Seigneur quand ils parlent du bien, pas quand ils parlent du mal (72:10).",
+     "source": "Tafsir Ibn Kathir (26:80) ; Coran (26:78-80 ; 72:10)"
+    }
+   ],
+   "noms": []
+  },
+  "81": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "84": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Laisser un bon souvenir",
+     "texte": "Les mots arabes sont « lisân sidq », mot à mot « une langue de vérité ». Mujâhid et Qatâda expliquent qu'il s'agit d'une bonne réputation.\n\nIbn Kathir précise qu'Ibrâhîm demande que l'on parle de lui en bien après sa mort et qu'on le suive dans le bien. 'Ikrima dit que toutes les communautés religieuses l'aiment.\n\nLes musulmans le citent dans leurs prières, quand ils demandent à Allah de bénir le Prophète ﷺ comme Il a béni Ibrâhîm.",
+     "source": "Tafsir Ibn Kathir (26:84) ; Sahih al-Bukhari (3370), d'après Ka'b ibn 'Ujra"
+    }
+   ],
+   "noms": []
+  },
+  "87": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand Ibrâhîm retrouvera son père",
+     "texte": "Le Prophète ﷺ raconte qu'au Jour de la résurrection, Ibrâhîm rencontrera son père Âzar. Il lui rappellera qu'il lui avait demandé de ne pas lui désobéir. Son père répondra que, cette fois, il ne lui désobéira plus.\n\nIbrâhîm rappellera alors à Allah Sa promesse de ne pas le couvrir de honte ce Jour-là. Allah lui répondra qu'Il a interdit le Paradis aux mécréants. Le hadith raconte ensuite la fin de son père.\n\nLe lien de famille ne remplace pas la foi : le verset suivant dit que les enfants eux-mêmes ne seront d'aucune utilité (26:88). La demande de pardon d'Ibrâhîm pour son père est expliquée à la sourate 19 (19:47).",
+     "source": "Sahih al-Bukhari (3350), d'après Abû Hurayra ; Coran (26:88 ; 19:47)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qu'un cœur sain ?",
+     "texte": "Les mots arabes sont « qalb salîm ». Pour Mujâhid et Al-Hasan, c'est un cœur qui n'adore rien d'autre avec Allah.\n\nPour Ibn Sîrîn, c'est un cœur qui sait qu'Allah est vrai, que l'Heure viendra et qu'Allah ressuscitera les morts. Pour Sa'îd ibn al-Musayyab, c'est le cœur du croyant.\n\nCe Jour-là, ce cœur comptera plus que les biens et les enfants cités au verset 88.",
+     "source": "Tafsir Ibn Kathir (26:89) ; Coran (26:88)"
+    }
+   ],
+   "noms": []
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que vaut un bon ami",
+     "texte": "Ce Jour-là, ces gens regretteront de n'avoir ni intercesseur (quelqu'un qui demande à Allah en faveur d'un autre), ni ami proche. Qatâda commente ce verset : ils savent alors qu'un ami vertueux est utile, et qu'un proche vertueux peut intercéder.\n\nAu verset 99, ils disent que des criminels les ont égarés. Le choix de ses amis compte donc aussi pour l'au-delà.",
+     "source": "Tafsir Ibn Kathir (26:101) ; Coran (26:99-100)"
+    }
+   ],
+   "noms": []
+  },
+  "104": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "105": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Rejeter un messager, c'est les rejeter tous",
+     "texte": "Le peuple de Nûh n'a reçu que Nûh. Pourtant, le verset parle des messagers, au pluriel.\n\nIbn Kathir explique que tous les messagers portent le même appel : en rejeter un revient donc à les rejeter tous.\n\nLa même formule ouvre les récits de cinq peuples dans cette sourate (26:105 ; 26:123 ; 26:141 ; 26:160 ; 26:176). Les cinq messagers y prononcent presque les mêmes mots.",
+     "source": "Tafsir Ibn Kathir (26:105) ; Coran (26:105 ; 26:123 ; 26:141 ; 26:160 ; 26:176)"
+    }
+   ],
+   "noms": []
+  },
+  "111": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des croyants méprisés pour leur métier",
+     "texte": "Le mot arabe « ardhalûn » désigne des gens méprisés, de basse condition. Al-Baghawi rapporte des exemples : des orfèvres pour Ibn 'Abbas, des tisserands et des cordonniers pour 'Ikrima.\n\nNûh refuse de les chasser (26:114). Ce mot montre le regard des notables, pas la valeur de ces croyants auprès d'Allah.\n\nDes Mecquois riches méprisaient eux aussi les croyants pauvres, comme on le voit à la sourate 19 (19:73).",
+     "source": "Tafsir al-Baghawi (26:111) ; Coran (26:114 ; 19:73)"
+    }
+   ],
+   "noms": []
+  },
+  "122": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "128": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Bâtir pour se montrer",
+     "texte": "Le mot arabe « rî' » désigne un lieu élevé. Ibn Kathir explique que les 'Ad y dressaient, près des routes, des constructions imposantes. Elles ne répondaient à aucun besoin : elles servaient à s'amuser et à montrer leur force.\n\nHûd leur reproche de perdre ainsi leur temps et leurs efforts, sans profit pour cette vie ni pour l'autre. Le reproche ne porte pas sur le fait de construire, mais sur la vanité.\n\nLe lieu où vivaient les 'Ad est présenté à la sourate 7 (7:65).",
+     "source": "Tafsir Ibn Kathir (26:128) ; Coran (7:65)"
+    }
+   ],
+   "noms": []
+  },
+  "129": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "L'avertissement d'un compagnon à Damas",
+     "texte": "Il est rapporté que le compagnon Abû ad-Dardâ' vit les constructions et les plantations des habitants de Damas.\n\nIl les réunit à la mosquée et leur dit qu'ils amassaient ce qu'ils ne mangeraient pas, qu'ils bâtissaient ce qu'ils n'habiteraient pas et qu'ils espéraient ce qu'ils n'atteindraient pas. Il leur rappela les peuples passés, dont les 'Ad.\n\nSelon le verset, les 'Ad construisaient eux aussi comme s'ils devaient vivre toujours.",
+     "source": "Tafsir Ibn Kathir (26:129)"
+    }
+   ],
+   "noms": []
+  },
+  "137": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un même mot, deux lectures",
+     "texte": "Un mot de ce verset se lit de deux façons, avec des voyelles différentes. Ce sont deux lectures du Coran.\n\nAvec la lecture « khuluq », suivie sur le site, les 'Ad parlent des coutumes de leurs ancêtres. Avec la lecture « khalq », ils disent que le message de Hûd n'est qu'une invention des anciens. Cette explication est rapportée d'Ibn Mas'ûd et de Mujâhid.\n\nIbn Kathir la rapproche des paroles de Quraysh, qui appelaient le Coran des légendes anciennes (25:5).",
+     "source": "Tafsir Ibn Kathir (26:137) ; Coran (25:5)"
+    }
+   ],
+   "noms": []
+  },
+  "140": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "149": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Habiles, mais orgueilleux",
+     "texte": "Le mot arabe est « fârihîn ». Selon une explication rapportée d'Ibn 'Abbas, il veut dire « habiles ». Selon une autre, rapportée aussi de lui et de Mujâhid, il parle de gens avides et orgueilleux.\n\nIbn Kathir réunit les deux sens : les Thamûd savaient tailler et décorer la pierre, et ils le faisaient par vanité, sans avoir besoin de ces maisons.\n\nLe talent est un bienfait. Sâlih leur demande de craindre Celui qui le leur a donné (26:150).",
+     "source": "Tafsir Ibn Kathir (26:149) ; Coran (26:150)"
+    }
+   ],
+   "noms": []
+  },
+  "153": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ensorcelé, ou simple mortel ?",
+     "texte": "Le mot arabe est « musahharîn ». Pour Mujâhid et Qatâda, il veut dire « ensorcelés » : les Thamûd disent que Sâlih a perdu la raison.\n\nSelon une parole rapportée d'Ibn 'Abbas, il veut dire « créés », c'est-à-dire des êtres qui mangent et boivent comme tout le monde. Ibn Kathir préfère le premier avis, et la traduction du site le suit.\n\nLe peuple de Shu'ayb dit la même chose (26:185). Des Mecquois ont aussi dit du Prophète ﷺ qu'il était ensorcelé (25:8).",
+     "source": "Tafsir Ibn Kathir (26:153) ; Coran (26:185 ; 25:8)"
+    }
+   ],
+   "noms": []
+  },
+  "157": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un regret venu trop tard",
+     "texte": "Après avoir tué la chamelle, ils regrettèrent. Mais le verset suivant dit que le châtiment les saisit (26:158). Ibn Kathir parle d'un violent tremblement de terre et d'un cri.\n\nLe Résumé de l'Exégèse précise que ce regret vint quand ils surent que le châtiment allait arriver. Regretter une faute et regretter seulement ses conséquences sont deux choses différentes.\n\nL'homme qui tua la chamelle et la faute de tout son peuple sont présentés à la sourate 91 (91:12 et 91:14).",
+     "source": "Tafsir Ibn Kathir (26:157) ; Résumé de l'Exégèse (26:157) ; Coran (26:158 ; 91:12-14)"
+    }
+   ],
+   "noms": []
+  },
+  "159": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "168": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Refuser un acte, malgré la menace",
+     "texte": "Son peuple menace Lût de l'expulser s'il continue à l'avertir (26:167). Lût ne se tait pas.\n\nLe mot arabe « qâlîn » veut dire « ceux qui détestent ». Ibn Kathir explique que Lût parle de leurs actes : il ne les aime pas et ne les approuve pas, et il se sépare de ces gens. Lût se tourne ensuite vers Allah et Lui demande de le sauver avec les siens (26:169).\n\nSon lien avec Ibrâhîm est présenté à la sourate 7 (7:80), ainsi que la raison pour laquelle sa femme, citée au verset 171, n'est pas sauvée (7:83).",
+     "source": "Tafsir Ibn Kathir (26:168) ; Coran (26:167 ; 26:169 ; 7:80 ; 7:83)"
+    }
+   ],
+   "noms": []
+  },
+  "175": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "176": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi pas « leur frère » Shu'ayb ?",
+     "texte": "Dans cette sourate, le texte arabe appelle Nûh, Hûd, Sâlih et Lût « leur frère » quand ils parlent à leur peuple. La traduction dit « l'un des leurs ». Pour Shu'ayb, le texte ne le dit pas (26:177).\n\nIbn Kathir l'explique : ce peuple est nommé ici d'après Al-Ayka, un arbre, ou un groupe d'arbres serrés, qu'il adorait. Shu'ayb était bien l'un des leurs, mais le verset ne le relie pas à ce culte.\n\nPour Ibn Kathir, ce sont les gens de Madyan. Le Résumé de l'Exégèse parle d'une cité près de Madyan. Madyan est présentée à la sourate 7 (7:85).",
+     "source": "Tafsir Ibn Kathir (26:176) ; Résumé de l'Exégèse (26:176) ; Coran (26:177 ; 7:85)"
+    }
+   ],
+   "noms": []
+  },
+  "182": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une balance juste",
+     "texte": "Le mot arabe « qistâs » désigne la balance. Ibn Kathir rapporte que, pour certains, ce mot vient de la langue des Byzantins. Mujâhid et Qatâda l'expliquent par la justice.\n\nShu'ayb relie ici la foi à l'honnêteté dans le commerce : tricher sur le poids, c'est prendre le bien des autres (26:183).\n\nCette leçon concerne encore toute personne qui vend ou qui achète.",
+     "source": "Tafsir Ibn Kathir (26:182) ; Coran (26:183)"
+    }
+   ],
+   "noms": []
+  },
+  "189": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ils avaient demandé un morceau du ciel",
+     "texte": "Ces gens avaient mis Shu'ayb au défi de faire tomber sur eux un morceau du ciel (26:187).\n\nIbn Kathir explique le « jour de l'ombre » : après sept jours de forte chaleur, un nuage arriva, et ils se mirent dessous pour trouver de l'ombre. Le châtiment vint de ce nuage. Il répondait ainsi à leur défi.\n\nLa sourate 7 explique comment ce récit se relie aux autres versets sur leur fin (7:91).",
+     "source": "Tafsir Ibn Kathir (26:189) ; Coran (26:187 ; 7:91)"
+    }
+   ],
+   "noms": []
+  },
+  "191": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "197": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des savants qui ont reconnu le Prophète ﷺ",
+     "texte": "Ibn Kathir explique qu'il s'agit de savants honnêtes parmi les Enfants d'Israël : ils trouvaient dans leurs livres la description du Prophète ﷺ. Il cite 'Abdullâh ibn Salâm, un savant juif de Médine devenu musulman, et Salmân al-Fârisî, un Persan qui avait appris auprès de chrétiens.\n\nCes deux hommes sont devenus musulmans à Médine, après les années de La Mecque. Certains savants disent que ce verset a été révélé à Médine.\n\nUne description du Prophète ﷺ dans la Torah est présentée à la sourate 7 (7:157).",
+     "source": "Tafsir Ibn Kathir (26:197) ; Coran (7:157)"
+    }
+   ],
+   "noms": []
+  },
+  "207": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un instant qui fait tout oublier",
+     "texte": "Le Prophète ﷺ raconte qu'au Jour de la résurrection, celui qui a eu la vie la plus agréable, et qui est parmi les gens du Feu, y sera plongé une seule fois. On lui demandera s'il a déjà connu un bienfait, et il répondra que non.\n\nCelui qui a eu la vie la plus dure, et qui est parmi les gens du Paradis, y sera plongé une seule fois. On lui demandera s'il a déjà connu une difficulté, et il répondra que non.\n\nLes plaisirs passés ne serviront plus à rien à celui qui a refusé la foi.",
+     "source": "Sahih Muslim (2807), d'après Anas ; Tafsir Ibn Kathir (26:207)"
+    }
+   ],
+   "noms": []
+  },
+  "212": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi pas les démons ?",
+     "texte": "Des opposants disaient que des démons inspiraient le Prophète ﷺ.\n\nIbn Kathir explique la réponse des versets 210 à 212 : les démons n'auraient pas pu transmettre le Coran, même s'ils l'avaient voulu. Pendant sa révélation, le ciel était gardé, et aucun d'eux ne put en entendre une seule lettre.\n\nLa garde du ciel est présentée à la sourate 72 (72:8).",
+     "source": "Tafsir Ibn Kathir (26:212) ; Coran (26:210-212 ; 72:8)"
+    }
+   ],
+   "noms": []
+  },
+  "214": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'appel depuis la colline d'As-Safâ",
+     "texte": "Quand ce verset fut révélé, le Prophète ﷺ monta sur As-Safâ, une colline près de la Ka'ba, et appela les clans de Quraysh. Il leur demanda s'ils le croiraient s'il leur annonçait que des cavaliers allaient les attaquer. Ils répondirent que oui, car ils ne l'avaient jamais connu que sincère. Il leur dit alors qu'il les avertissait d'un châtiment sévère.\n\nLa réponse de son oncle Abû Lahab est présentée à la sourate 111 (111:1). Les paroles adressées à sa fille Fâtima se trouvent à la sourate 72 (72:21).",
+     "source": "Sahih al-Bukhari (4770) et Sahih Muslim (208), d'après Ibn 'Abbas ; Coran (111:1 ; 72:21)"
+    }
+   ],
+   "noms": []
+  },
+  "217": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "219": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah le voit dans sa prière",
+     "texte": "Qatâda, 'Ikrima et Al-Hasan expliquent les versets 218 et 219 : Allah voit le Prophète ﷺ quand il prie seul et quand il prie avec les autres.\n\nMujâhid donne une autre explication : pendant la prière, le Prophète ﷺ voyait ceux qui étaient derrière lui comme ceux qui étaient devant lui.\n\nAu verset 217, il lui est demandé de s'en remettre à Allah. Les versets suivants ajoutent qu'Allah le voit.",
+     "source": "Tafsir Ibn Kathir (26:219) ; Coran (26:217-218)"
+    }
+   ],
+   "noms": []
+  },
+  "220": {
+   "interet": [],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "223": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi un devin dit-il parfois vrai ?",
+     "texte": "Un devin est un homme qui prétend connaître l'invisible. Des gens interrogèrent le Prophète ﷺ sur les devins, et il répondit qu'ils ne valent rien.\n\nIls firent remarquer que les devins disent parfois vrai. Le Prophète ﷺ expliqua qu'un djinn saisit une parole vraie et la souffle au devin, et que plus de cent mensonges y sont mêlés.\n\nLes devins de l'Arabie ancienne sont présentés à la sourate 81 (81:25).",
+     "source": "Sahih al-Bukhari (6213) et Sahih Muslim (2228), d'après 'Aïcha ; Coran (81:25)"
+    }
+   ],
+   "noms": []
+  },
+  "225": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Errer dans toutes les vallées",
+     "texte": "Le texte arabe dit que ces poètes errent « dans chaque vallée ». Mujâhid explique cette image : ils parlent de tout, dans tous les sens.\n\nPour Al-Hasan al-Basrî et Qatâda, ils louent des gens à tort et en insultent d'autres à tort.\n\nDes Mecquois traitaient le Prophète ﷺ de poète. Ce sujet est présenté à la sourate 36 (36:69).",
+     "source": "Tafsir Ibn Kathir (26:225) ; Coran (36:69)"
+    }
+   ],
+   "noms": []
+  },
+  "227": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des poètes au service de la vérité",
+     "texte": "Le verset fait une exception pour les poètes qui croient et font le bien.\n\nLe Prophète ﷺ demanda à Hassân ibn Thâbit, un poète de Médine, de répondre pour lui par ses vers. Il pria Allah de le soutenir par l'Esprit saint, qui est l'ange Jibrîl.\n\nIbn Kathir explique que l'exception concerne tout poète qui croit et fait le bien, même s'il avait attaqué l'islam avant de se repentir.",
+     "source": "Sahih al-Bukhari (453) et Sahih Muslim (2485), d'après Hassân ibn Thâbit et Abû Hurayra ; Tafsir Ibn Kathir (26:227)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Trois poètes en pleurs ?",
+     "texte": "Il est rapporté que, lorsque le verset 224 fut révélé, trois poètes musulmans vinrent en pleurant voir le Prophète ﷺ : Hassân ibn Thâbit, 'Abdullâh ibn Rawâha et Ka'b ibn Mâlik. Il leur récita l'exception du verset 227 et leur dit qu'elle parlait d'eux.\n\nIbn Kathir doute de ce lien : la sourate est mecquoise et ces trois hommes étaient de Médine. De plus, il manque un rapporteur dans les chaînes de ce récit.",
+     "source": "Tafsir Ibn Kathir (26:227)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "24": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "47": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "48": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "50": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "77": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "83": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "98": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "109": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "113": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "117": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "127": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "145": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "164": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "166": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "169": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "180": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "188": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "192": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
