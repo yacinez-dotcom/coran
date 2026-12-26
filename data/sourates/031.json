@@ -1,0 +1,424 @@
+{
+ "numero": 31,
+ "nom": "Luqmân",
+ "sens": "Luqmân",
+ "ordre": 57,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Luqmân occupe la cinquante-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate As-Sâffât. Al-Qurtubi la classe parmi les sourates mecquoises. Il rapporte que des savants mettent à part deux ou trois versets, à partir du verset 27.\n\nSon nom vient de Luqmân, un homme à qui Allah a donné la sagesse (31:12). Ibn Kathir explique que, pour la plupart des savants anciens, il n'était pas prophète. C'était un serviteur d'Allah, pieux et sage. La sourate rapporte les conseils qu'il donne à son fils (31:13-19).\n\nÀ La Mecque, des hommes se détournent du Coran et s'en moquent (31:6-7). D'autres préfèrent suivre leurs ancêtres (31:21). La sourate leur répond en montrant la création d'Allah.\n\nDes compagnons vivent aussi une épreuve dans leur famille. La mère de Sa'd ibn Abî Waqqâs jura de ne plus lui parler, de ne plus manger et de ne plus boire tant qu'il ne quitterait pas l'islam. Sa'd dit que des versets furent révélés à ce sujet. Ils demandent de rester bon envers ses parents, sans leur obéir s'ils poussent à adorer un autre qu'Allah (31:14-15).\n\nLa sourate présente d'abord le Coran comme un guide pour ceux qui font le bien (1 à 5). Elle oppose ceux qui préfèrent les paroles futiles à ceux qui croient (6 à 9), puis montre la création d'Allah (10 et 11). Elle évoque la sagesse de Luqmân et le respect des parents (12 à 15), ainsi que les autres conseils de Luqmân à son fils (16 à 19).\n\nElle met en face ceux qui suivent leurs ancêtres et ceux qui se soumettent à Allah (20 à 24). Elle rappelle que les paroles d'Allah ne s'épuisent pas (25 à 28) et cite la nuit, le jour et les bateaux en mer (29 à 32). Elle se termine sur le Jour où chacun répond pour soi, et sur ce que seul Allah connaît (33 et 34).",
+  "sources": "Tafsir al-Qurtubi (31:1) ; Tafsir Ibn Kathir (31:12) ; Sahih Muslim (1748), d'après Sa'd ibn Abî Waqqâs ; Coran (31:1-34)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Un guide pour ceux qui font le bien"
+  },
+  {
+   "debut": 6,
+   "fin": 9,
+   "titre": "Paroles futiles ou parole d'Allah"
+  },
+  {
+   "debut": 10,
+   "fin": 11,
+   "titre": "Voici la création d'Allah"
+  },
+  {
+   "debut": 12,
+   "fin": 15,
+   "titre": "La sagesse de Luqmân et le respect des parents"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "Les conseils de Luqmân à son fils"
+  },
+  {
+   "debut": 20,
+   "fin": 24,
+   "titre": "Suivre ses ancêtres ou se soumettre à Allah"
+  },
+  {
+   "debut": 25,
+   "fin": 28,
+   "titre": "Des paroles qui ne s'épuisent pas"
+  },
+  {
+   "debut": 29,
+   "fin": 32,
+   "titre": "La nuit, le jour et les bateaux en mer"
+  },
+  {
+   "debut": 33,
+   "fin": 34,
+   "titre": "Ce que seul Allah connaît"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 27,
+   "fin": 29,
+   "contexte": "Il est rapporté que ces versets furent révélés à Médine, après une question de savants juifs sur le verset 17:85 ; Ibn Kathir précise que l'avis le plus connu les dit mecquois.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir Ibn Kathir (31:27), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (31:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois lettres pour commencer",
+     "texte": "La sourate commence par trois lettres arabes, que l'on récite une par une : Alif, Lâm, Mîm. Six sourates s'ouvrent ainsi : les sourates 2, 3, 29, 30, 31 et 32.\n\nCes lettres séparées sont présentées à la sourate 68 (68:1). Allah seul connaît leur sens exact.",
+     "source": "Coran (2:1 ; 3:1 ; 29:1 ; 30:1 ; 31:1 ; 32:1 ; 68:1)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces gens de bien ?",
+     "texte": "Ibn Kathir décrit les croyants dont parlent les versets 3 à 5. Ils font la prière à son heure. Ils donnent l'aumône obligatoire à ceux qui y ont droit. Ils gardent de bons liens avec leur famille.\n\nCes croyants sont sûrs que l'au-delà existe. Ils agissent pour Allah, sans chercher à être vus et sans attendre un merci des gens.\n\nIbn Kathir précise que leur réussite concerne ce monde et l'au-delà.",
+     "source": "Tafsir Ibn Kathir (31:5) ; Coran (31:3-5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que sont ces paroles futiles ?",
+     "texte": "L'expression arabe utilisée est « lahw al-hadîth ». Pour Ibn Mas'ûd, Ibn 'Abbas, Mujâhid et beaucoup d'autres, il s'agit du chant. Pour Qatâda, le sens est plus large : c'est préférer une parole fausse à la vérité. Pour Ad-Dahhâk, c'est l'adoration d'autres divinités.\n\nAt-Tabari réunit ces avis. Pour lui, cette expression désigne toute parole qui détourne des versets d'Allah et de Son chemin.",
+     "source": "Tafsir Ibn Kathir (31:6)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Des histoires de rois perses",
+     "texte": "Il est rapporté qu'An-Nadr ibn Al-Hârith, un homme de Quraysh, faisait du commerce à Al-Hîra, une ville proche de la Perse. Il y achetait des récits perses.\n\nDe retour à La Mecque, il disait aux gens que le Prophète ﷺ leur parlait des 'Âd et des Thamûd, et que lui leur parlerait des héros et des rois de Perse. Des gens l'écoutaient et laissaient le Coran.\n\nCe récit vient d'Al-Kalbî et de Muqâtil, deux rapporteurs critiqués par les spécialistes. Le Résumé de l'Exégèse cite aussi An-Nadr comme exemple.",
+     "source": "Tafsir al-Baghawi (31:6) ; Résumé de l'Exégèse (31:6)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Faire comme si l'on n'entendait pas",
+     "texte": "Le mot « waqr » désigne ici la surdité. C'est une image.\n\nIbn Kathir explique que cet homme n'est pas vraiment sourd : il fait comme s'il n'entendait pas. Écouter le Coran le dérange, car il n'en veut pas et n'en tire aucun profit.",
+     "source": "Tafsir Ibn Kathir (31:7)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des cieux sans piliers ?",
+     "texte": "La phrase arabe peut se comprendre de deux façons. Pour Al-Hasan al-Basrî et Qatâda, les cieux n'ont aucun pilier. Pour Ibn 'Abbas, 'Ikrima et Mujâhid, ils ont des piliers que l'on ne voit pas. Le Résumé de l'Exégèse suit le premier avis.\n\nIbn Kathir explique que ce verset montre la puissance d'Allah. Le verset 11 pose ensuite une question aux polythéistes : qu'ont créé ceux qu'ils adorent ?",
+     "source": "Tafsir Ibn Kathir (31:10) ; Résumé de l'Exégèse (31:10) ; Coran (31:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un sage ou un prophète ?",
+     "texte": "Les savants anciens se sont demandé si Luqmân était un prophète. Ibn Kathir explique que la plupart d'entre eux répondent non. C'était un serviteur d'Allah, pieux et sage, qui ne recevait pas de révélation. L'avis contraire est attribué à 'Ikrima, mais Ibn Kathir juge faible un des rapporteurs.\n\nLe Coran ne dit ni où ni quand Luqmân a vécu.",
+     "source": "Tafsir Ibn Kathir (31:12)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La langue et le cœur",
+     "texte": "Il est rapporté que Luqmân était un esclave venu d'Abyssinie, et qu'il était charpentier. Un jour, son maître lui demanda les deux meilleurs morceaux d'une brebis. Il apporta la langue et le cœur. Une autre fois, le maître demanda les deux pires. Il apporta encore la langue et le cœur. Il expliqua que rien n'est meilleur quand ils sont bons, et que rien n'est pire quand ils sont mauvais.\n\nL'origine et le métier sont rapportés d'Ibn 'Abbas, et l'histoire vient de Khâlid ar-Raba'î. Ce ne sont pas des paroles du Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (31:12)"
+    }
+   ],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le premier conseil d'un père",
+     "texte": "Ibn Kathir remarque que Luqmân parle à son fils, une personne qu'il aime beaucoup. Il lui donne ce qu'il a de meilleur. Son premier conseil est de n'adorer qu'Allah.\n\nLe Prophète ﷺ a cité cette parole pour rassurer ses compagnons. Ce récit est présenté à la sourate 6 (6:82).",
+     "source": "Tafsir Ibn Kathir (31:13) ; Coran (6:82)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La fatigue d'une mère",
+     "texte": "L'expression « wahnan 'alâ wahn » décrit la grossesse. Qatâda l'explique par une fatigue qui s'ajoute à une autre. 'Atâ' al-Khurâsânî l'explique par une faiblesse qui s'ajoute à une autre.\n\nIbn Kathir explique pourquoi Allah cite les efforts et les nuits sans sommeil de la mère : c'est pour que l'enfant se souvienne du bien qu'elle lui a fait.\n\nLes deux années concernent l'allaitement. Un autre verset précise qu'elles sont pour ceux qui veulent le mener jusqu'au bout (2:233).",
+     "source": "Tafsir Ibn Kathir (31:14) ; Coran (2:233)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sa'd et sa mère",
+     "texte": "La mère de Sa'd ibn Abî Waqqâs jura de ne plus lui parler, de ne plus manger et de ne plus boire tant qu'il ne quitterait pas l'islam. Elle lui rappela qu'Allah demande d'être bon envers ses parents. Au bout de trois jours, un autre de ses fils lui donna à boire. Sa'd raconte que des paroles du Coran furent révélées à ce sujet, dont l'ordre de rester de bonne compagnie avec ses parents.\n\nIbn Kathir explique la règle. On ne suit pas ses parents s'ils demandent d'adorer un autre qu'Allah, mais on continue à être bon avec eux.",
+     "source": "Sahih Muslim (1748), d'après Sa'd ibn Abî Waqqâs ; Tafsir Ibn Kathir (31:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un grain caché dans un rocher",
+     "texte": "Le grain de moutarde est une image. Il représente l'acte le plus petit. Ibn Kathir explique que, même caché dans un rocher, cet acte sera présenté par Allah le Jour de la résurrection, quand les balances seront dressées. Il cite deux autres passages qui disent la même chose (21:47 ; 99:7-8).\n\nIbn Kathir explique aussi les deux noms de la fin du verset. « Al-Latîf » : la science d'Allah atteint les choses les plus fines. « Al-Khabîr » : Allah est informé de tout, même du pas d'une fourmi dans la nuit.",
+     "source": "Tafsir Ibn Kathir (31:16) ; Coran (21:47 ; 99:7-8)"
+    }
+   ],
+   "noms": [
+    "al-latif",
+    "al-khabir"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tourner la joue aux gens",
+     "texte": "Le verbe « sa''ara » évoque une image. At-Tabari explique qu'il vient d'une maladie des chameaux, qui leur tord le cou. L'homme orgueilleux leur ressemble quand il détourne le visage. Pour Ibn 'Abbas, le verset demande de ne pas mépriser les gens en se détournant d'eux quand ils parlent. Ibn Kathir retient cette explication.\n\nLe Prophète ﷺ a parlé d'un homme qui marchait dans de beaux habits, très content de lui : la terre l'engloutit.",
+     "source": "Tafsir Ibn Kathir (31:18) ; Sahih al-Bukhari (5789) et Sahih Muslim (2088), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ni trop lent, ni trop rapide",
+     "texte": "Ibn Kathir explique la marche dont parle Luqmân : ni molle, ni précipitée, entre les deux. Baisser la voix veut dire ne pas crier sans raison.\n\nLa comparaison avec l'âne sert à éloigner de cette habitude. Mujâhid dit que le cri de l'âne est le plus laid des cris.",
+     "source": "Tafsir Ibn Kathir (31:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des bienfaits que l'on ne voit pas toujours",
+     "texte": "Ibn Kathir cite des bienfaits que l'on voit : les étoiles, la pluie, les rivières, les arbres et les fruits. Il parle aussi de l'envoi des messagers, de la révélation des livres et de la fin des doutes.\n\nLe Résumé de l'Exégèse donne d'autres exemples de bienfaits cachés : la raison et la connaissance.",
+     "source": "Tafsir Ibn Kathir (31:20) ; Résumé de l'Exégèse (31:20)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une prise qui ne lâche pas",
+     "texte": "L'expression « al-'urwa al-wuthqâ » désigne une anse, une prise très solide. C'est une image.\n\nIbn Kathir explique que le verset réunit deux choses. La première est d'agir sincèrement pour Allah. La seconde est de bien agir : faire ce qu'Il demande et laisser ce qu'Il interdit. Celui qui fait cela a reçu d'Allah une promesse sûre de ne pas être châtié.",
+     "source": "Tafsir Ibn Kathir (31:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "26": {
+   "interet": [],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sept mers d'encre ne suffiraient pas",
+     "texte": "Ibn Kathir explique que le nombre sept n'est pas une limite : il sert à dire « beaucoup ». Ce savant écarte aussi l'idée de sept mers qui entoureraient le monde.\n\nIl rapproche ce verset d'un autre, qui utilise la même image. La mer serait épuisée avant les paroles d'Allah, même si on y ajoutait une autre mer (18:109). Al-Hasan al-Basrî et Qatâda expliquent aussi que ces paroles n'ont pas de fin.",
+     "source": "Tafsir Ibn Kathir (31:27) ; Coran (18:109)"
+    }
+   ],
+   "noms": [
+    "al-kalam",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les hommes, ou un seul",
+     "texte": "Ibn Kathir explique que rien n'est difficile pour Allah. Créer et ressusciter tous les hommes est pour Lui aussi simple que pour une seule personne. Un autre verset le rappelle : quand Allah veut une chose, Il lui dit « Sois », et elle est (36:82).\n\nIbn Kathir explique aussi la fin du verset. Allah entend toutes les paroles et voit tous les actes des hommes comme s'il n'y avait qu'une seule personne.",
+     "source": "Tafsir Ibn Kathir (31:28) ; Coran (36:82)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "al-haqq",
+    "al-ali",
+    "al-kabir"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Après la tempête",
+     "texte": "Le mot « muqtasid » décrit certains de ceux qui ont été sauvés. Pour Mujâhid, il désigne ici celui qui refuse de croire. Une fois à terre, cet homme revient à ses idoles (29:65).\n\nPour Ibn Zayd, ce mot désigne quelqu'un qui reste dans la moyenne de ses actes. Ibn Kathir ajoute que ce sens peut être un reproche : après un tel secours, on attendrait davantage.\n\nLe mot « khattâr » désigne celui qui trahit ses promesses, selon Mujâhid, Al-Hasan et Qatâda.\n\nL'histoire de 'Ikrima, pris dans une tempête, est racontée à la sourate 17 (17:67).",
+     "source": "Tafsir Ibn Kathir (31:32) ; Coran (17:67 ; 29:65)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est le grand trompeur ?",
+     "texte": "Le mot « al-gharûr » désigne celui qui trompe. Pour Ibn 'Abbas, Mujâhid, Ad-Dahhâk et Qatâda, il s'agit de Satan. Ibn Kathir rappelle que Satan fait des promesses aux hommes et leur donne de faux espoirs (4:120).\n\nL'idée qu'un père ne pourra rien pour son enfant ce Jour-là est expliquée à la sourate 35 (35:18).",
+     "source": "Tafsir Ibn Kathir (31:33) ; Coran (4:120 ; 35:18)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset des cinq clés",
+     "texte": "Le Prophète ﷺ a dit que les clés de l'invisible sont cinq. Il a ensuite récité ce verset.\n\nIbn Kathir explique que même les anges et les prophètes ne connaissent pas ces choses par eux-mêmes. Ils n'en savent que ce qu'Allah leur apprend.\n\nCes cinq clés sont présentées à la sourate 72 (72:26).",
+     "source": "Sahih al-Bukhari (4778), d'après Ibn 'Umar ; Tafsir Ibn Kathir (31:34) ; Coran (72:26)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Les questions d'un Bédouin",
+     "texte": "Il est rapporté qu'un Bédouin, un Arabe du désert, interrogea le Prophète ﷺ. Sa femme était enceinte : il voulut savoir ce qu'elle allait avoir. Sa terre manquait d'eau : il demanda quand viendrait la pluie. Il demanda aussi quand il mourrait. Ce verset fut alors révélé.\n\nCe récit vient de Mujâhid, un savant venu après les compagnons. Il ne dit pas de qui il le tient.",
+     "source": "Tafsir Ibn Kathir (31:34)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-khabir"
+   ]
+  }
+ }
+}
