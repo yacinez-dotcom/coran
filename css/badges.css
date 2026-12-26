@@ -1,0 +1,35 @@
+/* Badges : thèmes, types de sourate, fiabilité, badges transversaux.
+   Chaque badge prend sa couleur dans variables.css via --c. */
+.badge {
+  --c: var(--ink-2);
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px; border-radius: 99px; font-size: 13px; line-height: 1.4;
+  background: color-mix(in srgb, var(--c) 13%, var(--bg));
+  color: color-mix(in srgb, var(--c) 75%, var(--ink));
+  border: 1px solid color-mix(in srgb, var(--c) 35%, transparent);
+  white-space: nowrap;
+}
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
+.badge.sans-point::before { display: none; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.c-SIRA { --c: var(--SIRA); } .c-OPP { --c: var(--OPP); } .c-PROPH { --c: var(--PROPH); }
+.c-RECIT { --c: var(--RECIT); } .c-CROY { --c: var(--CROY); } .c-GHAYB { --c: var(--GHAYB); }
+.c-MORT { --c: var(--MORT); } .c-AKHIRA { --c: var(--AKHIRA); } .c-REGLE { --c: var(--REGLE); }
+.c-MEC { --c: var(--MEC); } .c-MED { --c: var(--MED); }
+.c-AUTH { --c: var(--AUTH); } .c-FAIBLE { --c: var(--FAIBLE); } .c-ISRA { --c: var(--ISRA); }
+
+/* Mecquoise / médinoise : la Kaaba et le palmier à la place du point de couleur */
+.badge.c-MEC::before, .badge.c-MED::before {
+  width: auto; height: auto; background: none; border-radius: 0; font-size: 15px; line-height: 1;
+}
+.badge.c-MEC::before { content: "🕋"; }
+.badge.c-MED::before { content: "🌴"; }
+
+/* Verset de prosternation */
+.badge.sajda { --c: var(--accent); font-weight: 600; }
+.badge.sajda::before { content: "🙇"; width: auto; height: auto; background: none; border-radius: 0; font-size: 15px; line-height: 1; }
+
+.badge.fiab { border-style: dashed; }
+.badge.transversal { --c: var(--ink-2); }
+.badge.transversal::before { border-radius: 2px; }

@@ -1,0 +1,53 @@
+/* Page sourate : en-tête, introduction, barre d'outils, titres de passage. */
+.tete-s { background: var(--band); color: var(--band-ink); padding: 28px 0 30px; }
+.tete-s .ligne { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.tete-s .ar { font-family: var(--f-ar); font-size: clamp(40px, 7vw, 64px); line-height: 1.2; }
+.tete-s .meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.tete-s .badge { background: rgb(255 255 255 / .1); color: var(--band-ink); border-color: rgb(255 255 255 / .25); }
+.retour { color: var(--band-ink); font-size: 14px; text-decoration: none; opacity: .85; display: inline-block; margin-bottom: 12px; }
+
+.intro { padding-block: 26px 8px; }
+.intro .texte { max-width: 70ch; font-size: 17px; }
+.intro .src { font-size: 14px; color: var(--ink-2); }
+
+.barre {
+  position: sticky; top: 60px; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+.barre .wrap { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.interrupteur {
+  display: inline-flex; gap: 8px; align-items: center; min-height: 44px; padding: 6px 12px;
+  border: 1px solid var(--line); border-radius: 99px; background: var(--bg); cursor: pointer; font-size: 14px;
+}
+.interrupteur .pista { width: 34px; height: 20px; border-radius: 99px; background: var(--line); position: relative; flex: none; }
+.interrupteur .pista::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: transform .15s; }
+.interrupteur[aria-pressed=true] .pista { background: var(--band); }
+.interrupteur[aria-pressed=true] .pista::after { transform: translateX(14px); }
+
+.passage-titre { margin: 34px 0 12px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.passage-titre .plage { font-size: 14px; color: var(--accent); font-weight: 600; }
+.attente { padding: 14px; border: 1px dashed var(--line); border-radius: var(--r); color: var(--ink-2); font-size: 14px; }
+.interrupteur .court { display: none; }
+@media (max-width: 600px) {
+  .barre .wrap { flex-wrap: nowrap; overflow-x: auto; }
+  .interrupteur { flex: none; font-size: 13px; padding: 6px 10px; }
+  .interrupteur .long { display: none; }
+  .interrupteur .court { display: inline; }
+}
+
+/* Bulle d'aide de l'interrupteur des récits faibles */
+.avec-aide { display: inline-flex; align-items: center; gap: 4px; flex: none; }
+.info {
+  width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg);
+  font-size: 14px; font-weight: 700; font-style: italic; cursor: pointer; color: var(--ink-2);
+  display: inline-grid; place-items: center; padding: 0;
+}
+.info:hover { border-color: var(--ink-2); color: var(--ink); }
+.bulle-aide {
+  position: fixed; z-index: 30; width: min(340px, calc(100vw - 16px)); padding: 12px 14px;
+  border-radius: 10px; background: var(--ink); color: var(--bg); font-size: 14px; line-height: 1.45;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .28);
+}
+.bulle-aide p { margin: 0 0 8px; }
+.bulle-aide p:last-child { margin: 0; }
+.bulle-aide .muted { color: color-mix(in srgb, var(--bg) 75%, transparent); }

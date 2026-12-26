@@ -1,0 +1,14 @@
+/* Pages de texte : méthodologie. */
+.page-texte { padding: 30px 0; }
+.page-texte .col { max-width: 74ch; }
+.page-texte h2 { margin-top: 38px; }
+.page-texte ul { padding-inline-start: 1.2em; }
+.page-texte li { margin-bottom: 6px; }
+.codes { display: grid; gap: 8px; margin: 14px 0; }
+.code-ligne {
+  display: grid; grid-template-columns: minmax(150px, 260px) minmax(0, 1fr); gap: 12px; align-items: start;
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+.code-ligne p { margin: 0; color: var(--ink-2); font-size: 15px; }
+@media (max-width: 600px) { .code-ligne { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+.exemple-verset { max-width: 640px; margin: 14px 0; }

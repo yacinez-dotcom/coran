@@ -1,0 +1,17 @@
+/* Tajwid : une couleur par famille de règles (tajwid.js). Teintes dans variables.css. */
+::highlight(tajwid-muette) { color: var(--tajwid-muette); }
+::highlight(tajwid-madd) { color: var(--tajwid-madd); }
+::highlight(tajwid-ghunna) { color: var(--tajwid-ghunna); }
+::highlight(tajwid-ikhfa) { color: var(--tajwid-ikhfa); }
+::highlight(tajwid-idgham) { color: var(--tajwid-idgham); }
+::highlight(tajwid-iqlab) { color: var(--tajwid-iqlab); }
+::highlight(tajwid-qalqala) { color: var(--tajwid-qalqala); }
+
+/* La légende garde le fond de la page, pour montrer les vraies teintes. */
+.legende-tajwid { background: var(--bg); color: var(--ink); border: 1px solid var(--line); max-height: calc(100dvh - 140px); overflow-y: auto; }
+.legende-tajwid p { display: flex; gap: 10px; }
+.legende-tajwid i { flex: none; width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; }
+
+/* Tajwid affiché : le mot touché ou survolé n'a qu'un fond, pour ne pas imiter une couleur de règle. */
+.tajwid-actif .mot:hover, .tajwid-actif .mot.actif { color: inherit; }
+.tajwid-actif .mot.actif { background: color-mix(in srgb, var(--ink) 12%, transparent); }

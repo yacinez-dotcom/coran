@@ -1,0 +1,16 @@
+/* Traduction mot à mot : mot arabe touché et sa bulle (motamot.js). */
+.mot { cursor: pointer; border-radius: 6px; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { .mot:hover { color: var(--accent); } }
+.mot.actif { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.bulle-mot {
+  position: absolute; top: 0; left: 0; z-index: 6; visibility: hidden;
+  width: max-content; max-width: min(300px, calc(100vw - 16px)); padding: 8px 12px; border-radius: 8px;
+  background: var(--ink); color: var(--bg); font-size: 16px; line-height: 1.4; text-align: center;
+  box-shadow: 0 6px 20px rgb(0 0 0 / .25);
+}
+.bulle-mot.visible { visibility: visible; }
+.bulle-mot::after {
+  content: ""; position: absolute; left: var(--fleche, 50%); bottom: -5px; width: 10px; height: 10px;
+  margin-left: -5px; background: inherit; transform: rotate(45deg);
+}
+.bulle-mot.dessous::after { bottom: auto; top: -5px; }

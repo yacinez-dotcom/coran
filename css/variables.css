@@ -1,0 +1,60 @@
+/* Toutes les couleurs du site, en mode clair et en mode sombre.
+   Changer une teinte ici la change partout, sans toucher au reste. */
+:root {
+  color-scheme: light dark;
+
+  /* Fond, texte, surfaces */
+  --bg: light-dark(#ffffff, #0c1514);
+  --bg-2: light-dark(#f3f5f2, #13201e);
+  --ink: light-dark(#14201f, #e8eee9);
+  --ink-2: light-dark(#4a5856, #a9b7b3);
+  --line: light-dark(#dde3df, #24332f);
+
+  /* Identité : vert profond du bandeau, vermillon des marques du mushaf */
+  --band: light-dark(#0e3b3a, #0a2827);
+  --band-ink: #f2f6f1;
+  --accent: light-dark(#c8432a, #ff8a6b);
+
+  /* Sourates */
+  --MEC: light-dark(#b8924a, #d9b878);
+  --MED: light-dark(#5f7024, #a9bd5c);
+
+  /* Page Sîra : période « Arabie avant la révélation » (La Mecque et Médine reprennent MEC et MED) */
+  --ARABIE: light-dark(#8a6fd6, #b7a2ff);
+
+  /* Thèmes des blocs à intérêt */
+  --SIRA: light-dark(#0f7d57, #43cf9b);
+  --OPP: light-dark(#c02f2f, #ff7d7d);
+  --PROPH: light-dark(#2457c4, #86abff);
+  --RECIT: light-dark(#7440bb, #bd94ff);
+  --CROY: light-dark(#8a5a2b, #dba86f);
+  --GHAYB: light-dark(#0b8592, #4ccfdb);
+  --MORT: light-dark(#54606e, #aab5c3);
+  --AKHIRA: light-dark(#a07800, #f0c545);
+  --REGLE: light-dark(#b72a7f, #ff80c9);
+
+  /* Fiabilité */
+  --AUTH: light-dark(#0f7d57, #43cf9b);
+  --FAIBLE: light-dark(#a86400, #f0ad4e);
+  --ISRA: light-dark(#8b4b9e, #d29be3);
+
+  /* Tajwid */
+  --tajwid-muette: light-dark(#7a8583, #7f8c89);
+  --tajwid-madd: light-dark(#cf1f2e, #ff7b7b);
+  --tajwid-ghunna: light-dark(#0a7d3c, #4fd98a);
+  --tajwid-ikhfa: light-dark(#8a2fc0, #d09cff);
+  --tajwid-idgham: light-dark(#007886, #45d0de);
+  --tajwid-iqlab: light-dark(#a85a00, #ffb257);
+  --tajwid-qalqala: light-dark(#1f55d0, #8ab0ff);
+
+  --r: 10px;
+  --max: 1100px;
+  --f-latin: "Literata", Georgia, "Times New Roman", serif;
+  --f-ar: "Amiri Quran", "Amiri", "Scheherazade New", serif;
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

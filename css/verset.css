@@ -1,0 +1,63 @@
+/* Carte verset et menu Tafsir. */
+.verset { border: 1px solid var(--line); border-radius: var(--r); margin-bottom: 12px; background: var(--bg); }
+.verset .haut { display: flex; align-items: center; gap: 8px; padding: 10px 14px 0; flex-wrap: wrap; }
+.verset .ref {
+  font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink-2);
+  border: 1px solid var(--line); border-radius: 99px; padding: 2px 9px;
+}
+.verset .decale { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--accent); }
+.verset .decale svg { width: 16px; height: 16px; }
+.verset .pastilles { display: flex; gap: 4px; margin-inline-start: auto; }
+.verset .pastilles i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.verset .ar {
+  font-family: var(--f-ar); font-size: clamp(26px, 4vw, 34px); line-height: 2.1;
+  direction: rtl; text-align: right; padding: 8px 16px 4px;
+}
+.verset .fr { padding: 0 16px 10px; max-width: 75ch; }
+/* Appels de note de la traduction : survol ou toucher pour lire la note */
+.verset .fr { position: relative; }
+.note {
+  color: var(--accent); font-size: .72em; font-weight: 700; vertical-align: super; line-height: 0;
+  cursor: help; padding: 0 2px; border-radius: 4px;
+}
+.note:hover, .note:focus { background: color-mix(in srgb, var(--accent) 14%, transparent); outline: none; }
+.note::after {
+  content: attr(data-note); position: absolute; inset-inline: 12px; max-width: 560px; margin-top: 1.9em; z-index: 5;
+  display: none; padding: 8px 12px; border-radius: 8px; background: var(--ink); color: var(--bg);
+  font-size: 14px; font-weight: 400; line-height: 1.45; box-shadow: 0 6px 20px rgb(0 0 0 / .25);
+}
+.note:hover::after, .note:focus::after { display: block; }
+.basmala { font-family: var(--f-ar); font-size: clamp(28px, 4.5vw, 38px); text-align: center; direction: rtl; margin: 26px 0 0; line-height: 2; }
+.credits-s { font-size: 13px; color: var(--ink-2); margin-top: 26px; }
+.verset .noms { padding: 0 16px 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.nom-btn {
+  min-height: 36px; padding: 4px 12px; border-radius: 99px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--band) 40%, var(--line));
+  background: color-mix(in srgb, var(--band) 8%, var(--bg)); font-size: 14px;
+  display: inline-flex; gap: 8px; align-items: center;
+}
+.nom-btn .ar { font-family: var(--f-ar); font-size: 18px; padding: 0; line-height: 1.2; }
+
+.tafsir { border-top: 1px solid var(--line); }
+.tafsir > summary {
+  list-style: none; cursor: pointer; padding: 10px 16px; min-height: 44px;
+  display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600;
+}
+.tafsir > summary::-webkit-details-marker { display: none; }
+.tafsir > summary::after { content: "+"; margin-inline-start: auto; font-size: 20px; color: var(--ink-2); }
+.tafsir[open] > summary::after { content: "−"; }
+.tafsir .corps { padding: 0 16px 14px; display: grid; gap: 10px; }
+.bloc { border-radius: var(--r); padding: 12px 14px; background: var(--bg-2); }
+.bloc.theme { --c: var(--ink-2); background: color-mix(in srgb, var(--c) 7%, var(--bg)); border: 1px solid color-mix(in srgb, var(--c) 25%, transparent); }
+.bloc h4 { margin: 8px 0 6px; font-size: 16px; }
+.bloc p { margin: 0 0 6px; }
+.bloc .src { font-size: 13px; color: var(--ink-2); margin: 0; }
+.bloc .etiquette { font-size: 13px; font-weight: 700; color: var(--ink-2); margin-bottom: 4px; }
+
+/* Interrupteur « traduction » : géré par traduction.js via une classe sur <html> */
+.sans-traduction .verset .fr { display: none; }
+.sans-traduction .verset .ar { padding-bottom: 12px; }
+
+/* Interrupteur « récits faibles » : géré par filtres.js via une classe sur <html> */
+.masquer-faibles .bloc[data-fiabilite=FAIBLE],
+.masquer-faibles .bloc[data-fiabilite=ISRA] { display: none; }

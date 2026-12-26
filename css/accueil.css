@@ -1,0 +1,47 @@
+/* Page d'accueil : la frise des 114 sourates dans l'ordre de révélation. */
+.hero { background: var(--band); color: var(--band-ink); padding: 34px 0 40px; }
+.hero h1 { max-width: 16ch; }
+.hero p { max-width: 62ch; color: color-mix(in srgb, var(--band-ink) 82%, transparent); }
+.frise {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(30px, 1fr)); gap: 4px;
+  margin-top: 24px;
+}
+.frise a, .frise span {
+  aspect-ratio: 1; border-radius: 5px; display: grid; place-items: center;
+  font-size: 11px; text-decoration: none; font-variant-numeric: tabular-nums;
+  background: color-mix(in srgb, var(--t) 30%, var(--band)); color: var(--band-ink);
+}
+.frise .MEC { --t: var(--MEC); } .frise .MED { --t: var(--MED); }
+.frise a { background: var(--t); color: #14201f; font-weight: 600; }
+.frise a.explique { font-weight: 800; box-shadow: 0 0 0 2px var(--band-ink); }
+.frise a:hover { transform: scale(1.12); }
+.legende i.cadre { background: transparent; box-shadow: inset 0 0 0 2px var(--band-ink); }
+.carte-s.explique { border-color: color-mix(in srgb, var(--band) 55%, var(--line)); border-width: 2px; }
+.legende { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-size: 14px; }
+.legende i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-end: 6px; vertical-align: -1px; }
+
+.liste { padding: 34px 0; }
+.outils { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+.outils input {
+  flex: 1 1 220px; font: inherit; font-size: 16px; padding: 10px 14px; min-height: 44px;
+  border: 1px solid var(--line); border-radius: var(--r); background: var(--bg); color: var(--ink);
+}
+.filtre-type { display: flex; gap: 4px; }
+.filtre-type button {
+  min-height: 44px; padding: 8px 14px; border-radius: var(--r); border: 1px solid var(--line);
+  background: var(--bg); cursor: pointer; font-size: 15px;
+}
+.filtre-type button[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
+.carte-s {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center;
+  padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none;
+  background: var(--bg);
+}
+a.carte-s:hover { border-color: var(--ink-2); }
+.carte-s.vide { opacity: .55; }
+.carte-s .ord { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; width: 3ch; text-align: end; }
+.carte-s b { display: block; font-size: 16px; }
+.carte-s .sens { font-size: 13px; color: var(--ink-2); }
+.carte-s .ar { font-family: var(--f-ar); font-size: 22px; }
+.carte-s .pt { font-size: 13px; }

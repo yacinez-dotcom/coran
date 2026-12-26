@@ -1,0 +1,59 @@
+/* Structure générale : en-tête, contenu, pied de page. */
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 80px; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 var(--f-latin); overflow-x: clip;
+}
+h1, h2, h3 { line-height: 1.12; margin: 0 0 .4em; }
+h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 600; }
+h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 600; }
+h3 { font-size: 19px; font-weight: 600; }
+p { margin: 0 0 1em; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 18px; }
+.muted { color: var(--ink-2); }
+.small { font-size: 14px; }
+
+.entete { background: var(--band); color: var(--band-ink); position: sticky; top: 0; z-index: 20; }
+.entete .wrap { display: flex; align-items: center; gap: 12px; min-height: 60px; flex-wrap: wrap; }
+.logo { font-weight: 700; font-size: 19px; text-decoration: none; margin-inline-end: auto; display: flex; gap: 10px; align-items: baseline; }
+.logo .ar { font-family: var(--f-ar); font-size: 24px; font-weight: 400; }
+.nav { display: flex; gap: 2px; flex-wrap: wrap; }
+.nav a, .btn-icone {
+  text-decoration: none; padding: 10px 12px; border-radius: 8px; min-height: 44px;
+  display: inline-flex; align-items: center; gap: 6px; font-size: 15px;
+}
+.nav a:hover, .btn-icone:hover { background: rgb(255 255 255 / .1); }
+.nav a[aria-current=page] { background: rgb(255 255 255 / .16); }
+.btn-icone { background: none; border: 0; cursor: pointer; min-width: 44px; justify-content: center; }
+.btn-icone svg { width: 20px; height: 20px; }
+
+main { min-height: 70vh; }
+.chargement { padding: 60px 18px; text-align: center; color: var(--ink-2); }
+.erreur-module {
+  margin: 12px 0; padding: 10px 14px; border-radius: var(--r);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg)); font-size: 14px;
+}
+
+.pied { border-top: 1px solid var(--line); margin-top: 60px; padding: 28px 0 40px; font-size: 14px; color: var(--ink-2); }
+.pied p { margin: 0 0 6px; }
+
+.nav .court { display: none; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .entete .wrap { flex-wrap: nowrap; gap: 4px; padding: 0 10px; }
+  .logo .lat, .nav .long { display: none; }
+  .nav .court { display: inline; }
+  .nav { flex-wrap: nowrap; }
+  .nav a { padding: 10px 7px; font-size: 14px; }
+}
+@media (max-width: 480px) {
+  /* Cinq pages dans le menu : le logo laisse la place (« Sourates » ramène à l'accueil). */
+  .logo { display: none; }
+  .nav { flex: 1; justify-content: space-between; }
+  .nav a { padding: 10px 5px; }
+}
