@@ -1,0 +1,1651 @@
+{
+  "meta": {
+    "titre": "Glossaire des noms et attributs d'Allah",
+    "liste_des_noms": "Ibn 'Uthaymin, Al-Qawa'id al-Muthla (81 noms du Coran, 18 de la Sunna)",
+    "ligne_doctrinale": "athari",
+    "redaction": "Gemini Pro, revue et assemblage Claude",
+    "version": "1.0",
+    "date": "2026-12-24"
+  },
+  "noms": [
+    {
+      "id": "allah",
+      "arabe": "اللَّه",
+      "transcription": "Allâh",
+      "origine": "Coran",
+      "definition": "Le nom propre suprême de Dieu, Celui qui est adoré avec amour, crainte et soumission.",
+      "sens_athari": "Selon la croyance des salaf, ce nom désigne l'Être divin unique qui possède tous les noms et attributs de perfection. Tous les autres noms Lui sont rattachés. Il est le Seul à mériter l'adoration, sans aucun associé, ni dans Son essence, ni dans Ses attributs, ni dans Ses actes.",
+      "versets": [
+        "1:1",
+        "112:1"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ahad",
+      "arabe": "الْأَحَد",
+      "transcription": "Al-Ahad",
+      "origine": "Coran",
+      "definition": "L'Unique dans Sa perfection, sans égal ni associé.",
+      "sens_athari": "Allah est unique dans Son essence, Ses noms, Ses attributs et Ses actes. Nul ne Lui ressemble et Il n'a ni compagne ni enfant. Ce nom affirme Son unicité absolue et rejette toute association (shirk).",
+      "versets": [
+        "112:1"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ala",
+      "arabe": "الْأَعْلَى",
+      "transcription": "Al-A'lâ",
+      "origine": "Coran",
+      "definition": "Le Très-Haut, au-dessus de toute Sa création.",
+      "sens_athari": "Les salaf affirment pour Allah une élévation réelle et parfaite à trois niveaux : l'élévation par Son essence (Il est au-dessus de Son Trône), par Son rang (Il est parfait) et par Sa domination (Il maîtrise tout). Cette élévation convient à Sa majesté, sans ressemblance avec celle des créatures.",
+      "versets": [
+        "87:1",
+        "92:20"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-akram",
+      "arabe": "الْأَكْرَم",
+      "transcription": "Al-Akram",
+      "origine": "Coran",
+      "definition": "Le Plus Généreux, Celui dont la générosité surpasse tout.",
+      "sens_athari": "Allah accorde des bienfaits immenses et constants à Ses créatures, sans que cela ne diminue Ses trésors. Sa générosité est une qualité réelle et parfaite qui Le distingue.",
+      "versets": [
+        "96:3"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ilah",
+      "arabe": "الْإِلَٰه",
+      "transcription": "Al-Ilâh",
+      "origine": "Coran",
+      "definition": "La Divinité véritable, la seule qui mérite d'être adorée.",
+      "sens_athari": "Ce nom affirme qu'Allah seul possède le droit d'être adoré par les créatures. L'adoration repose sur l'amour parfait, la crainte révérencielle et la soumission totale envers Lui.",
+      "versets": [
+        "2:163",
+        "21:108"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-awwal",
+      "arabe": "الْأَوَّل",
+      "transcription": "Al-Awwal",
+      "origine": "Coran",
+      "definition": "Le Premier, Celui avant qui il n'y a rien.",
+      "sens_athari": "Allah existe depuis toujours, sans commencement. Il est antérieur à toute chose créée, ce qui prouve Son indépendance absolue et Sa seigneurie sur tout ce qui existe.",
+      "versets": [
+        "57:3"
+      ],
+      "source": "Sahih Muslim (2713)"
+    },
+    {
+      "id": "al-akhir",
+      "arabe": "الْآخِر",
+      "transcription": "Al-Âkhir",
+      "origine": "Coran",
+      "definition": "Le Dernier, Celui après qui il n'y a rien.",
+      "sens_athari": "Allah demeure éternellement, sans fin. Alors que toute la création est vouée à périr, Lui seul subsiste par Lui-même dans une perfection continue.",
+      "versets": [
+        "57:3"
+      ],
+      "source": "Sahih Muslim (2713)"
+    },
+    {
+      "id": "az-zahir",
+      "arabe": "الظَّاهِر",
+      "transcription": "Az-Zâhir",
+      "origine": "Coran",
+      "definition": "L'Apparent, Celui au-dessus de qui il n'y a rien.",
+      "sens_athari": "Ce nom affirme l'élévation suprême d'Allah au-dessus de toute Sa création. Il est le Dominant et rien ne peut Le surpasser ni L'égaler.",
+      "versets": [
+        "57:3"
+      ],
+      "source": "Sahih Muslim (2713)"
+    },
+    {
+      "id": "al-batin",
+      "arabe": "الْبَاطِن",
+      "transcription": "Al-Bâtin",
+      "origine": "Coran",
+      "definition": "Le Caché, Celui en dessous de qui il n'y a rien (ou : dont rien n'échappe à Sa connaissance et Sa proximité).",
+      "sens_athari": "Selon l'explication prophétique authentique, ce nom indique que rien n'est plus proche de toute chose qu'Allah par Sa science et Son emprise. En même temps, Il reste distinct de Sa création et élevé au-dessus de Son Trône.",
+      "versets": [
+        "57:3"
+      ],
+      "source": "Sahih Muslim (2713)"
+    },
+    {
+      "id": "al-bari",
+      "arabe": "الْبَارِئ",
+      "transcription": "Al-Bâri'",
+      "origine": "Coran",
+      "definition": "Le Créateur qui donne l'existence à partir du néant avec justesse.",
+      "sens_athari": "Allah amène Ses créatures à l'existence selon un décret précis et sans aucun défaut. Il possède réellement l'attribut de la création, d'une manière qui Lui est propre.",
+      "versets": [
+        "59:24"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-barr",
+      "arabe": "الْبَرّ",
+      "transcription": "Al-Barr",
+      "origine": "Coran",
+      "definition": "Le Bienfaisant, Celui dont la bonté et les bienfaits envers Ses créatures sont immenses.",
+      "sens_athari": "Allah est d'une bonté parfaite envers Ses serviteurs, croyants ou non, dans ce bas monde, et particulièrement envers les pieux dans l'au-delà. Sa bienfaisance est une réalité qui ne ressemble pas à celle des humains.",
+      "versets": [
+        "52:28"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-basir",
+      "arabe": "الْبَصِير",
+      "transcription": "Al-Basîr",
+      "origine": "Coran",
+      "definition": "Le Clairvoyant, Celui qui voit absolument tout.",
+      "sens_athari": "Les salaf affirment qu'Allah possède réellement la vue (al-basar). Il voit ce qui est apparent et ce qui est caché, dans les cieux et sur la terre, sans qu'aucune créature ne ressemble à Sa vue.",
+      "versets": [
+        "17:1",
+        "42:11"
+      ],
+      "source": null
+    },
+    {
+      "id": "at-tawwab",
+      "arabe": "التَّوَّاب",
+      "transcription": "At-Tawwâb",
+      "origine": "Coran",
+      "definition": "Celui qui ne cesse d'accueillir le repentir de Ses serviteurs.",
+      "sens_athari": "Allah inspire le repentir à ceux qui reviennent vers Lui, puis Il accepte leur retour et efface leurs péchés. Cela confirme Sa grande miséricorde et Son pardon envers les fautifs qui se repentent sincèrement.",
+      "versets": [
+        "2:37",
+        "110:3"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-jabbar",
+      "arabe": "الْجَبَّار",
+      "transcription": "Al-Jabbâr",
+      "origine": "Coran",
+      "definition": "Le Contraignant, le Très-Haut, Celui qui répare les cœurs brisés.",
+      "sens_athari": "Ce nom regroupe trois sens affirmés : la contrainte (tout est soumis à Sa volonté), l'élévation absolue au-dessus de la création, et la réparation (Il réconforte les faibles et les affligés).",
+      "versets": [
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-haafiz",
+      "arabe": "الْحَافِظ",
+      "transcription": "Al-Hâfiz",
+      "origine": "Coran",
+      "definition": "Le Gardien qui préserve toute chose de la disparition et du désordre.",
+      "sens_athari": "Ce nom complète Al-Hafîz. Tandis qu'Al-Hafîz souligne l'intensité et la permanence de la protection divine, Al-Hâfiz met en avant l'acte même de garder et de surveiller l'univers et les œuvres des serviteurs. Pour le croyant, cela implique la confiance en la protection d'Allah dans l'épreuve et la conscience qu'aucun acte ne se perd.",
+      "versets": [
+        "12:64"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hasib",
+      "arabe": "الْحَسِيب",
+      "transcription": "Al-Hasîb",
+      "origine": "Coran",
+      "definition": "Celui qui suffit à Ses serviteurs et qui tient les comptes de toute chose.",
+      "sens_athari": "Allah suffit à celui qui s'en remet à Lui et Il demande des comptes à chaque créature au Jour du Jugement. Il connaît avec exactitude la valeur de chaque acte.",
+      "versets": [
+        "4:6",
+        "4:86"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hafiz",
+      "arabe": "الْحَفِيظ",
+      "transcription": "Al-Hafîz",
+      "origine": "Coran",
+      "definition": "Le Gardien, Celui qui préserve toute chose.",
+      "sens_athari": "Allah protège Ses serviteurs et maintient l'univers entier sans effort. Il conserve aussi dans Sa science les œuvres de chacun afin de les rétribuer avec justice.",
+      "versets": [
+        "11:57",
+        "34:21"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hafi",
+      "arabe": "الْحَفِيّ",
+      "transcription": "Al-Hafiyy",
+      "origine": "Coran",
+      "definition": "Le Très Bienveillant, Celui qui accueille et comble Ses serviteurs avec bonté.",
+      "sens_athari": "Allah fait preuve d'une grande bienveillance envers Ses alliés en exauçant leurs invocations et en leur accordant Ses faveurs. C'est un attribut réel de Sa perfection.",
+      "versets": [
+        "19:47"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-haqq",
+      "arabe": "الْحَقّ",
+      "transcription": "Al-Haqq",
+      "origine": "Coran",
+      "definition": "Le Vrai, Celui dont l'existence, la seigneurie et les paroles sont la vérité absolue.",
+      "sens_athari": "Allah est le Vrai dans Son essence et Ses attributs. Tout ce qu'Il dit, promet ou légifère est pure vérité, tandis que tout ce qui est adoré en dehors de Lui est faux.",
+      "versets": [
+        "22:6",
+        "24:25"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mubin",
+      "arabe": "الْمُبِين",
+      "transcription": "Al-Mubîn",
+      "origine": "Coran",
+      "definition": "L'Évident, Celui dont l'existence, l'unicité et la vérité sont parfaitement claires, et qui rend la vérité manifeste.",
+      "sens_athari": "Ce nom affirme à la fois la clarté absolue de la divinité d'Allah et Son action de clarifier la voie droite à travers Ses messagers et Ses livres. Il rassure le croyant sur le fait que la religion révélée ne laisse pas place à l'ambiguïté sur l'essentiel de la foi.",
+      "versets": [
+        "24:25"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hakim",
+      "arabe": "الْحَكِيم",
+      "transcription": "Al-Hakîm",
+      "origine": "Coran",
+      "definition": "Le Sage, Celui qui place chaque chose à sa juste place.",
+      "sens_athari": "Allah possède une sagesse parfaite dans Sa création et dans Ses lois. Rien de ce qu'Il fait ou prescrit n'est vain ; tout répond à une finalité juste et sage.",
+      "versets": [
+        "2:32",
+        "31:27"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-halim",
+      "arabe": "الْحَلِيم",
+      "transcription": "Al-Halîm",
+      "origine": "Coran",
+      "definition": "Le Longanime, Celui qui ne Se hâte pas de punir malgré Sa puissance.",
+      "sens_athari": "Allah voit la désobéissance de Ses serviteurs mais retarde leur châtiment afin de leur laisser le temps de se repentir. Sa patience et Sa douceur sont des attributs réels et parfaits.",
+      "versets": [
+        "2:225",
+        "17:44"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hamid",
+      "arabe": "الْحَمِيد",
+      "transcription": "Al-Hamîd",
+      "origine": "Coran",
+      "definition": "Le Digne de louange en toutes circonstances.",
+      "sens_athari": "Allah mérite toutes les louanges par Lui-même, en raison de Ses noms et attributs parfaits, ainsi que pour Ses bienfaits et Sa justice envers la création.",
+      "versets": [
+        "14:1",
+        "31:12"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-hayy",
+      "arabe": "الْحَيّ",
+      "transcription": "Al-Hayy",
+      "origine": "Coran",
+      "definition": "Le Vivant d'une vie éternelle et parfaite.",
+      "sens_athari": "Ce nom regroupe tous les attributs liés à l'essence d'Allah, comme l'ouïe, la vue, la science et la puissance. Il implique une vie complète, sans commencement ni fin, exempte de sommeil, d'assoupissement ou de fatigue. Le croyant y puise la certitude qu'Allah ne meurt jamais et reste toujours présent pour exaucer ses prières.",
+      "versets": [
+        "2:255",
+        "25:58"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qayyum",
+      "arabe": "الْقَيُّوم",
+      "transcription": "Al-Qayyûm",
+      "origine": "Coran",
+      "definition": "Celui qui subsiste par Lui-même et qui fait subsister toute la création.",
+      "sens_athari": "Associé à Al-Hayy, ce nom regroupe tous les attributs d'action d'Allah, comme créer, pourvoir, guider, faire vivre et faire mourir. Alors qu'Al-Hayy souligne la perfection de l'être divin en Lui-même, Al-Qayyûm met l'accent sur Son indépendance totale et sur la dépendance constante de chaque créature envers Lui.",
+      "versets": [
+        "2:255",
+        "20:111"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-khabir",
+      "arabe": "الْخَبِير",
+      "transcription": "Al-Khabîr",
+      "origine": "Coran",
+      "definition": "Le Parfaitement Connaisseur, Celui qui connaît les aspects les plus secrets des choses.",
+      "sens_athari": "La science d'Allah englobe les détails cachés, les intentions intérieures et ce qui échappe à toute créature. C'est une science éternelle et complète.",
+      "versets": [
+        "6:18",
+        "49:13"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-khaliq",
+      "arabe": "الْخَالِق",
+      "transcription": "Al-Khâliq",
+      "origine": "Coran",
+      "definition": "Le Créateur de toute chose à partir du néant.",
+      "sens_athari": "Allah seul possède le pouvoir de créer de manière absolue. Tout ce qui existe en dehors de Lui est créé, y compris les êtres humains et leurs actes.",
+      "versets": [
+        "59:24",
+        "39:62"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-khallaq",
+      "arabe": "الْخَلَّاق",
+      "transcription": "Al-Khallâq",
+      "origine": "Coran",
+      "definition": "Le Grand Créateur qui crée sans cesse et avec une abondance infinie.",
+      "sens_athari": "Ce nom renforce le sens d'Al-Khâliq en soulignant l'immensité, la diversité et la continuité de la création d'Allah.",
+      "versets": [
+        "15:86",
+        "36:81"
+      ],
+      "source": null
+    },
+    {
+      "id": "ar-rauf",
+      "arabe": "الرَّءُوف",
+      "transcription": "Ar-Ra'ûf",
+      "origine": "Coran",
+      "definition": "Le Très Compatissant, Celui dont la douceur et la pitié sont extrêmes.",
+      "sens_athari": "La compassion (ra'fa) est un degré très élevé de miséricorde. Les salaf l'affirment comme une qualité réelle d'Allah envers Ses serviteurs, manifestée par la facilité qu'Il leur accorde.",
+      "versets": [
+        "2:143",
+        "9:117"
+      ],
+      "source": null
+    },
+    {
+      "id": "ar-rahman",
+      "arabe": "الرَّحْمَٰن",
+      "transcription": "Ar-Rahmân",
+      "origine": "Coran",
+      "definition": "Le Tout-Miséricordieux, Celui qui possède une vaste miséricorde englobant toute la création.",
+      "sens_athari": "Ce nom propre à Allah affirme l'attribut réel de la miséricorde (ar-rahma), sans la réduire à une simple volonté de faire du bien. Cette miséricorde touche toutes les créatures dans ce bas monde.",
+      "versets": [
+        "1:3",
+        "55:1"
+      ],
+      "source": null
+    },
+    {
+      "id": "ar-rahim",
+      "arabe": "الرَّحِيم",
+      "transcription": "Ar-Rahîm",
+      "origine": "Coran",
+      "definition": "Le Très-Miséricordieux, Celui qui fait miséricorde à qui Il veut, en particulier aux croyants.",
+      "sens_athari": "Alors qu'Ar-Rahmân désigne l'attribut intrinsèque de la vaste miséricorde d'Allah, Ar-Rahîm met l'accent sur l'acte de faire miséricorde aux serviteurs, notamment par la guidée ici-bas et le Paradis dans l'au-delà.",
+      "versets": [
+        "1:3",
+        "33:43"
+      ],
+      "source": null
+    },
+    {
+      "id": "ar-razzaq",
+      "arabe": "الرَّزَّاق",
+      "transcription": "Ar-Razzâq",
+      "origine": "Coran",
+      "definition": "Le Grand Pourvoyeur qui accorde abondamment la subsistance à toutes les créatures.",
+      "sens_athari": "Allah assure la subsistance matérielle (nourriture, biens) et spirituelle (foi, science) de chaque être vivant. Il crée la subsistance et la distribue selon Sa sagesse.",
+      "versets": [
+        "51:58"
+      ],
+      "source": null
+    },
+    {
+      "id": "ar-raqib",
+      "arabe": "الرَّقِيب",
+      "transcription": "Ar-Raqîb",
+      "origine": "Coran",
+      "definition": "L'Observateur vigilant qui surveille toute chose sans relâche.",
+      "sens_athari": "Rien n'échappe au regard et à la science d'Allah, ni les paroles, ni les actes, ni les pensées. Cela pousse le croyant à la sincérité constante.",
+      "versets": [
+        "4:1",
+        "5:117"
+      ],
+      "source": null
+    },
+    {
+      "id": "as-salam",
+      "arabe": "السَّلَام",
+      "transcription": "As-Salâm",
+      "origine": "Coran",
+      "definition": "La Paix, le Préservé de tout défaut et Celui qui accorde la sécurité.",
+      "sens_athari": "Allah est totalement exempt de toute imperfection, faiblesse ou injustice dans Son essence, Ses attributs et Ses actes. C'est aussi Lui qui accorde la paix et le salut à Ses serviteurs.",
+      "versets": [
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "as-sami",
+      "arabe": "السَّمِيع",
+      "transcription": "As-Samî'",
+      "origine": "Coran",
+      "definition": "L'Audient, Celui qui entend absolument tout.",
+      "sens_athari": "Les salaf affirment pour Allah une ouïe (as-sam') réelle qui Lui sied. Il entend toutes les voix, dans toutes les langues, et exauce aussi les invocations de ceux qui L'appellent.",
+      "versets": [
+        "2:127",
+        "42:11"
+      ],
+      "source": null
+    },
+    {
+      "id": "ash-shakir",
+      "arabe": "الشَّاكِر",
+      "transcription": "Ash-Shâkir",
+      "origine": "Coran",
+      "definition": "Le Reconnaissant, Celui qui récompense largement les bonnes œuvres même petites.",
+      "sens_athari": "Allah apprécie l'obéissance de Ses serviteurs et la rétribue bien au-delà de ce qu'elle mérite. Il ne laisse perdre aucun acte de bien fait avec sincérité.",
+      "versets": [
+        "2:158",
+        "4:147"
+      ],
+      "source": null
+    },
+    {
+      "id": "ash-shakur",
+      "arabe": "الشَّكُور",
+      "transcription": "Ash-Shakûr",
+      "origine": "Coran",
+      "definition": "Le Très-Reconnaissant qui multiplie les récompenses sans compter.",
+      "sens_athari": "Ce nom accentue le sens d'Ash-Shâkir : Allah efface beaucoup de fautes et multiplie grandement les bonnes actions de celui qui Lui obéit.",
+      "versets": [
+        "35:30",
+        "64:17"
+      ],
+      "source": null
+    },
+    {
+      "id": "ash-shahid",
+      "arabe": "الشَّهِيد",
+      "transcription": "Ash-Shahîd",
+      "origine": "Coran",
+      "definition": "Le Témoin absolu à qui rien n'échappe.",
+      "sens_athari": "Allah est présent par Sa science et Son observation devant chaque événement. Il témoigne des actes de Ses créatures et sera le Témoin suprême au Jour du Jugement.",
+      "versets": [
+        "4:79",
+        "41:53"
+      ],
+      "source": null
+    },
+    {
+      "id": "as-samad",
+      "arabe": "الصَّمَد",
+      "transcription": "As-Samad",
+      "origine": "Coran",
+      "definition": "Le Maître parfait vers qui toutes les créatures se tournent pour leurs besoins.",
+      "sens_athari": "Allah est complet dans Sa seigneurie, Sa science et Sa sagesse. Tout le monde dépend de Lui et L'implore, alors que Lui ne dépend de personne.",
+      "versets": [
+        "112:2"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-aalim",
+      "arabe": "الْعَالِم",
+      "transcription": "Al-'Âlim",
+      "origine": "Coran",
+      "definition": "Le Savant, Celui qui connaît le visible et l'invisible.",
+      "sens_athari": "Ce nom s'associe souvent à Al-'Alîm. Alors qu'Al-'Alîm exprime la plénitude et l'immensité de la science divine en elle-même, Al-'Âlim est souvent utilisé dans le Coran en lien direct avec deux objets précis : l'invisible (al-ghayb) et le visible (ash-shahâda). Il rappelle au croyant que ses pensées les plus secrètes sont connues de son Seigneur.",
+      "versets": [
+        "6:73",
+        "59:22"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-aziz",
+      "arabe": "الْعَزِيز",
+      "transcription": "Al-'Azîz",
+      "origine": "Coran",
+      "definition": "Le Tout-Puissant, l'Invincible, le Noble.",
+      "sens_athari": "Ce nom affirme trois aspects réels : la puissance absolue (rien ne peut Le vaincre), la supériorité (Il domine tout) et l'inaccessibilité (personne ne peut Lui nuire).",
+      "versets": [
+        "2:209",
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-azim",
+      "arabe": "الْعَظِيم",
+      "transcription": "Al-'Azîm",
+      "origine": "Coran",
+      "definition": "L'Immense, le Très-Grand dans Son essence et Ses attributs.",
+      "sens_athari": "La grandeur d'Allah dépasse l'entendement humain. Il est immense dans Sa puissance, Sa gloire et Sa souveraineté, et mérite une vénération totale.",
+      "versets": [
+        "2:255",
+        "56:96"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-afuww",
+      "arabe": "الْعَفُوّ",
+      "transcription": "Al-'Afuww",
+      "origine": "Coran",
+      "definition": "Celui qui efface complètement les péchés.",
+      "sens_athari": "À la différence d'Al-Ghafûr qui couvre le péché et protège de sa punition, Al-'Afuww va jusqu'à effacer totalement la trace du péché du registre du serviteur. C'est le nom que le Prophète ﷺ a enseigné à 'Aicha pour l'invocation de la nuit du Destin.",
+      "versets": [
+        "4:43",
+        "22:60"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-alim",
+      "arabe": "الْعَلِيم",
+      "transcription": "Al-'Alîm",
+      "origine": "Coran",
+      "definition": "L'Omniscient, Celui dont la science embrasse toute chose.",
+      "sens_athari": "Allah possède une science réelle, éternelle et totale. Elle englobe le passé, le présent, le futur, le visible et l'invisible, sans que rien ne Lui soit jamais caché.",
+      "versets": [
+        "2:32",
+        "4:17"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ali",
+      "arabe": "الْعَلِيّ",
+      "transcription": "Al-'Aliyy",
+      "origine": "Coran",
+      "definition": "Le Très-Haut, élevé au-dessus de toute Sa création.",
+      "sens_athari": "Alors qu'Al-A'lâ (le superlatif) souligne le degré suprême, Al-'Aliyy affirme l'élévation constante comme une qualité permanente d'Allah. Elle se vérifie sur trois plans : l'élévation par Son essence au-dessus des cieux, par Son rang exempt de tout défaut et par Sa domination sur l'univers.",
+      "versets": [
+        "2:255",
+        "42:4"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ghaffar",
+      "arabe": "الْغَفَّار",
+      "transcription": "Al-Ghaffâr",
+      "origine": "Coran",
+      "definition": "Le Grand Pardonneur qui pardonne sans cesse et abondamment.",
+      "sens_athari": "À la différence d'Al-Ghafûr qui met l'accent sur l'immensité du pardon pour un péché donné, la forme intensive Al-Ghaffâr insiste sur la répétition : Allah pardonne encore et encore au serviteur qui retombe puis revient sincèrement vers Lui. Cela ferme la porte au désespoir face à ses propres faiblesses.",
+      "versets": [
+        "20:82",
+        "71:10"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ghafur",
+      "arabe": "الْغَفُور",
+      "transcription": "Al-Ghafûr",
+      "origine": "Coran",
+      "definition": "Le Pardonneur qui couvre les fautes et protège de leur châtiment.",
+      "sens_athari": "La racine arabe (gh-f-r) désigne à la fois l'acte de couvrir et celui de protéger. Contrairement à Al-'Afuww qui efface totalement la trace du péché, Al-Ghafûr indique qu'Allah dissimule la faute et évite au serviteur la punition qu'elle mérite.",
+      "versets": [
+        "2:173",
+        "39:53"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-ghani",
+      "arabe": "الْغَنِيّ",
+      "transcription": "Al-Ghaniyy",
+      "origine": "Coran",
+      "definition": "Le Riche absolu, Celui qui Se passe de toute Sa création.",
+      "sens_athari": "Ce nom affirme que l'obéissance de tous les êtres n'ajoute rien au royaume d'Allah, et que leur révolte ne Lui retire rien. Pour le croyant, il appelle à se détacher de la dépendance affective ou matérielle envers les créatures pour ne compter que sur le Seul qui se suffit à Lui-même.",
+      "versets": [
+        "2:263",
+        "35:15"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-fattah",
+      "arabe": "الْفَتَّاح",
+      "transcription": "Al-Fattâh",
+      "origine": "Coran",
+      "definition": "Celui qui ouvre les portes de la miséricorde, de la subsistance et qui tranche avec vérité.",
+      "sens_athari": "Ce nom réunit deux sens complémentaires : le jugement juste entre les serviteurs (comme entre les prophètes et leurs peuples) et l'ouverture des bienfaits (guidée, science, secours, subsistance). Lorsque les portes semblent fermées ici-bas, le croyant se tourne vers Al-Fattâh.",
+      "versets": [
+        "34:26"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qaadir",
+      "arabe": "الْقَادِر",
+      "transcription": "Al-Qâdir",
+      "origine": "Coran",
+      "definition": "Le Puissant, Celui qui détient la capacité d'accomplir toute chose.",
+      "sens_athari": "Ce nom désigne la puissance effective d'Allah sur toute chose possible. Il diffère d'Al-Qadîr et d'Al-Muqtadir par la nuance grammaticale : Al-Qâdir affirme la possession de la capacité, tandis que les autres insistent sur l'immensité et la réalisation concrète de cette puissance.",
+      "versets": [
+        "6:65",
+        "46:33"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qahir",
+      "arabe": "الْقَاهِر",
+      "transcription": "Al-Qâhir",
+      "origine": "Coran",
+      "definition": "Le Dominateur suprême devant qui toute créature s'humilie.",
+      "sens_athari": "Ce nom est associé dans le Coran à la préposition « fawqa » (au-dessus de), réunissant ainsi la soumission de toute chose à Sa volonté et Son élévation au-dessus de Ses serviteurs. À la différence d'Al-Qahhâr (forme intensive), Al-Qâhir décrit le fait constant d'exercer cette maîtrise sur l'univers.",
+      "versets": [
+        "6:18",
+        "6:61"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-quddus",
+      "arabe": "الْقُدُّوس",
+      "transcription": "Al-Quddûs",
+      "origine": "Coran",
+      "definition": "Le Pur, le Saint, exempt de tout défaut et de toute imperfection.",
+      "sens_athari": "Souvent couplé à As-Salâm, ce nom écarte d'Allah toute faiblesse, toute injustice et toute association. Là où As-Subbûh insiste sur la glorification qu'Il reçoit des créatures, Al-Quddûs affirme la sainteté et la pureté absolues de Son essence et de Ses actes.",
+      "versets": [
+        "59:23",
+        "62:1"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qadir",
+      "arabe": "الْقَدِير",
+      "transcription": "Al-Qadîr",
+      "origine": "Coran",
+      "definition": "L'Omnipotent, Celui dont la puissance est totale, permanente et sans limite.",
+      "sens_athari": "Forme intensive d'Al-Qâdir, ce nom est très fréquent en fin de verset pour conclure un miracle, une promesse ou un avertissement. Il ancre dans le cœur du croyant la certitude que la résurrection, la victoire des opprimés et le pardon des grands péchés sont des choses faciles pour Allah.",
+      "versets": [
+        "2:20",
+        "67:1"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qarib",
+      "arabe": "الْقَرِيب",
+      "transcription": "Al-Qarîb",
+      "origine": "Coran",
+      "definition": "Le Proche, Celui qui est près de Ses serviteurs par Sa science et Son exaucement.",
+      "sens_athari": "Dans le Coran, cette proximité est liée aux invocations : elle rassure le croyant sur le fait qu'Allah l'entend immédiatement et sans intermédiaire. Selon la voie des salaf, cette proximité s'accorde pleinement avec Son élévation au-dessus du Trône, sans mélange avec la création.",
+      "versets": [
+        "2:186",
+        "11:61"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qawi",
+      "arabe": "الْقَوِيّ",
+      "transcription": "Al-Qawiyy",
+      "origine": "Coran",
+      "definition": "Le Fort, Celui qui possède une force parfaite que rien ne peut affaiblir.",
+      "sens_athari": "Souvent associé à Al-'Azîz (l'Invincible) ou à Al-Matîn (le Très-Ferme), ce nom rappelle au croyant qu'aucune force terrestre ne peut rivaliser avec celle d'Allah. Il invite à chercher refuge auprès de Lui face à l'injustice et à la faiblesse humaine.",
+      "versets": [
+        "11:66",
+        "22:40"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-qahhar",
+      "arabe": "الْقَهَّار",
+      "transcription": "Al-Qahhâr",
+      "origine": "Coran",
+      "definition": "Le Dominateur absolu qui soumet tout être sans exception.",
+      "sens_athari": "Forme intensive d'Al-Qâhir, ce nom est fréquemment couplé à Al-Wâhid (l'Unique). Il souligne l'écrasante supériorité d'Allah sur les tyrans, les forces de la nature et même sur les faux dieux inventés par les humains, comme l'a rappelé Joseph en prison.",
+      "versets": [
+        "12:39",
+        "13:16"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-kabir",
+      "arabe": "الْكَبِير",
+      "transcription": "Al-Kabîr",
+      "origine": "Coran",
+      "definition": "Le Grand, Celui dont la grandeur surpasse toute chose.",
+      "sens_athari": "Ce nom est le fondement de la formule « Allâhu Akbar ». Il rappelle au croyant, notamment dans la prière ou l'épreuve, que tout ce qui est en dehors d'Allah est petit et insignifiant devant Sa majesté et Son autorité.",
+      "versets": [
+        "13:9",
+        "22:62"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-karim",
+      "arabe": "الْكَرِيم",
+      "transcription": "Al-Karîm",
+      "origine": "Coran",
+      "definition": "Le Généreux, le Noble, Celui qui donne abondamment sans attendre de retour.",
+      "sens_athari": "Contrairement à Al-Akram (qui marque la supériorité sur tout autre), Al-Karîm embrasse à la fois la largesse des dons, le pardon des fautes et la noblesse des actes. Il exhorte le serviteur à ne pas se laisser tromper par les bienfaits divins au point de désobéir à son Seigneur.",
+      "versets": [
+        "27:40",
+        "82:6"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-latif",
+      "arabe": "اللَّطِيف",
+      "transcription": "Al-Latîf",
+      "origine": "Coran",
+      "definition": "Le Subtil, Celui qui connaît les choses les plus fines et agit avec bienveillance envers Ses serviteurs.",
+      "sens_athari": "Ce nom réunit deux nuances précises : une science qui atteint les détails invisibles et une douceur qui conduit le croyant vers le bien par des chemins inattendus, comme l'a reconnu Joseph après ses épreuves. Il nourrit la sérénité face au destin.",
+      "versets": [
+        "6:103",
+        "12:100"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mumin",
+      "arabe": "الْمُؤْمِن",
+      "transcription": "Al-Mu'min",
+      "origine": "Coran",
+      "definition": "Celui qui accorde la sécurité et qui confirme la vérité de Ses messagers.",
+      "sens_athari": "Ce nom comporte deux sens majeurs : Il met Ses serviteurs à l'abri de toute injustice et apaise les cœurs des croyants face à la crainte, et Il atteste la véracité de Ses prophètes par les signes et les miracles qu'Il leur accorde.",
+      "versets": [
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mutaali",
+      "arabe": "الْمُتَعَالِي",
+      "transcription": "Al-Muta'âlî",
+      "origine": "Coran",
+      "definition": "Le Très-Élevé, au-dessus de tout ce que les créatures peuvent imaginer ou Lui associer.",
+      "sens_athari": "Proche d'Al-'Aliyy et d'Al-A'lâ, ce nom met un accent particulier sur la transcendance d'Allah face aux fausses attributions et aux insuffisances que les associateurs Lui prêtent. Il est élevé par Sa grandeur et Sa domination absolue.",
+      "versets": [
+        "13:9"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mutakabbir",
+      "arabe": "الْمُتَكَبِّر",
+      "transcription": "Al-Mutakabbir",
+      "origine": "Coran",
+      "definition": "Le Seul digne de grandeur et de fierté absolue.",
+      "sens_athari": "Chez l'être humain, l'orgueil est un défaut blâmable car il repose sur une supériorité illusoire. Chez Allah, c'est une qualité exclusive de perfection qui Lui appartient de droit, car Lui seul possède la souveraineté totale sur l'univers.",
+      "versets": [
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-matin",
+      "arabe": "الْمَتِين",
+      "transcription": "Al-Matîn",
+      "origine": "Coran",
+      "definition": "Le Très-Ferme, Celui dont la force est inébranlable.",
+      "sens_athari": "Ce nom complète Al-Qawiyy en précisant la nature de la force divine : là où Al-Qawiyy affirme la puissance en elle-même, Al-Matîn ajoute la solidité absolue et la fermeté sans faille. Aucune usure, aucune lassitude ni aucune opposition ne peut entamer la force d'Allah.",
+      "versets": [
+        "51:58"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mujib",
+      "arabe": "الْمُجِيب",
+      "transcription": "Al-Mujîb",
+      "origine": "Coran",
+      "definition": "Celui qui répond aux invocations de ceux qui L'appellent.",
+      "sens_athari": "Associé dans le Coran au nom Al-Qarîb (le Proche), ce nom rassure le croyant sur l'efficacité de la prière. La réponse d'Allah prend toujours la forme la plus sage : Il accorde ce qui est demandé, écarte un mal équivalent ou réserve une récompense plus grande dans l'au-delà.",
+      "versets": [
+        "11:61"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-majid",
+      "arabe": "الْمَجِيد",
+      "transcription": "Al-Majîd",
+      "origine": "Coran",
+      "definition": "Le Glorieux, Celui qui réunit la noblesse, la grandeur et la générosité suprêmes.",
+      "sens_athari": "Ce nom évoque l'étendue immense des attributs de perfection d'Allah ainsi que l'abondance de Ses dons envers la création. Alors qu'Al-'Azîm souligne la grandeur et Al-Karîm la générosité, Al-Majîd rassemble les deux dans une gloire éternelle qui appelle à la louange.",
+      "versets": [
+        "11:73",
+        "85:15"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-muhit",
+      "arabe": "الْمُحِيط",
+      "transcription": "Al-Muhît",
+      "origine": "Coran",
+      "definition": "Celui qui cerne et englobe toute chose par Sa science et Sa puissance.",
+      "sens_athari": "Ce nom enseigne que nul ne peut fuir le contrôle d'Allah ni se soustraire à Son décret. Il concerne à la fois la connaissance totale (rien ne Lui échappe) et la maîtrise absolue sur les ennemis de la vérité, dont les complots finissent toujours par se retourner contre eux.",
+      "versets": [
+        "4:126",
+        "41:54"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-musawwir",
+      "arabe": "الْمُصَوِّر",
+      "transcription": "Al-Musawwir",
+      "origine": "Coran",
+      "definition": "Le Formateur qui donne à chaque créature sa forme propre.",
+      "sens_athari": "Mentionné à la suite d'Al-Khâliq (Celui qui conçoit) et d'Al-Bâri' (Celui qui fait exister), ce nom marque l'étape finale de la création : façonner chaque être avec des traits distincts. Il invite le croyant à contempler l'harmonie de la création et à accepter avec gratitude la forme qu'Allah lui a donnée.",
+      "versets": [
+        "59:24"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-muqtadir",
+      "arabe": "الْمُقْتَدِر",
+      "transcription": "Al-Muqtadir",
+      "origine": "Coran",
+      "definition": "Le Tout-Puissant qui réalise parfaitement tout ce qu'Il veut.",
+      "sens_athari": "Plus fort dans sa forme qu'Al-Qâdir, ce nom insiste sur l'exécution effective et irrésistible du pouvoir divin. Tout ce qu'Allah décide s'accomplit sans le moindre obstacle, ce qui appelle le serviteur à craindre Son châtiment autant qu'à espérer Sa miséricorde.",
+      "versets": [
+        "18:45",
+        "54:42"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-muqit",
+      "arabe": "الْمُقِيت",
+      "transcription": "Al-Muqît",
+      "origine": "Coran",
+      "definition": "Le Pourvoyeur de nourriture et le Gardien de toute chose.",
+      "sens_athari": "Ce nom comporte une double nuance : Il crée la subsistance nécessaire à chaque être vivant et la lui fait parvenir avec précision, et Il surveille et maîtrise l'ensemble des actes humains. Il complète ainsi Ar-Razzâq en ajoutant la notion de mesure exacte et de surveillance.",
+      "versets": [
+        "4:85"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-malik",
+      "arabe": "الْمَلِك",
+      "transcription": "Al-Malik",
+      "origine": "Coran",
+      "definition": "Le Roi véritable qui gouverne toute la création.",
+      "sens_athari": "Ce nom affirme la souveraineté d'Allah sur les êtres : Il donne des ordres, établit des interdits, récompense et châtie en toute justice. Contrairement aux rois terrestres dont le pouvoir est temporaire et limité, la royauté d'Allah est absolue et s'étend sur ce bas monde comme sur l'au-delà.",
+      "versets": [
+        "20:114",
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-maliik",
+      "arabe": "الْمَلِيك",
+      "transcription": "Al-Malîk",
+      "origine": "Coran",
+      "definition": "Le Souverain suprême dont la royauté est immense, totale et éternelle.",
+      "sens_athari": "Ce nom renforce Al-Malik par une forme intensive. Alors qu'Al-Malik affirme le statut de Roi, Al-Malîk met l'accent sur l'étendue illimitée et la solidité de Sa souveraineté, particulièrement dans le contexte de l'au-delà où Il rassemble les pieux auprès de Lui.",
+      "versets": [
+        "54:55"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-mawla",
+      "arabe": "الْمَوْلَى",
+      "transcription": "Al-Mawlâ",
+      "origine": "Coran",
+      "definition": "Le Maître protecteur, l'Allié qui soutient et secourt les croyants.",
+      "sens_athari": "Souvent associé à An-Nasîr (le Secoureur), ce nom désigne l'alliance particulière qu'Allah accorde à ceux qui Lui obéissent : Il les prend sous Sa protection, dirige leurs affaires vers le bien et les défend contre leurs ennemis.",
+      "versets": [
+        "2:286",
+        "8:40"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-muhaymin",
+      "arabe": "الْمُهَيْمِن",
+      "transcription": "Al-Muhaymin",
+      "origine": "Coran",
+      "definition": "Le Vigilant suprême, le Témoin qui contrôle et préserve toute chose.",
+      "sens_athari": "Ce nom regroupe l'observation constante des actes de la création, le témoignage véridique et la préservation. Pour le croyant, il est à la fois une source de sérénité (Allah protège Sa religion et Ses serviteurs) et une invitation à surveiller ses propres intentions.",
+      "versets": [
+        "59:23"
+      ],
+      "source": null
+    },
+    {
+      "id": "an-nasir",
+      "arabe": "النَّصِير",
+      "transcription": "An-Nasîr",
+      "origine": "Coran",
+      "definition": "Le Secoureur, Celui qui accorde la victoire à qui Il veut.",
+      "sens_athari": "Couplé à Al-Mawlâ ou à Al-Walî, ce nom rappelle que les moyens matériels seuls ne garantissent jamais le succès. Celui qu'Allah secourt triomphe quelles que soient ses faiblesses, et celui qu'Il abandonne ne trouve aucun soutien véritable.",
+      "versets": [
+        "4:45",
+        "8:40"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wahid",
+      "arabe": "الْوَاحِد",
+      "transcription": "Al-Wâhid",
+      "origine": "Coran",
+      "definition": "L'Unique dans Son essence, Ses attributs et Son droit à l'adoration.",
+      "sens_athari": "Fréquemment associé à Al-Qahhâr, ce nom rejette toute forme d'associationnisme (shirk). Tandis qu'Al-Ahad insiste sur l'absence absolue de semblable ou de division, Al-Wâhid met en avant le fait qu'Il est le Seul créateur et le Seul digne d'être adoré.",
+      "versets": [
+        "2:163",
+        "12:39"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-warith",
+      "arabe": "الْوَارِث",
+      "transcription": "Al-Wârith",
+      "origine": "Coran",
+      "definition": "L'Héritier éternel à qui toute la création retourne.",
+      "sens_athari": "Lorsque tous les rois, les possesseurs et les créatures auront disparu, Allah seul demeurera et la possession entière des cieux et de la terre Lui reviendra. Ce nom rappelle au croyant que les biens de ce monde ne lui sont confiés que de manière provisoire.",
+      "versets": [
+        "15:23",
+        "21:89"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wasi",
+      "arabe": "الْوَاسِع",
+      "transcription": "Al-Wâsi'",
+      "origine": "Coran",
+      "definition": "L'Immense, Celui dont la science, la miséricorde et la générosité sont sans limite.",
+      "sens_athari": "Ce nom est souvent associé à Al-'Alîm (l'Omniscient) ou à Al-Hakîm (le Sage) pour montrer que la connaissance et la grâce d'Allah ne souffrent d'aucune restriction. Il encourage le croyant à ne jamais limiter ses espérances lorsqu'il invoque son Seigneur.",
+      "versets": [
+        "2:115",
+        "2:247"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wadud",
+      "arabe": "الْوَدُود",
+      "transcription": "Al-Wadûd",
+      "origine": "Coran",
+      "definition": "Le Tout-Affectueux, Celui qui aime Ses serviteurs pieux et qui est aimé d'eux.",
+      "sens_athari": "La racine arabe « wudd » désigne un amour pur, constant et qui se traduit par des bienfaits concrets. Ce nom est associé dans le Coran à Al-Ghafûr (le Pardonneur) et à Ar-Rahîm (le Très-Miséricordieux) : Allah ne se contente pas de pardonner au repentant, Il l'honore de Son affection.",
+      "versets": [
+        "11:90",
+        "85:14"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wakil",
+      "arabe": "الْوَكِيل",
+      "transcription": "Al-Wakîl",
+      "origine": "Coran",
+      "definition": "Le Garant, Celui à qui l'on confie ses affaires en toute confiance.",
+      "sens_athari": "Ce nom fonde le principe du « tawakkul » (la confiance en Allah). Le croyant fournit les efforts nécessaires puis remet le résultat entre les mains d'Al-Wakîl, convaincu qu'Allah gérera son affaire avec une science et une sagesse bien supérieures aux siennes.",
+      "versets": [
+        "3:173",
+        "4:81"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wali",
+      "arabe": "الْوَلِيّ",
+      "transcription": "Al-Waliyy",
+      "origine": "Coran",
+      "definition": "L'Allié proche et le Protecteur des croyants.",
+      "sens_athari": "Ce nom affirme deux types d'alliance : une alliance générale (Allah gère les affaires de toute la création par Sa seigneurie) et une alliance particulière réservée aux croyants sincères, qu'Il sort des ténèbres vers la lumière. Contrairement à Al-Mawlâ qui met l'accent sur le soutien face aux ennemis, Al-Waliyy souligne la proximité protectrice et l'amour bienveillant envers les pieux.",
+      "versets": [
+        "2:257",
+        "42:9"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-wahhab",
+      "arabe": "الْوَهَّاب",
+      "transcription": "Al-Wahhâb",
+      "origine": "Coran",
+      "definition": "Le Donateur généreux qui accorde Ses dons gratuitement et en abondance.",
+      "sens_athari": "La racine arabe « hiba » désigne un don fait sans contrepartie et sans intérêt en retour. La forme intensive Al-Wahhâb montre qu'Allah donne constamment — la foi, la sagesse, la descendance ou la subsistance — sans que Ses trésors ne diminuent. C'est pourquoi les gens doués de raison L'invoquent par ce nom pour demander la fermeté du cœur après la guidée.",
+      "versets": [
+        "3:8",
+        "38:9"
+      ],
+      "source": null
+    },
+    {
+      "id": "al-jamil",
+      "arabe": "الْجَمِيل",
+      "transcription": "Al-Jamîl",
+      "origine": "Sunna",
+      "definition": "Le Beau dans Son essence, Ses noms, Ses attributs et Ses actes.",
+      "sens_athari": "Enseigné par le Prophète ﷺ pour corriger une fausse compréhension de l'orgueil, ce nom affirme que la beauté absolue appartient à Allah et qu'Il aime la beauté chez Ses serviteurs (dans l'apparence propre et décente, mais surtout dans le comportement et la sincérité du cœur). Toute beauté visible dans l'univers n'est qu'un faible reflet de la perfection du Créateur.",
+      "versets": [],
+      "source": "Sahih Muslim (91)"
+    },
+    {
+      "id": "al-jawad",
+      "arabe": "الْجَوَاد",
+      "transcription": "Al-Jawâd",
+      "origine": "Sunna",
+      "definition": "Le Très-Généreux qui répand Ses faveurs sans compter.",
+      "sens_athari": "Ce nom met l'accent sur la largesse spontanée d'Allah envers Ses créatures. Alors qu'Al-Karîm englobe aussi la noblesse et le pardon, Al-Jawâd insiste sur l'abondance du don qui dépasse la demande. Il encourage le croyant à être lui-même généreux envers les pauvres et les proches.",
+      "versets": [],
+      "source": "Sahih al-Jami' (1744), authentifié par Al-Albani"
+    },
+    {
+      "id": "al-hakam",
+      "arabe": "الْحَكَم",
+      "transcription": "Al-Hakam",
+      "origine": "Sunna",
+      "definition": "Le Juge suprême qui tranche avec vérité et équité entre Ses créatures.",
+      "sens_athari": "Ce nom affirme qu'Allah seul détient l'autorité finale pour juger les différends, que ce soit par Sa législation dans ce monde ou par Son jugement au Jour de la Résurrection. Pour le croyant, cela implique d'accepter Ses lois avec soumission et de ne pas chercher de juge supérieur à Sa Parole.",
+      "versets": [
+        "6:114"
+      ],
+      "source": "Sunan Abi Dawud (4955), authentifié par Al-Albani"
+    },
+    {
+      "id": "al-hayiyy",
+      "arabe": "الْحَيِيّ",
+      "transcription": "Al-Hayiyy",
+      "origine": "Sunna",
+      "definition": "Le Pudique, Celui qui a une pudeur parfaite et généreuse envers Ses serviteurs.",
+      "sens_athari": "Ce nom ne doit pas être confondu avec Al-Hayy (Le Vivant). Al-Hayiyy se manifeste dans la générosité divine : le Prophète ﷺ enseigne qu'Allah a pudeur de renvoyer les mains vides d'un serviteur qui les lève vers Lui avec sincérité, ce qui encourage la persévérance dans l'invocation.",
+      "versets": [],
+      "source": "Sunan Abi Dawud (1488), authentifié par Al-Albani"
+    },
+    {
+      "id": "ar-rabb",
+      "arabe": "الرَّبّ",
+      "transcription": "Ar-Rabb",
+      "origine": "Sunna",
+      "definition": "Le Seigneur, le Créateur, le Possesseur et l'Éducateur absolu de toute la création.",
+      "sens_athari": "Ce nom englobe trois réalités : la création, la royauté absolue et la gestion de toute chose. Il désigne aussi l'éducation bienveillante d'Allah envers Ses serviteurs, à la fois générale (donner la subsistance et la santé à tous) et particulière (guider les cœurs des croyants vers la foi et la piété). C'est pourquoi les prophètes L'invoquent presque toujours par ce nom dans le Coran.",
+      "versets": [
+        "1:2",
+        "20:50"
+      ],
+      "source": "Sahih Muslim (479)"
+    },
+    {
+      "id": "ar-rafiq",
+      "arabe": "الرَّفِيق",
+      "transcription": "Ar-Rafîq",
+      "origine": "Sunna",
+      "definition": "Le Doux, Celui qui agit avec douceur et sans précipitation envers Ses créatures.",
+      "sens_athari": "Ce nom rappelle au croyant une règle fondamentale de la religion : Allah aime la douceur dans toutes les affaires et donne par elle ce qu'Il ne donne pas par la dureté. Il ne s'agit pas de faiblesse, mais d'une maîtrise apaisée et sage qui se reflète dans la progressivité de la révélation et dans le comportement du Prophète ﷺ.",
+      "versets": [],
+      "source": "Sahih Muslim (2593)"
+    },
+    {
+      "id": "as-subbuh",
+      "arabe": "السُّبُّوح",
+      "transcription": "As-Subbûh",
+      "origine": "Sunna",
+      "definition": "Le Très-Glorifié, l'Exalté, purifié de tout défaut et de toute imperfection.",
+      "sens_athari": "Souvent associé à Al-Quddûs dans les invocations prophétiques, ce nom insiste sur la transcendance d'Allah par rapport à tout ce qui ne convient pas à Sa majesté. Là où Al-Quddûs met l'accent sur la sainteté intrinsèque, As-Subbûh souligne le fait qu'Allah est glorifié par les anges et toute la création.",
+      "versets": [],
+      "source": "Sahih Muslim (487)"
+    },
+    {
+      "id": "as-sayyid",
+      "arabe": "السَّيِّد",
+      "transcription": "As-Sayyid",
+      "origine": "Sunna",
+      "definition": "Le Maître absolu à qui appartient toute la seigneurie.",
+      "sens_athari": "Lorsque des Compagnons ont appelé le Prophète ﷺ « notre maître » (sayyidunâ), il leur a répondu que le véritable Maître est Allah. Ce nom rappelle que toute autorité humaine reste relative et limitée, tandis qu'Allah détient la maîtrise totale sur les êtres et les événements.",
+      "versets": [],
+      "source": "Sunan Abi Dawud (4806), authentifié par Al-Albani"
+    },
+    {
+      "id": "ash-shafi",
+      "arabe": "الشَّافِي",
+      "transcription": "Ash-Shâfî",
+      "origine": "Sunna",
+      "definition": "Le Guérisseur, le Seul capable d'accorder la guérison véritable.",
+      "sens_athari": "Ce nom était au cœur de l'invocation prophétique pour les malades : il n'y a de guérison que la Sienne. Pour le croyant, cela ne supprime pas l'obligation de se soigner avec des remèdes licites, mais empêche le cœur de s'attacher aux médecins ou aux médicaments au lieu de s'en remettre à Celui qui rend les causes efficaces.",
+      "versets": [],
+      "source": "Sahih al-Bukhari (5675)"
+    },
+    {
+      "id": "at-tayyib",
+      "arabe": "الطَّيِّب",
+      "transcription": "At-Tayyib",
+      "origine": "Sunna",
+      "definition": "Le Bon, le Pur, exempt de tout défaut et qui n'accepte que ce qui est pur.",
+      "sens_athari": "Ce nom a une implication pratique directe pour le croyant : Allah rejette toute œuvre accomplie avec de l'ostentation ou financée par de l'argent illicite. Il incite donc à purifier à la fois son intention, ses paroles et la source de ses revenus pour que ses invocations soient exaucées.",
+      "versets": [],
+      "source": "Sahih Muslim (1015)"
+    },
+    {
+      "id": "al-qabid",
+      "arabe": "الْقَابِض",
+      "transcription": "Al-Qâbid",
+      "origine": "Sunna",
+      "definition": "Celui qui retient la subsistance, les âmes ou la miséricorde selon Sa sagesse.",
+      "sens_athari": "Ce nom ne doit jamais être cité seul pour invoquer Allah, mais toujours couplé à son opposé Al-Bâsit afin d'affirmer la perfection de l'équilibre divin. Il enseigne au croyant que la restriction matérielle ou l'épreuve n'est ni un hasard ni une injustice, mais une mesure décidée avec sagesse.",
+      "versets": [],
+      "source": "Sunan Abi Dawud (3451), authentifié par Al-Albani"
+    },
+    {
+      "id": "al-basit",
+      "arabe": "الْبَاسِط",
+      "transcription": "Al-Bâsit",
+      "origine": "Sunna",
+      "definition": "Celui qui étend largement Sa subsistance, Sa miséricorde et Ses bienfaits.",
+      "sens_athari": "Inséparable d'Al-Qâbid, ce nom affirme qu'Allah seul élargit les provisions, ouvre les cœurs à la sérénité et répand l'abondance sur qui Il veut. Il préserve le croyant de la cupidité comme du désespoir face aux fluctuations des biens terrestres.",
+      "versets": [],
+      "source": "Sunan Abi Dawud (3451), authentifié par Al-Albani"
+    },
+    {
+      "id": "al-muqaddim",
+      "arabe": "الْمُقَدِّم",
+      "transcription": "Al-Muqaddim",
+      "origine": "Sunna",
+      "definition": "Celui qui avance et élève ce qu'Il veut selon Sa sagesse.",
+      "sens_athari": "Toujours associé à Al-Mu'akhkhir dans les invocations prophétiques de la prière nocturne, ce nom concerne à la fois l'ordre cosmique (les échéances) et le rang spirituel (avancer qui Il veut vers la foi et la piété). Il apprend au croyant que sa réussite dépend avant tout du soutien d'Allah.",
+      "versets": [],
+      "source": "Sahih Muslim (771)"
+    },
+    {
+      "id": "al-muakhkhir",
+      "arabe": "الْمُؤَخِّر",
+      "transcription": "Al-Mu'akhkhir",
+      "origine": "Sunna",
+      "definition": "Celui qui retarde et abaisse ce qu'Il veut selon Sa sagesse.",
+      "sens_athari": "En couple avec Al-Muqaddim, ce nom rappelle que nul ne peut hâter ce qu'Allah a choisi de retarder, ni retarder ce qu'Il a décrété d'avancer. Pour le croyant, il nourrit la patience face aux délais et l'humilité face à sa propre condition.",
+      "versets": [],
+      "source": "Sahih Muslim (771)"
+    },
+    {
+      "id": "al-muhsin",
+      "arabe": "الْمُحْسِن",
+      "transcription": "Al-Muhsin",
+      "origine": "Sunna",
+      "definition": "Le Bienfaisant par excellence qui excelle en toute chose qu'Il crée.",
+      "sens_athari": "Ce nom affirme à la fois la perfection de l'œuvre divine et la bonté constante envers les créatures. Il inspire au musulman le degré de l'ihsân (exceller dans son adoration et faire le bien autour de lui), car Allah aime ceux qui recherchent l'excellence en toute chose.",
+      "versets": [],
+      "source": "Sahih al-Jami' (1824)"
+    },
+    {
+      "id": "al-muti",
+      "arabe": "الْمُعْطِي",
+      "transcription": "Al-Mu'tî",
+      "origine": "Sunna",
+      "definition": "Le Donateur qui accorde à chaque créature ce qu'Il veut.",
+      "sens_athari": "Mentionné dans le hadith sur le bienfait de la compréhension de la religion, ce nom rappelle qu'Allah est la source véritable de tout don, en particulier la science utile et la guidée. Le Prophète ﷺ souligne ainsi son rôle de simple transmetteur, tandis qu'Allah seul accorde réellement.",
+      "versets": [],
+      "source": "Sahih al-Bukhari (71)"
+    },
+    {
+      "id": "al-mannan",
+      "arabe": "الْمَنَّان",
+      "transcription": "Al-Mannân",
+      "origine": "Sunna",
+      "definition": "Le Grand Bienfaiteur qui accorde Ses faveurs avant même qu'on ne les Lui demande.",
+      "sens_athari": "À la différence du don humain qui s'accompagne parfois de reproches ou d'attente de reconnaissance, la générosité d'Allah est totalement désintéressée. Ce nom rappelle au serviteur qu'il est redevable envers son Seigneur dès sa naissance, bien avant d'avoir accompli la moindre bonne œuvre.",
+      "versets": [],
+      "source": "Sunan Abi Dawud (1495), authentifié par Al-Albani"
+    },
+    {
+      "id": "al-witr",
+      "arabe": "الْوِتْر",
+      "transcription": "Al-Witr",
+      "origine": "Sunna",
+      "definition": "L'Impair, l'Unique qui n'a aucun associé ni semblable.",
+      "sens_athari": "Alors que les créatures vont généralement par paires ou en nombre, Allah est impair dans Son unicité absolue. Ce nom explique pourquoi Allah aime le nombre impair dans certains actes d'adoration, notamment la prière de clôture de la nuit (al-witr), invitant ainsi le croyant à harmoniser sa pratique avec Sa révélation.",
+      "versets": [],
+      "source": "Sahih al-Bukhari (6410)"
+    }
+  ],
+  "attributs": [
+    {
+      "id": "al-wajh",
+      "arabe": "الْوَجْه",
+      "transcription": "Al-Wajh",
+      "libelle": "Le Visage",
+      "definition": "Le Visage d'Allah, attribut d'essence affirmé pour Lui dans le Coran et la Sunna.",
+      "sens_athari": "Dans le Coran, le Visage est souvent lié à la sincérité de l'adoration : le croyant accomplit ses œuvres en recherchant le Visage d'Allah. Les salaf rejettent son interprétation par « la récompense » ou « la direction », car le texte le présente comme ce qui demeure alors que toute la création périt.",
+      "versets": [
+        "28:88",
+        "55:27"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-yadayn",
+      "arabe": "الْيَدَان",
+      "transcription": "Al-Yadân",
+      "libelle": "Les Deux Mains",
+      "definition": "Les Deux Mains d'Allah, attribut d'essence affirmé dans le Coran et la Sunna.",
+      "sens_athari": "Le fait qu'Allah ait créé Adam de Ses deux Mains marque l'honneur particulier accordé à l'être humain face à Iblis. Les textes distinguent également le don généreux et la saisie ferme. Contrairement à l'interprétation qui les réduit à « la puissance » ou « au bienfait », le duel grammatical confirme l'existence de deux Mains distinctes.",
+      "versets": [
+        "5:64",
+        "38:75"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-aynayn",
+      "arabe": "الْعَيْنَان",
+      "transcription": "Al-'Aynân",
+      "libelle": "Les Deux Yeux",
+      "definition": "Les Deux Yeux d'Allah, attribut d'essence affirmé dans le Coran et la Sunna.",
+      "sens_athari": "Cet attribut s'ajoute à la simple connaissance : il rassure les prophètes, comme Noé et Moïse, en leur montrant qu'Allah veille directement sur eux. Il est aussi lié à la vue parfaite, rappelée par le Prophète ﷺ pour distinguer le Seigneur du Faux Messie qui, lui, est borgne.",
+      "versets": [
+        "11:37",
+        "52:48"
+      ],
+      "sunna": false,
+      "source": "Sahih al-Bukhari (7127)"
+    },
+    {
+      "id": "al-istiwa",
+      "arabe": "الِاسْتِوَاء",
+      "transcription": "Al-Istiwâ'",
+      "libelle": "L'établissement au-dessus du Trône",
+      "definition": "L'élévation et l'établissement d'Allah au-dessus de Son Trône (al-'Arsh).",
+      "sens_athari": "Contrairement à l'élévation générale (al-'uluww) qui est un attribut d'essence permanent, l'istiwa' est un attribut d'action lié à la volonté d'Allah après la création des cieux et de la terre. L'imam Malik a posé la règle d'or des salaf : le sens linguistique d'élévation est connu, la manière est inconnue, y croire est obligatoire et interroger sur son comment est une innovation.",
+      "versets": [
+        "7:54",
+        "20:5"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "an-nuzul",
+      "arabe": "النُّزُول",
+      "transcription": "An-Nuzûl",
+      "libelle": "La Descente",
+      "definition": "La descente d'Allah au ciel le plus bas durant le dernier tiers de chaque nuit.",
+      "sens_athari": "Ce moment précis de la nuit est une invitation directe au repentir, au pardon et à l'invocation. Cette descente ne vide pas le Trône et n'implique aucune diminution de la grandeur divine, car Allah reste élevé au-dessus de toute Sa création.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (1145)"
+    },
+    {
+      "id": "al-maji",
+      "arabe": "الْمَجِيء",
+      "transcription": "Al-Majî' / Al-Ityân",
+      "libelle": "La Venue",
+      "definition": "La venue d'Allah au Jour du Jugement pour trancher entre Ses serviteurs.",
+      "sens_athari": "Cet attribut d'action inspire au croyant la crainte révérencielle du Jour de la Résurrection, lorsque la terre sera nivelée et que les anges se tiendront en rangs. Les salaf le distinguent de la venue de Son ordre ou de Son châtiment, car le texte attribue l'acte directement à Allah Lui-même.",
+      "versets": [
+        "2:210",
+        "89:22"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-kalam",
+      "arabe": "الْكَلَام",
+      "transcription": "Al-Kalâm",
+      "libelle": "La Parole",
+      "definition": "La Parole d'Allah, par laquelle Il s'exprime quand Il veut et comme Il veut.",
+      "sens_athari": "C'est un attribut à la fois d'essence (Allah a toujours la capacité de parler) et d'action (Il parle selon Sa volonté, comme lorsqu'Il a adressé la parole à Moïse). Le Coran est la Parole incréée d'Allah, transmise avec des lettres et une voix entendue par Gabriel puis par le Prophète ﷺ.",
+      "versets": [
+        "4:164",
+        "7:143"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-mahabba",
+      "arabe": "الْمَحَبَّة",
+      "transcription": "Al-Mahabba",
+      "libelle": "L'Amour",
+      "definition": "L'amour d'Allah envers Ses serviteurs obéissants et les actes qu'Il agrée.",
+      "sens_athari": "Alors que la miséricorde (rahma) peut englober toute la création ici-bas, l'amour (mahabba) est réservé aux qualités et aux personnes que le Coran précise : ceux qui se repentent, se purifient, patientent ou suivent le Prophète ﷺ. Pour le croyant, l'amour d'Allah est un but qui se mérite par l'obéissance sincère et le suivi de la Sunna.",
+      "versets": [
+        "2:195",
+        "3:31"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "ar-rida",
+      "arabe": "الرِّضَا",
+      "transcription": "Ar-Ridâ",
+      "libelle": "L'Agrément",
+      "definition": "La satisfaction et l'agrément d'Allah envers Ses serviteurs fidèles.",
+      "sens_athari": "L'agrément va plus loin que le simple amour : il couronne les œuvres acceptées et constitue la plus grande récompense des gens du Paradis, supérieure même aux délices matériels. Le croyant le recherche en accomplissant les obligations et en s'éloignant des péchés.",
+      "versets": [
+        "5:119",
+        "9:72"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-ghadab",
+      "arabe": "الْغَضَب",
+      "transcription": "Al-Ghadab",
+      "libelle": "La Colère",
+      "definition": "La colère d'Allah contre ceux qui Le renient et Lui désobéissent.",
+      "sens_athari": "La colère d'Allah s'oppose à Son agrément et précède le châtiment, sans jamais se confondre avec lui. Elle est tempérée par la sagesse et la justice divine, et le Prophète ﷺ rappelle dans un hadith authentique que la miséricorde d'Allah l'emporte sur Sa colère.",
+      "versets": [
+        "1:7",
+        "4:93"
+      ],
+      "sunna": false,
+      "source": "Sahih al-Bukhari (3194)"
+    },
+    {
+      "id": "al-karh",
+      "arabe": "الْكَرْه",
+      "transcription": "Al-Karh / Al-Maqt",
+      "libelle": "La Détestation",
+      "definition": "Le fait qu'Allah déteste la mécréance, l'hypocrisie et les mauvais actes.",
+      "sens_athari": "Cet attribut montre qu'Allah ne met pas sur le même plan la vérité et le mensonge, même s'Il permet l'existence du mal dans Sa volonté universelle. Il met particulièrement en garde contre l'hypocrisie, comme le fait de tenir de beaux discours sans les appliquer dans ses actes.",
+      "versets": [
+        "9:46",
+        "61:3"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-irada",
+      "arabe": "الْإِرَادَة",
+      "transcription": "Al-Irâda",
+      "libelle": "La Volonté",
+      "definition": "La volonté d'Allah, divisée en volonté universelle et volonté religieuse.",
+      "sens_athari": "La volonté universelle (kawniyya) concerne tout ce qui existe, aimé d'Allah ou non, et s'accomplit inévitablement. La volonté religieuse (shar'iyya) concerne ce qu'Allah aime et ordonne, comme la foi et la prière, mais que le serviteur reste libre d'accomplir ou de désobéir. Confondre les deux mène à justifier le péché par le destin.",
+      "versets": [
+        "2:185",
+        "36:82"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-uluw",
+      "arabe": "الْعُلُوّ",
+      "transcription": "Al-'Uluww",
+      "libelle": "L'Élévation",
+      "definition": "L'élévation absolue d'Allah au-dessus des cieux et de toute la création.",
+      "sens_athari": "Contrairement à l'istiwa' qui concerne spécifiquement le Trône après la création, l'élévation (al-'uluww) est une qualité permanente de l'essence d'Allah. Elle se décline sur trois plans : l'élévation de l'essence (au-dessus des cieux), celle du rang (aucun défaut) et celle de la domination (tout Lui est soumis).",
+      "versets": [
+        "16:50",
+        "67:16"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-maiyya",
+      "arabe": "الْمَعِيَّة",
+      "transcription": "Al-Ma'iyya",
+      "libelle": "L'Accompagnement",
+      "definition": "Le fait qu'Allah est avec Ses créatures par Sa science, et avec les croyants par Son secours.",
+      "sens_athari": "Les textes distinguent l'accompagnement général (Il sait tout ce que font les humains où qu'ils soient) et l'accompagnement particulier réservé aux pieux et aux prophètes (Il les protège, les guide et les fait triompher). Cela n'annule jamais Son élévation au-dessus du Trône.",
+      "versets": [
+        "20:46",
+        "57:4"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-makr",
+      "arabe": "الْمَكْر",
+      "transcription": "Al-Makr / Al-Kayd",
+      "libelle": "La Ruse divine",
+      "definition": "La réplique juste d'Allah qui déjoue les complots des mécréants et des ennemis des prophètes.",
+      "sens_athari": "Cet attribut n'est jamais affirmé de manière absolue ni compté parmi les noms d'Allah : il n'est mentionné qu'en réponse à la ruse des ennemis de la vérité. Il rassure les croyants persécutés en leur rappelant qu'Allah maîtrise toujours la situation et retourne les pièges contre leurs auteurs.",
+      "versets": [
+        "3:54",
+        "8:30"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "as-saq",
+      "arabe": "السَّاق",
+      "transcription": "As-Sâq",
+      "libelle": "La Jambe / le Tibia",
+      "definition": "Attribut affirmé pour Allah lors de l'événement du Jour de la Résurrection.",
+      "sens_athari": "Au Jour du Jugement, lorsque les gens seront appelés à se prosterner, cet événement distinguera les croyants sincères des hypocrites : seuls ceux qui adoraient Allah avec sincérité pourront se prosterner, tandis que le dos des hypocrites restera rigide.",
+      "versets": [
+        "68:42"
+      ],
+      "sunna": false,
+      "source": "Sahih al-Bukhari (4919)"
+    },
+    {
+      "id": "al-qadam",
+      "arabe": "الْقَدَم",
+      "transcription": "Al-Qadam / Ar-Rijl",
+      "libelle": "Le Pied",
+      "definition": "Attribut affirmé pour Allah dans la Sunna concernant le remplissage de l'Enfer.",
+      "sens_athari": "Ce récit prophétique illustre la promesse d'Allah de remplir l'Enfer sans jamais commettre d'injustice envers qui que ce soit, tout en soulignant la différence entre l'Enfer qui ne cesse de réclamer davantage et le Paradis pour lequel Allah crée de nouveaux habitants par Sa grâce.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (4848)"
+    },
+    {
+      "id": "al-asabi",
+      "arabe": "الْأَصَابِع",
+      "transcription": "Al-Asâbi'",
+      "libelle": "Les Doigts",
+      "definition": "Attribut affirmé pour Allah dans la Sunna à propos du retournement des cœurs humains.",
+      "sens_athari": "Cet enseignement pousse le croyant à l'humilité et à la vigilance constante : nul ne doit se croire à l'abri de l'égarement par ses propres forces, et il doit multiplier l'invocation prophétique demandant à Allah de raffermir son cœur sur la religion.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih Muslim (2654)"
+    },
+    {
+      "id": "al-farah",
+      "arabe": "الْفَرَح",
+      "transcription": "Al-Farah",
+      "libelle": "La Joie",
+      "definition": "La joie d'Allah face au repentir sincère de Son serviteur.",
+      "sens_athari": "Cette image prophétique du voyageur retrouvant sa monture et ses provisions dans le désert n'a pas pour but de comparer Allah à un humain, mais de faire comprendre au pécheur à quel point Allah aime le repentir et accueille celui qui revient vers Lui.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih Muslim (2747)"
+    },
+    {
+      "id": "ad-dahik",
+      "arabe": "الضَّحِك",
+      "transcription": "Ad-Dahik",
+      "libelle": "Le Rire",
+      "definition": "Le rire d'Allah, attribut d'action affirmé dans la Sunna.",
+      "sens_athari": "Contrairement à la simple satisfaction intérieure (ar-ridâ), cet attribut est lié à des situations particulières de bravoure, de générosité ou de miséricorde étonnante, comme lorsque deux anciens ennemis entrent ensemble au Paradis après la mort.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (2826)"
+    },
+    {
+      "id": "an-nafs",
+      "arabe": "النَّفْس",
+      "transcription": "An-Nafs",
+      "libelle": "L'Être même d'Allah",
+      "definition": "Terme coranique désignant Allah Lui-même, c'est-à-dire Son Être.",
+      "sens_athari": "Selon l'explication d'Ibn Taymiyya, lorsque le Coran emploie le mot « nafs » à propos d'Allah (comme lorsqu'Il s'est prescrit la miséricorde à Lui-même ou qu'Il a choisi Moïse pour Lui-même), il désigne l'Être même d'Allah, et non un attribut distinct qui s'ajouterait à Lui. Cela met fin à toute confusion avec l'âme créée des êtres humains.",
+      "versets": [
+        "6:54",
+        "20:41"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-ghira",
+      "arabe": "الْغَيْرَة",
+      "transcription": "Al-Ghayra",
+      "libelle": "La Jalousie / le Zèle sacré",
+      "definition": "La jalousie parfaite d'Allah lorsque Ses interdits sont transgressés.",
+      "sens_athari": "Ce hadith enseigne qu'Allah aime la pureté et la pudeur, ce qui explique pourquoi Il a interdit les turpitudes apparentes comme cachées. Pour le croyant, connaître cet attribut renforce le respect des limites sacrées et éloigne des péchés secrets autant que des péchés publics.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (5220)"
+    },
+    {
+      "id": "al-ajab",
+      "arabe": "الْعَجَب",
+      "transcription": "Al-'Ajab",
+      "libelle": "L'Étonnement divin",
+      "definition": "L'étonnement d'Allah face à des actes remarquables de Ses serviteurs ou face au désespoir des humains.",
+      "sens_athari": "Chez l'être humain, l'étonnement naît de l'ignorance ou de la surprise ; chez Allah, il s'accompagne d'une science totale qui englobe le passé et le futur. Il exprime une appréciation particulière de la sincérité d'un serviteur ou une mise en garde face à l'entêtement des incrédules.",
+      "versets": [],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (3798)"
+    },
+    {
+      "id": "an-nida",
+      "arabe": "النِّدَاء",
+      "transcription": "An-Nidâ'",
+      "libelle": "L'Appel / l'Interpellation",
+      "definition": "L'acte par lequel Allah appelle Ses prophètes, Ses anges ou les gens au Jour du Jugement.",
+      "sens_athari": "Lié à la Parole d'Allah, cet attribut s'est manifesté lorsqu'Il a appelé Moïse dans la vallée bénie et lorsqu'Il appellera Adam au Jour de la Résurrection. Il rappelle au croyant que la relation entre le Seigneur et Son serviteur est vivante et directe.",
+      "versets": [
+        "19:52",
+        "28:30"
+      ],
+      "sunna": true,
+      "source": "Sahih al-Bukhari (3348)"
+    },
+    {
+      "id": "an-nur",
+      "arabe": "النُّور",
+      "transcription": "An-Nûr",
+      "libelle": "La Lumière",
+      "definition": "La Lumière des cieux et de la terre, par laquelle Allah guide les cœurs des croyants vers la vérité.",
+      "sens_athari": "Les salaf distinguent la lumière incréée d'Allah (et de Son voile) de la lumière physique créée comme celle du soleil. Ce terme rappelle que toute guidée spirituelle vient de Lui, et qu'un cœur privé de Sa révélation reste dans l'obscurité.",
+      "versets": [
+        "24:35"
+      ],
+      "sunna": true,
+      "source": "Sahih Muslim (179)"
+    },
+    {
+      "id": "al-kibriya",
+      "arabe": "الْكِبْرِيَاء",
+      "transcription": "Al-Kibriyâ'",
+      "libelle": "La Grandeur suprême",
+      "definition": "La grandeur absolue et la souveraineté exclusive qui appartiennent à Allah.",
+      "sens_athari": "Ce hadith qudsi trace une limite claire entre le Créateur et la créature : la fierté et la grandeur absolue sont le droit exclusif d'Allah. Tout être humain qui cherche à s'attribuer une part de cette grandeur s'expose à la colère divine et à l'humiliation.",
+      "versets": [
+        "45:37"
+      ],
+      "sunna": true,
+      "source": "Sahih Muslim (2620)"
+    },
+    {
+      "id": "al-adl",
+      "arabe": "الْعَدْل",
+      "transcription": "Al-'Adl",
+      "libelle": "La Justice absolue",
+      "definition": "La justice parfaite d'Allah qui ne commet jamais la moindre injustice.",
+      "sens_athari": "Allah a Lui-même interdit l'injustice dans un hadith qudsi authentique. Son équité garantit que toute bonne œuvre est récompensée au minimum au décuple, tandis qu'une mauvaise action n'est rétribuée qu'à sa juste mesure ou pardonnée par Sa grâce.",
+      "versets": [
+        "4:40",
+        "41:46"
+      ],
+      "sunna": true,
+      "source": "Sahih Muslim (2577)"
+    },
+    {
+      "id": "al-itqan",
+      "arabe": "الْإِتْقَان",
+      "transcription": "Al-Itqân",
+      "libelle": "La Perfection dans l'œuvre",
+      "definition": "Le fait qu'Allah accomplit et façonne toute chose dans Sa création avec une exactitude absolue.",
+      "sens_athari": "Le Coran souligne qu'il n'existe aucune fissure, aucun défaut ni aucun hasard dans l'ordre des cieux et de la terre. Cet attribut renforce la certitude dans la science infinie du Créateur et invite le croyant à la méditation sur la nature comme preuve de Son unicité.",
+      "versets": [
+        "27:88",
+        "67:3"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-istihza",
+      "arabe": "الِاسْتِهْزَاء",
+      "transcription": "Al-Istihzâ'",
+      "libelle": "La Raillerie en réplique",
+      "definition": "Le fait qu'Allah retourne la moquerie contre les hypocrites et les railleurs en les punissant de façon humiliante.",
+      "sens_athari": "Tout comme al-makr (la ruse), cet attribut d'action n'est jamais affirmé de manière absolue ni compté parmi les noms d'Allah : il est restreint à la réplique juste contre ceux qui se moquent des prophètes et de la révélation. Il avertit les hypocrites qu'ils ne peuvent jamais tromper leur Seigneur.",
+      "versets": [
+        "2:15",
+        "9:79"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "at-tadbir",
+      "arabe": "التَّدْبِير",
+      "transcription": "At-Tadbîr",
+      "libelle": "La Gestion / la Gérance de l'univers",
+      "definition": "L'acte continu par lequel Allah administre, organise et dirige l'ensemble de la création du ciel jusqu'à la terre.",
+      "sens_athari": "Cet attribut d'action montre qu'Allah n'a pas abandonné l'univers à lui-même après l'avoir créé. La course des astres, la pluie, la vie, la mort et la subsistance obéissent à une direction constante et sage, ce qui nourrit la sérénité du croyant face aux bouleversements de ce monde.",
+      "versets": [
+        "10:3",
+        "32:5"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-ihya-wal-imata",
+      "arabe": "الْإِحْيَاء وَالْإِمَاتَة",
+      "transcription": "Al-Ihyâ' wal-Imâta",
+      "libelle": "Donner la vie et donner la mort",
+      "definition": "Le pouvoir exclusif d'Allah de faire vivre les êtres et de reprendre leur âme à l'échéance fixée.",
+      "sens_athari": "C'est l'un des arguments majeurs utilisés par le prophète Abraham face à l'arrogance de Nemrod : seul le Créateur maîtrise réellement la vie et la mort, tant dans ce bas monde que lors de la Résurrection. Cet attribut appelle le croyant à se préparer à la rencontre de son Seigneur sans craindre les tyrans.",
+      "versets": [
+        "2:258",
+        "53:44"
+      ],
+      "sunna": false,
+      "source": null
+    },
+    {
+      "id": "al-hidayah",
+      "arabe": "الْهِدَايَة",
+      "transcription": "Al-Hidâya",
+      "libelle": "La Guidée",
+      "definition": "L'acte par lequel Allah montre la vérité aux créatures et ouvre le cœur de qui Il veut à la foi.",
+      "sens_athari": "Les salaf distinguent deux formes de guidée : la guidée de l'explication (transmettre le message clair, accessible à tous et accomplie par les prophètes) et la guidée de la réussite (tawfîq, réservée à Allah seul, qui consiste à ouvrir le cœur à l'islam). C'est pourquoi le croyant implore cette guidée à chaque unité de prière.",
+      "versets": [
+        "28:56",
+        "39:23"
+      ],
+      "sunna": false,
+      "source": null
+    }
+  ]
+}

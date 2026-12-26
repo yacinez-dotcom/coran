@@ -1,0 +1,2415 @@
+{
+ "periodes": [
+  {
+   "code": "ORIGINES",
+   "titre": "Les premiers temps",
+   "dates": "D'Âdam aux peuples de Hûd et de Sâlih",
+   "fiches": [
+    {
+     "id": "adam-creation",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Âdam (Adam)",
+     "lieu": "Le Ciel",
+     "titre": "La création d'Âdam",
+     "resume": "Allah crée Âdam, lui apprend les noms des choses et ordonne aux anges de se prosterner. Iblîs refuse par orgueil.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Façonné de terre, honoré devant les anges",
+       "texte": "Allah annonce aux anges qu'Il va établir sur la terre une créature qui s'y succédera. Il crée Âdam d'argile, de Ses deux Mains, et souffle en lui de l'esprit qu'Il a créé. Il lui apprend les noms de toutes les choses, que les anges ne connaissent pas.\n\nAllah leur ordonne de se prosterner devant Âdam, en signe de respect. Tous obéissent, sauf Iblîs, qui se croit meilleur parce qu'il est créé de feu. Il est chassé et promet d'égarer les hommes.",
+       "source": "Coran (2:30-34, 7:11-18 et 38:71-85)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Tous issus de la même terre",
+       "texte": "Le Prophète ﷺ dit qu'Allah a créé Âdam d'une poignée prise dans toute la terre. C'est pourquoi ses descendants ont des couleurs et des caractères différents. Il dit aussi qu'Âdam mesurait soixante coudées. Sa première parole aux anges fut « que la paix soit sur vous », et ce salut est resté celui de ses descendants.",
+       "source": "Sunan Abî Dâwûd (4693) et At-Tirmidhi (2955), d'après Abû Mûsâ, hadith authentique ; Sahih al-Bukhari (3326) et Sahih Muslim (2841), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Les hommes ont une seule origine : aucun ne peut se dire supérieur par sa naissance. C'est justement l'erreur d'Iblîs, qui s'est jugé meilleur par sa matière.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 30,
+       "fin": 34,
+       "lien": "RACONTE",
+       "texte": "L'annonce aux anges, les noms enseignés à Âdam et la prosternation."
+      },
+      {
+       "sourate": 7,
+       "debut": 11,
+       "fin": 18,
+       "lien": "RACONTE",
+       "texte": "Le refus d'Iblîs et sa menace contre les hommes."
+      },
+      {
+       "sourate": 38,
+       "debut": 71,
+       "fin": 85,
+       "lien": "RACONTE",
+       "texte": "Le même récit, avec l'orgueil d'Iblîs au centre."
+      },
+      {
+       "sourate": 15,
+       "debut": 26,
+       "fin": 43,
+       "lien": "RACONTE",
+       "texte": "La création de l'homme à partir d'argile et celle des djinns à partir de feu."
+      },
+      {
+       "sourate": 3,
+       "debut": 59,
+       "fin": 59,
+       "lien": "EVOQUE",
+       "texte": "'Îsâ, né sans père, est comparé à Âdam, créé sans père ni mère."
+      }
+     ]
+    },
+    {
+     "id": "adam-paradis",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Âdam et Hawwâ' (Ève)",
+     "lieu": "Le Paradis, puis la terre",
+     "titre": "L'arbre interdit et le repentir",
+     "resume": "Âdam et son épouse mangent de l'arbre interdit. Ils reconnaissent leur faute, et Allah leur pardonne.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La faute, puis le pardon",
+       "texte": "Âdam et son épouse vivent au Paradis et mangent de tout, sauf d'un arbre. Satan leur jure qu'il les conseille pour leur bien et leur promet l'éternité. Ils en mangent tous les deux. Le Coran ne rejette pas la faute sur la femme.\n\nIls demandent aussitôt pardon : ils se sont fait du tort à eux-mêmes. Allah accepte leur repentir et les fait descendre sur terre. Celui qui suivra Sa guidée ne s'égarera pas.",
+       "source": "Coran (2:35-39, 7:19-25 et 20:115-123)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La discussion entre Âdam et Mûsâ",
+       "texte": "Le Prophète ﷺ rapporte que Mûsâ reprocha à Âdam d'avoir fait sortir les hommes du Paradis. Âdam lui répondit que cela était écrit avant même sa création. Âdam l'emporta. Ibn Kathir explique qu'on ne peut pas s'appuyer sur ce hadith pour excuser ses péchés : Mûsâ parlait d'un malheur, et Âdam s'était déjà repenti.",
+       "source": "Sahih al-Bukhari (3409 et 6614) et Sahih Muslim (2652), d'après Abû Hurayra ; Les Histoires des prophètes (Ibn Kathir), « La création d'Adam »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Quel arbre, et où sont-ils descendus ?",
+       "texte": "Il est rapporté que l'arbre était une vigne, du blé ou un figuier. On dit aussi qu'Âdam descendit en Inde, ou près de La Mecque. Ibn Kathir cite ces avis, mais remarque que si le nom de l'arbre était utile, Allah l'aurait donné. Pour la plupart des savants, le jardin était bien le Paradis du Ciel.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « La création d'Adam »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Iblîs et Âdam ont tous deux désobéi. Le premier s'est justifié, le second a demandé pardon : toute la différence est là.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 35,
+       "fin": 39,
+       "lien": "RACONTE",
+       "texte": "Le séjour au Paradis, la faute, le repentir et la descente sur terre."
+      },
+      {
+       "sourate": 7,
+       "debut": 19,
+       "fin": 25,
+       "lien": "RACONTE",
+       "texte": "Le serment trompeur de Satan et l'invocation d'Âdam et de son épouse."
+      },
+      {
+       "sourate": 20,
+       "debut": 115,
+       "fin": 123,
+       "lien": "RACONTE",
+       "texte": "L'oubli d'Âdam et le pardon d'Allah."
+      },
+      {
+       "sourate": 7,
+       "debut": 172,
+       "fin": 172,
+       "lien": "EVOQUE",
+       "texte": "Allah fait témoigner les descendants d'Âdam qu'Il est leur Seigneur."
+      }
+     ]
+    },
+    {
+     "id": "fils-adam",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Âdam et ses fils",
+     "lieu": "La terre",
+     "titre": "Le premier meurtre",
+     "resume": "Jaloux d'une offrande acceptée, un fils d'Âdam tue son frère. Un corbeau lui apprend à l'enterrer.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Deux offrandes, un crime",
+       "texte": "Les deux fils d'Âdam présentent une offrande. Allah accepte l'une et pas l'autre. Le frère jaloux menace de tuer. L'autre répond qu'Allah n'accepte que de ceux qui Le craignent, et qu'il ne lèvera pas la main sur lui.\n\nIl est tué. Allah envoie alors un corbeau gratter la terre, pour montrer au meurtrier comment enterrer son frère. Il est rempli de regrets.",
+       "source": "Coran (5:27-31)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Une part dans chaque meurtre",
+       "texte": "Le Prophète ﷺ dit qu'aucun être humain n'est tué injustement sans que le premier fils d'Âdam en porte une part, car il fut le premier à tuer.",
+       "source": "Sahih al-Bukhari (3335) et Sahih Muslim (1677), d'après Ibn Mas'ûd"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Qâbîl et Hâbîl",
+       "texte": "Il est rapporté que le meurtrier s'appelait Qâbîl (Caïn) et la victime Hâbîl (Abel), et qu'ils se disputaient un mariage. Ni ces noms ni cette raison ne figurent dans le Coran.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire des fils d'Adam »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le premier crime naît de la jalousie, pas du besoin. Celui qui ouvre une mauvaise voie porte une part de ce que font ceux qui la suivent.",
+     "coran": [
+      {
+       "sourate": 5,
+       "debut": 27,
+       "fin": 31,
+       "lien": "RACONTE",
+       "texte": "Le récit complet des deux fils d'Âdam."
+      },
+      {
+       "sourate": 5,
+       "debut": 32,
+       "fin": 32,
+       "lien": "EVOQUE",
+       "texte": "Le verset en tire une règle : tuer un innocent, c'est comme tuer tous les hommes."
+      }
+     ]
+    },
+    {
+     "id": "adam-mort",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Âdam et Shîth (Seth)",
+     "lieu": "Lieu inconnu",
+     "titre": "La mort d'Âdam",
+     "resume": "Âdam avait offert quarante ans de sa vie à Dâwûd, puis l'a oublié. Après lui, son fils Shîth guide les hommes.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Quarante ans donnés à Dâwûd",
+       "texte": "Le Prophète ﷺ raconte qu'Allah montra à Âdam tous ses descendants. L'un d'eux brillait : c'était Dâwûd, qui devait vivre soixante ans. Âdam demanda qu'on lui ajoute quarante ans pris sur sa propre vie. Quand l'ange de la mort arriva, Âdam avait oublié ce don et le nia. Depuis, ses descendants oublient et nient eux aussi.",
+       "source": "At-Tirmidhi (3076), d'après Abû Hurayra, hadith authentique"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le vendredi, jour d'Âdam",
+       "texte": "Le Prophète ﷺ dit que le vendredi est le meilleur jour. Âdam y fut créé, y entra au Paradis et en sortit. C'est aussi un vendredi qu'il mourut.",
+       "source": "Sahih Muslim (854), d'après Abû Hurayra ; Sunan Abî Dâwûd (1047), d'après Aws ibn Aws, hadith authentique"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Enterré par les anges",
+       "texte": "Il est rapporté qu'Âdam, malade, eut envie des fruits du Paradis. Ses fils partirent en chercher et rencontrèrent des anges, venus avec un linceul et des pelles. Les anges le lavèrent, prièrent sur lui et l'enterrèrent, pour montrer aux hommes comment faire. Ibn Kathir juge la chaîne authentique jusqu'à Ubayy ibn Ka'b. Mais c'est une parole de ce compagnon, et non du Prophète ﷺ. Le lieu de la tombe reste inconnu : on cite l'Inde, La Mecque ou Jérusalem.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « La mort d'Adam »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Shîth, le fils qui prend la suite",
+       "texte": "Il est rapporté que Shîth naquit après la mort de Hâbîl, et que son nom signifie « don d'Allah ». Il aurait été prophète et aurait reçu cinquante feuillets. Ibn Kathir s'appuie pour cela sur un hadith d'Abû Dharr, dont la chaîne est critiquée par d'autres spécialistes. Le Coran ne parle pas de Shîth.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « La mort d'Adam »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le premier homme a oublié, et ses enfants oublient comme lui. C'est pourquoi Allah leur a envoyé des messagers pour leur rappeler.",
+     "coran": [
+      {
+       "sourate": 7,
+       "debut": 172,
+       "fin": 172,
+       "lien": "EVOQUE",
+       "texte": "Les descendants d'Âdam sont tirés de son dos et témoignent qu'Allah est leur Seigneur."
+      },
+      {
+       "sourate": 20,
+       "debut": 55,
+       "fin": 55,
+       "lien": "EVOQUE",
+       "texte": "L'homme est créé de la terre, il y retourne, et il en sera ressuscité."
+      },
+      {
+       "sourate": 3,
+       "debut": 33,
+       "fin": 33,
+       "lien": "EVOQUE",
+       "texte": "Allah a élu Âdam, Nûh, la famille d'Ibrâhîm et celle de 'Imrân."
+      }
+     ]
+    },
+    {
+     "id": "idris",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Idrîs",
+     "lieu": "Lieu inconnu",
+     "titre": "Idrîs, élevé à un haut rang",
+     "resume": "Le Coran le cite deux fois : un homme véridique, patient, qu'Allah a élevé très haut.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Véridique et patient",
+       "texte": "Le Coran dit d'Idrîs qu'il était véridique et prophète, et qu'Allah l'a élevé à un haut rang. Il le cite aussi avec Ismâ'îl et Dhul-Kifl parmi les patients. Pendant l'ascension, le Prophète ﷺ le rencontre au quatrième ciel, et Idrîs le salue comme un frère vertueux.",
+       "source": "Coran (19:56-57 et 21:85-86) ; Sahih al-Bukhari (3887) et Sahih Muslim (162 et 164)"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Idrîs et Hénoch",
+       "texte": "Il est rapporté qu'Idrîs est l'Hénoch des gens du Livre, un ancêtre de Nûh. Selon Ibn Ishâq, il fut le premier à écrire avec un calame. Rien de cela n'est dit dans le Coran. D'autres pensent qu'il a vécu plus tard, parmi les fils d'Israël. On l'a aussi confondu avec Hermès : pour Ibn Kathir, on lui attribue beaucoup de mensonges.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), chapitre sur Idrîs"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Où est-il mort ?",
+       "texte": "Il est rapporté, d'après Ka'b, qu'un ange porta Idrîs jusqu'au quatrième ciel, et que l'ange de la mort y prit son âme. Ibn Kathir classe ce récit parmi ceux des gens du Livre et y trouve des choses étranges. Il retient surtout le hadith authentique : le Prophète ﷺ l'a vu au quatrième ciel.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), chapitre sur Idrîs"
+      }
+     ],
+     "contextes": [],
+     "retenir": "On sait très peu de choses de lui, et ce peu suffit : dire vrai et patienter élève un homme auprès d'Allah.",
+     "coran": [
+      {
+       "sourate": 19,
+       "debut": 56,
+       "fin": 57,
+       "lien": "RACONTE",
+       "texte": "Les deux versets qui lui sont consacrés."
+      },
+      {
+       "sourate": 21,
+       "debut": 85,
+       "fin": 86,
+       "lien": "EVOQUE",
+       "texte": "Idrîs est cité parmi les patients entrés dans la miséricorde d'Allah."
+      }
+     ]
+    },
+    {
+     "id": "nuh-appel",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Nûh (Noé)",
+     "lieu": "Lieu non précisé",
+     "titre": "Neuf cent cinquante ans d'appel",
+     "resume": "Premier messager envoyé à un peuple idolâtre, Nûh appelle nuit et jour. Très peu de gens le suivent.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un appel sans relâche",
+       "texte": "Nûh reste neuf cent cinquante ans parmi les siens. Il les appelle la nuit et le jour, en public et en privé, et leur promet le pardon et la pluie. Ils se bouchent les oreilles. Les notables lui reprochent d'être suivi par des gens modestes. Il refuse de les chasser et ne demande aucun salaire.",
+       "source": "Coran (71:1-24, 11:25-31 et 29:14)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le témoignage du dernier jour",
+       "texte": "Le Prophète ﷺ dit que Nûh sera interrogé au jour du Jugement : a-t-il transmis le message ? Il dira oui, mais son peuple le niera. Muhammad ﷺ et sa communauté témoigneront alors pour lui. Ce jour-là, les gens iront aussi le voir et l'appelleront le premier des messagers envoyés aux habitants de la terre.",
+       "source": "Sahih al-Bukhari (3339), d'après Abû Sa'îd al-Khudrî ; Sahih al-Bukhari (3340) et Sahih Muslim (194), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Comment sont nées les idoles",
+       "texte": "Ibn 'Abbas explique que Wadd, Suwâ', Yaghûth, Ya'ûq et Nasr étaient des hommes pieux. À leur mort, Satan suggéra d'installer des statues à leur place, avec leurs noms. Personne ne les adorait au début. Puis cette génération mourut, le savoir se perdit, et on se mit à les adorer.",
+       "source": "Sahih al-Bukhari (4920), d'après Ibn 'Abbas"
+      }
+     ],
+     "retenir": "Le succès d'un messager ne se compte pas au nombre de ceux qui le suivent. Nûh avait une seule tâche, transmettre, et il l'a accomplie.",
+     "coran": [
+      {
+       "sourate": 71,
+       "debut": 1,
+       "fin": 28,
+       "lien": "RACONTE",
+       "texte": "Une sourate entière donne la parole à Nûh, qui raconte son appel."
+      },
+      {
+       "sourate": 11,
+       "debut": 25,
+       "fin": 34,
+       "lien": "RACONTE",
+       "texte": "Le dialogue avec les notables, qui méprisent les croyants modestes."
+      },
+      {
+       "sourate": 26,
+       "debut": 105,
+       "fin": 116,
+       "lien": "RACONTE",
+       "texte": "Son peuple le menace de lapidation."
+      },
+      {
+       "sourate": 7,
+       "debut": 59,
+       "fin": 64,
+       "lien": "RACONTE",
+       "texte": "Le début de l'appel, puis le sauvetage dans l'arche."
+      },
+      {
+       "sourate": 29,
+       "debut": 14,
+       "fin": 14,
+       "lien": "EVOQUE",
+       "texte": "La durée de sa mission : mille ans moins cinquante."
+      }
+     ]
+    },
+    {
+     "id": "nuh-arche",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Nûh (Noé)",
+     "lieu": "L'arche, puis le mont Al-Jûdî",
+     "titre": "L'arche et le déluge",
+     "resume": "Nûh construit une arche sous les moqueries. Le déluge emporte son peuple, et même l'un de ses fils.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'arche et le fils perdu",
+       "texte": "Allah annonce à Nûh que plus personne ne croira et lui ordonne de construire l'arche. Les notables se moquent en passant. Quand l'eau jaillit de la terre et tombe du ciel, il embarque un couple de chaque espèce, sa famille et les rares croyants.\n\nUn de ses fils refuse de monter : une montagne le protégera, dit-il. Une vague l'emporte. L'arche s'arrête sur le mont Al-Jûdî. Nûh parle de son fils à son Seigneur, qui lui répond qu'il n'était pas des siens, à cause de ses actes. Nûh demande aussitôt pardon pour sa question.",
+       "source": "Coran (11:36-48, 23:26-29 et 54:9-15)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le testament de Nûh",
+       "texte": "Le Prophète ﷺ rapporte les derniers conseils de Nûh à son fils. Il lui ordonne deux choses : dire « Il n'y a de divinité qu'Allah », parole plus lourde que les sept cieux et les sept terres, et dire « Gloire et louange à Allah ». Il lui en interdit deux : donner des associés à Allah, et l'orgueil.",
+       "source": "Musnad d'Ahmad (6583), d'après 'Abdullâh ibn 'Amr, authentifié par Ibn Kathir et Al-Albani"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Combien étaient-ils à bord ?",
+       "texte": "Il est rapporté qu'ils étaient quatre-vingts, soixante-douze ou seulement dix. L'arche aurait eu trois étages : les animaux en bas, les hommes au milieu, les oiseaux en haut. Le fils noyé se serait appelé Yâm, ou Kan'ân. Le Coran dit seulement que les croyants étaient peu nombreux (11:40).",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Noé »"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Le géant 'Ûj",
+       "texte": "Il est rapporté qu'un géant nommé 'Ûj se moqua de Nûh et survécut au déluge. Ibn Kathir rejette ce récit : il est contraire à la raison et aux textes, et il y voit une invention.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Noé »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le lien du sang ne remplace pas la foi : ni un fils ni une épouse de prophète ne sont sauvés par leur parenté.",
+     "coran": [
+      {
+       "sourate": 11,
+       "debut": 36,
+       "fin": 48,
+       "lien": "RACONTE",
+       "texte": "Le récit le plus détaillé : l'arche, la vague, le fils et la fin du déluge."
+      },
+      {
+       "sourate": 54,
+       "debut": 9,
+       "fin": 15,
+       "lien": "RACONTE",
+       "texte": "Les portes du ciel ouvertes et l'arche portée sous le regard d'Allah."
+      },
+      {
+       "sourate": 23,
+       "debut": 23,
+       "fin": 30,
+       "lien": "RACONTE",
+       "texte": "L'ordre de construire l'arche et la louange de ceux qui sont sauvés."
+      },
+      {
+       "sourate": 66,
+       "debut": 10,
+       "fin": 10,
+       "lien": "EVOQUE",
+       "texte": "L'épouse de Nûh est citée en exemple de celles que le lien avec un prophète n'a pas sauvées."
+      },
+      {
+       "sourate": 37,
+       "debut": 75,
+       "fin": 82,
+       "lien": "EVOQUE",
+       "texte": "Allah répond à l'appel de Nûh et laisse sur lui une belle renommée."
+      }
+     ]
+    },
+    {
+     "id": "hud",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Hûd",
+     "lieu": "Al-Ahqâf, au sud de l'Arabie",
+     "titre": "Hûd et le peuple de 'Âd",
+     "resume": "Fiers de leur force, les 'Âd rejettent Hûd. Un vent glacial les détruit en huit jours.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le nuage qu'ils attendaient",
+       "texte": "Hûd, l'un des leurs, les appelle à Allah sans demander de salaire. Ils le traitent d'insensé et réclament le châtiment. Un nuage arrive vers leurs vallées, et ils croient à la pluie. C'est un vent violent et glacial, qui souffle sept nuits et huit jours. Hûd et les croyants sont sauvés.",
+       "source": "Coran (7:65-72, 46:21-25 et 69:6-8)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'inquiétude du Prophète ﷺ",
+       "texte": "Quand il voyait un nuage, le Prophète ﷺ changeait de couleur, entrait et sortait, puis se calmait quand il pleuvait. À 'Aïcha, il expliqua que ce nuage pouvait être comme celui des 'Âd. Il dit aussi que les 'Âd furent détruits par le vent d'ouest.",
+       "source": "Sahih al-Bukhari (3205), d'après Ibn 'Abbas, et (3206), d'après 'Aïcha"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La délégation à La Mecque",
+       "texte": "Il est rapporté qu'après trois ans de sécheresse, les 'Âd envoyèrent des hommes à La Mecque pour demander la pluie. Leur chef eut à choisir un nuage et prit le plus noir : il portait leur perte. Ibn Kathir pense que ce récit parle plutôt d'un second peuple de 'Âd, car La Mecque ne fut bâtie qu'après Ibrâhîm. Pour lui, le nuage de la sourate 46 pourrait aussi concerner ces seconds 'Âd, et Allah sait mieux.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Hûd »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Un peuple puissant",
+       "texte": "Les 'Âd vivent après le peuple de Nûh, dans une région de dunes, au sud de l'Arabie. Ils sont grands et forts, élèvent de hautes constructions et se croient invincibles. Ils demandent même : « Qui est plus fort que nous ? » Selon Ibn Kathir, ils sont les premiers à adorer des idoles après le déluge.",
+       "source": "Coran (7:69, 26:128-130, 41:15, 46:21 et 89:6-8) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de Hûd »"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Iram, une ville d'or ?",
+       "texte": "Le Coran parle d'Iram « aux colonnes ». Pour Ibn Kathir, c'est le nom des premiers 'Âd eux-mêmes, qui vivaient souvent sous des tentes à hauts piliers. Il rejette la légende d'une cité qui se déplacerait de pays en pays : rien ne la prouve.",
+       "source": "Coran (89:7) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de Hûd »"
+      }
+     ],
+     "retenir": "Les 'Âd étaient vraiment forts. Leur erreur fut d'oublier que Celui qui les avait créés était plus fort qu'eux.",
+     "coran": [
+      {
+       "sourate": 11,
+       "debut": 50,
+       "fin": 60,
+       "lien": "RACONTE",
+       "texte": "Hûd appelle son peuple au pardon et met toute sa confiance en Allah."
+      },
+      {
+       "sourate": 46,
+       "debut": 21,
+       "fin": 25,
+       "lien": "RACONTE",
+       "texte": "Le nuage pris pour de la pluie."
+      },
+      {
+       "sourate": 26,
+       "debut": 123,
+       "fin": 140,
+       "lien": "RACONTE",
+       "texte": "Leurs constructions, leur violence et leur refus."
+      },
+      {
+       "sourate": 7,
+       "debut": 65,
+       "fin": 72,
+       "lien": "RACONTE",
+       "texte": "Le dialogue de Hûd avec les notables."
+      },
+      {
+       "sourate": 69,
+       "debut": 6,
+       "fin": 8,
+       "lien": "EVOQUE",
+       "texte": "La durée du vent et l'état dans lequel il les laissa."
+      },
+      {
+       "sourate": 54,
+       "debut": 18,
+       "fin": 21,
+       "lien": "EVOQUE",
+       "texte": "Le vent qui arrachait les gens comme des troncs de palmiers."
+      },
+      {
+       "sourate": 89,
+       "debut": 6,
+       "fin": 8,
+       "lien": "EVOQUE",
+       "texte": "Allah rappelle ce qu'Il a fait des 'Âd."
+      }
+     ]
+    },
+    {
+     "id": "salih",
+     "type": "EVENEMENT",
+     "periode": "ORIGINES",
+     "date": "Sâlih",
+     "lieu": "Al-Hijr, au nord-ouest de l'Arabie",
+     "titre": "Sâlih et la chamelle de Thamûd",
+     "resume": "Allah envoie aux Thamûd une chamelle comme signe. Ils la tuent, et un cri les anéantit.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un jour pour elle, un jour pour eux",
+       "texte": "Sâlih leur présente la chamelle d'Allah. L'eau est partagée : elle boit un jour, eux le lendemain. Personne ne doit lui faire de mal. Le plus misérable d'entre eux la tue, avec l'accord des autres. Sâlih leur annonce trois jours, puis le châtiment. Neuf hommes complotent aussi pour l'assassiner. Un cri les saisit, et ils restent sans vie dans leurs maisons.",
+       "source": "Coran (11:64-67, 26:155-158, 27:48-52 et 91:11-15)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le passage du Prophète ﷺ à Al-Hijr",
+       "texte": "En allant à Tabûk, le Prophète ﷺ passe près de leurs demeures. Il demande à ses compagnons de n'y entrer qu'en pleurant, de jeter l'eau tirée de ces puits et de donner aux chameaux la pâte faite avec elle. Ils doivent puiser au puits où buvait la chamelle.",
+       "source": "Sahih al-Bukhari (3379 et 3380) et Sahih Muslim (2980 et 2981), d'après Ibn 'Umar"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La chamelle sortie du rocher",
+       "texte": "Il est rapporté que les Thamûd désignèrent un rocher et exigèrent d'en voir sortir une chamelle pleine. Sâlih pria, et elle apparut. Le Coran dit qu'elle était un signe, sans décrire comment elle est venue.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Salih »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Des maisons dans la roche",
+       "texte": "Les Thamûd succèdent aux 'Âd. Ils vivent à Al-Hijr, entre le Hedjaz et Tabûk. Ils bâtissent des palais dans les plaines et taillent leurs maisons dans les montagnes. Ils ont des jardins, des sources et des palmiers, mais ils adorent des idoles.",
+       "source": "Coran (7:74 et 26:146-149) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de Salih »"
+      }
+     ],
+     "retenir": "Un seul homme a frappé, mais tous ont été punis, car tous avaient accepté. Approuver une injustice, c'est déjà y prendre part.",
+     "coran": [
+      {
+       "sourate": 7,
+       "debut": 73,
+       "fin": 79,
+       "lien": "RACONTE",
+       "texte": "L'appel de Sâlih, la chamelle et le tremblement de terre."
+      },
+      {
+       "sourate": 11,
+       "debut": 61,
+       "fin": 68,
+       "lien": "RACONTE",
+       "texte": "Le délai de trois jours, puis le cri."
+      },
+      {
+       "sourate": 26,
+       "debut": 141,
+       "fin": 159,
+       "lien": "RACONTE",
+       "texte": "Le partage de l'eau et le meurtre de la chamelle."
+      },
+      {
+       "sourate": 27,
+       "debut": 45,
+       "fin": 53,
+       "lien": "RACONTE",
+       "texte": "Les neuf hommes qui préparent un assassinat."
+      },
+      {
+       "sourate": 15,
+       "debut": 80,
+       "fin": 84,
+       "lien": "EVOQUE",
+       "texte": "La sourate porte le nom de leur région, Al-Hijr."
+      },
+      {
+       "sourate": 54,
+       "debut": 23,
+       "fin": 31,
+       "lien": "EVOQUE",
+       "texte": "La chamelle envoyée comme une épreuve."
+      },
+      {
+       "sourate": 91,
+       "debut": 11,
+       "fin": 15,
+       "lien": "EVOQUE",
+       "texte": "Le plus misérable d'entre eux se lève pour la tuer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IBRAHIM",
+   "titre": "Ibrâhîm et sa descendance",
+   "dates": "D'Ibrâhîm à Yûsuf, avec Lût, Shu'ayb, Ayyûb et Yûnus",
+   "fiches": [
+    {
+     "id": "ibrahim-idoles",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ibrâhîm (Abraham)",
+     "lieu": "Babylone, selon les historiens",
+     "titre": "Le jeune homme qui brisa les idoles",
+     "resume": "Ibrâhîm discute avec son père, son peuple et un roi. Jeté au feu, il en sort indemne.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La douceur envers son père",
+       "texte": "Ibrâhîm demande à son père pourquoi il adore ce qui n'entend pas et ne voit pas. Il lui parle avec douceur. Son père le menace de le lapider. Ibrâhîm lui répond par la paix et promet de demander pardon pour lui. Il y renoncera quand il sera clair que son père est un ennemi d'Allah.",
+       "source": "Coran (19:41-48 et 9:114)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les idoles brisées et le feu",
+       "texte": "Ibrâhîm montre à son peuple que l'astre, la lune et le soleil disparaissent : ils ne peuvent pas être des dieux. Un jour, il brise toutes les idoles sauf la plus grande, et leur dit de l'interroger. Un instant, ils voient leur erreur. Puis ils décident de le brûler. Allah ordonne au feu d'être pour lui fraîcheur et paix.\n\nSelon Ibn 'Abbas, il dit alors : « Allah nous suffit, et Il est le meilleur garant. »",
+       "source": "Coran (6:74-83 et 21:51-70) ; Sahih al-Bukhari (4563), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le roi réduit au silence",
+       "texte": "Un roi discute avec Ibrâhîm et prétend donner la vie et la mort. Ibrâhîm lui répond qu'Allah fait venir le soleil de l'est : qu'il le fasse donc venir de l'ouest. Le roi reste sans voix.",
+       "source": "Coran (2:258)"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Nemrod et le moucheron",
+       "texte": "Il est rapporté que ce roi était Nemrod, roi de Babylone, et qu'un moucheron entré dans son nez le tortura très longtemps. Le Coran ne donne ni son nom ni sa fin.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « Rappel de la discussion entre Abraham et Nemrod »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Ibrâhîm est seul contre son père, son peuple et son roi. Le Coran l'appelle pourtant « une communauté » à lui seul (16:120).",
+     "coran": [
+      {
+       "sourate": 21,
+       "debut": 51,
+       "fin": 70,
+       "lien": "RACONTE",
+       "texte": "Les idoles brisées, le procès et le feu."
+      },
+      {
+       "sourate": 19,
+       "debut": 41,
+       "fin": 50,
+       "lien": "RACONTE",
+       "texte": "Le dialogue avec son père."
+      },
+      {
+       "sourate": 6,
+       "debut": 74,
+       "fin": 83,
+       "lien": "RACONTE",
+       "texte": "Le raisonnement sur l'astre, la lune et le soleil."
+      },
+      {
+       "sourate": 26,
+       "debut": 69,
+       "fin": 89,
+       "lien": "RACONTE",
+       "texte": "Ibrâhîm décrit son Seigneur et L'invoque."
+      },
+      {
+       "sourate": 37,
+       "debut": 83,
+       "fin": 99,
+       "lien": "RACONTE",
+       "texte": "Les idoles brisées, le feu et le départ."
+      },
+      {
+       "sourate": 29,
+       "debut": 16,
+       "fin": 27,
+       "lien": "RACONTE",
+       "texte": "Son appel, puis son émigration avec Lût."
+      },
+      {
+       "sourate": 2,
+       "debut": 258,
+       "fin": 258,
+       "lien": "RACONTE",
+       "texte": "La discussion avec le roi."
+      }
+     ]
+    },
+    {
+     "id": "ibrahim-hajar",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ibrâhîm, Hâjar et Ismâ'îl",
+     "lieu": "La vallée de La Mecque",
+     "titre": "Hâjar et la source de Zamzam",
+     "resume": "Laissée avec son bébé dans une vallée déserte, Hâjar fait confiance à Allah. L'eau jaillit.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Alors Il ne nous abandonnera pas »",
+       "texte": "Ibrâhîm conduit Hâjar et son fils Ismâ'îl, encore nourri au sein, dans une vallée sans eau ni habitants. Il leur laisse des dattes et une outre. Hâjar demande si Allah le lui a ordonné. Il dit oui, et elle répond qu'Il ne les abandonnera pas.\n\nQuand l'eau est finie, elle court sept fois entre As-Safâ et Al-Marwa. Un ange fait alors jaillir Zamzam. Une tribu, les Jurhum, voit un oiseau tourner au-dessus de l'eau et s'installe avec son accord. Ismâ'îl grandit parmi eux et apprend l'arabe.",
+       "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'invocation d'Ibrâhîm",
+       "texte": "En partant, Ibrâhîm demande à Allah que des cœurs se tournent vers eux et qu'ils reçoivent des fruits, pour qu'ils soient reconnaissants.",
+       "source": "Coran (14:35-41)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Des millions de pèlerins refont chaque année la course d'une mère qui cherchait de l'eau pour son enfant.",
+     "coran": [
+      {
+       "sourate": 14,
+       "debut": 35,
+       "fin": 41,
+       "lien": "RACONTE",
+       "texte": "L'invocation pour La Mecque et pour sa descendance, installée dans une vallée sans culture."
+      },
+      {
+       "sourate": 2,
+       "debut": 158,
+       "fin": 158,
+       "lien": "EVOQUE",
+       "texte": "As-Safâ et Al-Marwa font partie des rites d'Allah. Les pèlerins y refont le parcours de Hâjar."
+      },
+      {
+       "sourate": 106,
+       "debut": 3,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "La nourriture et la sécurité de Quraysh répondent à l'invocation d'Ibrâhîm."
+      }
+     ]
+    },
+    {
+     "id": "ibrahim-sacrifice",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ibrâhîm et Ismâ'îl",
+     "lieu": "Près de La Mecque",
+     "titre": "Le sacrifice",
+     "resume": "Ibrâhîm voit en rêve qu'il sacrifie son fils. Tous deux acceptent, et Allah remplace l'enfant par une bête.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Père et fils se soumettent",
+       "texte": "Allah donne à Ibrâhîm, déjà âgé, le fils qu'il demandait. Quand l'enfant peut l'accompagner dans ses travaux, Ibrâhîm se voit en rêve en train de l'immoler. Il lui demande son avis. Le fils répond : « Fais ce qui t'est ordonné ; tu me trouveras patient, si Allah le veut. »\n\nAu moment où tous deux se sont soumis, Allah l'appelle : il a accompli la vision. L'enfant est racheté par un grand sacrifice.",
+       "source": "Coran (37:100-111)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Ismâ'îl ou Ishâq ?",
+       "texte": "Le Coran ne nomme pas l'enfant. Ibn Kathir soutient que c'est Ismâ'îl. Le récit annonce la naissance d'Ishâq après le sacrifice. De plus, Ishâq fut annoncé avec son propre fils Ya'qûb : il ne pouvait donc pas mourir enfant. Certains anciens ont pensé à Ishâq, avis qu'il juge tiré des gens du Livre.",
+       "source": "Coran (37:112 et 11:71) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire du sacrifié, Ismaël »"
+      }
+     ],
+     "retenir": "Allah ne voulait pas la mort de l'enfant, mais le cœur du père. La fête du sacrifice garde le souvenir de cette obéissance.",
+     "coran": [
+      {
+       "sourate": 37,
+       "debut": 100,
+       "fin": 111,
+       "lien": "RACONTE",
+       "texte": "Le seul passage du Coran qui raconte le sacrifice."
+      },
+      {
+       "sourate": 108,
+       "debut": 2,
+       "fin": 2,
+       "lien": "EVOQUE",
+       "texte": "L'ordre de prier et de sacrifier pour Allah seul."
+      },
+      {
+       "sourate": 22,
+       "debut": 37,
+       "fin": 37,
+       "lien": "EVOQUE",
+       "texte": "Ni la chair ni le sang des bêtes n'atteignent Allah, mais la piété."
+      }
+     ]
+    },
+    {
+     "id": "ibrahim-kaaba",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ibrâhîm et Ismâ'îl",
+     "lieu": "La Mecque",
+     "titre": "La construction de la Ka'ba",
+     "resume": "Le père et le fils élèvent la Maison d'Allah et demandent qu'un messager soit envoyé à leur descendance.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le père bâtit, le fils apporte les pierres",
+       "texte": "Ibrâhîm revient et dit à Ismâ'îl qu'Allah lui a ordonné de bâtir une maison à cet endroit. Ismâ'îl apporte les pierres, Ibrâhîm construit. Quand le mur devient trop haut, il monte sur une pierre : la Station d'Ibrâhîm. Tous deux demandent à Allah d'accepter leur travail.",
+       "source": "Coran (2:125-129) ; Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La première maison pour les hommes",
+       "texte": "Abû Dharr demande quelle mosquée fut établie la première sur terre. Le Prophète ﷺ répond : la Mosquée sacrée, puis Al-Aqsâ, quarante ans plus tard.",
+       "source": "Sahih al-Bukhari (3366) et Sahih Muslim (520), d'après Abû Dharr"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Une Ka'ba avant Ibrâhîm ?",
+       "texte": "Il est rapporté qu'Âdam avait déjà élevé un dôme à cet endroit, et que l'arche de Nûh avait tourné autour. Ibn Kathir répond qu'aucun hadith authentique ne dit que la Maison fut bâtie avant Ibrâhîm. Seul l'emplacement était déjà choisi par Allah.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « La construction de la Maison antique »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Même en bâtissant la Maison d'Allah, Ibrâhîm et Ismâ'îl craignent que leur œuvre ne soit pas acceptée.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 124,
+       "fin": 129,
+       "lien": "RACONTE",
+       "texte": "La construction et l'invocation du père et du fils."
+      },
+      {
+       "sourate": 22,
+       "debut": 26,
+       "fin": 29,
+       "lien": "RACONTE",
+       "texte": "L'ordre d'appeler les hommes au pèlerinage."
+      },
+      {
+       "sourate": 3,
+       "debut": 96,
+       "fin": 97,
+       "lien": "EVOQUE",
+       "texte": "La première maison établie pour les hommes et la Station d'Ibrâhîm."
+      },
+      {
+       "sourate": 19,
+       "debut": 54,
+       "fin": 55,
+       "lien": "EVOQUE",
+       "texte": "L'éloge d'Ismâ'îl : fidèle à sa promesse, il ordonnait la prière à sa famille."
+      },
+      {
+       "sourate": 62,
+       "debut": 2,
+       "fin": 2,
+       "lien": "EVOQUE",
+       "texte": "Le messager demandé par Ibrâhîm et Ismâ'îl est envoyé aux Arabes : Muhammad ﷺ."
+      }
+     ]
+    },
+    {
+     "id": "ibrahim-anges",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ibrâhîm, Sâra et Ishâq (Isaac)",
+     "lieu": "La Terre sainte",
+     "titre": "Les visiteurs et la naissance d'Ishâq",
+     "resume": "Des anges annoncent à un couple âgé la naissance d'Ishâq, puis celle de son petit-fils Ya'qûb.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Des invités qui ne mangent pas",
+       "texte": "Des visiteurs saluent Ibrâhîm. Il leur apporte vite un veau rôti, mais ils n'y touchent pas, et il s'inquiète. Ce sont des anges. Ils annoncent Ishâq, et après lui Ya'qûb. Son épouse, vieille et stérile, s'étonne. Ils lui répondent que c'est l'ordre d'Allah.\n\nLes anges sont en route vers le peuple de Lût. Ibrâhîm, plein de compassion, discute en sa faveur. Mais la décision est prise.",
+       "source": "Coran (11:69-76, 15:51-60 et 51:24-34)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les quatre oiseaux",
+       "texte": "Ibrâhîm demande à Allah de lui montrer comment Il redonne la vie aux morts. Il croit déjà, mais veut que son cœur soit rassuré. Allah lui ordonne de prendre quatre oiseaux, d'en placer une part sur chaque montagne et de les appeler. Ils viennent à lui.",
+       "source": "Coran (2:260)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'ami intime d'Allah",
+       "texte": "Le Prophète ﷺ dit qu'Allah l'a pris pour ami intime, comme Il avait pris Ibrâhîm. Il dit aussi qu'Ibrâhîm sera le premier vêtu au jour de la Résurrection.",
+       "source": "Coran (4:125) ; Sahih Muslim (532), d'après Jundub ; Sahih al-Bukhari (3349), d'après Ibn 'Abbas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Presque tous les prophètes venus ensuite descendent d'Ibrâhîm : par Ishâq ceux des fils d'Israël, par Ismâ'îl le dernier, Muhammad ﷺ.",
+     "coran": [
+      {
+       "sourate": 11,
+       "debut": 69,
+       "fin": 76,
+       "lien": "RACONTE",
+       "texte": "Les visiteurs, la bonne nouvelle et le plaidoyer d'Ibrâhîm."
+      },
+      {
+       "sourate": 51,
+       "debut": 24,
+       "fin": 34,
+       "lien": "RACONTE",
+       "texte": "L'accueil des invités, puis l'annonce d'un fils plein de savoir."
+      },
+      {
+       "sourate": 15,
+       "debut": 51,
+       "fin": 60,
+       "lien": "RACONTE",
+       "texte": "Le même récit, avec une parole sur l'espoir : seuls les égarés désespèrent d'Allah."
+      },
+      {
+       "sourate": 2,
+       "debut": 260,
+       "fin": 260,
+       "lien": "RACONTE",
+       "texte": "Les oiseaux et la résurrection."
+      },
+      {
+       "sourate": 4,
+       "debut": 125,
+       "fin": 125,
+       "lien": "EVOQUE",
+       "texte": "Allah a pris Ibrâhîm pour ami intime."
+      },
+      {
+       "sourate": 3,
+       "debut": 65,
+       "fin": 68,
+       "lien": "EVOQUE",
+       "texte": "Ibrâhîm n'était ni juif ni chrétien : il était soumis à Allah seul."
+      }
+     ]
+    },
+    {
+     "id": "lut",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Lût (Loth)",
+     "lieu": "La région de la mer Morte",
+     "titre": "Lût et les cités renversées",
+     "resume": "Neveu d'Ibrâhîm, Lût appelle un peuple violent et débauché. Seuls lui et les siens sont sauvés, sauf sa femme.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un peuple sans honte",
+       "texte": "Lût reproche à son peuple un acte que personne n'avait commis avant lui : les hommes laissent leurs épouses pour d'autres hommes. Ils attaquent aussi les voyageurs et font le mal ouvertement, dans leurs réunions. Ils veulent chasser Lût, en se moquant de ces gens « qui veulent rester purs ».",
+       "source": "Coran (7:80-82, 27:54-56 et 29:28-30)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La dernière nuit",
+       "texte": "Des anges arrivent chez Lût sous l'apparence d'hommes. Son peuple accourt pour s'en prendre à eux. Lût les supplie de ne pas humilier ses invités et se sent sans appui. Les anges se font connaître : qu'il parte de nuit avec les siens, sans se retourner. Au matin, les cités sont renversées sous une pluie de pierres.",
+       "source": "Coran (11:77-83 et 15:61-77)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le soutien le plus solide",
+       "texte": "Le Prophète ﷺ demande à Allah de faire miséricorde à Lût : il cherchait un appui solide, et il l'avait déjà auprès de son Seigneur.",
+       "source": "Sahih al-Bukhari (3372 et 3387) et Sahih Muslim (151), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "« Voici mes filles »",
+       "texte": "Lût dit à la foule : « Voici mes filles, elles sont plus pures pour vous. » Ibn Kathir explique qu'il les renvoie vers leurs épouses, car un prophète est comme un père pour son peuple. Il juge fausse la version des gens du Livre, selon laquelle il aurait offert ses propres filles.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire du peuple de Loth » ; Coran (11:78)"
+      }
+     ],
+     "retenir": "Lût était seul dans une ville entière qui trouvait le mal normal. Que tout le monde le fasse ne le rend pas permis.",
+     "coran": [
+      {
+       "sourate": 11,
+       "debut": 77,
+       "fin": 83,
+       "lien": "RACONTE",
+       "texte": "La visite des anges et la destruction des cités."
+      },
+      {
+       "sourate": 15,
+       "debut": 57,
+       "fin": 77,
+       "lien": "RACONTE",
+       "texte": "Le même récit, puis l'appel à en tirer une leçon."
+      },
+      {
+       "sourate": 7,
+       "debut": 80,
+       "fin": 84,
+       "lien": "RACONTE",
+       "texte": "L'appel de Lût et la réponse de son peuple."
+      },
+      {
+       "sourate": 26,
+       "debut": 160,
+       "fin": 175,
+       "lien": "RACONTE",
+       "texte": "Lût demande à être sauvé de ce qu'ils font."
+      },
+      {
+       "sourate": 29,
+       "debut": 28,
+       "fin": 35,
+       "lien": "RACONTE",
+       "texte": "Le brigandage et le mal commis en public."
+      },
+      {
+       "sourate": 54,
+       "debut": 33,
+       "fin": 39,
+       "lien": "EVOQUE",
+       "texte": "Ceux qui voulaient s'en prendre à ses invités perdent la vue."
+      },
+      {
+       "sourate": 66,
+       "debut": 10,
+       "fin": 10,
+       "lien": "EVOQUE",
+       "texte": "Sa femme l'a trahi dans la foi. La parenté ne l'a pas sauvée."
+      }
+     ]
+    },
+    {
+     "id": "shuayb",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Shu'ayb",
+     "lieu": "Madyan, au nord-ouest de l'Arabie",
+     "titre": "Shu'ayb et les fraudeurs de Madyan",
+     "resume": "Shu'ayb appelle un peuple de marchands à l'honnêteté. Ils se moquent de sa prière et périssent.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Est-ce ta prière qui te l'ordonne ? »",
+       "texte": "Shu'ayb leur demande d'adorer Allah et de donner la pleine mesure. Ils se moquent : sa prière lui ordonne-t-elle de les empêcher d'user de leurs biens à leur guise ? Il répond qu'il ne veut que réformer, autant qu'il le peut. Ils le menacent d'expulsion. Le châtiment les saisit : un tremblement de terre, un cri et le jour de l'ombre.",
+       "source": "Coran (7:85-93, 11:84-95 et 26:176-191)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "ECONOMIE",
+       "titre": "Une ville sur la route des caravanes",
+       "texte": "Madyan vit du commerce, près de la Syrie et du pays de Lût. Ses habitants trichent sur les poids et les mesures. Ils se postent aussi sur les chemins pour menacer et rançonner les voyageurs. Ils adorent al-Ayka, un bois touffu. Pour Ibn Kathir, « les gens d'al-Ayka » et « les gens de Madyan » sont un seul peuple.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Madyan » ; Coran (7:85-86)"
+      }
+     ],
+     "retenir": "Pour Shu'ayb, la foi entre dans la boutique : on ne peut pas prier Allah et tricher sur la balance.",
+     "coran": [
+      {
+       "sourate": 11,
+       "debut": 84,
+       "fin": 95,
+       "lien": "RACONTE",
+       "texte": "Le dialogue le plus complet, sur la prière et l'argent."
+      },
+      {
+       "sourate": 7,
+       "debut": 85,
+       "fin": 93,
+       "lien": "RACONTE",
+       "texte": "La menace d'expulsion et le tremblement de terre."
+      },
+      {
+       "sourate": 26,
+       "debut": 176,
+       "fin": 191,
+       "lien": "RACONTE",
+       "texte": "Les gens d'al-Ayka et le châtiment du jour de l'ombre."
+      },
+      {
+       "sourate": 29,
+       "debut": 36,
+       "fin": 37,
+       "lien": "EVOQUE",
+       "texte": "Un rappel bref de leur fin."
+      }
+     ]
+    },
+    {
+     "id": "yusuf-puits",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ya'qûb (Jacob) et Yûsuf (Joseph)",
+     "lieu": "Du pays de Ya'qûb à l'Égypte",
+     "titre": "Le rêve et le puits",
+     "resume": "Jaloux, les frères de Yûsuf le jettent dans un puits. Il est vendu en Égypte.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Onze astres se prosternent",
+       "texte": "Enfant, Yûsuf voit en rêve onze astres, le soleil et la lune se prosterner devant lui. Son père Ya'qûb lui demande de ne rien dire à ses frères. Ceux-ci le trouvent trop aimé. Ils l'emmènent, le jettent dans un puits et rapportent sa tunique tachée d'un faux sang : un loup l'aurait mangé.\n\nYa'qûb ne les croit pas et choisit une belle patience. Des voyageurs trouvent l'enfant et le vendent pour quelques pièces. Un notable d'Égypte l'achète et demande à sa femme de bien l'accueillir.",
+       "source": "Coran (12:4-22)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le noble, fils de nobles",
+       "texte": "Le Prophète ﷺ appelle Yûsuf le noble, fils du noble, fils du noble, fils du noble : fils de Ya'qûb, fils d'Ishâq, fils d'Ibrâhîm. Il dit aussi qu'il avait reçu la moitié de la beauté.",
+       "source": "Sahih al-Bukhari (3382), d'après Ibn 'Umar ; Sahih Muslim (162), d'après Anas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Les frères voulaient l'éloigner pour toujours. C'est ce puits qui le mène en Égypte, là où il sauvera sa famille.",
+     "coran": [
+      {
+       "sourate": 12,
+       "debut": 3,
+       "fin": 22,
+       "lien": "RACONTE",
+       "texte": "Le rêve, la jalousie, le puits et l'arrivée en Égypte."
+      },
+      {
+       "sourate": 2,
+       "debut": 132,
+       "fin": 133,
+       "lien": "EVOQUE",
+       "texte": "Ya'qûb, avant de mourir, demande à ses fils ce qu'ils adoreront après lui."
+      }
+     ]
+    },
+    {
+     "id": "yusuf-prison",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Yûsuf (Joseph)",
+     "lieu": "L'Égypte",
+     "titre": "La tentation, la prison et le rêve du roi",
+     "resume": "Yûsuf refuse la femme de son maître et va en prison. Un rêve du roi l'en fait sortir, innocenté.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« La prison m'est préférable »",
+       "texte": "La femme de son maître ferme les portes et veut le séduire. Yûsuf se réfugie auprès d'Allah et court vers la sortie. Sa tunique est déchirée par derrière : c'est la preuve qu'il fuyait. Il est pourtant mis en prison. Il avait dit qu'il préférait la prison au péché.",
+       "source": "Coran (12:23-35)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Des rêves à interpréter",
+       "texte": "En prison, Yûsuf appelle d'abord deux détenus à adorer Allah seul, puis il explique leurs rêves. Des années plus tard, le roi voit sept vaches maigres en manger sept grasses. Yûsuf l'explique : sept années de récoltes, puis sept de disette. Il conseille de garder le grain dans ses épis.\n\nIl refuse de sortir avant que son innocence soit établie. La femme avoue. Le roi lui confie alors les réserves du pays.",
+       "source": "Coran (12:36-57)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un refus donné en exemple",
+       "texte": "Parmi les sept personnes qu'Allah abritera le jour du Jugement, le Prophète ﷺ cite l'homme qui repousse une femme noble et belle en disant qu'il craint Allah. Ibn Kathir rapproche ce hadith de Yûsuf.",
+       "source": "Sahih al-Bukhari (660) et Sahih Muslim (1031), d'après Abû Hurayra ; Les Histoires des prophètes (Ibn Kathir), chapitre sur Jacob et Joseph"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Yûsuf reste le même homme dans la maison de son maître, en prison et au pouvoir. Le lieu change, pas lui.",
+     "coran": [
+      {
+       "sourate": 12,
+       "debut": 23,
+       "fin": 57,
+       "lien": "RACONTE",
+       "texte": "La tentation, la prison, le rêve du roi et la réhabilitation."
+      },
+      {
+       "sourate": 40,
+       "debut": 34,
+       "fin": 34,
+       "lien": "EVOQUE",
+       "texte": "Un croyant de la cour de Pharaon rappelle aux Égyptiens que Yûsuf leur était venu avec des preuves."
+      }
+     ]
+    },
+    {
+     "id": "yusuf-retrouvailles",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Yûsuf et Ya'qûb",
+     "lieu": "L'Égypte",
+     "titre": "Le pardon et les retrouvailles",
+     "resume": "La famine amène ses frères devant lui. Yûsuf leur pardonne, et son rêve d'enfant se réalise.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Pas de reproche aujourd'hui »",
+       "texte": "Les frères viennent chercher du grain. Yûsuf les reconnaît, eux non. Il fait venir son plus jeune frère et le garde près de lui. Ya'qûb perd la vue à force de chagrin, mais interdit à ses fils de désespérer d'Allah.\n\nAu troisième voyage, Yûsuf se fait connaître. Ses frères avouent leur faute. Il répond : « Pas de reproche sur vous aujourd'hui. Qu'Allah vous pardonne. » Sa tunique rend la vue à son père. Toute la famille s'installe en Égypte et se prosterne devant lui, ce qui était alors permis comme salut.",
+       "source": "Coran (12:58-101)"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Combien d'années de séparation ?",
+       "texte": "Il est rapporté que la séparation dura dix-huit ans, trente-cinq, quarante ou même quatre-vingts. Ibn Kathir cite ces chiffres sans pouvoir trancher. Le Coran n'en donne aucun.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), chapitre sur Jacob et Joseph"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Yûsuf avait le pouvoir de se venger, et il a pardonné sans même un reproche. À la conquête de La Mecque, on rapporte que le Prophète ﷺ reprit sa parole.",
+     "coran": [
+      {
+       "sourate": 12,
+       "debut": 58,
+       "fin": 101,
+       "lien": "RACONTE",
+       "texte": "Les voyages des frères, le pardon et la réalisation du rêve."
+      },
+      {
+       "sourate": 12,
+       "debut": 111,
+       "fin": 111,
+       "lien": "EVOQUE",
+       "texte": "La fin de la sourate : ces récits sont une leçon, et non une histoire inventée."
+      }
+     ]
+    },
+    {
+     "id": "ayyub",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Ayyûb (Job)",
+     "lieu": "Lieu inconnu",
+     "titre": "La patience d'Ayyûb",
+     "resume": "Ayyûb perd ses biens, ses proches et sa santé. Il invoque Allah avec pudeur, et tout lui est rendu.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Le mal m'a touché »",
+       "texte": "Ayyûb est longtemps éprouvé. Il s'adresse à Allah sans se plaindre de Lui : « Le mal m'a touché, et Tu es le plus Miséricordieux des miséricordieux. » Allah lui ordonne de frapper la terre du pied. Une eau fraîche en jaillit, pour se laver et boire. Il guérit, et Allah lui rend sa famille, et autant avec elle.",
+       "source": "Coran (21:83-84 et 38:41-44)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Dix-huit ans d'épreuve",
+       "texte": "Le Prophète ﷺ dit que l'épreuve d'Ayyûb dura dix-huit ans. Tous s'éloignèrent de lui, sauf deux de ses frères les plus proches. Après sa guérison, des sauterelles d'or tombèrent sur lui. Il en ramassait, et dit à son Seigneur qu'il ne pouvait pas se passer de Sa bénédiction.",
+       "source": "Sahih Ibn Hibbân (2898), d'après Anas, authentifié par Al-Albani ; Sahih al-Bukhari (3391), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Patienter n'interdit pas de demander. Ayyûb dit sa douleur à Allah, sans colère ni reproche.",
+     "coran": [
+      {
+       "sourate": 21,
+       "debut": 83,
+       "fin": 84,
+       "lien": "RACONTE",
+       "texte": "Son invocation et la réponse d'Allah."
+      },
+      {
+       "sourate": 38,
+       "debut": 41,
+       "fin": 44,
+       "lien": "RACONTE",
+       "texte": "La source, la guérison et l'éloge : quel bon serviteur !"
+      },
+      {
+       "sourate": 6,
+       "debut": 84,
+       "fin": 84,
+       "lien": "EVOQUE",
+       "texte": "Ayyûb est cité dans la descendance d'Ibrâhîm."
+      }
+     ]
+    },
+    {
+     "id": "yunus",
+     "type": "EVENEMENT",
+     "periode": "IBRAHIM",
+     "date": "Yûnus (Jonas)",
+     "lieu": "Ninive et la mer",
+     "titre": "Yûnus dans le ventre du poisson",
+     "resume": "Yûnus quitte son peuple avant d'en avoir reçu l'ordre. Avalé par un poisson, il invoque Allah et il est sauvé.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un appel dans les ténèbres",
+       "texte": "Le peuple de Yûnus refuse de croire, et il part en colère contre lui, sans attendre l'ordre d'Allah. Il monte sur un bateau trop chargé. Le tirage au sort le désigne, et un grand poisson l'avale. Dans les ténèbres, il appelle : « Il n'y a de divinité que Toi. Gloire à Toi ! J'ai été du nombre des injustes. »\n\nAllah le sauve et le rejette, affaibli, sur une terre nue, où pousse près de lui un plant de courge.",
+       "source": "Coran (21:87-88, 37:139-146 et 68:48-50)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un peuple entier se repent",
+       "texte": "À la vue du châtiment, son peuple croit, et Allah l'en délivre. C'est la seule cité dont le Coran le dise. Yûnus est renvoyé vers ces cent mille personnes ou plus, et elles croient.",
+       "source": "Coran (10:98 et 37:147-148)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'invocation de Yûnus",
+       "texte": "Le Prophète ﷺ dit qu'aucun musulman n'invoque Allah avec les mots de Yûnus sans être exaucé. Il interdit aussi qu'on se dise meilleur que Yûnus ibn Mattâ.",
+       "source": "At-Tirmidhi (3505), d'après Sa'd, authentifié par Al-Albani ; Sahih al-Bukhari (3395) et Sahih Muslim (2377), d'après Ibn 'Abbas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Aucun endroit n'est trop sombre pour qu'Allah entende. Et aucun peuple n'est trop loin pour revenir.",
+     "coran": [
+      {
+       "sourate": 37,
+       "debut": 139,
+       "fin": 148,
+       "lien": "RACONTE",
+       "texte": "Le bateau, le tirage au sort, le poisson et le retour."
+      },
+      {
+       "sourate": 21,
+       "debut": 87,
+       "fin": 88,
+       "lien": "RACONTE",
+       "texte": "L'invocation dans les ténèbres."
+      },
+      {
+       "sourate": 10,
+       "debut": 98,
+       "fin": 98,
+       "lien": "RACONTE",
+       "texte": "Le repentir accepté de son peuple."
+      },
+      {
+       "sourate": 68,
+       "debut": 48,
+       "fin": 50,
+       "lien": "EVOQUE",
+       "texte": "Le Prophète ﷺ est invité à patienter et à ne pas agir comme l'homme au poisson."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MUSA",
+   "titre": "Mûsâ et les fils d'Israël",
+   "dates": "De la naissance de Mûsâ à l'entrée en Terre sainte",
+   "fiches": [
+    {
+     "id": "musa-naissance",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ (Moïse)",
+     "lieu": "L'Égypte",
+     "titre": "Un bébé confié au fleuve",
+     "resume": "Pharaon tue les nouveau-nés des fils d'Israël. Mûsâ, posé sur l'eau par sa mère, grandit dans son palais.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La promesse faite à une mère",
+       "texte": "Allah inspire à la mère de Mûsâ de l'allaiter, puis de le jeter dans le fleuve si elle a peur : Il le lui rendra et fera de lui un messager. La famille de Pharaon le recueille, et la femme de Pharaon demande qu'on l'épargne.\n\nLe bébé refuse toutes les nourrices. Sa sœur, qui le suivait de loin, propose une famille pour l'allaiter. Il retrouve ainsi sa mère.",
+       "source": "Coran (20:37-40 et 28:7-13)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Âsiya, la femme de Pharaon",
+       "texte": "Le Prophète ﷺ cite parmi les femmes arrivées à la perfection Âsiya, l'épouse de Pharaon, et Maryam, la fille de 'Imrân.",
+       "source": "Sahih al-Bukhari (3411) et Sahih Muslim (2431), d'après Abû Mûsâ"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Un peuple asservi",
+       "texte": "Les fils d'Israël, descendants de Ya'qûb, vivent en Égypte depuis Yûsuf. Pharaon divise les habitants, affaiblit ce groupe, tue ses garçons et laisse vivre ses filles. Selon Ibn Kathir, il craignait une prédiction : un enfant de ce peuple causerait sa perte.",
+       "source": "Coran (28:4) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de Moïse »"
+      }
+     ],
+     "retenir": "Pharaon tue des enfants par peur d'un seul, et c'est justement celui-là qui grandit sous son toit.",
+     "coran": [
+      {
+       "sourate": 28,
+       "debut": 3,
+       "fin": 13,
+       "lien": "RACONTE",
+       "texte": "La naissance, le fleuve et le retour auprès de sa mère."
+      },
+      {
+       "sourate": 20,
+       "debut": 37,
+       "fin": 40,
+       "lien": "RACONTE",
+       "texte": "Allah rappelle à Mûsâ les bienfaits de son enfance."
+      },
+      {
+       "sourate": 66,
+       "debut": 11,
+       "fin": 11,
+       "lien": "EVOQUE",
+       "texte": "La femme de Pharaon demande à Allah une maison auprès de Lui, au Paradis."
+      }
+     ]
+    },
+    {
+     "id": "musa-madyan",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ (Moïse)",
+     "lieu": "Madyan, puis la vallée de Tuwâ",
+     "titre": "La fuite, le mariage et le buisson",
+     "resume": "Mûsâ tue un homme par erreur et fuit à Madyan. Des années plus tard, Allah lui parle et l'envoie à Pharaon.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un coup de poing et une fuite",
+       "texte": "Mûsâ défend un homme de son peuple et frappe son adversaire, qui en meurt. Il ne voulait pas le tuer et demande aussitôt pardon à Allah. Averti d'un complot, il fuit à Madyan. Près d'un puits, il aide deux femmes à abreuver leur troupeau. Leur père lui propose d'épouser l'une d'elles contre huit ans de travail, ou dix.",
+       "source": "Coran (28:14-28)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Il choisit la durée la plus longue",
+       "texte": "On demande à Ibn 'Abbas combien d'années Mûsâ a travaillé. Il répond : la durée la plus longue et la meilleure, car un messager d'Allah fait ce qu'il dit.",
+       "source": "Sahih al-Bukhari (2684), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Ôte tes sandales »",
+       "texte": "En route avec sa famille, Mûsâ voit un feu et s'approche. Allah lui parle : Il est Allah, qu'il L'adore et accomplisse la prière. Son bâton devient serpent, et sa main ressort blanche. Mûsâ demande que son frère Hârûn (Aaron) l'accompagne, et Allah l'accorde.",
+       "source": "Coran (20:9-36 et 28:29-35)"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le vieil homme de Madyan",
+       "texte": "Il est rapporté que ce père était le prophète Shu'ayb. C'est l'avis le plus répandu, mais Ibn Kathir le discute. D'autres disent qu'il s'appelait Jethro, ou qu'il était un neveu de Shu'ayb. Le Coran ne le nomme pas.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Moïse »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Arrivé à Madyan sans abri ni nourriture, Mûsâ aide d'abord, puis demande à Allah. Il reçoit un toit, un travail et une famille.",
+     "coran": [
+      {
+       "sourate": 28,
+       "debut": 14,
+       "fin": 35,
+       "lien": "RACONTE",
+       "texte": "L'homme tué, la fuite, le mariage et l'appel."
+      },
+      {
+       "sourate": 20,
+       "debut": 9,
+       "fin": 36,
+       "lien": "RACONTE",
+       "texte": "Allah parle à Mûsâ dans la vallée de Tuwâ."
+      },
+      {
+       "sourate": 27,
+       "debut": 7,
+       "fin": 12,
+       "lien": "RACONTE",
+       "texte": "Le feu, le bâton et la main blanche."
+      },
+      {
+       "sourate": 79,
+       "debut": 15,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "L'ordre d'aller vers Pharaon."
+      }
+     ]
+    },
+    {
+     "id": "musa-pharaon",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ et Hârûn (Aaron)",
+     "lieu": "L'Égypte",
+     "titre": "Face à Pharaon et aux magiciens",
+     "resume": "Mûsâ parle à Pharaon avec douceur. Les magiciens reconnaissent la vérité et se prosternent.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Une parole douce pour un tyran",
+       "texte": "Allah ordonne à Mûsâ et à Hârûn de parler à Pharaon avec douceur. Pharaon demande qui est leur Seigneur et se dit lui-même « le seigneur le plus haut ». Il réunit ses magiciens, un jour de fête. Leurs cordes semblent ramper, mais le bâton de Mûsâ avale tout.\n\nLes magiciens se prosternent et croient. Pharaon les menace de les mutiler et de les crucifier. Ils répondent qu'il ne peut décider que de cette vie.",
+       "source": "Coran (7:103-126, 20:42-73, 26:16-51 et 79:20-25)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Neuf signes et un croyant caché",
+       "texte": "Allah envoie des années de disette, l'inondation, les sauterelles, les poux, les grenouilles et le sang. À chaque fois, les gens de Pharaon promettent de croire, puis oublient. Un croyant de la famille de Pharaon, qui cachait sa foi, prend la défense de Mûsâ : va-t-on tuer un homme parce qu'il dit que son Seigneur est Allah ?",
+       "source": "Coran (7:130-135, 17:101 et 40:28-45)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le matin, les magiciens demandaient un salaire à Pharaon. Le soir, ils acceptaient de mourir pour leur foi.",
+     "coran": [
+      {
+       "sourate": 20,
+       "debut": 42,
+       "fin": 76,
+       "lien": "RACONTE",
+       "texte": "La mission, le débat et la foi des magiciens."
+      },
+      {
+       "sourate": 26,
+       "debut": 10,
+       "fin": 51,
+       "lien": "RACONTE",
+       "texte": "Le dialogue avec Pharaon et le jour des magiciens."
+      },
+      {
+       "sourate": 7,
+       "debut": 103,
+       "fin": 137,
+       "lien": "RACONTE",
+       "texte": "Les magiciens, les signes et la promesse d'Allah."
+      },
+      {
+       "sourate": 40,
+       "debut": 23,
+       "fin": 46,
+       "lien": "RACONTE",
+       "texte": "Le discours du croyant de la famille de Pharaon."
+      },
+      {
+       "sourate": 43,
+       "debut": 46,
+       "fin": 56,
+       "lien": "EVOQUE",
+       "texte": "Pharaon se vante de son royaume et méprise Mûsâ."
+      },
+      {
+       "sourate": 79,
+       "debut": 15,
+       "fin": 26,
+       "lien": "EVOQUE",
+       "texte": "Le résumé de l'affrontement et sa leçon."
+      }
+     ]
+    },
+    {
+     "id": "musa-mer",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ (Moïse)",
+     "lieu": "La mer, à la sortie d'Égypte",
+     "titre": "La mer s'ouvre",
+     "resume": "Poursuivi jusqu'à la mer, Mûsâ garde confiance. Les eaux s'ouvrent pour les croyants et engloutissent Pharaon.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Mon Seigneur est avec moi »",
+       "texte": "Mûsâ part de nuit avec les fils d'Israël. Au lever du soleil, l'armée de Pharaon les rejoint. Ils se croient perdus. Mûsâ répond : « Non ! Mon Seigneur est avec moi, Il me guidera. » Il frappe la mer de son bâton, elle s'ouvre, et ils passent.\n\nPharaon les suit et se noie. Au dernier moment, il dit qu'il croit. C'est trop tard. Son corps est gardé comme un signe pour ceux qui viendront après lui.",
+       "source": "Coran (10:90-92, 20:77-79 et 26:52-68)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le jeûne de 'Âchoûrâ'",
+       "texte": "À Médine, le Prophète ﷺ voit les juifs jeûner ce jour-là, car Allah y avait sauvé Mûsâ et noyé Pharaon. Il dit que les musulmans sont plus proches de Mûsâ, le jeûne et recommande de le jeûner.",
+       "source": "Sahih al-Bukhari (2004 et 3397) et Sahih Muslim (1130), d'après Ibn 'Abbas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Devant la mer et avec l'armée derrière eux, il n'y avait plus d'issue visible. C'est là que la confiance de Mûsâ prend tout son sens.",
+     "coran": [
+      {
+       "sourate": 26,
+       "debut": 52,
+       "fin": 68,
+       "lien": "RACONTE",
+       "texte": "La poursuite et la mer fendue."
+      },
+      {
+       "sourate": 10,
+       "debut": 88,
+       "fin": 92,
+       "lien": "RACONTE",
+       "texte": "L'invocation de Mûsâ et la foi trop tardive de Pharaon."
+      },
+      {
+       "sourate": 20,
+       "debut": 77,
+       "fin": 79,
+       "lien": "RACONTE",
+       "texte": "Un chemin sec au milieu de la mer."
+      },
+      {
+       "sourate": 44,
+       "debut": 17,
+       "fin": 33,
+       "lien": "EVOQUE",
+       "texte": "Les jardins et les palais laissés derrière eux."
+      },
+      {
+       "sourate": 28,
+       "debut": 38,
+       "fin": 42,
+       "lien": "EVOQUE",
+       "texte": "L'orgueil de Pharaon et de ses soldats, puis leur fin."
+      },
+      {
+       "sourate": 89,
+       "debut": 10,
+       "fin": 14,
+       "lien": "EVOQUE",
+       "texte": "Pharaon parmi les tyrans que leur Seigneur guettait."
+      }
+     ]
+    },
+    {
+     "id": "musa-sinai",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ et Hârûn (Aaron)",
+     "lieu": "Le mont At-Tûr (Sinaï)",
+     "titre": "La Torah et le veau d'or",
+     "resume": "Pendant que Mûsâ reçoit la Torah, une partie de son peuple adore un veau fabriqué par As-Sâmirî.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Quarante nuits",
+       "texte": "Mûsâ laisse son peuple à Hârûn et passe quarante nuits au mont. Allah lui parle directement. Mûsâ demande à Le voir. Allah lui répond qu'il ne Le verra pas, et lui dit de regarder la montagne. Quand son Seigneur se manifeste à elle, elle s'effondre, et Mûsâ tombe évanoui. Il reçoit les Tables, avec une guidée et des lois.",
+       "source": "Coran (7:142-145)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le veau",
+       "texte": "As-Sâmirî fait un veau avec des bijoux et dit que c'est leur dieu. Hârûn les met en garde, mais ils refusent de l'écouter et manquent de le tuer. Mûsâ revient en colère, jette les Tables et demande des comptes à son frère. Le veau est brûlé et jeté dans la mer. Le Coran innocente ainsi Hârûn, que la Bible accuse d'avoir fait le veau.",
+       "source": "Coran (7:148-154 et 20:83-98)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Voir Allah",
+       "texte": "Dans ce monde, personne ne peut voir Allah. Dans l'au-delà, les croyants Le verront : le Coran et de nombreux hadiths authentiques l'affirment.",
+       "source": "Coran (75:22-23) ; Sahih al-Bukhari (7434) et Sahih Muslim (633), d'après Jarîr"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Il a suffi de quarante nuits d'absence pour que des gens sauvés par un miracle adorent un objet. La foi demande à être entretenue.",
+     "coran": [
+      {
+       "sourate": 7,
+       "debut": 142,
+       "fin": 156,
+       "lien": "RACONTE",
+       "texte": "Le rendez-vous, les Tables, le veau et le pardon demandé."
+      },
+      {
+       "sourate": 20,
+       "debut": 83,
+       "fin": 98,
+       "lien": "RACONTE",
+       "texte": "As-Sâmirî, la mise en garde de Hârûn et la fin du veau."
+      },
+      {
+       "sourate": 2,
+       "debut": 51,
+       "fin": 56,
+       "lien": "RACONTE",
+       "texte": "Le veau, puis ceux qui exigent de voir Allah clairement."
+      },
+      {
+       "sourate": 4,
+       "debut": 164,
+       "fin": 164,
+       "lien": "EVOQUE",
+       "texte": "Allah a réellement parlé à Mûsâ."
+      },
+      {
+       "sourate": 87,
+       "debut": 18,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "Les feuilles d'Ibrâhîm et de Mûsâ annonçaient déjà le même message."
+      }
+     ]
+    },
+    {
+     "id": "musa-desert",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ, puis Yûsha' (Josué)",
+     "lieu": "Le désert, puis la Terre sainte",
+     "titre": "Quarante ans dans le désert",
+     "resume": "Nourris par Allah, les fils d'Israël refusent pourtant d'entrer en Terre sainte. Ils errent quarante ans.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Combattez, toi et ton Seigneur »",
+       "texte": "Allah leur donne l'ombre des nuages, la manne et les cailles, et douze sources sorties d'un rocher. Mûsâ leur demande d'entrer dans la Terre sainte. Ils ont peur de ses habitants et lui disent d'aller combattre avec son Seigneur : eux resteront assis. Le pays leur est interdit quarante ans.",
+       "source": "Coran (2:57-61 et 5:20-26)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La mort de Mûsâ et la suite",
+       "texte": "Mûsâ demande à mourir près de la Terre sainte, à un jet de pierre. Pendant le voyage nocturne, le Prophète ﷺ le voit prier debout dans sa tombe, près de la dune rouge. Après lui, son compagnon Yûsha' ibn Nûn conduit la nouvelle génération. Le soleil est retenu pour lui le jour de la conquête.",
+       "source": "Sahih al-Bukhari (1339) et Sahih Muslim (2372), d'après Abû Hurayra ; Sahih Muslim (2375), d'après Anas ; Musnad d'Ahmad (8315), d'après Abû Hurayra, hadith authentique"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La vache",
+       "texte": "Un homme est tué, et l'on ignore par qui. Allah ordonne d'immoler une vache. N'importe laquelle aurait suffi, mais ils multiplient les questions et se compliquent la tâche. Frappé avec un morceau de la vache, le mort revient à la vie un instant, comme signe de la résurrection.",
+       "source": "Coran (2:67-73)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "À Badr, un compagnon rappela cette histoire au Prophète ﷺ : « Nous ne dirons pas comme le peuple de Mûsâ. »",
+     "coran": [
+      {
+       "sourate": 5,
+       "debut": 20,
+       "fin": 26,
+       "lien": "RACONTE",
+       "texte": "Le refus d'entrer et les quarante ans d'errance."
+      },
+      {
+       "sourate": 2,
+       "debut": 57,
+       "fin": 61,
+       "lien": "RACONTE",
+       "texte": "La manne, les cailles et les douze sources."
+      },
+      {
+       "sourate": 2,
+       "debut": 67,
+       "fin": 73,
+       "lien": "RACONTE",
+       "texte": "La vache, qui a donné son nom à la sourate."
+      },
+      {
+       "sourate": 7,
+       "debut": 159,
+       "fin": 162,
+       "lien": "EVOQUE",
+       "texte": "Les douze tribus et l'entrée dans la cité."
+      },
+      {
+       "sourate": 33,
+       "debut": 69,
+       "fin": 69,
+       "lien": "EVOQUE",
+       "texte": "Les croyants ne doivent pas offenser leur Prophète comme on a offensé Mûsâ."
+      }
+     ]
+    },
+    {
+     "id": "musa-khidr",
+     "type": "EVENEMENT",
+     "periode": "MUSA",
+     "date": "Mûsâ et Al-Khadir",
+     "lieu": "Le confluent des deux mers",
+     "titre": "Mûsâ et l'homme au savoir caché",
+     "resume": "Mûsâ voyage pour apprendre. Trois actes d'Al-Khadir le choquent, avant qu'il en découvre le sens.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Pourquoi Mûsâ est parti",
+       "texte": "On demande à Mûsâ qui est le plus savant des hommes, et il répond : moi. Allah lui reproche de ne pas avoir dit qu'Il le savait mieux. Il lui indique un serviteur qui possède un savoir que Mûsâ n'a pas. Mûsâ part avec son jeune compagnon Yûsha'. Là où leur poisson disparaît, ils trouvent Al-Khadir.",
+       "source": "Sahih al-Bukhari (122 et 4725) et Sahih Muslim (2380), d'après Ubayy ibn Ka'b"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Trois actes, trois explications",
+       "texte": "Al-Khadir abîme un bateau, tue un jeune garçon et redresse un mur sans salaire. Chaque fois, Mûsâ proteste malgré sa promesse. Al-Khadir s'explique enfin. Un roi volait les bons bateaux. Le garçon aurait poussé ses parents croyants vers la mécréance. Le mur cachait le trésor de deux orphelins. Rien ne venait de sa propre décision.",
+       "source": "Coran (18:60-82)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Prophète ou saint ? Mort ou vivant ?",
+       "texte": "Les savants discutent s'il était prophète. Le texte va dans ce sens : il n'a pas agi de lui-même. Des récits disent qu'il vit toujours, mais aucun n'est authentique. Personne ne peut donc invoquer son exemple pour désobéir à la loi d'Allah.",
+       "source": "Tafsir d'Ibn Kathir (18:65-82) ; Les Histoires des prophètes (Ibn Kathir), « La rencontre de Moïse et d'al-Khidr »"
+      }
+     ],
+     "retenir": "Même un très grand prophète part à pied chercher un savoir. Et derrière un malheur, il peut y avoir un bien que l'on ne voit pas.",
+     "coran": [
+      {
+       "sourate": 18,
+       "debut": 60,
+       "fin": 82,
+       "lien": "RACONTE",
+       "texte": "Le voyage et ses trois leçons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ROYAUME",
+   "titre": "Les prophètes et les rois",
+   "dates": "D'Ilyâs à Dâwûd et Sulaymân",
+   "fiches": [
+    {
+     "id": "ilyas-alyasa",
+     "type": "EVENEMENT",
+     "periode": "ROYAUME",
+     "date": "Ilyâs, Al-Yasa' et Dhul-Kifl",
+     "lieu": "Chez les fils d'Israël",
+     "titre": "Trois prophètes peu racontés",
+     "resume": "Ilyâs (Élie) combat le culte de Baal. Le Coran loue aussi Al-Yasa' (Élisée) et Dhul-Kifl.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ilyâs et l'idole Baal",
+       "texte": "Ilyâs demande à son peuple comment il peut invoquer Baal et délaisser le meilleur des créateurs, son Seigneur. Ils le traitent de menteur, sauf les serviteurs sincères. Allah laisse sur lui un salut de paix.",
+       "source": "Coran (37:123-132)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Al-Yasa' et Dhul-Kifl",
+       "texte": "Le Coran cite Al-Yasa' parmi ceux qu'Allah a favorisés, et Dhul-Kifl parmi les patients et les meilleurs. Il ne raconte pas leur vie. Ibn Kathir penche pour dire que Dhul-Kifl était prophète, car il est nommé au milieu d'autres prophètes.",
+       "source": "Coran (6:86, 21:85-86 et 38:48) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de Dhûl-Kifl »"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "La grotte et les corbeaux",
+       "texte": "Il est rapporté qu'Ilyâs, menacé par un roi, se cacha dans une grotte où des corbeaux lui apportaient à manger, et qu'Al-Yasa' lui succéda. Ces récits viennent des gens du Livre.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire d'Élie » et « L'histoire d'Élisée »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le Coran ne raconte pas la vie de tous les prophètes, et il le dit lui-même (40:78). Peu connus des hommes, ils sont connus d'Allah.",
+     "coran": [
+      {
+       "sourate": 37,
+       "debut": 123,
+       "fin": 132,
+       "lien": "RACONTE",
+       "texte": "L'appel d'Ilyâs contre le culte de Baal."
+      },
+      {
+       "sourate": 6,
+       "debut": 85,
+       "fin": 86,
+       "lien": "EVOQUE",
+       "texte": "Ilyâs et Al-Yasa' dans la liste des prophètes guidés."
+      },
+      {
+       "sourate": 21,
+       "debut": 85,
+       "fin": 86,
+       "lien": "EVOQUE",
+       "texte": "Dhul-Kifl parmi les patients."
+      },
+      {
+       "sourate": 38,
+       "debut": 48,
+       "fin": 48,
+       "lien": "EVOQUE",
+       "texte": "Al-Yasa' et Dhul-Kifl parmi les meilleurs."
+      }
+     ]
+    },
+    {
+     "id": "talut-dawud",
+     "type": "EVENEMENT",
+     "periode": "ROYAUME",
+     "date": "Tâlût (Saül) et Dâwûd (David)",
+     "lieu": "La Terre sainte",
+     "titre": "Tâlût, Jâlût et le jeune Dâwûd",
+     "resume": "Une petite armée croyante affronte Jâlût (Goliath). Un jeune homme, Dâwûd, le tue.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un roi, une rivière, une victoire",
+       "texte": "Après Mûsâ, les fils d'Israël demandent un roi pour combattre. Leur prophète annonce Tâlût. Ils protestent : il n'est pas riche. Allah l'a choisi pour son savoir et sa force. Tâlût éprouve ses soldats devant une rivière : qui boit plus qu'une gorgée ne le suivra pas. Presque tous boivent.\n\nLes croyants avancent : combien de petites troupes ont vaincu une grande, avec la permission d'Allah ! Dâwûd tue Jâlût.",
+       "source": "Coran (2:246-251)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Autant qu'à Badr",
+       "texte": "Al-Barâ' raconte que les compagnons de Badr étaient aussi nombreux que ceux qui traversèrent la rivière avec Tâlût : un peu plus de trois cent dix. Seuls des croyants l'avaient traversée.",
+       "source": "Sahih al-Bukhari (3957 à 3959), d'après Al-Barâ' ibn 'Âzib"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le nom du prophète",
+       "texte": "Il est rapporté que ce prophète était Samuel. C'est l'avis de la plupart des exégètes. Le Coran ne donne pas son nom.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Samuel et les débuts de David »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La rivière a fait le tri avant la bataille : qui ne sait pas se retenir devant l'eau ne tiendra pas devant l'ennemi.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 246,
+       "fin": 251,
+       "lien": "RACONTE",
+       "texte": "Le récit complet, de la demande d'un roi à la mort de Jâlût."
+      },
+      {
+       "sourate": 2,
+       "debut": 252,
+       "fin": 252,
+       "lien": "EVOQUE",
+       "texte": "Ces récits sont une preuve de la mission du Prophète ﷺ."
+      }
+     ]
+    },
+    {
+     "id": "dawud",
+     "type": "EVENEMENT",
+     "periode": "ROYAUME",
+     "date": "Dâwûd (David)",
+     "lieu": "Jérusalem",
+     "titre": "Dâwûd, roi et adorateur",
+     "resume": "Allah lui donne le Zabûr (les Psaumes), un royaume et la sagesse. Les montagnes glorifient Allah avec lui.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le fer et les Psaumes",
+       "texte": "Allah donne à Dâwûd le Zabûr. Les montagnes et les oiseaux glorifient Allah avec lui. Le fer devient souple entre ses mains, et il fabrique des cottes de mailles. Il est roi, mais ne mange que du travail de ses mains.",
+       "source": "Coran (17:55, 21:79-80 et 34:10-11) ; Sahih al-Bukhari (2073 et 3417), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La prière et le jeûne qu'Allah préfère",
+       "texte": "Le Prophète ﷺ dit que la prière préférée d'Allah est celle de Dâwûd : il dormait la moitié de la nuit, priait un tiers et dormait le reste. Son jeûne est aussi le préféré : un jour sur deux.",
+       "source": "Sahih al-Bukhari (3420) et Sahih Muslim (1159), d'après 'Abdullâh ibn 'Amr"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les deux plaideurs",
+       "texte": "Deux hommes entrent chez Dâwûd par-dessus le mur. L'un a quatre-vingt-dix-neuf brebis et réclame l'unique brebis de l'autre. Dâwûd répond, comprend qu'il est mis à l'épreuve, demande pardon et se prosterne. Allah lui pardonne. Des récits accusent ici Dâwûd d'une faute grave. Ibn Kathir les écarte : beaucoup sont des mensonges, et il s'en tient au Coran.",
+       "source": "Coran (38:21-26) ; Les Histoires des prophètes (Ibn Kathir), « L'histoire de David »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Roi, juge et prophète, Dâwûd vivait de son travail. Le pouvoir ne l'a éloigné ni de l'effort ni de la prière.",
+     "coran": [
+      {
+       "sourate": 38,
+       "debut": 17,
+       "fin": 26,
+       "lien": "RACONTE",
+       "texte": "Sa force, sa sagesse et les deux plaideurs."
+      },
+      {
+       "sourate": 34,
+       "debut": 10,
+       "fin": 11,
+       "lien": "RACONTE",
+       "texte": "Les montagnes, les oiseaux et le fer assoupli."
+      },
+      {
+       "sourate": 21,
+       "debut": 78,
+       "fin": 80,
+       "lien": "RACONTE",
+       "texte": "Le jugement du champ et la fabrication des armures."
+      },
+      {
+       "sourate": 27,
+       "debut": 15,
+       "fin": 15,
+       "lien": "EVOQUE",
+       "texte": "Dâwûd et Sulaymân louent Allah pour le savoir reçu."
+      }
+     ]
+    },
+    {
+     "id": "sulayman-royaume",
+     "type": "EVENEMENT",
+     "periode": "ROYAUME",
+     "date": "Sulaymân (Salomon)",
+     "lieu": "Jérusalem",
+     "titre": "Un royaume unique",
+     "resume": "Allah soumet à Sulaymân le vent, les djinns et les oiseaux. Sa mort révèle que les djinns ignorent l'invisible.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le vent, les djinns et la fourmi",
+       "texte": "Sulaymân hérite de Dâwûd la prophétie et la royauté. Il comprend le langage des oiseaux. Le vent le porte, et des djinns bâtissent et plongent pour lui. Dans une vallée, une fourmi avertit les autres de ne pas se faire écraser. Il sourit et demande à Allah de le rendre reconnaissant.",
+       "source": "Coran (21:81-82, 27:16-19, 34:12-13 et 38:35-39)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un juge plein de finesse",
+       "texte": "Deux femmes se disputent un bébé. Sulaymân demande un couteau pour le partager. La plus jeune s'écrie : non, il est à elle ! Il comprend que c'est elle la mère. Après avoir rebâti la mosquée de Jérusalem, il demande à Allah un jugement conforme au Sien, un royaume unique, et le pardon pour celui qui vient y prier.",
+       "source": "Sahih al-Bukhari (3427) et Sahih Muslim (1720), d'après Abû Hurayra ; Sunan an-Nasâ'î (693) et Ibn Mâjah (1408), d'après 'Abdullâh ibn 'Amr, hadith authentique"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La mort sur le bâton",
+       "texte": "Sulaymân meurt appuyé sur son bâton. Les djinns continuent de travailler, jusqu'à ce qu'une bête de terre ronge le bâton et qu'il tombe. S'ils connaissaient l'invisible, ils ne seraient pas restés dans cette peine.",
+       "source": "Coran (34:14)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Ce qu'on a dit contre lui",
+       "texte": "Des gens ont attribué la magie à Sulaymân. Le Coran l'innocente : ce sont les démons qui l'enseignaient. Ibn Kathir écarte aussi les récits étranges sur le « corps » jeté sur son trône (38:34), car la plupart viennent des gens du Livre et sont à rejeter.",
+       "source": "Coran (2:102) ; Les Histoires des prophètes (Ibn Kathir), « Salomon fils de David »"
+      }
+     ],
+     "retenir": "L'homme le plus puissant de son temps s'arrête pour une fourmi, et remercie Allah au lieu de se vanter.",
+     "coran": [
+      {
+       "sourate": 27,
+       "debut": 15,
+       "fin": 19,
+       "lien": "RACONTE",
+       "texte": "L'héritage de Dâwûd et la vallée des fourmis."
+      },
+      {
+       "sourate": 38,
+       "debut": 30,
+       "fin": 40,
+       "lien": "RACONTE",
+       "texte": "Les chevaux, l'épreuve et le royaume unique."
+      },
+      {
+       "sourate": 34,
+       "debut": 12,
+       "fin": 14,
+       "lien": "RACONTE",
+       "texte": "Le vent, les djinns et sa mort."
+      },
+      {
+       "sourate": 21,
+       "debut": 78,
+       "fin": 82,
+       "lien": "RACONTE",
+       "texte": "Le jugement du champ, le vent et les plongeurs."
+      },
+      {
+       "sourate": 2,
+       "debut": 102,
+       "fin": 102,
+       "lien": "EVOQUE",
+       "texte": "Sulaymân innocenté de l'accusation de magie."
+      }
+     ]
+    },
+    {
+     "id": "sulayman-saba",
+     "type": "EVENEMENT",
+     "periode": "ROYAUME",
+     "date": "Sulaymân (Salomon)",
+     "lieu": "Jérusalem et Saba, au Yémen",
+     "titre": "La huppe et la reine de Saba",
+     "resume": "Une huppe découvre un peuple qui adore le soleil. Sa reine choisit la sagesse, puis la foi.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Une lettre et un trône",
+       "texte": "La huppe raconte à Sulaymân qu'une reine et son peuple adorent le soleil. Il leur écrit au nom d'Allah. La reine consulte ses notables, prêts à la guerre. Elle préfère envoyer un cadeau. Sulaymân le refuse.\n\nAvant qu'elle n'arrive, un homme qui avait une science du Livre fait venir son trône en un clin d'œil. Elle le reconnaît à demi. Elle prend ensuite un sol de cristal pour de l'eau. Elle déclare alors se soumettre, avec Sulaymân, au Seigneur des mondes.",
+       "source": "Coran (27:20-44)"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Balqîs",
+       "texte": "Il est rapporté que la reine s'appelait Balqîs, et que Sulaymân l'épousa. Le Coran ne donne ni son nom ni la suite de son histoire.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « Salomon fils de David »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La reine écoute, réfléchit et reconnaît son erreur. Pharaon, avec bien plus de preuves, avait préféré son orgueil.",
+     "coran": [
+      {
+       "sourate": 27,
+       "debut": 20,
+       "fin": 44,
+       "lien": "RACONTE",
+       "texte": "Le seul récit coranique de la reine de Saba."
+      },
+      {
+       "sourate": 34,
+       "debut": 15,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "Plus tard, le peuple de Saba devient ingrat et perd ses jardins, emportés par une inondation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ISA",
+   "titre": "La famille de 'Imrân et 'Îsâ",
+   "dates": "De Zakariyyâ et Maryam à l'élévation de 'Îsâ",
+   "fiches": [
+    {
+     "id": "zakariya-yahya",
+     "type": "EVENEMENT",
+     "periode": "ISA",
+     "date": "Zakariyyâ (Zacharie) et Yahyâ (Jean)",
+     "lieu": "Jérusalem",
+     "titre": "La prière secrète de Zakariyyâ",
+     "resume": "Vieux et sans enfant, Zakariyyâ demande un héritier. Allah lui donne Yahyâ, prophète dès son enfance.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Une demande à voix basse",
+       "texte": "Zakariyyâ, menuisier et prophète, invoque Allah en secret. Ses os sont faibles, ses cheveux blancs et sa femme stérile, mais jamais il n'a été déçu en L'invoquant. Les anges lui annoncent Yahyâ. Son signe : il ne pourra pas parler aux gens pendant trois jours.",
+       "source": "Coran (3:38-41 et 19:2-11) ; Sahih Muslim (2379), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Yahyâ et les cinq paroles",
+       "texte": "Allah donne à Yahyâ la sagesse dès l'enfance, la tendresse et la pureté. Il est bon envers ses parents. Il reçoit l'ordre de transmettre cinq choses aux fils d'Israël : adorer Allah seul, prier, jeûner, donner l'aumône et se souvenir d'Allah.",
+       "source": "Coran (19:12-15) ; At-Tirmidhi (2863), d'après Al-Hârith al-Ash'arî, hadith authentique"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La mort de Yahyâ",
+       "texte": "Il est rapporté qu'un roi le fit tuer à la demande d'une femme, parce qu'il s'opposait à un mariage interdit. Le Coran dit que des prophètes furent tués injustement, sans raconter cette mort.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « Les causes du meurtre de Jean le Baptiste » ; Coran (3:21)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Zakariyyâ demande l'impossible à voix basse, sans témoin. Ce que les hommes jugent trop tard ne l'est pas pour Allah.",
+     "coran": [
+      {
+       "sourate": 19,
+       "debut": 2,
+       "fin": 15,
+       "lien": "RACONTE",
+       "texte": "L'invocation de Zakariyyâ et l'éloge de Yahyâ."
+      },
+      {
+       "sourate": 3,
+       "debut": 38,
+       "fin": 41,
+       "lien": "RACONTE",
+       "texte": "La demande faite près de Maryam et la bonne nouvelle."
+      },
+      {
+       "sourate": 21,
+       "debut": 89,
+       "fin": 90,
+       "lien": "RACONTE",
+       "texte": "« Ne me laisse pas seul » : Allah l'exauce."
+      },
+      {
+       "sourate": 6,
+       "debut": 85,
+       "fin": 85,
+       "lien": "EVOQUE",
+       "texte": "Zakariyyâ, Yahyâ, 'Îsâ et Ilyâs cités ensemble parmi les vertueux."
+      }
+     ]
+    },
+    {
+     "id": "maryam",
+     "type": "EVENEMENT",
+     "periode": "ISA",
+     "date": "Maryam (Marie)",
+     "lieu": "Jérusalem",
+     "titre": "Maryam, élue parmi les femmes",
+     "resume": "Vouée à Allah avant sa naissance, Maryam grandit au sanctuaire. Allah lui donne sa nourriture.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un vœu et une fille",
+       "texte": "La femme de 'Imrân voue à Allah l'enfant qu'elle porte. C'est une fille. Elle la nomme Maryam et demande à Allah de la protéger de Satan, elle et sa descendance. Allah l'accepte et la confie à Zakariyyâ. Chaque fois qu'il entre au sanctuaire, il trouve de la nourriture auprès d'elle. Elle dit : « Cela vient d'Allah. »",
+       "source": "Coran (3:33-37 et 3:42-44)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Protégée dès la naissance",
+       "texte": "Le Prophète ﷺ dit que Satan touche chaque enfant à sa naissance, sauf Maryam et son fils. Il dit aussi que la meilleure femme de son temps était Maryam, et la meilleure du sien Khadîja.",
+       "source": "Sahih al-Bukhari (3431 et 3432) et Sahih Muslim (2366 et 2430), d'après Abû Hurayra et 'Alî"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Maryam était-elle prophétesse ?",
+       "texte": "Quelques savants l'ont pensé, car des anges lui ont parlé. Ibn Kathir suit la majorité : les prophètes étaient des hommes. Maryam a le rang juste après, celui de véridique, comme le dit le Coran.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'histoire de Jésus » ; Coran (5:75 et 12:109)"
+      }
+     ],
+     "retenir": "Sa mère attendait un garçon pour servir le sanctuaire. Allah lui a donné une fille, meilleure que ce qu'elle espérait.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 33,
+       "fin": 37,
+       "lien": "RACONTE",
+       "texte": "La naissance de Maryam et son enfance au sanctuaire."
+      },
+      {
+       "sourate": 3,
+       "debut": 42,
+       "fin": 44,
+       "lien": "RACONTE",
+       "texte": "Les anges lui annoncent qu'Allah l'a élue."
+      },
+      {
+       "sourate": 66,
+       "debut": 12,
+       "fin": 12,
+       "lien": "EVOQUE",
+       "texte": "Maryam est donnée en exemple aux croyants."
+      },
+      {
+       "sourate": 5,
+       "debut": 75,
+       "fin": 75,
+       "lien": "EVOQUE",
+       "texte": "Sa mère était une véridique, et tous deux mangeaient de la nourriture."
+      }
+     ]
+    },
+    {
+     "id": "isa-naissance",
+     "type": "EVENEMENT",
+     "periode": "ISA",
+     "date": "'Îsâ (Jésus) et Maryam",
+     "lieu": "Un lieu à l'est, puis un lieu éloigné",
+     "titre": "La naissance de 'Îsâ",
+     "resume": "Jibrîl annonce à Maryam un fils sans père. Accusée par les siens, elle est défendue par son bébé.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Seule sous le palmier",
+       "texte": "Jibrîl vient à Maryam sous l'apparence d'un homme et lui annonce un garçon pur. Aucun homme ne l'a touchée, mais pour Allah c'est facile. Elle s'éloigne. Au pied d'un palmier, dans la douleur, elle voudrait être morte avant cela. Une voix la console : une source coule à ses pieds, et les dattes tombent quand elle secoue le tronc.",
+       "source": "Coran (3:45-47 et 19:16-26)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Je suis le serviteur d'Allah »",
+       "texte": "Maryam revient avec l'enfant et les siens l'accusent. Elle montre le bébé. Il parle : il est le serviteur d'Allah, qui lui a donné le Livre et a fait de lui un prophète.",
+       "source": "Coran (19:27-33)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Sœur de Hârûn »",
+       "texte": "Des chrétiens de Najrân demandent pourquoi le Coran appelle Maryam « sœur de Hârûn », alors que Mûsâ vivait bien avant elle. Le Prophète ﷺ répond que les gens portaient les noms de leurs prophètes et de leurs pieux ancêtres.",
+       "source": "Sahih Muslim (2135), d'après Al-Mughîra ibn Shu'ba"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La première parole de 'Îsâ répond à ceux qui l'adoreront plus tard : « Je suis le serviteur d'Allah. »",
+     "coran": [
+      {
+       "sourate": 19,
+       "debut": 16,
+       "fin": 37,
+       "lien": "RACONTE",
+       "texte": "L'annonce, la naissance et les paroles du nouveau-né."
+      },
+      {
+       "sourate": 3,
+       "debut": 45,
+       "fin": 51,
+       "lien": "RACONTE",
+       "texte": "Les anges annoncent 'Îsâ et ses miracles."
+      },
+      {
+       "sourate": 21,
+       "debut": 91,
+       "fin": 91,
+       "lien": "EVOQUE",
+       "texte": "Maryam et son fils, un signe pour les mondes."
+      },
+      {
+       "sourate": 23,
+       "debut": 50,
+       "fin": 50,
+       "lien": "EVOQUE",
+       "texte": "Allah leur a donné refuge sur une hauteur tranquille, avec une source."
+      },
+      {
+       "sourate": 3,
+       "debut": 59,
+       "fin": 59,
+       "lien": "EVOQUE",
+       "texte": "Naître sans père n'en fait pas un dieu : Âdam n'avait ni père ni mère."
+      }
+     ]
+    },
+    {
+     "id": "isa-mission",
+     "type": "EVENEMENT",
+     "periode": "ISA",
+     "date": "'Îsâ (Jésus)",
+     "lieu": "La Terre sainte",
+     "titre": "Les miracles, les apôtres et la Table",
+     "resume": "'Îsâ guérit, ressuscite des morts avec la permission d'Allah et appelle à L'adorer seul.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Des miracles, avec la permission d'Allah",
+       "texte": "'Îsâ façonne un oiseau d'argile, souffle dedans, et il devient vivant. Il guérit l'aveugle-né et le lépreux, et ressuscite des morts. À chaque fois, le Coran précise : avec la permission d'Allah. Il reçoit l'Évangile, confirme la Torah et annonce un messager après lui, Ahmad. Les apôtres le soutiennent.",
+       "source": "Coran (3:48-53, 5:110 et 61:6)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La Table",
+       "texte": "Les apôtres demandent une table servie descendue du ciel, pour rassurer leurs cœurs. 'Îsâ invoque Allah. Il répond qu'Il la fera descendre, mais que celui qui mécroira ensuite sera puni comme personne.",
+       "source": "Coran (5:112-115)"
+      },
+      {
+       "fiabilite": "ISRA",
+       "titre": "Sept pains et sept poissons",
+       "texte": "Il est rapporté que la Table portait sept pains et sept poissons, que des malades en mangèrent et furent guéris. Ces détails ne viennent ni du Coran ni d'un hadith authentique.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'événement de la Table »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ne pas exagérer dans l'éloge",
+       "texte": "Muhammad ﷺ demande qu'on n'exagère pas dans son propre éloge, comme les chrétiens l'ont fait avec le fils de Maryam. Qu'on dise de lui : le serviteur d'Allah et Son messager.",
+       "source": "Sahih al-Bukhari (3445), d'après 'Umar"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Chaque miracle porte la même signature : la permission d'Allah. 'Îsâ n'a jamais appelé à l'adorer, lui.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 48,
+       "fin": 54,
+       "lien": "RACONTE",
+       "texte": "Sa mission, ses miracles et ses apôtres."
+      },
+      {
+       "sourate": 5,
+       "debut": 110,
+       "fin": 118,
+       "lien": "RACONTE",
+       "texte": "Les bienfaits d'Allah, la Table et le témoignage de 'Îsâ au dernier jour."
+      },
+      {
+       "sourate": 61,
+       "debut": 6,
+       "fin": 6,
+       "lien": "EVOQUE",
+       "texte": "L'annonce d'un messager nommé Ahmad."
+      },
+      {
+       "sourate": 61,
+       "debut": 14,
+       "fin": 14,
+       "lien": "EVOQUE",
+       "texte": "Les apôtres, donnés en exemple aux croyants."
+      },
+      {
+       "sourate": 4,
+       "debut": 171,
+       "fin": 172,
+       "lien": "EVOQUE",
+       "texte": "'Îsâ est un messager d'Allah. Il n'y a pas de trinité."
+      },
+      {
+       "sourate": 112,
+       "debut": 1,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "Allah n'a pas engendré et n'a pas été engendré."
+      }
+     ]
+    },
+    {
+     "id": "isa-elevation",
+     "type": "EVENEMENT",
+     "periode": "ISA",
+     "date": "'Îsâ (Jésus)",
+     "lieu": "Jérusalem, puis le Ciel",
+     "titre": "Élevé au ciel, et son retour",
+     "resume": "'Îsâ n'a été ni tué ni crucifié. Allah l'a élevé vers Lui, et il reviendra avant la fin des temps.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ni tué ni crucifié",
+       "texte": "Le Coran répond à ceux qui se vantent d'avoir tué 'Îsâ : ils ne l'ont ni tué ni crucifié, mais cela leur est apparu ainsi. Ceux qui en discutent n'en ont aucune science sûre. Allah l'a élevé vers Lui.",
+       "source": "Coran (3:55 et 4:157-158)"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Un autre à sa place",
+       "texte": "Il est rapporté d'Ibn 'Abbas que 'Îsâ demanda à ses disciples qui accepterait de recevoir son apparence et de mourir à sa place. Un jeune homme se proposa, et 'Îsâ fut élevé par une ouverture de la maison. Ibn Kathir juge la chaîne authentique jusqu'à Ibn 'Abbas. Mais c'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ.",
+       "source": "Les Histoires des prophètes (Ibn Kathir), « L'élévation de Jésus »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Son retour",
+       "texte": "Le Prophète ﷺ annonce que le fils de Maryam descendra en juge équitable. Il brisera la croix, tuera le porc, et l'argent sera si abondant que personne n'en voudra. Il tuera aussi le faux messie.",
+       "source": "Sahih al-Bukhari (2222 et 3448) et Sahih Muslim (155 et 2937), d'après Abû Hurayra et An-Nawwâs"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Des frères, une seule religion",
+       "texte": "Le Prophète ﷺ dit qu'il est le plus proche de 'Îsâ : aucun prophète ne les sépare. Les prophètes sont comme des frères d'un même père et de mères différentes : leur religion est une. Selon Salmân, environ six cents ans séparent 'Îsâ de Muhammad ﷺ.",
+       "source": "Sahih al-Bukhari (3443), d'après Abû Hurayra, et (3948), d'après Salmân ; Sahih Muslim (2365)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "D'Âdam à 'Îsâ, tous ont dit la même chose : adorez Allah seul. Après lui vient le dernier, Muhammad ﷺ, dont la vie est racontée dans la page Sîra.",
+     "coran": [
+      {
+       "sourate": 4,
+       "debut": 157,
+       "fin": 159,
+       "lien": "RACONTE",
+       "texte": "'Îsâ ni tué ni crucifié, mais élevé."
+      },
+      {
+       "sourate": 3,
+       "debut": 55,
+       "fin": 55,
+       "lien": "RACONTE",
+       "texte": "Allah annonce à 'Îsâ qu'Il va l'élever vers Lui."
+      },
+      {
+       "sourate": 43,
+       "debut": 57,
+       "fin": 64,
+       "lien": "EVOQUE",
+       "texte": "'Îsâ est un serviteur comblé et un signe de l'Heure."
+      },
+      {
+       "sourate": 5,
+       "debut": 116,
+       "fin": 118,
+       "lien": "EVOQUE",
+       "texte": "Au jour du Jugement, 'Îsâ dira qu'il n'a jamais demandé à être adoré."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

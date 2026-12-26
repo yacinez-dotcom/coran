@@ -1,0 +1,2518 @@
+{
+ "periodes": [
+  {
+   "code": "ARABIE",
+   "titre": "L'Arabie avant la révélation",
+   "dates": "Avant 610",
+   "fiches": [
+    {
+     "id": "grandes-puissances",
+     "type": "CONTEXTE",
+     "periode": "ARABIE",
+     "date": "VIe siècle (avant 610)",
+     "lieu": "Péninsule arabique et régions voisines",
+     "titre": "Les grandes puissances autour de l'Arabie",
+     "resume": "L'Arabie est entourée par Byzance, la Perse et l'Abyssinie, tandis que La Mecque reste indépendante.",
+     "recits": [],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Byzance, la Perse et leurs alliés arabes",
+       "texte": "Au nord, deux grands empires s'affrontent. Les Byzantins, que le Coran appelle « les Romains », sont chrétiens et tiennent la Syrie. Les Perses sassanides tiennent l'Irak. Chacun s'appuie sur un royaume arabe qui protège sa frontière : les Ghassanides, en Syrie, pour Byzance ; les Lakhmides de Hîra, en Irak, pour la Perse. Ces deux royaumes se combattent souvent pour le compte de leurs alliés. À l'intérieur de l'Arabie, les tribus n'ont pas d'État commun.",
+       "source": "Le Nectar cacheté, « La monarchie de Hîra », « La monarchie de la Syrie » et « La situation politique »"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "Le Yémen disputé entre l'Abyssinie et la Perse",
+       "texte": "Au sud, le Yémen connaît des guerres et des occupations étrangères. Vers 523, le roi juif Dhû Nuwâs fait massacrer des chrétiens à Najrân. L'Abyssinie (l'actuelle Éthiopie), royaume chrétien soutenu par Byzance, occupe alors le Yémen. Son gouverneur Abraha marchera plus tard contre la Ka'ba. Vers 575, les Yéménites chassent les Abyssiniens avec l'aide des Perses, et le pays passe sous leur domination. Son dernier gouverneur perse embrassera l'islam.",
+       "source": "Le Nectar cacheté, « La monarchie du Yémen »"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "La Mecque, une ville sans maître étranger",
+       "texte": "La région de La Mecque, le Hijâz, est aride et éloignée des grands empires : aucun ne la gouverne. Les Arabes respectent ses dirigeants, car ils gardent la Ka'ba et servent les pèlerins. La ville peut donc commercer avec tous ses voisins. Mais elle n'a ni roi ni armée régulière : ce sont les chefs des clans de Quraysh qui décident ensemble.",
+       "source": "Le Nectar cacheté, « Le pouvoir au Hijâz » et « La situation politique »"
+      }
+     ],
+     "retenir": "La guerre entre Byzance et la Perse explique pourquoi le Coran en parle au début de la sourate 30. Et comme La Mecque n'a pas de roi, c'est aux chefs de Quraysh que le Prophète ﷺ devra faire face.",
+     "coran": [
+      {
+       "sourate": 30,
+       "debut": 1,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent de la défaite des Byzantins face aux Perses et annoncent leur victoire à venir."
+      },
+      {
+       "sourate": 85,
+       "debut": 4,
+       "fin": 8,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent de croyants brûlés dans un fossé. Il est rapporté qu'il s'agit des chrétiens de Najrân, mais les savants divergent."
+      }
+     ]
+    },
+    {
+     "id": "tribus-pouvoir-mecque",
+     "type": "CONTEXTE",
+     "periode": "ARABIE",
+     "date": "Ve-VIe siècle (avant 610)",
+     "lieu": "La Mecque (Hijâz)",
+     "titre": "Tribus et pouvoir à La Mecque",
+     "resume": "À La Mecque, les clans de Quraysh se partagent le pouvoir, le service de la Ka'ba et celui des pèlerins.",
+     "recits": [],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "La tribu, le clan et la protection",
+       "texte": "La société arabe repose sur les liens du sang. Une tribu réunit plusieurs clans, c'est-à-dire de grandes familles qui ont un même ancêtre. Il n'y a ni État ni police : la sécurité d'une personne dépend de son clan. Si l'un des siens est attaqué, le clan le défend, parfois jusqu'à la guerre. Cette solidarité a un défaut : on soutient souvent les siens, qu'ils aient raison ou tort.",
+       "source": "Le Nectar cacheté, « La situation politique » et « La situation sociale »"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "Qusayy, Quraysh et l'assemblée des notables",
+       "texte": "La Mecque est d'abord gouvernée par la tribu de Jurhum, puis par celle de Khuzâ'a. Vers 440, Qusayy, un ancêtre du Prophète ﷺ, rassemble Quraysh et prend la ville. Il répartit les quartiers autour de la Ka'ba et fonde Dâr an-Nadwa, la maison de l'assemblée. Les notables s'y réunissent pour décider de la guerre ou de la paix et pour conclure les mariages.",
+       "source": "Le Nectar cacheté, « Le pouvoir au Hijâz »"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "La garde de la Ka'ba et le service des pèlerins",
+       "texte": "Qusayy réunit aussi les charges liées au pèlerinage : garder les clés de la Ka'ba, donner à boire aux pèlerins (siqâya) et les nourrir (rifâda). Après lui, ses descendants et les clans de Quraysh se les partagent. Le clan du Prophète ﷺ, les Banû Hâshim, reçoit l'eau et la nourriture. D'autres clans portent l'étendard ou représentent Quraysh auprès des autres tribus. Ces charges donnent un grand prestige.",
+       "source": "Le Nectar cacheté, « Le pouvoir au Hijâz » et « La famille prophétique »"
+      }
+     ],
+     "retenir": "À La Mecque, le pouvoir est lié à la Ka'ba et aux clans. C'est pourquoi l'appel à adorer Allah seul inquiète les notables, et c'est aussi son clan qui protégera d'abord le Prophète ﷺ.",
+     "coran": [
+      {
+       "sourate": 14,
+       "debut": 35,
+       "fin": 37,
+       "lien": "EVOQUE",
+       "texte": "Ibrâhîm (Abraham) invoque Allah pour La Mecque et pour sa famille, installée dans cette vallée sans cultures."
+      },
+      {
+       "sourate": 9,
+       "debut": 19,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "Le verset dit que donner à boire aux pèlerins et entretenir la Mosquée sacrée ne vaut pas la foi en Allah et l'effort sur Son chemin."
+      }
+     ]
+    },
+    {
+     "id": "economie-mecque",
+     "type": "CONTEXTE",
+     "periode": "ARABIE",
+     "date": "VIe siècle (avant 610)",
+     "lieu": "La Mecque (Hijâz)",
+     "titre": "Le commerce caravanier et l'économie mecquoise",
+     "resume": "Sans agriculture, La Mecque vit du commerce entre le Yémen et la Syrie, protégé par le respect dû à la Ka'ba et par des alliances.",
+     "recits": [],
+     "contextes": [
+      {
+       "type": "ECONOMIE",
+       "titre": "Les caravanes d'hiver et d'été",
+       "texte": "La vallée de La Mecque est aride : on n'y cultive presque rien. La tribu de Quraysh, qui gouverne la ville, vit donc du commerce. Elle organise deux grands voyages par an : l'hiver vers le Yémen, l'été vers la Syrie. Il est rapporté que c'est Hâshim, l'arrière-grand-père du Prophète ﷺ, qui a établi ces deux voyages. Les caravanes transportent de l'encens, des épices, du cuir, des tissus et de la nourriture. Elles enrichissent surtout les grands marchands, qui les financent ensemble.",
+       "source": "Le Nectar cacheté, « La famille prophétique » (Hâshim) et « La situation économique » ; Tafsir Ibn Kathir (106:1-2)"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "Le rôle de la Ka'ba et les alliances",
+       "texte": "La Ka'ba attire chaque année des pèlerins de toute l'Arabie. Quraysh, qui en a la garde, en tire du prestige et des marchés animés. Pendant les mois sacrés, les tribus s'interdisent de combattre, et l'on voyage plus sûrement. Le reste de l'année, Quraysh protège ses caravanes par des accords (îlâf) avec les tribus installées le long des routes. Il est rapporté qu'elle en obtint aussi des puissances voisines : la Syrie byzantine, la Perse, le Yémen et l'Abyssinie.",
+       "source": "Le Nectar cacheté, « Le pouvoir au Hijâz » et « La situation politique » ; Tafsir al-Qurtubi (106:2), pour les accords"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Riches marchands et laissés-pour-compte",
+       "texte": "Le commerce et l'usure (le prêt avec intérêt) creusent l'écart entre riches et pauvres. Les chefs des clans fortunés dirigent les affaires et les assemblées de la ville. Les pauvres, les orphelins, les veuves et les esclaves vivent dans la précarité : sans un clan puissant pour les défendre, ils ont peu de recours. Cette société admire pourtant l'honneur, l'hospitalité et la générosité, mais les plus faibles y subissent souvent l'injustice.",
+       "source": "Le Nectar cacheté, « La situation sociale » et « La situation économique »"
+      }
+     ],
+     "retenir": "La vie de La Mecque dépend du commerce et de la Ka'ba. Cela aide à comprendre une partie de l'opposition de Quraysh, qui craignait aussi pour son prestige et ses affaires, et pourquoi tant de sourates mecquoises parlent de la gratitude envers Allah, de l'argent et du soin des pauvres.",
+     "coran": [
+      {
+       "sourate": 106,
+       "debut": 1,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "La sourate rappelle à Quraysh les bienfaits d'Allah : ses deux voyages de commerce, sa nourriture et sa sécurité."
+      },
+      {
+       "sourate": 104,
+       "debut": 1,
+       "fin": 4,
+       "lien": "PERIODE",
+       "texte": "Cette sourate mecquoise blâme celui qui amasse les richesses et se moque des autres."
+      },
+      {
+       "sourate": 107,
+       "debut": 1,
+       "fin": 3,
+       "lien": "PERIODE",
+       "texte": "Ces versets blâment celui qui repousse l'orphelin et n'encourage pas à nourrir le pauvre."
+      }
+     ]
+    },
+    {
+     "id": "croyances-societe-jahiliyya",
+     "type": "CONTEXTE",
+     "periode": "ARABIE",
+     "date": "VIe siècle (avant 610)",
+     "lieu": "La Mecque et l'Arabie",
+     "titre": "Croyances et société avant l'islam",
+     "resume": "La plupart des Arabes croient en Allah, le Créateur, mais adorent aussi des idoles.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "'Amr ibn Luhayy et les bêtes consacrées aux idoles",
+       "texte": "Le Prophète ﷺ a dit avoir vu 'Amr ibn Luhayy, un ancien chef de la tribu de Khuzâ'a, châtié en Enfer. C'est lui qui a commencé la coutume de laisser des bêtes en liberté en l'honneur des idoles : on ne les montait plus et on ne les chargeait plus. Le Coran rejette cette coutume, qu'Allah n'a jamais demandée (5:103).",
+       "source": "Sahih al-Bukhari (3521) et Sahih Muslim (2856), d'après Abû Hurayra ; Coran (5:103)"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "L'arrivée de l'idole Hubal à La Mecque",
+       "texte": "Il est rapporté que 'Amr ibn Luhayy, un chef très écouté, vit en Syrie des gens adorer des idoles. Il crut que c'était une bonne pratique, rapporta l'idole Hubal et la plaça dans la Ka'ba. Il invita ensuite les Mecquois à l'adorer. Ils le suivirent, puis d'autres Arabes firent comme eux.",
+       "source": "Le Nectar cacheté, « Les religions des Arabes »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "De la religion d'Ibrâhîm aux idoles",
+       "texte": "Les Arabes suivaient autrefois la religion d'Ibrâhîm : adorer Allah seul. Avec le temps, ils en ont oublié une grande partie et ont adopté des idoles, tout en gardant certains rites, comme le pèlerinage. Ils reconnaissent qu'Allah a tout créé, mais pensent que les idoles les rapprochent de Lui. Des juifs vivent aussi en Arabie, notamment au Yémen, à Yathrib (Médine) et à Khaybar. Des chrétiens vivent à Najrân et près des terres byzantines.",
+       "source": "Le Nectar cacheté, « Les religions des Arabes » et « La situation religieuse »"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "La situation des femmes et des petites filles",
+       "texte": "La condition des femmes dépend de leur rang. Chez les nobles, certaines sont respectées et influentes. Ailleurs, beaucoup sont privées de droits et traitées comme un bien. Par peur de la honte ou de la pauvreté, certains Arabes enterrent vivantes leurs petites filles. Cette pratique ne concerne pas toutes les tribus, mais le Coran la condamne avec force.",
+       "source": "Le Nectar cacheté, « La situation sociale »"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Les qualités admirées",
+       "texte": "Cette société admire aussi de belles qualités : la générosité, l'hospitalité envers le voyageur, le respect de la parole donnée et le courage. On refuse l'humiliation et on protège celui qui demande asile. L'islam gardera ces qualités, mais il les orientera vers la recherche de la satisfaction d'Allah et non vers la gloire de la tribu.",
+       "source": "Le Nectar cacheté, « La morale »"
+      }
+     ],
+     "retenir": "Le Coran s'adresse à des gens qui reconnaissent déjà Allah comme Créateur. Il leur demande donc surtout de n'adorer que Lui, sans intermédiaire, et de cesser l'injustice envers les plus faibles.",
+     "coran": [
+      {
+       "sourate": 53,
+       "debut": 19,
+       "fin": 23,
+       "lien": "EVOQUE",
+       "texte": "Le Coran cite trois grandes idoles des Arabes, Al-Lât, Al-'Uzzâ et Manât, et dit que ce ne sont que des noms inventés."
+      },
+      {
+       "sourate": 29,
+       "debut": 61,
+       "fin": 61,
+       "lien": "EVOQUE",
+       "texte": "Ce verset montre que les polythéistes reconnaissaient Allah comme Créateur."
+      },
+      {
+       "sourate": 39,
+       "debut": 3,
+       "fin": 3,
+       "lien": "EVOQUE",
+       "texte": "Il rapporte leur excuse : ils n'adoraient les idoles que pour se rapprocher d'Allah."
+      },
+      {
+       "sourate": 16,
+       "debut": 58,
+       "fin": 59,
+       "lien": "EVOQUE",
+       "texte": "Ces versets décrivent la honte de certains pères à la naissance d'une fille."
+      },
+      {
+       "sourate": 81,
+       "debut": 8,
+       "fin": 9,
+       "lien": "EVOQUE",
+       "texte": "Au Jour du Jugement, on demandera pour quel péché la fillette enterrée vivante a été tuée."
+      }
+     ]
+    },
+    {
+     "id": "annee-elephant",
+     "type": "EVENEMENT",
+     "periode": "ARABIE",
+     "date": "vers 571",
+     "lieu": "environs de La Mecque",
+     "titre": "L'année de l'Éléphant",
+     "resume": "L'armée d'Abraha marche sur la Ka'ba, mais Allah la détruit par des oiseaux qui lui jettent des pierres.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Une armée détruite par des oiseaux",
+       "texte": "Une armée venue avec un éléphant marche vers La Mecque. Allah fait échouer son plan : Il envoie contre elle des oiseaux, en groupes, qui lui lancent des pierres d'argile durcie. Il n'en reste presque rien. C'est ce que raconte la sourate 105.\n\nBien plus tard, l'année d'Al-Hudaybiya, la chamelle du Prophète ﷺ s'agenouille aux portes de La Mecque et ne veut plus avancer. Il dit alors que Celui qui a retenu l'éléphant l'a retenue. Il a aussi rappelé qu'Allah avait protégé La Mecque de l'éléphant.",
+       "source": "Coran (105:1-5) ; Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân, et (2434), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "L'expédition d'Abraha dans les livres de sîra",
+       "texte": "Il est rapporté qu'Abraha, gouverneur abyssinien du Yémen, avait bâti une grande église à San'â' pour y attirer les pèlerins arabes. Un homme de la tribu de Kinâna la souilla. Furieux, Abraha partit détruire la Ka'ba avec 60 000 hommes et plusieurs éléphants.\n\n'Abd al-Muttalib, le grand-père du Prophète ﷺ, vint lui réclamer ses chameaux et dit que la Maison avait un Seigneur qui la défendrait. Les Mecquois se réfugièrent dans les montagnes. Dans la vallée de Muhassar, l'éléphant s'agenouilla : il refusait d'avancer vers la Ka'ba, mais se levait dès qu'on le tournait ailleurs. Abraha, frappé lui aussi, mourut à son retour à San'â'.",
+       "source": "Ibn Ishâq, cité dans le Tafsir Ibn Kathir (sourate 105) ; Le Nectar cacheté, « La famille prophétique »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Un grand prestige pour Quraysh",
+       "texte": "Cette défaite marque les Arabes, au point qu'ils comptent les années à partir d'elle. Beaucoup y voient la preuve que la Ka'ba est protégée par Allah. Quraysh, qui en a la garde, est encore plus respectée, et ses caravanes voyagent plus sûrement.",
+       "source": "Le Nectar cacheté, « La famille prophétique » ; Tafsir Ibn Kathir (sourates 105 et 106)"
+      }
+     ],
+     "retenir": "Quand la sourate 105 est révélée, l'événement est encore dans les mémoires. Elle rappelle aux Mecquois que c'est Allah, et non leurs idoles, qui a protégé la Ka'ba.",
+     "coran": [
+      {
+       "sourate": 105,
+       "debut": 1,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "La sourate raconte la défaite des gens de l'éléphant."
+      },
+      {
+       "sourate": 106,
+       "debut": 1,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "Elle rappelle à Quraysh sa sécurité et sa nourriture. Plusieurs savants relient ce bienfait à la défaite de l'armée."
+      }
+     ]
+    },
+    {
+     "id": "naissance-enfance",
+     "type": "EVENEMENT",
+     "periode": "ARABIE",
+     "date": "vers 571, l'année de l'Éléphant",
+     "lieu": "La Mecque et le désert des Banû Sa'd",
+     "titre": "Naissance et enfance orpheline du Prophète ﷺ",
+     "resume": "Né orphelin de père, le Prophète ﷺ perd sa mère puis son grand-père, et grandit chez son oncle.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un lundi, puis l'ouverture de la poitrine",
+       "texte": "Le Prophète ﷺ est né un lundi : il l'a dit lui-même quand on l'a interrogé sur le jeûne de ce jour. Le Coran rappelle qu'il fut orphelin (93:6).\n\nQuand il était enfant, l'ange Jibrîl vint à lui alors qu'il jouait avec d'autres garçons. Il ouvrit sa poitrine, en sortit le cœur, puis un caillot, et dit que c'était la part de Satan en lui. Il lava le cœur avec l'eau de Zamzam dans un récipient d'or et le remit en place. Les enfants coururent prévenir sa nourrice, croyant qu'on l'avait tué. Ils le retrouvèrent tout pâle. Anas ibn Mâlik disait avoir vu la trace de cette ouverture sur sa poitrine.",
+       "source": "Sahih Muslim (1162), d'après Abû Qatâda, pour le lundi ; Sahih Muslim (162), d'après Anas, pour la poitrine"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "De Halîma à Abû Tâlib",
+       "texte": "Il est rapporté que son père, 'Abdullâh, mourut avant sa naissance. La date exacte est discutée : Le Nectar cacheté retient le 9 du mois de Rabî' al-Awwal, d'autres le 12.\n\nSelon la coutume mecquoise, on le confia à une nourrice du désert, Halîma, de la tribu des Banû Sa'd. Il resta chez elle jusqu'à quatre ou cinq ans. À six ans, sa mère Âmina l'emmena à Yathrib (Médine) ; elle mourut sur le chemin du retour, à Al-Abwâ'. Son grand-père 'Abd al-Muttalib le recueillit avec beaucoup d'affection, mais mourut deux ans plus tard. L'enfant avait huit ans. Son oncle Abû Tâlib l'éleva alors avec ses propres enfants.",
+       "source": "Le Nectar cacheté, « La naissance » et les sections suivantes, jusqu'à « Chez son oncle »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le moine Bahîrâ",
+       "texte": "Il est rapporté qu'à douze ans, il accompagna Abû Tâlib en Syrie avec une caravane. À Busrâ, un moine chrétien nommé Bahîrâ reconnut en lui les signes du dernier prophète. Il conseilla à son oncle de le ramener à La Mecque pour le protéger.\n\nLes savants divergent sur ce récit. At-Tirmidhi l'a transmis et l'a jugé bon, mais d'autres, comme Adh-Dhahabi, l'ont rejeté.",
+       "source": "At-Tirmidhi (3620), d'après Abû Mûsâ ; Le Nectar cacheté, « Rencontre avec le moine Bahîrâ »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le Prophète ﷺ a connu lui-même la vie d'un orphelin. Cela éclaire la sourate 93, qui lui rappelle les bienfaits d'Allah puis lui demande de ne pas brusquer l'orphelin.",
+     "coran": [
+      {
+       "sourate": 93,
+       "debut": 6,
+       "fin": 8,
+       "lien": "EVOQUE",
+       "texte": "Allah rappelle au Prophète ﷺ qu'Il l'a trouvé orphelin et l'a recueilli."
+      },
+      {
+       "sourate": 94,
+       "debut": 1,
+       "fin": 1,
+       "lien": "EVOQUE",
+       "texte": "Le verset parle de la poitrine qu'Allah lui a ouverte. Des savants y voient surtout la lumière de la foi, et certains le rapprochent aussi de cet événement."
+      }
+     ]
+    },
+    {
+     "id": "pacte-vertueux",
+     "type": "EVENEMENT",
+     "periode": "ARABIE",
+     "date": "vers 590",
+     "lieu": "La Mecque, chez 'Abdullâh ibn Jud'ân",
+     "titre": "Le pacte des vertueux (Hilf al-Fudûl)",
+     "resume": "Des clans de Quraysh s'engagent à défendre toute personne victime d'une injustice à La Mecque.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le marchand qu'on refusait de payer",
+       "texte": "Il est rapporté qu'un marchand de Zubayd, une tribu du Yémen, vendit ses marchandises à un notable de La Mecque, Al-'Âs ibn Wâ'il, qui refusa de le payer. Étranger, il n'avait aucun clan pour le défendre. Il monta sur une colline et appela à l'aide. Az-Zubayr, un oncle du Prophète ﷺ, réagit. Plusieurs clans, dont les Banû Hâshim, se réunirent chez 'Abdullâh ibn Jud'ân et jurèrent de soutenir toute victime jusqu'à ce qu'on lui rende son droit. Al-'Âs dut payer.",
+       "source": "Le Nectar cacheté, « Le pacte de Foudoul »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ce que le Prophète ﷺ en a dit",
+       "texte": "Le Prophète ﷺ a raconté qu'il avait assisté à ce pacte avec ses oncles, dans la maison de 'Abdullâh ibn Jud'ân. Il a dit qu'il ne l'échangerait pas contre des chameaux roux, le bien le plus précieux des Arabes. Il a ajouté que, si on l'appelait à un tel pacte en islam, il répondrait.",
+       "source": "Musnad Ahmad (1655), d'après 'Abd ar-Rahmân ibn 'Awf ; Al-Bayhaqi, pour la dernière phrase. Al-Albani a jugé l'ensemble authentique grâce à ses différentes voies (Fiqh as-Sîra)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "La guerre d'Al-Fijâr, juste avant le pacte",
+       "texte": "Une guerre oppose Quraysh et ses alliés de Kinâna à la tribu de Qays 'Aylân. On l'appelle Al-Fijâr, « le sacrilège », car on s'y est battu pendant les mois sacrés, où le combat était interdit. Selon Le Nectar cacheté, le Prophète ﷺ avait vingt ans : il ramassait les flèches et les donnait à ses oncles. Le pacte est conclu peu après.",
+       "source": "Le Nectar cacheté, « La guerre d'Al-Fijâr »"
+      }
+     ],
+     "retenir": "Avant même la révélation, le Prophète ﷺ défendait les victimes d'injustice. Il a gardé toute sa vie une grande estime pour cet engagement.",
+     "coran": []
+    },
+    {
+     "id": "mariage-khadija",
+     "type": "EVENEMENT",
+     "periode": "ARABIE",
+     "date": "vers 595",
+     "lieu": "La Mecque et la Syrie",
+     "titre": "Le mariage avec Khadîja",
+     "resume": "Vers vingt-cinq ans, le Prophète ﷺ épouse Khadîja, une commerçante noble et respectée.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Berger dans sa jeunesse",
+       "texte": "Le Prophète ﷺ a dit que tous les prophètes avaient gardé des moutons. Ses compagnons lui demandèrent si c'était aussi son cas. Il répondit que oui : il gardait ceux des Mecquois contre un petit salaire.",
+       "source": "Sahih al-Bukhari (2262), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le voyage en Syrie et la demande en mariage",
+       "texte": "Il est rapporté que Khadîja bint Khuwaylid, une commerçante noble et riche, entendit parler de l'honnêteté du Prophète ﷺ. Elle lui confia ses marchandises pour un voyage en Syrie, avec son serviteur Maysara. Au retour, les bénéfices étaient excellents, et Maysara loua son caractère. Une amie de Khadîja, Nafîsa, proposa alors le mariage au Prophète ﷺ. Il accepta et en parla à ses oncles, qui firent la demande. Il avait vingt-cinq ans.\n\nL'âge de quarante ans donné à Khadîja est célèbre, mais discuté : d'autres récits la disent plus jeune.",
+       "source": "Le Nectar cacheté, « Une vie d'efforts et de travail » et « Le mariage de Mohammad ﷺ avec Khadîja »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La place de Khadîja",
+       "texte": "Le Prophète ﷺ n'a épousé aucune autre femme du vivant de Khadîja. Elle est la mère de tous ses enfants, sauf Ibrâhîm. Un jour, Jibrîl demanda au Prophète ﷺ de lui transmettre le salut de son Seigneur et de lui annoncer une maison au Paradis, sans bruit ni fatigue.\n\nLongtemps après sa mort, il parlait encore d'elle. Quand il faisait égorger un mouton, il en envoyait souvent aux amies de Khadîja. 'Aïcha disait n'avoir été jalouse d'aucune femme autant que d'elle, sans l'avoir pourtant jamais vue.",
+       "source": "Sahih al-Bukhari (3818 et 3820) et Sahih Muslim (2432, 2435 et 2436), d'après Abû Hurayra et 'Aïcha ; Le Nectar cacheté, pour les enfants"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Ce mariage donne au Prophète ﷺ un foyer stable. Quand la révélation commencera, Khadîja sera la première à le rassurer et à croire en lui.",
+     "coran": [
+      {
+       "sourate": 93,
+       "debut": 8,
+       "fin": 8,
+       "lien": "EVOQUE",
+       "texte": "Allah rappelle au Prophète ﷺ qu'Il l'a trouvé dans le besoin et l'a enrichi. Des exégètes pensent au commerce et aux biens de Khadîja."
+      }
+     ]
+    },
+    {
+     "id": "reconstruction-kaaba",
+     "type": "EVENEMENT",
+     "periode": "ARABIE",
+     "date": "vers 605",
+     "lieu": "La Mecque, la Ka'ba",
+     "titre": "Reconstruction de la Ka'ba et arbitrage",
+     "resume": "Le Prophète ﷺ évite un combat entre les clans de Quraysh grâce à un simple vêtement.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Pourquoi reconstruire la Ka'ba ?",
+       "texte": "Il est rapporté que la Ka'ba était fragile : ses murs étaient fissurés, un torrent l'avait ébranlée, et des voleurs avaient pris son trésor, car elle n'avait pas de toit. Le Prophète ﷺ avait trente-cinq ans. Quraysh décida de la rebâtir, en n'acceptant que de l'argent honnête : ni usure, ni argent pris injustement. Chaque clan construisit une partie. On suréleva la porte, pour que personne n'entre sans permission.",
+       "source": "Le Nectar cacheté, « La construction de la Ka'ba et la question d'arbitrage »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La Pierre noire et le vêtement",
+       "texte": "Au moment de poser la Pierre noire, les clans se disputent cet honneur, et l'on est près de se battre. Ils décident de prendre pour juge le premier homme qui arrivera. C'est le Prophète ﷺ. Tous disent : voici Al-Amîn, « le digne de confiance ».\n\nIl pose la pierre sur un vêtement et demande aux clans d'en tenir chacun un bord. Ils la soulèvent ensemble, puis il la met en place de ses propres mains.",
+       "source": "Musnad Ahmad (15504), d'après un homme qui participait à la construction ; chaîne jugée authentique ou bonne par les spécialistes"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les fondations d'Ibrâhîm",
+       "texte": "Le Prophète ﷺ a expliqué à 'Aïcha que Quraysh avait manqué d'argent honnête. Elle n'avait donc pas rebâti la Ka'ba sur toutes les fondations d'Ibrâhîm : une partie, le Hijr, est restée dehors. Il lui a dit qu'il l'aurait reconstruite sur ces fondations, avec deux portes au niveau du sol, si les Mecquois n'avaient pas quitté depuis si peu de temps l'ignorance d'avant l'islam.",
+       "source": "Sahih al-Bukhari (1584 et 1586) et Sahih Muslim (1333), d'après 'Aïcha"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Cinq ans avant la révélation, les Mecquois appelaient le Prophète ﷺ « le digne de confiance ». Ceux qui l'accuseront ensuite de mensonge connaissaient donc bien son honnêteté.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 127,
+       "fin": 127,
+       "lien": "EVOQUE",
+       "texte": "Le verset raconte comment Ibrâhîm et Ismâ'îl (Ismaël) ont élevé les fondations de la Ka'ba."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MECQUE",
+   "titre": "La Mecque",
+   "dates": "De la première révélation à l'Hégire (vers 610-622)",
+   "fiches": [
+    {
+     "id": "premiere-revelation",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 1 de la prophétie, au mois de Ramadan (vers 610)",
+     "lieu": "grotte de Hirâ, puis La Mecque",
+     "titre": "La première révélation dans la grotte de Hirâ",
+     "resume": "Dans la grotte de Hirâ, l'ange Jibrîl transmet au Prophète ﷺ les premiers versets du Coran.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La retraite à Hirâ et la venue de Jibrîl",
+       "texte": "Tout commence par des rêves véridiques, qui se réalisent tels que le Prophète ﷺ les a vus. Puis la solitude lui devient chère. Il se retire plusieurs nuits de suite dans la grotte de Hirâ, sur un mont près de La Mecque, pour y adorer Allah. Il emporte des provisions, puis revient en chercher auprès de son épouse Khadîja.\n\nUn jour, l'ange vient à lui et lui ordonne de lire. Le Prophète ﷺ répond qu'il ne sait pas lire. L'ange le serre très fort, puis le relâche et répète son ordre. Cela se produit trois fois. L'ange lui récite alors les premiers versets de la sourate 96.\n\nLe Nectar cacheté situe cet événement un lundi du mois de Ramadan, vers août 610. Le jour exact n'est pas certain, mais le Coran dit lui-même qu'il a été descendu durant le mois de Ramadan (2:185).",
+       "source": "Sahih al-Bukhari (3) et Sahih Muslim (160), d'après 'Aïcha ; Le Nectar cacheté, chapitre « L'avènement de la prophétie et de la mission », pour la date"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le retour auprès de Khadîja et la rencontre avec Waraqa",
+       "texte": "Le Prophète ﷺ rentre chez lui, le cœur tremblant, et demande qu'on le couvre. Quand sa peur s'apaise, il raconte à Khadîja ce qu'il a vécu et lui dit qu'il a craint pour lui-même.\n\nKhadîja le rassure : jamais Allah ne l'humiliera. Elle lui rappelle qu'il maintient les liens de parenté, aide les plus faibles, honore ses hôtes et soutient ceux que le malheur frappe.\n\nElle l'emmène ensuite chez son cousin Waraqa ibn Nawfal, un vieil homme devenu aveugle, qui connaît les Écritures antérieures. Waraqa reconnaît l'ange qu'Allah avait envoyé à Mûsâ (Moïse). Il annonce au Prophète ﷺ que son peuple le chassera et promet de le soutenir s'il vit jusque-là. Mais il meurt peu de temps après.",
+       "source": "Sahih al-Bukhari (3) et Sahih Muslim (160), d'après 'Aïcha"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Waraqa et la recherche du monothéisme à La Mecque",
+       "texte": "À cette époque, la plupart des Mecquois adorent des idoles autour de la Ka'ba. Quelques rares personnes refusent ce culte. Certaines, appelées hanîfs, cherchent la religion pure d'Ibrâhîm (Abraham). Waraqa ibn Nawfal, lui, est devenu chrétien et a étudié les Écritures. C'est pourquoi il reconnaît ce que le Prophète ﷺ lui décrit.",
+       "source": "Sahih al-Bukhari (3), pour Waraqa ; Le Nectar cacheté, chapitre « Les religions des Arabes »"
+      }
+     ],
+     "retenir": "Cet événement ouvre la mission du Prophète ﷺ. La révélation se poursuivra par étapes pendant environ vingt-trois ans, ce qui explique que les sourates répondent à des situations différentes. Les premiers versets parlent déjà de la lecture, du savoir et d'Allah, le Créateur.",
+     "coran": [
+      {
+       "sourate": 96,
+       "debut": 1,
+       "fin": 5,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ce sont les tout premiers versets révélés, dans la grotte de Hirâ.",
+       "source": "Sahih al-Bukhari (3 et 4953), d'après 'Aïcha"
+      },
+      {
+       "sourate": 97,
+       "debut": 1,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "La sourate parle de la nuit d'Al-Qadr, durant laquelle le Coran a été descendu."
+      },
+      {
+       "sourate": 2,
+       "debut": 185,
+       "fin": 185,
+       "lien": "EVOQUE",
+       "texte": "Ce verset dit que le Coran a été descendu durant le mois de Ramadan."
+      }
+     ]
+    },
+    {
+     "id": "reprise-revelation",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 1 de la prophétie (vers 610)",
+     "lieu": "La Mecque",
+     "titre": "Reprise de la révélation et appel discret",
+     "resume": "Après une pause, la révélation reprend et ordonne au Prophète ﷺ d'avertir les gens. Il commence discrètement.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le retour de Jibrîl",
+       "texte": "Après les premiers versets, la révélation s'interrompt un moment. Les savants divergent sur la durée de cette pause.\n\nUn jour, le Prophète ﷺ marche quand il entend une voix venue du ciel. Il lève la tête et voit l'ange de la grotte de Hirâ, assis sur un siège entre le ciel et la terre. Effrayé, il rentre chez lui et demande qu'on le couvre. Allah révèle alors le début de la sourate 74, qui lui ordonne de se lever et d'avertir. Ensuite, la révélation devient régulière.",
+       "source": "Sahih al-Bukhari (4) et Sahih Muslim (161), d'après Jâbir ibn 'Abdillâh"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Trois ans d'appel discret",
+       "texte": "Il est rapporté que l'appel resta discret pendant trois ans, pour éviter une réaction violente de Quraysh. Le Prophète ﷺ s'adressa d'abord à ses proches et à ses amis. Les premiers à croire furent son épouse Khadîja, son jeune cousin 'Alî, Zayd ibn Hâritha, qu'il avait affranchi, et son ami Abû Bakr. Par Abû Bakr, d'autres entrèrent vite dans l'islam. Pour apprendre le Coran et prier à l'abri des regards, les croyants se réunirent plus tard chez Al-Arqam, près de la colline d'As-Safâ.",
+       "source": "Le Nectar cacheté, « L'effort d'appel à Allah » et « Les premiers fidèles »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La sourate 96 annonce la prophétie ; la sourate 74 donne l'ordre de transmettre. Un petit groupe de croyants se forme avant l'opposition ouverte de Quraysh.",
+     "coran": [
+      {
+       "sourate": 74,
+       "debut": 1,
+       "fin": 5,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets sont révélés quand le Prophète ﷺ revoit l'ange après la pause.",
+       "source": "Sahih al-Bukhari (4) et Sahih Muslim (161), d'après Jâbir"
+      }
+     ]
+    },
+    {
+     "id": "appel-public",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 4 de la prophétie (vers 613)",
+     "lieu": "La Mecque, colline d'As-Safâ",
+     "titre": "L'ordre de prêcher publiquement",
+     "resume": "Allah ordonne au Prophète ﷺ d'avertir ses proches, puis d'annoncer clairement le message à tous.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'appel depuis As-Safâ",
+       "texte": "Quand le verset 26:214 lui ordonne d'avertir ses proches, le Prophète ﷺ monte sur la colline d'As-Safâ et appelle les clans de Quraysh. Il leur demande : s'il leur annonçait que des cavaliers vont les attaquer, le croiraient-ils ? Ils répondent que oui, car ils ne l'ont jamais entendu mentir. Il les avertit alors d'un châtiment sévère.\n\nSon oncle Abû Lahab le maudit et lui demande si c'est pour cela qu'il les a réunis. La sourate 111 est alors révélée.",
+       "source": "Sahih al-Bukhari (4770 et 4971) et Sahih Muslim (208), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Chacun doit sauver son âme",
+       "texte": "Après ce même verset, le Prophète ﷺ appelle ses proches, clan par clan, puis par leur nom : son oncle Al-'Abbâs, sa tante Safiyya, sa fille Fâtima. Il leur demande de se sauver eux-mêmes du Feu et leur dit qu'il ne pourra rien pour eux auprès d'Allah. Le lien de famille ne remplace donc pas la foi.",
+       "source": "Sahih al-Bukhari (2753) et Sahih Muslim (204 et 206), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "L'appel ouvert et la protection d'Abû Tâlib",
+       "texte": "Il est rapporté qu'après la révélation du verset 15:94, le Prophète ﷺ se mit à appeler ouvertement à l'islam dans les assemblées de La Mecque et à prier devant la Ka'ba. Son oncle Abû Tâlib ne quitta pas la religion de ses pères, mais il refusa de l'abandonner et le protégea contre les notables.",
+       "source": "Le Nectar cacheté, « L'appel des proches » et « L'exposé de la vérité et la réaction des associateurs »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Le message s'adresse à tous, sans privilège de famille. La sourate 111 répond à un oncle du Prophète ﷺ qui s'est opposé publiquement à lui dès le premier jour.",
+     "coran": [
+      {
+       "sourate": 26,
+       "debut": 214,
+       "fin": 214,
+       "lien": "EVOQUE",
+       "texte": "Ce verset donne l'ordre d'avertir ses proches. C'est lui qui déclenche l'appel depuis As-Safâ."
+      },
+      {
+       "sourate": 111,
+       "debut": 1,
+       "fin": 5,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "La sourate est révélée après les paroles d'Abû Lahab.",
+       "source": "Sahih al-Bukhari (4770 et 4971) et Sahih Muslim (208), d'après Ibn 'Abbas"
+      },
+      {
+       "sourate": 15,
+       "debut": 94,
+       "fin": 94,
+       "lien": "EVOQUE",
+       "texte": "Ce verset ordonne au Prophète ﷺ d'annoncer clairement le message."
+      }
+     ]
+    },
+    {
+     "id": "persecutions-mecque",
+     "type": "CONTEXTE",
+     "periode": "MECQUE",
+     "date": "à partir de l'an 4 de la prophétie (vers 613)",
+     "lieu": "La Mecque",
+     "titre": "Pourquoi Quraysh s'oppose au message",
+     "resume": "Quraysh défend ses croyances, son pouvoir et son commerce par des moqueries, des pressions, puis des violences.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le Prophète ﷺ attaqué pendant sa prière",
+       "texte": "Malgré la protection de son oncle, le Prophète ﷺ est lui aussi agressé. Un jour, il prie près de la Ka'ba. Des hommes de Quraysh, dont Abû Jahl, sont assis là. L'un d'eux dépose entre ses épaules les entrailles d'une chamelle égorgée pendant qu'il est prosterné, et les autres rient. Il reste prosterné jusqu'à ce que sa fille Fâtima vienne les enlever.",
+       "source": "Sahih al-Bukhari (240) et Sahih Muslim (1794), d'après Ibn Mas'ûd"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "'Ammâr ibn Yâsir sous la contrainte",
+       "texte": "Il est rapporté que 'Ammâr fut torturé jusqu'à ce qu'il dise du bien des idoles. Bouleversé, il vint le raconter au Prophète ﷺ, qui lui demanda ce que ressentait son cœur. 'Ammâr répondit que son cœur était apaisé par la foi. Le Prophète ﷺ le rassura et l'autorisa à refaire de même si on le contraignait encore. Le degré de ce récit est discuté, mais le verset 16:106 en confirme le sens.",
+       "source": "Tafsir Ibn Kathir (16:106) ; Le Nectar cacheté, « Les persécutions »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Les raisons du refus",
+       "texte": "Les notables refusent d'abord d'abandonner les idoles de leurs ancêtres et de croire à la vie après la mort. Ils craignent aussi pour leur rang : l'islam rend le chef et l'esclave égaux devant Allah. Enfin, La Mecque vit du respect des Arabes pour la Ka'ba. Si Quraysh renonce aux idoles, les pèlerins et les alliés des caravanes risquent de s'éloigner. Le Coran cite d'ailleurs cette peur (28:57).",
+       "source": "Le Nectar cacheté, « L'exposé de la vérité et la réaction des associateurs » ; Coran (28:57)"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Moqueries, compromis et pressions",
+       "texte": "Les chefs de Quraysh disent aux gens que le Prophète ﷺ est un poète, un devin, un magicien ou un fou, pour qu'on ne l'écoute pas. Ils lui proposent aussi des compromis. Plusieurs fois, ils vont voir son oncle Abû Tâlib et exigent qu'il le fasse taire ou qu'il le livre. Abû Tâlib refuse et continue de le protéger.",
+       "source": "Le Nectar cacheté, « Les diverses techniques mises en œuvre contre l'appel » et « La délégation des Kouraichites auprès d'Abu Tâlib »"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Les plus faibles, premières victimes",
+       "texte": "Les croyants sans clan puissant, surtout les esclaves et les affranchis, sont maltraités pour qu'ils renient leur foi. Bilâl, un esclave d'origine abyssinienne, est laissé sous le soleil avec une lourde pierre sur la poitrine. Abû Bakr l'achète et le libère. La famille de Yâsir est torturée elle aussi : Yâsir et sa femme Sumayya en meurent.",
+       "source": "Le Nectar cacheté, « Les persécutions »"
+      }
+     ],
+     "retenir": "Celui qui a un clan est en partie protégé ; l'esclave ne l'est pas. Cela aide à comprendre pourquoi tant de sourates mecquoises appellent à la patience.",
+     "coran": [
+      {
+       "sourate": 96,
+       "debut": 9,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent d'Abû Jahl, qui voulait empêcher le Prophète ﷺ de prier."
+      },
+      {
+       "sourate": 68,
+       "debut": 8,
+       "fin": 16,
+       "lien": "EVOQUE",
+       "texte": "Ces versets lui disent de ne pas céder à ceux qui veulent un compromis, et décrivent un adversaire."
+      },
+      {
+       "sourate": 16,
+       "debut": 106,
+       "fin": 106,
+       "lien": "EVOQUE",
+       "texte": "Le verset excuse celui qui est contraint de renier sa foi alors que son cœur croit."
+      }
+     ]
+    },
+    {
+     "id": "migration-abyssinie",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 5 de la prophétie (vers 615)",
+     "lieu": "La Mecque et l'Abyssinie (l'actuelle Éthiopie)",
+     "titre": "Les deux migrations vers l'Abyssinie",
+     "resume": "Des musulmans persécutés se réfugient chez le Négus, un roi chrétien juste, qui refuse de les livrer.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Deux départs",
+       "texte": "Il est rapporté qu'un premier groupe d'une quinzaine d'hommes et de femmes quitta discrètement La Mecque en l'an 5 de la prophétie et traversa la mer Rouge. Quelques mois plus tard, ils crurent que Quraysh avait accepté l'islam, et certains revinrent. La nouvelle était fausse. Un second groupe partit alors, bien plus nombreux : environ quatre-vingts hommes et près de vingt femmes.",
+       "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie » et « La deuxième émigration en Abyssinie »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ja'far devant le Négus",
+       "texte": "Umm Salama, qui était du voyage, raconte que Quraysh envoya deux hommes avec des cadeaux pour qu'on leur livre les musulmans. Le roi, appelé le Négus, voulut d'abord entendre les réfugiés.\n\nJa'far ibn Abî Tâlib parla pour eux. Il décrivit leur vie d'avant : les idoles, l'injustice, le fort qui écrase le faible. Puis il expliqua ce que le Prophète ﷺ leur avait enseigné. Il récita ensuite le début de la sourate Maryam. Le Négus pleura et dit que ces paroles et celles que Mûsâ ou 'Îsâ avait apportées venaient de la même lumière. Il refusa de livrer les musulmans.",
+       "source": "Musnad Ahmad (1740), d'après Umm Salama ; hadith jugé bon"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La prière pour le Négus",
+       "texte": "Des années plus tard, le jour où le Négus mourut, le Prophète ﷺ annonça sa mort à ses compagnons. Il les mit en rangs et dirigea pour lui la prière funéraire, à distance.",
+       "source": "Sahih al-Bukhari (1245) et Sahih Muslim (951), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La première terre d'accueil des musulmans est un royaume chrétien, à cause de la justice de son roi. La sourate 19 est déjà récitée à cette époque.",
+     "coran": [
+      {
+       "sourate": 16,
+       "debut": 41,
+       "fin": 42,
+       "lien": "EVOQUE",
+       "texte": "Ces versets promettent une belle récompense à ceux qui émigrent pour Allah après avoir subi l'injustice. Des exégètes les relient aux émigrés d'Abyssinie."
+      },
+      {
+       "sourate": 39,
+       "debut": 10,
+       "fin": 10,
+       "lien": "EVOQUE",
+       "texte": "Le verset rappelle que la terre d'Allah est vaste : celui qui ne peut pas pratiquer sa foi quelque part peut partir."
+      },
+      {
+       "sourate": 19,
+       "debut": 1,
+       "fin": 34,
+       "lien": "EVOQUE",
+       "texte": "Ja'far récite le début de cette sourate, qui raconte l'histoire de Maryam et de 'Îsâ (Jésus)."
+      }
+     ]
+    },
+    {
+     "id": "conversion-hamza-omar",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 6 de la prophétie (vers 616)",
+     "lieu": "La Mecque",
+     "titre": "Conversions de Hamza et de 'Umar",
+     "resume": "Deux hommes respectés et courageux entrent dans l'islam et donnent de la force aux croyants.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Hamza défend son neveu",
+       "texte": "Il est rapporté qu'Abû Jahl insulta gravement le Prophète ﷺ près d'As-Safâ. Hamza, son oncle, un chasseur respecté, l'apprit en rentrant de la chasse. Il frappa Abû Jahl de son arc devant tout le monde et déclara qu'il suivait la religion de son neveu.",
+       "source": "Le Nectar cacheté, « La conversion de Hamza ibn Abdil-Mouttalib »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "'Umar chez sa sœur",
+       "texte": "Il est rapporté que 'Umar sortit un jour, l'épée à la main, pour tuer le Prophète ﷺ. En chemin, il apprit que sa sœur Fâtima et son mari étaient musulmans. Il alla chez eux, en colère, et la frappa. Puis il regretta son geste et demanda à lire ce qu'ils récitaient : c'était le début de la sourate Tâ-Hâ (20). Touché, il alla trouver le Prophète ﷺ et entra dans l'islam. Ce récit est très célèbre, mais ses chaînes sont discutées.",
+       "source": "Le Nectar cacheté, « La conversion de Omar ibn Al-Khattâb »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ce que change la conversion de 'Umar",
+       "texte": "Quand 'Umar devint musulman, une foule se rassembla autour de sa maison et voulut le tuer. Al-'Âs ibn Wâ'il, un notable d'un clan allié, déclara qu'il le protégeait, et les gens se dispersèrent. C'est 'Abdullâh, le fils de 'Umar, alors enfant, qui le raconte.\n\nIbn Mas'ûd disait que les musulmans n'avaient cessé d'être forts depuis le jour où 'Umar était devenu musulman.",
+       "source": "Sahih al-Bukhari (3864 et 3865), d'après 'Abdullâh ibn 'Umar, et (3863), d'après Ibn Mas'ûd"
+      }
+     ],
+     "contextes": [],
+     "retenir": "'Umar, l'un des adversaires les plus durs, deviendra l'un des plus grands défenseurs de l'islam. À La Mecque, une personne influente peut changer la situation de tout un groupe.",
+     "coran": []
+    },
+    {
+     "id": "propositions-quraysh",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "vers l'an 6 de la prophétie (vers 616)",
+     "lieu": "La Mecque",
+     "titre": "Compromis refusés et demandes de miracles",
+     "resume": "Quraysh propose de l'argent, le pouvoir, puis un partage des cultes. Le Prophète ﷺ refuse et répond par le Coran.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Les offres de 'Utba",
+       "texte": "Il est rapporté que 'Utba ibn Rabî'a, un chef de Quraysh, vint proposer au Prophète ﷺ de l'argent, le commandement, la royauté, ou un guérisseur s'il était malade. Le Prophète ﷺ le laissa finir, puis lui récita le début de la sourate 41. 'Utba revint changé et conseilla à Quraysh de le laisser tranquille. Ils répondirent qu'il l'avait ensorcelé.",
+       "source": "Le Nectar cacheté, « Le représentant des Kouraichites face au Messager d'Allah ﷺ »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Adorer chacun à son tour ?",
+       "texte": "Il est rapporté que des notables proposèrent un échange : ils adoreraient Allah avec lui, et il adorerait leurs divinités avec eux. La sourate 109 répond qu'il n'y a pas de partage possible dans l'adoration. Ils demandèrent aussi un autre Coran, ou qu'il le modifie. Le verset 10:15 répond qu'il ne peut rien y changer de lui-même.",
+       "source": "Le Nectar cacheté, « Pourparlers et concessions »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La lune fendue",
+       "texte": "Les Mecquois demandent un signe au Prophète ﷺ, et il leur montre la lune fendue en deux. Ibn Mas'ûd raconte qu'on voyait une partie au-dessus de la montagne et l'autre plus bas. Le Prophète ﷺ dit : « Soyez témoins. » Le Coran parle de ce signe et de ceux qui s'en détournent en disant que c'est de la magie.",
+       "source": "Coran (54:1-2) ; Sahih al-Bukhari (3637), d'après Anas, et (4864), d'après Ibn Mas'ûd"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'aveugle et les notables",
+       "texte": "Un jour, le Prophète ﷺ parle à un notable polythéiste. Ibn Umm Maktûm, un croyant aveugle, vient lui demander de l'enseigner. Le Prophète ﷺ continue avec le notable. Le début de la sourate 80 est alors révélé : celui qui vient chercher la guidée passe avant celui qui s'en croit dispensé.",
+       "source": "At-Tirmidhi (3331), d'après 'Aïcha ; chaîne authentifiée par Al-Albani"
+      }
+     ],
+     "contextes": [],
+     "retenir": "On peut discuter avec tout le monde, mais l'adoration d'Allah seul ne se négocie pas. Et devant Allah, un aveugle sincère compte plus qu'un notable indifférent.",
+     "coran": [
+      {
+       "sourate": 109,
+       "debut": 1,
+       "fin": 6,
+       "lien": "CAUSE",
+       "fiabilite": "FAIBLE",
+       "texte": "La sourate refuse tout partage entre l'adoration d'Allah et celle des idoles.",
+       "source": "Le Nectar cacheté, d'après Ibn Ishâq"
+      },
+      {
+       "sourate": 41,
+       "debut": 1,
+       "fin": 13,
+       "lien": "EVOQUE",
+       "texte": "Le Prophète ﷺ récite ces versets à 'Utba."
+      },
+      {
+       "sourate": 54,
+       "debut": 1,
+       "fin": 2,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent de la lune fendue et du refus de croire malgré les signes."
+      },
+      {
+       "sourate": 80,
+       "debut": 1,
+       "fin": 10,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets sont révélés au sujet d'Ibn Umm Maktûm.",
+       "source": "At-Tirmidhi (3331), d'après 'Aïcha"
+      },
+      {
+       "sourate": 10,
+       "debut": 15,
+       "fin": 15,
+       "lien": "EVOQUE",
+       "texte": "Le verset répond à ceux qui demandent un autre Coran."
+      }
+     ]
+    },
+    {
+     "id": "embargo-banu-hashim",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 7 à 10 de la prophétie (vers 616-619)",
+     "lieu": "La Mecque, ravin d'Abû Tâlib",
+     "titre": "Le boycott des Banû Hâshim",
+     "resume": "Quraysh coupe tout lien avec le clan du Prophète ﷺ pour l'obliger à le livrer.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le serment de Quraysh",
+       "texte": "Des années plus tard, le Prophète ﷺ montra à ses compagnons un lieu près de Minâ, Khayf Banî Kinâna. C'est là que Quraysh et Kinâna s'étaient juré de ne plus se marier ni faire de commerce avec les Banû Hâshim et les Banû Al-Muttalib, tant que ces clans ne leur livreraient pas le Prophète ﷺ.",
+       "source": "Sahih al-Bukhari (1590) et Sahih Muslim (1314), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La faim, puis la feuille rongée",
+       "texte": "Il est rapporté que ce pacte fut écrit et accroché dans la Ka'ba. Les deux clans, croyants ou non, se regroupèrent dans le ravin d'Abû Tâlib. Seul Abû Lahab prit le parti de Quraysh. Pendant deux ou trois ans, la nourriture manqua au point qu'on mangea des feuilles et du cuir. Quelques proches en apportaient en secret.\n\nDes notables finirent par juger ce pacte injuste. Le Prophète ﷺ avait annoncé à Abû Tâlib que des insectes avaient rongé la feuille et n'avaient laissé que le nom d'Allah. On la décrocha : c'était vrai. Le boycott prit fin.",
+       "source": "Le Nectar cacheté, « L'embargo général » et les sections suivantes"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Même des proches non musulmans ont souffert de la faim plutôt que de livrer le Prophète ﷺ. On comprend l'importance de cette protection, qui prendra fin avec la mort d'Abû Tâlib.",
+     "coran": []
+    },
+    {
+     "id": "annee-tristesse",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 10 de la prophétie (vers 619)",
+     "lieu": "La Mecque",
+     "titre": "Morts d'Abû Tâlib et de Khadîja",
+     "resume": "Le Prophète ﷺ perd à peu de temps d'écart son oncle, qui le protégeait, et son épouse, qui le soutenait.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les derniers instants d'Abû Tâlib",
+       "texte": "Quand Abû Tâlib est mourant, le Prophète ﷺ vient à son chevet. Il lui demande de dire « il n'y a de divinité qu'Allah », une parole avec laquelle il pourra plaider pour lui. Abû Jahl et 'Abdullâh ibn Abî Umayya sont là. Ils lui demandent s'il va abandonner la religion de son père 'Abd al-Muttalib. Chacun insiste, et les derniers mots d'Abû Tâlib sont qu'il reste sur cette religion.\n\nLe Prophète ﷺ dit qu'il demandera pardon pour lui tant que cela ne lui sera pas interdit. Le verset 9:113 est révélé à ce sujet, puis 28:56 à propos d'Abû Tâlib.",
+       "source": "Sahih al-Bukhari (1360 et 4772) et Sahih Muslim (24), d'après Al-Musayyab ibn Hazn"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La mort de Khadîja",
+       "texte": "Khadîja meurt environ trois ans avant l'Hégire. Elle avait été la première à croire au Prophète ﷺ et l'avait réconforté dès le premier jour. Jibrîl lui avait fait annoncer une maison au Paradis, sans bruit ni fatigue.",
+       "source": "Sahih al-Bukhari (3896), d'après 'Urwa, pour la date ; Sahih al-Bukhari (3820) et Sahih Muslim (2432), d'après Abû Hurayra, pour la maison au Paradis"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Un protecteur en moins",
+       "texte": "Selon Le Nectar cacheté, les deux décès sont séparés de deux ou trois mois, mais les récits divergent sur les dates. Avec Abû Tâlib, le Prophète ﷺ perd la protection qui retenait ses ennemis. Quraysh devient plus agressive, et il va chercher un soutien hors de La Mecque, d'abord à Tâ'if.",
+       "source": "Le Nectar cacheté, « L'année noire »"
+      }
+     ],
+     "retenir": "La guidée appartient à Allah seul : même le Prophète ﷺ ne peut pas la donner à l'oncle qu'il aime. Et sans protecteur, il doit chercher une autre terre pour son message.",
+     "coran": [
+      {
+       "sourate": 28,
+       "debut": 56,
+       "fin": 56,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset rappelle au Prophète ﷺ que c'est Allah qui guide, et non lui, même ceux qu'il aime.",
+       "source": "Sahih al-Bukhari (4772) et Sahih Muslim (24 et 25)"
+      },
+      {
+       "sourate": 9,
+       "debut": 113,
+       "fin": 113,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset interdit de demander pardon pour les polythéistes morts ainsi, même proches. La sourate 9 étant médinoise, des savants pensent qu'il fut révélé plus tard.",
+       "source": "Sahih al-Bukhari (1360) et Sahih Muslim (24), d'après Al-Musayyab"
+      }
+     ]
+    },
+    {
+     "id": "voyage-taif",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 10 de la prophétie (vers 619)",
+     "lieu": "Tâ'if, au sud-est de La Mecque",
+     "titre": "Le voyage à Tâ'if",
+     "resume": "Rejeté par les chefs de Tâ'if, le Prophète ﷺ refuse pourtant que son peuple soit détruit.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'ange des montagnes",
+       "texte": "'Aïcha demanda un jour au Prophète ﷺ s'il avait connu un jour plus dur que celui d'Uhud. Il lui raconta celui où il s'était présenté à Ibn 'Abd Yâlîl, un chef qui refusa de l'écouter. Il partit accablé et ne reprit ses esprits qu'à Qarn ath-Tha'âlib.\n\nLà, Jibrîl l'appela : Allah avait entendu la réponse de son peuple et lui envoyait l'ange des montagnes. Celui-ci lui proposa de refermer sur eux les deux montagnes de La Mecque. Le Prophète ﷺ refusa : il espérait qu'Allah ferait naître d'eux des gens qui L'adoreraient seul.",
+       "source": "Sahih al-Bukhari (3231) et Sahih Muslim (1795), d'après 'Aïcha"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Les pierres, 'Addâs et le retour",
+       "texte": "Il est rapporté que les habitants de Tâ'if envoyèrent des enfants et des esclaves jeter des pierres au Prophète ﷺ, jusqu'à ce que ses pieds saignent. Il se réfugia dans un verger et invoqua Allah en Lui confiant sa faiblesse. Les propriétaires lui firent porter du raisin par 'Addâs, un serviteur chrétien, originaire de la ville du prophète Yûnus (Jonas). 'Addâs reconnut en lui un prophète.\n\nPour rentrer à La Mecque, le Prophète ﷺ obtint la protection d'un notable, Al-Mut'im ibn 'Adî, qui l'accompagna en armes avec ses fils.",
+       "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Des djinns écoutent le Coran",
+       "texte": "Le Prophète ﷺ dirige la prière de l'aube à Nakhla, entre La Mecque et Tâ'if. Des djinns l'entendent réciter, s'arrêtent pour écouter, puis retournent vers les leurs en disant qu'ils ont cru.\n\nDans ce hadith, il est en route vers le marché de 'Ukâz avec des compagnons. Le Nectar cacheté place une écoute des djinns au retour de Tâ'if. Les savants divergent donc sur la date, et peut-être y eut-il plusieurs rencontres.",
+       "source": "Sahih al-Bukhari (773 et 4921) et Sahih Muslim (449), d'après Ibn 'Abbas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Au moment le plus dur, le Prophète ﷺ choisit l'espoir plutôt que la vengeance. Et quand les hommes refusent d'écouter, des djinns croient : son message s'adresse aussi à eux.",
+     "coran": [
+      {
+       "sourate": 72,
+       "debut": 1,
+       "fin": 2,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Allah révèle au Prophète ﷺ que des djinns l'ont écouté, et ce qu'ils ont dit.",
+       "source": "Sahih al-Bukhari (773 et 4921), d'après Ibn 'Abbas"
+      },
+      {
+       "sourate": 46,
+       "debut": 29,
+       "fin": 32,
+       "lien": "EVOQUE",
+       "texte": "Ces versets racontent comment un groupe de djinns écoute le Coran, puis va avertir les siens."
+      }
+     ]
+    },
+    {
+     "id": "isra-miraj",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 12 ou 13 de la prophétie (vers 621, date discutée)",
+     "lieu": "La Mecque, Jérusalem et les cieux",
+     "titre": "Le voyage nocturne et l'ascension",
+     "resume": "En une nuit, le Prophète ﷺ va de La Mecque à Jérusalem, puis s'élève à travers les cieux.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "De La Mecque aux sept cieux",
+       "texte": "Une nuit, on amène au Prophète ﷺ une monture blanche, Al-Burâq. Il va jusqu'à Jérusalem et y prie. Puis Jibrîl monte avec lui de ciel en ciel. Il y rencontre des prophètes, qui le saluent : Âdam, 'Îsâ et Yahyâ, Yûsuf, Idrîs, Hârûn, Mûsâ, et Ibrâhîm au septième ciel. Il arrive enfin au Lotus de la limite, un arbre immense.\n\nPour la majorité des savants, ce voyage s'est fait avec le corps et l'âme. Sa date n'est pas certaine : Le Nectar cacheté retient la fin de la période mecquoise.",
+       "source": "Coran (17:1 ; 53:13-18) ; Sahih Muslim (162), d'après Anas ; Sahih al-Bukhari (3887), d'après Mâlik ibn Sa'sa'a ; Le Nectar cacheté, « Le voyage nocturne et l'ascension », pour la date"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les cinq prières",
+       "texte": "Cette nuit-là, Allah prescrit cinquante prières par jour. En redescendant, le Prophète ﷺ croise Mûsâ (Moïse), qui lui conseille de demander un allègement, car sa communauté ne le supportera pas. Il retourne plusieurs fois vers son Seigneur, jusqu'à ce qu'il ne reste que cinq prières. Elles comptent pourtant comme cinquante dans la récompense.",
+       "source": "Sahih al-Bukhari (349), d'après Abû Dharr, et (3887) ; Sahih Muslim (162), d'après Anas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Quraysh se moque, Abû Bakr croit",
+       "texte": "Quand il raconte son voyage, Quraysh le traite de menteur et l'interroge sur Jérusalem. Allah la lui montre alors, et il la décrit en la regardant.\n\nDes gens vont voir Abû Bakr, pensant le faire douter. Il répond que si le Prophète ﷺ l'a dit, c'est vrai : il le croit déjà pour ce qui lui vient du ciel. C'est pour cela qu'on l'a surnommé As-Siddîq, « celui qui croit pleinement à la vérité ».",
+       "source": "Sahih al-Bukhari (3886) et Sahih Muslim (170), d'après Jâbir ; Al-Hâkim, d'après 'Aïcha, pour Abû Bakr, authentifié par Al-Albani (As-Silsila as-Sahîha, 306)"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Après des années difficiles, Allah honore Son Prophète ﷺ. La prière lui est prescrite au-dessus des cieux, ce qui montre sa place en islam.",
+     "coran": [
+      {
+       "sourate": 17,
+       "debut": 1,
+       "fin": 1,
+       "lien": "EVOQUE",
+       "texte": "Le verset parle du voyage de nuit, de la Mosquée sacrée à la Mosquée Al-Aqsâ."
+      },
+      {
+       "sourate": 53,
+       "debut": 13,
+       "fin": 18,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent de ce que le Prophète ﷺ a vu près du Lotus de la limite. 'Aïcha explique qu'il y a vu Jibrîl sous sa vraie forme."
+      },
+      {
+       "sourate": 17,
+       "debut": 60,
+       "fin": 60,
+       "lien": "EVOQUE",
+       "texte": "Ibn 'Abbas explique que la vision citée ici est ce que le Prophète ﷺ a vu de ses yeux cette nuit-là. Elle fut une épreuve pour les gens."
+      }
+     ]
+    },
+    {
+     "id": "serments-aqaba",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "an 12 et an 13 de la prophétie (621-622)",
+     "lieu": "Al-'Aqaba, à Minâ, près de La Mecque",
+     "titre": "Les deux serments d'Al-'Aqaba",
+     "resume": "Des habitants de Yathrib, la future Médine, croient au Prophète ﷺ et promettent de le protéger.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le premier serment",
+       "texte": "'Ubâda ibn As-Sâmit, l'un des hommes de Yathrib présents à Al-'Aqaba, raconte ce qu'ils promirent : ne rien associer à Allah, ne pas voler, ne pas commettre la fornication, ne pas tuer leurs enfants, ne pas calomnier et ne pas désobéir au Prophète ﷺ dans ce qui est bien. Celui qui tient sa promesse aura sa récompense auprès d'Allah.",
+       "source": "Sahih al-Bukhari (18 et 3892) et Sahih Muslim (1709), d'après 'Ubâda ibn As-Sâmit"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "De six hommes à plus de soixante-dix",
+       "texte": "Il est rapporté que six hommes de Yathrib crurent pendant le pèlerinage de l'an 11. L'année suivante, douze hommes prêtèrent le premier serment. Le Prophète ﷺ envoya avec eux Mus'ab ibn 'Umayr pour enseigner le Coran. Beaucoup de gens crurent, dont les chefs Usayd ibn Hudayr et Sa'd ibn Mu'âdh.\n\nEn l'an 13, plus de soixante-dix musulmans de Yathrib, dont deux femmes, le retrouvèrent de nuit à Al-'Aqaba. Ils promirent de le défendre comme leurs propres familles. Douze d'entre eux furent choisis comme représentants.",
+       "source": "Le Nectar cacheté, « Le premier acte de reconnaissance d'Al-Akaba », « L'ambassadeur de l'islam à Médine » et « Le deuxième acte de reconnaissance d'Al-Akaba »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Yathrib, une ville épuisée par la guerre",
+       "texte": "Deux tribus arabes, les Aws et les Khazraj, se partagent Yathrib et se font la guerre depuis longtemps. Les tribus juives de la ville sont alliées aux unes ou aux autres. Quelques années avant l'Hégire, la bataille de Bu'âth tue beaucoup de leurs chefs. 'Aïcha dira qu'Allah avait ainsi préparé la venue de Son Prophète ﷺ : ces gens divisés cherchaient quelqu'un pour les réunir.",
+       "source": "Sahih al-Bukhari (3777), d'après 'Aïcha, pour Bu'âth ; Le Nectar cacheté, « La situation qui prévalait à Médine »"
+      }
+     ],
+     "retenir": "Après des années de refus à La Mecque et à Tâ'if, une ville ouvre enfin ses portes. Ces deux serments préparent l'Hégire.",
+     "coran": []
+    },
+    {
+     "id": "hijra-medine",
+     "type": "EVENEMENT",
+     "periode": "MECQUE",
+     "date": "septembre 622, début de l'an 1 de l'Hégire",
+     "lieu": "De La Mecque à Qubâ', près de Médine",
+     "titre": "L'Hégire vers Médine",
+     "resume": "Menacé de mort, le Prophète ﷺ quitte La Mecque avec Abû Bakr et rejoint Médine.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Trois nuits dans la grotte de Thawr",
+       "texte": "La plupart des compagnons sont déjà partis. Un jour, en pleine chaleur de midi, le Prophète ﷺ vient chez Abû Bakr : il a reçu la permission d'émigrer, et ils partiront ensemble. Ils se cachent trois nuits dans une grotte du mont Thawr.\n\nLes poursuivants arrivent tout près. Abû Bakr dit que si l'un d'eux regardait à ses pieds, il les verrait. Le Prophète ﷺ lui répond : que penses-tu de deux personnes dont Allah est le troisième ? Puis ils prennent la route de la côte avec un guide.",
+       "source": "Sahih al-Bukhari (3905), d'après 'Aïcha, et (3653), d'après Abû Bakr ; Sahih Muslim (2381)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Surâqa, puis l'arrivée",
+       "texte": "Quraysh a promis une grosse récompense à qui les tuerait ou les capturerait. Surâqa ibn Mâlik les rattrape à cheval, mais les pattes de son cheval s'enfoncent dans le sol. Il comprend qu'ils sont protégés, renonce et demande une promesse écrite de sécurité.\n\nÀ Médine, les musulmans sortent chaque matin guetter leur arrivée. Le Prophète ﷺ arrive un lundi du mois de Rabî' al-Awwal et s'arrête d'abord à Qubâ', chez les Banû 'Amr ibn 'Awf.",
+       "source": "Sahih al-Bukhari (3906), d'après Surâqa et 'Urwa"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le complot, et la toile d'araignée",
+       "texte": "Il est rapporté que les chefs de Quraysh se réunirent à Dâr an-Nadwa et choisirent un jeune homme de chaque clan pour tuer le Prophète ﷺ ensemble, afin que son clan ne puisse pas se venger. 'Alî dormit cette nuit-là à sa place.\n\nOn raconte aussi qu'une araignée et des colombes cachèrent l'entrée de la grotte. Ce récit est célèbre, mais des spécialistes du hadith le jugent non établi.",
+       "source": "Le Nectar cacheté, « Les prémices de l'Hégire », pour le complot"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Pourquoi le calendrier commence là",
+       "texte": "Sous le califat de 'Umar, les musulmans cherchent un point de départ pour leur calendrier. Ils ne choisissent ni la naissance du Prophète ﷺ ni sa mort, mais son arrivée à Médine. À partir de là, les musulmans peuvent vivre ensemble leur religion, et non plus seulement la protéger.",
+       "source": "Sahih al-Bukhari (3934), d'après Sahl ibn Sa'd"
+      }
+     ],
+     "retenir": "Le Prophète ﷺ prépare son départ avec soin, puis s'en remet à Allah. L'Hégire est aussi la limite qui sépare les sourates mecquoises des sourates médinoises.",
+     "coran": [
+      {
+       "sourate": 8,
+       "debut": 30,
+       "fin": 30,
+       "lien": "EVOQUE",
+       "texte": "Le verset rappelle le complot de ceux qui voulaient emprisonner, tuer ou chasser le Prophète ﷺ."
+      },
+      {
+       "sourate": 9,
+       "debut": 40,
+       "fin": 40,
+       "lien": "EVOQUE",
+       "texte": "Le verset parle des deux hommes dans la grotte et des mots du Prophète ﷺ à son compagnon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MEDINE",
+   "titre": "Médine",
+   "dates": "De l'Hégire à la mort du Prophète ﷺ (vers 622-632)",
+   "fiches": [
+    {
+     "id": "medine-arrivee",
+     "type": "CONTEXTE",
+     "periode": "MEDINE",
+     "date": "an 1 de l'Hégire (622)",
+     "lieu": "Médine, l'ancienne Yathrib",
+     "titre": "Médine à l'arrivée du Prophète ﷺ",
+     "resume": "Médine réunit des émigrés sans ressources, les Ansâr qui les accueillent, trois grandes tribus juives et, bientôt, un groupe d'hypocrites.",
+     "recits": [],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Émigrés, Ansâr et hypocrites",
+       "texte": "Les musulmans de Médine forment deux groupes. Les Ansâr, « ceux qui aident », sont les habitants des tribus des Aws et des Khazraj, longtemps en guerre entre elles. Les émigrés ont quitté La Mecque pour leur foi, en laissant souvent leurs biens et leur maison.\n\nD'autres habitants se disent musulmans sans croire vraiment : ce sont les hypocrites. Leur chef, 'Abdullâh ibn Ubayy, allait être placé à la tête de la ville avant l'arrivée du Prophète ﷺ. Il lui en garde de la rancune.",
+       "source": "Le Nectar cacheté, « La vie à Médine » et « La situation qui prévalait à Médine »"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "Trois tribus juives",
+       "texte": "Trois grandes tribus juives vivent à Médine : les Banû Qaynuqâ', à l'intérieur de la ville, les Banû An-Nadîr et les Banû Qurayza, dans les environs. Chacune a ses forteresses et ses alliés parmi les Aws ou les Khazraj. Dans les anciennes guerres, elles ont donc parfois combattu dans des camps opposés. L'union des Aws et des Khazraj autour du Prophète ﷺ change cet équilibre.",
+       "source": "Le Nectar cacheté, « La situation qui prévalait à Médine »"
+      },
+      {
+       "type": "ECONOMIE",
+       "titre": "Une oasis de palmiers",
+       "texte": "La Mecque vit des caravanes ; Médine vit surtout de la terre. On y cultive des dattes et des céréales, et on y trouve des artisans et des marchés, dont celui des Banû Qaynuqâ'. Les ressources sont limitées. L'arrivée des émigrés, qui connaissent le commerce plus que l'agriculture, oblige à partager le travail et la nourriture.",
+       "source": "Le Nectar cacheté, « La situation qui prévalait à Médine »"
+      }
+     ],
+     "retenir": "À La Mecque, les croyants étaient une minorité persécutée. À Médine, ils doivent vivre ensemble et avec d'autres : c'est pourquoi les sourates médinoises parlent davantage de lois, d'alliances et d'hypocrisie.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 103,
+       "fin": 103,
+       "lien": "EVOQUE",
+       "texte": "Le verset rappelle comment Allah a uni des cœurs autrefois ennemis. Les exégètes l'expliquent par la réconciliation des Aws et des Khazraj."
+      },
+      {
+       "sourate": 63,
+       "debut": 1,
+       "fin": 8,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Révélés plus tard, lors d'une expédition, ces versets confirment ce que Zayd ibn Arqam avait entendu 'Abdullâh ibn Ubayy dire contre les émigrés.",
+       "source": "Sahih al-Bukhari (4900 à 4903), d'après Zayd ibn Arqam"
+      }
+     ]
+    },
+    {
+     "id": "mosquee-fraternisation",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 1 de l'Hégire (622)",
+     "lieu": "Médine",
+     "titre": "Construction de la mosquée et fraternisation",
+     "resume": "Le Prophète ﷺ fait bâtir sa mosquée et lie chaque émigré à un habitant de Médine comme à un frère.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La construction de la mosquée",
+       "texte": "À Médine, la chamelle du Prophète ﷺ s'agenouille sur un terrain où l'on fait sécher des dattes. Il appartient à deux orphelins, qui veulent le lui offrir. Le Prophète ﷺ refuse ce cadeau et le leur achète. Puis il construit la mosquée avec ses compagnons, en portant lui-même des briques.",
+       "source": "Sahih al-Bukhari (3906), d'après 'Urwa"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'appel à la prière",
+       "texte": "Les musulmans cherchent comment annoncer l'heure de la prière. 'Abdullâh ibn Zayd voit en rêve quelqu'un lui enseigner les paroles de l'appel. Il le raconte au Prophète ﷺ, qui reconnaît un rêve vrai et lui demande de les apprendre à Bilâl, car sa voix porte mieux. 'Umar arrive alors et dit qu'il a fait le même rêve.",
+       "source": "Sunan Abî Dâwûd (499), d'après 'Abdullâh ibn Zayd ; hadith authentique"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "'Abd ar-Rahmân ibn 'Awf et Sa'd ibn Ar-Rabî'",
+       "texte": "Le Prophète ﷺ établit un lien de fraternité entre 'Abd ar-Rahmân ibn 'Awf, un émigré, et Sa'd ibn Ar-Rabî', l'un des plus riches des Ansâr. Sa'd lui propose la moitié de ses biens. Il est même prêt à divorcer de l'une de ses deux épouses pour qu'il puisse l'épouser après le délai légal.\n\n'Abd ar-Rahmân demande à Allah de bénir sa famille et ses biens, puis lui demande seulement où se trouve le marché. Il y fait du commerce et gagne bientôt assez pour se marier.",
+       "source": "Sahih al-Bukhari (3780), d'après 'Abd ar-Rahmân ibn 'Awf, et (3781), d'après Anas"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Avant d'organiser une armée ou un État, le Prophète ﷺ construit un lieu de prière et des liens entre les gens. Le partage des Ansâr et la dignité des émigrés vont ensemble.",
+     "coran": [
+      {
+       "sourate": 9,
+       "debut": 108,
+       "fin": 108,
+       "lien": "EVOQUE",
+       "texte": "Le verset parle d'une mosquée fondée sur la piété dès le premier jour. Les savants divergent : celle de Qubâ' ou celle du Prophète ﷺ."
+      },
+      {
+       "sourate": 59,
+       "debut": 9,
+       "fin": 9,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset loue les Ansâr, qui font passer les autres avant eux. Ce passage est révélé quand un couple des Ansâr donne son seul repas à un invité.",
+       "source": "Sahih al-Bukhari (3798), d'après Abû Hurayra"
+      },
+      {
+       "sourate": 8,
+       "debut": 75,
+       "fin": 75,
+       "lien": "EVOQUE",
+       "texte": "Au début, les « frères » pouvaient hériter l'un de l'autre. Des exégètes expliquent que ce verset réserve l'héritage à la famille."
+      }
+     ]
+    },
+    {
+     "id": "pacte-medine",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 1 de l'Hégire (622)",
+     "lieu": "Médine",
+     "titre": "Le pacte de Médine",
+     "resume": "Un accord écrit fixe les droits et les devoirs des croyants, puis ceux des tribus juives de la ville.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Une ville, un accord",
+       "texte": "Il est rapporté que le Prophète ﷺ fit d'abord écrire un accord entre les croyants : émigrés et Ansâr forment une seule communauté, s'entraident et ne protègent pas un coupable, même s'il est de leur famille.\n\nUn accord fut aussi conclu avec les tribus juives. Chacun garde sa religion et ses biens. Tous défendent Médine si elle est attaquée, et personne n'aide Quraysh. Les conflits graves sont portés devant le Prophète ﷺ.\n\nLe texte complet vient des biographes, et les spécialistes discutent sa chaîne de transmission. Que des accords aient existé est en revanche bien établi.",
+       "source": "Le Nectar cacheté, « Le pacte de l'alliance islamique », « Le pacte conclu avec les juifs » et « Clauses du pacte »"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Des groupes de religions différentes s'engagent à vivre et à se défendre ensemble. Cet accord aide à comprendre la suite : quand une tribu sera combattue ou expulsée, la rupture d'un engagement sera au centre de l'affaire.",
+     "coran": []
+    },
+    {
+     "id": "expedition-nakhla",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Rajab de l'an 2 de l'Hégire (janvier 624)",
+     "lieu": "Nakhla, entre La Mecque et Tâ'if",
+     "titre": "Nakhla et le mois sacré",
+     "resume": "Une petite troupe tue un homme de Quraysh pendant un mois sacré. Le Coran reconnaît la faute et répond aux accusations.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La lettre et la flèche",
+       "texte": "Il est rapporté que le Prophète ﷺ remit à 'Abdullâh ibn Jahsh une lettre à n'ouvrir qu'après deux jours de route. Elle lui demandait d'observer une caravane à Nakhla et d'en rapporter des nouvelles. Mais c'était le dernier jour de Rajab, un mois où le combat est interdit. S'ils attendaient, la caravane entrerait dans le territoire sacré. Ils attaquèrent : 'Amr ibn Al-Hadramî fut tué et deux hommes furent capturés.\n\nLe Prophète ﷺ désapprouva : il ne leur avait pas ordonné de combattre pendant le mois sacré. Il libéra ensuite les prisonniers et paya le prix du sang à la famille du mort.",
+       "source": "Le Nectar cacheté, « L'expédition Sariyya de Nakhla »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Les caravanes de Quraysh",
+       "texte": "Les émigrés ont été chassés de La Mecque et y ont perdu leurs biens. Quraysh menace encore Médine. Le Prophète ﷺ envoie donc des groupes surveiller ses caravanes, qui passent près de la ville sur la route de la Syrie. Avant Badr, ces sorties donnent lieu à très peu de combats.",
+       "source": "Le Nectar cacheté, sur les expéditions avant la bataille de Badr"
+      }
+     ],
+     "retenir": "Le Coran ne cache pas la faute de croyants. Mais il refuse que ceux qui ont persécuté et chassé des innocents se posent en défenseurs du sacré.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 217,
+       "fin": 217,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset dit que combattre pendant le mois sacré est grave, mais que chasser les gens de la Mosquée sacrée et les persécuter pour leur foi l'est encore plus.",
+       "source": "Al-Bayhaqi, As-Sunan al-Kubrâ (17745), d'après Jundub ibn 'Abdillâh ; hadith jugé bon"
+      }
+     ]
+    },
+    {
+     "id": "changement-qibla",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 2 de l'Hégire (624)",
+     "lieu": "Médine",
+     "titre": "La nouvelle qibla et le jeûne de Ramadan",
+     "resume": "Allah ordonne de prier vers la Ka'ba, et non plus vers Jérusalem, et rend obligatoire le jeûne de Ramadan.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "De Jérusalem à la Ka'ba",
+       "texte": "À Médine, le Prophète ﷺ prie vers Jérusalem pendant seize ou dix-sept mois. Il aimerait pourtant se tourner vers la Ka'ba, et Allah révèle le verset 2:144, qui l'ordonne.\n\nUn homme qui vient de prier avec lui passe près d'un groupe des Ansâr. Ils font la prière de l'après-midi (al-'asr), tournés vers Jérusalem. Il témoigne de ce qu'il a vu, et ils se tournent aussitôt vers la Ka'ba, sans interrompre leur prière.",
+       "source": "Sahih al-Bukhari (40 et 399) et Sahih Muslim (525), d'après Al-Barâ' ibn 'Âzib"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Des critiques, et une question",
+       "texte": "Certains habitants de la ville, parmi les juifs et les hypocrites, se moquent : pourquoi changer de direction ? Le Coran répond que l'est et l'ouest appartiennent à Allah. Des musulmans s'inquiètent aussi pour ceux qui sont morts avant le changement. Le verset 2:143 les rassure : leurs prières ne sont pas perdues.",
+       "source": "Sahih al-Bukhari (399 et 4486), d'après Al-Barâ' ; Le Nectar cacheté, sur les expéditions avant Badr"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Le jeûne de Ramadan",
+       "texte": "La même année, le jeûne du mois de Ramadan devient obligatoire, ainsi que l'aumône de fin de jeûne (zakât al-fitr). Auparavant, les musulmans jeûnaient le jour de 'Âchoûrâ', le dixième du mois de Muharram. Ce jeûne devient alors facultatif.",
+       "source": "Le Nectar cacheté, sur l'an 2 de l'Hégire ; Sahih al-Bukhari (2002), d'après 'Aïcha, pour 'Âchoûrâ'"
+      }
+     ],
+     "retenir": "La direction de la prière ne vaut pas par elle-même : ce qui compte est d'obéir à Allah. La Ka'ba devient le centre de la prière, alors que La Mecque est encore aux mains de Quraysh.",
+     "coran": [
+      {
+       "sourate": 2,
+       "debut": 142,
+       "fin": 144,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets ordonnent de se tourner vers la Mosquée sacrée et répondent aux critiques.",
+       "source": "Sahih al-Bukhari (399 et 4486), d'après Al-Barâ' ibn 'Âzib"
+      },
+      {
+       "sourate": 2,
+       "debut": 183,
+       "fin": 185,
+       "lien": "EVOQUE",
+       "texte": "Ces versets rendent obligatoire le jeûne de Ramadan, le mois où le Coran a été révélé."
+      }
+     ]
+    },
+    {
+     "id": "bataille-badr",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "17 Ramadan de l'an 2 de l'Hégire (624)",
+     "lieu": "Badr, au sud-ouest de Médine",
+     "titre": "La bataille de Badr",
+     "resume": "Environ trois cents musulmans, sortis pour une caravane, affrontent mille hommes de Quraysh et remportent la victoire.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'invocation et l'aide des anges",
+       "texte": "Le Prophète ﷺ voit l'armée de Quraysh : ils sont mille, et ses compagnons trois cent dix-neuf. Il se tourne vers la qibla, lève les mains et demande à Allah d'accomplir Sa promesse. Si ce petit groupe périt, dit-il, Allah ne sera plus adoré sur terre. Il invoque si longtemps que son manteau tombe de ses épaules. Abû Bakr le lui remet et lui dit que son Seigneur tiendra Sa promesse.\n\nAllah révèle alors le verset 8:9 et envoie des anges pour aider les croyants. Ce jour-là, soixante-dix hommes de Quraysh sont tués et soixante-dix sont faits prisonniers.",
+       "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Que faire des prisonniers ?",
+       "texte": "Le Prophète ﷺ consulte ses compagnons. Abû Bakr propose une rançon : ce sont des proches, et Allah les guidera peut-être. 'Umar pense qu'il faut exécuter ces chefs ennemis. Le Prophète ﷺ choisit la rançon.\n\nLe lendemain, 'Umar le trouve en pleurs avec Abû Bakr. Des versets viennent d'être révélés : il ne fallait pas prendre de prisonniers si tôt, avant d'avoir affaibli l'ennemi. Allah leur permet pourtant de garder ce qu'ils ont reçu.",
+       "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Le sort des prisonniers",
+       "texte": "Il est rapporté que le Prophète ﷺ fit exécuter deux prisonniers sur la route du retour : An-Nadr ibn Al-Hârith et 'Uqba ibn Abî Mu'ayt. Tous deux l'avaient persécuté à La Mecque, et 'Uqba avait tenté de l'étrangler. Les autres furent répartis entre les compagnons, avec l'ordre de bien les traiter. Certains payèrent une rançon. D'autres, sans argent, furent libérés gratuitement ou apprirent à écrire à dix enfants de Médine.",
+       "source": "Le Nectar cacheté, « La question des prisonniers » et le récit du retour de Badr"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "De la patience au combat",
+       "texte": "À La Mecque, les croyants devaient patienter sans répondre aux violences. Après l'Hégire, Allah les autorise à combattre, car ils ont été opprimés et chassés de chez eux. En Ramadan de l'an 2, le Prophète ﷺ sort pour intercepter une caravane de Quraysh conduite par Abû Sufyân. La caravane s'échappe, mais une armée de La Mecque est déjà en route.",
+       "source": "Le Nectar cacheté, « L'autorisation de combattre » et « La grande bataille de Badr »"
+      }
+     ],
+     "retenir": "La sourate 8 revient longuement sur Badr. Elle attribue la victoire à Allah, et non au nombre ni aux armes, et corrige les croyants même après leur succès.",
+     "coran": [
+      {
+       "sourate": 22,
+       "debut": 39,
+       "fin": 40,
+       "lien": "EVOQUE",
+       "texte": "Ces versets autorisent à combattre ceux qui ont été opprimés et chassés de leurs maisons."
+      },
+      {
+       "sourate": 8,
+       "debut": 9,
+       "fin": 9,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset répond à l'invocation du Prophète ﷺ et annonce l'aide de mille anges.",
+       "source": "Sahih Muslim (1763), d'après 'Umar"
+      },
+      {
+       "sourate": 8,
+       "debut": 5,
+       "fin": 19,
+       "lien": "EVOQUE",
+       "texte": "Ces versets racontent la sortie, la caravane, la pluie, l'aide des anges et le combat."
+      },
+      {
+       "sourate": 3,
+       "debut": 123,
+       "fin": 123,
+       "lien": "EVOQUE",
+       "texte": "Le verset rappelle qu'Allah a donné la victoire à Badr à des croyants peu nombreux et faibles."
+      },
+      {
+       "sourate": 8,
+       "debut": 67,
+       "fin": 69,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets sont révélés après le choix de la rançon pour les prisonniers.",
+       "source": "Sahih Muslim (1763), d'après 'Umar"
+      }
+     ]
+    },
+    {
+     "id": "banu-qaynuqa",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 2 et an 3 de l'Hégire (624)",
+     "lieu": "Médine",
+     "titre": "Après Badr : les Banû Qaynuqâ' et Ka'b ibn Al-Ashraf",
+     "resume": "Après Badr, la tension monte à Médine. Une tribu est expulsée, et un homme qui appelait à la guerre est tué.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "L'expulsion des Banû Qaynuqâ'",
+       "texte": "Il est rapporté que les Banû Qaynuqâ', l'une des tribus juives de Médine, provoquèrent les musulmans après Badr. Sur leur marché, un bijoutier humilia une musulmane en découvrant son corps. Un musulman le tua, puis fut tué à son tour. Le Prophète ﷺ assiégea la tribu quinze jours. 'Abdullâh ibn Ubayy, son allié, insista pour elle. Ses membres eurent la vie sauve et quittèrent Médine pour la Syrie. Les spécialistes discutent la chaîne du récit du marché ; l'expulsion, elle, est établie.",
+       "source": "Le Nectar cacheté, « L'expédition Ghazwa de Kaynoukâa » ; Sahih al-Bukhari (4028), d'après Ibn 'Umar, pour l'expulsion"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ka'b ibn Al-Ashraf",
+       "texte": "Ka'b, un poète influent, se moque du Prophète ﷺ dans ses vers et pousse Quraysh contre lui. Comme il refuse d'arrêter, le Prophète ﷺ demande qui s'occupera de lui. Muhammad ibn Maslama se propose. Il obtient l'autorisation de cacher ses intentions, vient de nuit avec quelques compagnons, le fait sortir de sa forteresse et le tue.",
+       "source": "Sahih al-Bukhari (4037) et Sahih Muslim (1801), d'après Jâbir ; Sunan Abî Dâwûd (3000), d'après Ka'b ibn Mâlik, pour les raisons ; chaîne authentifiée par Al-Albani"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Une affaire de guerre, pas de religion",
+       "texte": "Médine est alors en guerre avec Quraysh, et ses habitants sont liés par un accord : personne ne doit aider l'ennemi. Selon Le Nectar cacheté, Ka'b est allé à La Mecque pleurer les morts de Badr et appeler à la revanche. C'est cet appel à la guerre qui est visé, et non sa religion : les autres juifs de la ville restent chez eux, sous le même accord.",
+       "source": "Le Nectar cacheté, « Le meurtre de Kaab ibn Al-Achraf » et « Clauses du pacte »"
+      }
+     ],
+     "retenir": "Ces événements se comprennent dans une ville en guerre, où la parole donnée protège tout le monde. Ils concernent une tribu et un homme précis, pour des actes précis.",
+     "coran": [
+      {
+       "sourate": 4,
+       "debut": 51,
+       "fin": 51,
+       "lien": "EVOQUE",
+       "texte": "Le verset parle de gens du Livre qui jugent les idolâtres mieux guidés que les croyants. Le Nectar cacheté le relie aux paroles de Ka'b à La Mecque."
+      }
+     ]
+    },
+    {
+     "id": "bataille-uhud",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Shawwâl de l'an 3 de l'Hégire (mars 625)",
+     "lieu": "Le mont Uhud, au nord de Médine",
+     "titre": "La bataille d'Uhud",
+     "resume": "Des archers quittent leur poste alors que la victoire semble acquise. Les musulmans subissent alors de lourdes pertes.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les archers quittent leur poste",
+       "texte": "Le Prophète ﷺ place cinquante archers sous les ordres de 'Abdullâh ibn Jubayr. Ils ne doivent pas bouger sans son ordre, que les musulmans gagnent ou perdent.\n\nQuraysh recule d'abord. Voyant le butin, la plupart des archers croient le combat fini. Leur chef leur rappelle l'ordre reçu, mais ils descendent. La situation se retourne, et soixante-dix musulmans sont tués. Le Coran dit clairement qu'Allah a pardonné à ceux qui ont faibli ce jour-là (3:155).",
+       "source": "Sahih al-Bukhari (3039 et 4043), d'après Al-Barâ' ibn 'Âzib ; Coran (3:152-155)"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le Prophète ﷺ blessé, Hamza tué",
+       "texte": "Le Prophète ﷺ est blessé à la tête et une de ses dents est brisée. En essuyant le sang, il demande comment un peuple pourrait réussir après avoir blessé son Prophète, alors qu'il l'appelle à Allah. Le verset 3:128 est révélé : la décision appartient à Allah seul.\n\nSon oncle Hamza est tué par Wahshî, un esclave à qui l'on avait promis la liberté. Des années plus tard, Wahshî deviendra musulman.",
+       "source": "Sahih Muslim (1791), d'après Anas ; Sahih al-Bukhari (4072), d'après Wahshî"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La rumeur de sa mort",
+       "texte": "Il est rapporté qu'au milieu du combat, un homme de Quraysh cria que Muhammad ﷺ était mort. La nouvelle se répandit. Des compagnons, découragés, cessèrent de se battre ; d'autres continuèrent. Un petit groupe protégea le Prophète ﷺ, qui put rejoindre les siens et se replier vers la montagne. Le verset 3:144 répond à ce découragement : même si le messager meurt, on ne revient pas en arrière.",
+       "source": "Le Nectar cacheté, « Effet des rumeurs du meurtre du prophète ﷺ »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "La revanche de Quraysh",
+       "texte": "Un an après Badr, Quraysh revient avec environ trois mille hommes pour venger ses morts et rouvrir sa route de commerce. Le Prophète ﷺ sort avec près de mille hommes. En chemin, 'Abdullâh ibn Ubayy, le chef des hypocrites, repart avec trois cents d'entre eux. Il en reste environ sept cents.",
+       "source": "Le Nectar cacheté, « L'expédition (Ghazwa) d'Ohod »"
+      }
+     ],
+     "retenir": "La sourate 3 ne cache pas l'erreur, mais elle ne rejette pas ceux qui l'ont commise. Elle fait d'une défaite une leçon d'obéissance, de patience et d'espoir dans le pardon d'Allah.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 121,
+       "fin": 128,
+       "lien": "EVOQUE",
+       "texte": "Ces versets rappellent le matin où le Prophète ﷺ place les croyants à leurs postes, et deux groupes qui ont failli renoncer."
+      },
+      {
+       "sourate": 3,
+       "debut": 128,
+       "fin": 128,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset est révélé quand le Prophète ﷺ est blessé : pardonner ou punir appartient à Allah.",
+       "source": "Sahih Muslim (1791), d'après Anas"
+      },
+      {
+       "sourate": 3,
+       "debut": 140,
+       "fin": 144,
+       "lien": "EVOQUE",
+       "texte": "Ces versets consolent les croyants. Ils rappellent aussi que Muhammad ﷺ est un messager, et que sa mort ne doit pas faire abandonner la foi."
+      },
+      {
+       "sourate": 3,
+       "debut": 152,
+       "fin": 155,
+       "lien": "EVOQUE",
+       "texte": "Ces versets expliquent le revers par la désobéissance, puis annoncent le pardon d'Allah."
+      },
+      {
+       "sourate": 3,
+       "debut": 165,
+       "fin": 175,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent des martyrs, des hypocrites et de ceux qui ont répondu à l'appel malgré leurs blessures."
+      }
+     ]
+    },
+    {
+     "id": "raji-bir-mauna",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Safar de l'an 4 de l'Hégire (625)",
+     "lieu": "Ar-Rajî' et Bi'r Ma'ûna, entre Médine et La Mecque",
+     "titre": "Les enseignants trahis",
+     "resume": "Deux groupes de compagnons sont attirés dans un piège et tués. Près de quatre-vingts musulmans meurent en quelques jours.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Khubayb à Ar-Rajî'",
+       "texte": "Le Prophète ﷺ envoie dix hommes, dirigés par 'Âsim ibn Thâbit. Une tribu les encercle et leur promet la vie s'ils se rendent. 'Âsim refuse et meurt avec sept compagnons. Les autres se rendent et sont trahis. Khubayb et Zayd sont vendus à La Mecque, où l'on veut venger les morts de Badr.\n\nAvant d'être exécuté, Khubayb demande à prier deux unités. Il dit qu'il aurait prié plus longtemps s'il n'avait craint qu'on le croie effrayé.",
+       "source": "Sahih al-Bukhari (4086), d'après Abû Hurayra"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les soixante-dix de Bi'r Ma'ûna",
+       "texte": "Des tribus demandent de l'aide au Prophète ﷺ. Il leur envoie soixante-dix hommes des Ansâr, connus pour leur récitation du Coran. Le jour, ils ramassent du bois ; la nuit, ils prient. Au puits de Ma'ûna, ils sont trahis et tués. Pendant un mois, le Prophète ﷺ invoque Allah contre ces tribus dans la prière de l'aube.",
+       "source": "Sahih al-Bukhari (4088 et 4090), d'après Anas"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Une période dangereuse",
+       "texte": "Après Uhud, des tribus croient les musulmans affaiblis. Un rescapé de Bi'r Ma'ûna tue sur le retour deux hommes, sans savoir qu'ils étaient protégés par un accord. Le Prophète ﷺ décide de payer leur prix du sang. Selon les biographes, c'est en demandant une participation aux Banû An-Nadîr qu'il échappe à un complot.",
+       "source": "Le Nectar cacheté, « La tragédie de Bi'r Maaouna » et « La Ghazwa de Banî An-Nadîr »"
+      }
+     ],
+     "retenir": "Ces hommes sont morts pour avoir voulu enseigner. Et même après une telle trahison, le Prophète ﷺ paie pour deux hommes tués à tort : la parole donnée l'engage.",
+     "coran": []
+    },
+    {
+     "id": "expulsion-nadir",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Rabî' al-Awwal de l'an 4 de l'Hégire (août 625)",
+     "lieu": "Les environs de Médine",
+     "titre": "L'expulsion des Banû An-Nadîr",
+     "resume": "Accusée d'avoir trahi son engagement, la tribu des Banû An-Nadîr est assiégée, puis quitte Médine avec ce qu'elle peut emporter.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La trahison, le siège et le départ",
+       "texte": "Après Badr, Quraysh écrit aux Banû An-Nadîr, l'une des tribus juives de Médine, et les menace s'ils ne combattent pas le Prophète ﷺ. Ils décident alors de le trahir. Il leur demande un engagement, qu'ils refusent, et il les assiège jusqu'à ce qu'ils acceptent de partir.\n\nIls emportent tout ce que leurs chameaux peuvent porter, même les portes et le bois de leurs maisons. Le Prophète ﷺ donne la plus grande partie de leurs terres aux émigrés.",
+       "source": "Sunan Abî Dâwûd (3004), d'après un compagnon ; chaîne authentifiée par Al-Albani"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les palmiers coupés",
+       "texte": "Pendant le siège, le Prophète ﷺ fait couper et brûler des palmiers des Banû An-Nadîr, au lieu appelé Al-Buwayra. Allah révèle alors que les arbres coupés comme ceux qui ont été laissés debout l'ont été avec Sa permission.",
+       "source": "Sahih al-Bukhari (4031) et Sahih Muslim (1746), d'après Ibn 'Umar"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Une autre cause, chez les biographes",
+       "texte": "Il est rapporté que le Prophète ﷺ alla demander aux Banû An-Nadîr de participer au prix du sang de deux hommes, comme le prévoyait leur accord. Pendant qu'il attendait près d'un mur, certains d'entre eux préparèrent un complot : lui jeter une grosse pierre depuis le toit. Averti par la révélation, il partit et leur donna dix jours pour quitter la ville. 'Abdullâh ibn Ubayy leur promit son aide. Ils refusèrent donc de partir, mais cette aide ne vint jamais. Après six nuits de siège, ou dix selon d'autres, ils partirent avec leurs biens, sauf leurs armes.",
+       "source": "Le Nectar cacheté, « La Ghazwa de Banî An-Nadîr »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Une date discutée",
+       "texte": "Les sources ne donnent pas toutes la même date. Az-Zuhrî, d'après 'Urwa, place l'expulsion six mois après Badr, donc en l'an 3. Ibn Ishâq et la plupart des biographes la placent en l'an 4, après Uhud et le massacre de Bi'r Ma'ûna. C'est la date retenue ici, comme dans Le Nectar cacheté. Les causes rapportées diffèrent aussi, mais toutes parlent d'un engagement trahi.",
+       "source": "Sahih al-Bukhari, chapitre sur les Banû An-Nadîr (avant le hadith 4028) ; Le Nectar cacheté, « La Ghazwa de Banî An-Nadîr »"
+      }
+     ],
+     "retenir": "Ibn 'Abbas appelait la sourate 59 « la sourate des An-Nadîr ». Elle parle d'une tribu précise et de ses actes. Elle pose aussi une règle de justice : l'argent ne doit pas circuler seulement entre les riches.",
+     "coran": [
+      {
+       "sourate": 59,
+       "debut": 2,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent du départ de la tribu et des maisons détruites de leurs propres mains."
+      },
+      {
+       "sourate": 59,
+       "debut": 5,
+       "fin": 5,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset est révélé au sujet des palmiers coupés pendant le siège.",
+       "source": "Sahih al-Bukhari (4031), d'après Ibn 'Umar"
+      },
+      {
+       "sourate": 59,
+       "debut": 6,
+       "fin": 7,
+       "lien": "EVOQUE",
+       "texte": "Ces versets fixent le partage des biens obtenus sans combat, pour qu'ils ne restent pas entre les mains des riches."
+      },
+      {
+       "sourate": 59,
+       "debut": 11,
+       "fin": 12,
+       "lien": "EVOQUE",
+       "texte": "Ces versets dénoncent les hypocrites, qui promettent leur aide et ne la donnent pas."
+      }
+     ]
+    },
+    {
+     "id": "bataille-tranchee",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 5 de l'Hégire (627)",
+     "lieu": "Médine",
+     "titre": "La bataille de la Tranchée (les Coalisés)",
+     "resume": "Une grande alliance encercle Médine. Une tranchée l'arrête, puis un vent violent la disperse.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La faim, la peur et le vent",
+       "texte": "Le Prophète ﷺ creuse avec ses compagnons. Jâbir le voit, une pierre attachée sur le ventre : ils n'ont rien mangé depuis trois jours.\n\nLe Coran décrit la peur du siège, quand les cœurs remontaient jusqu'aux gorges, et les hypocrites qui cherchaient des excuses pour rentrer chez eux. Puis Allah envoie un vent violent et des armées invisibles. Lors d'une nuit glaciale, le Prophète ﷺ charge Hudhayfa d'aller observer l'ennemi. Les Coalisés finissent par repartir sans avoir pris la ville.",
+       "source": "Coran (33:9-13 et 33:25) ; Sahih al-Bukhari (4101), d'après Jâbir ; Sahih Muslim (1788), d'après Hudhayfa"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le jugement des Banû Qurayza",
+       "texte": "Les Banû Qurayza avaient un accord avec le Prophète ﷺ. Pendant le siège, ils soutiennent les Coalisés, au moment le plus dangereux pour la ville. Le Prophète ﷺ les assiège donc à leur tour.\n\nIls acceptent d'être jugés par Sa'd ibn Mu'âdh, le chef des Aws, leurs anciens alliés. Blessé par une flèche à la Tranchée, il vient malgré tout. Il décide que les combattants seront exécutés, les femmes et les enfants faits captifs, et les biens partagés. Le Prophète ﷺ dit qu'il a jugé selon le jugement d'Allah. Un hadith parle de quatre cents hommes exécutés ; Le Nectar cacheté, de six cents à sept cents.",
+       "source": "Coran (33:26) ; Sahih al-Bukhari (4121 et 4122) et Sahih Muslim (1768 et 1769), d'après Abû Sa'îd al-Khudrî et 'Aïcha ; At-Tirmidhi (1582), d'après Jâbir, pour le chiffre de quatre cents ; Le Nectar cacheté, « L'expédition Ghazwa contre Banî Kouraidhah », pour la rupture de l'accord et l'autre chiffre"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Dix mille hommes contre Médine",
+       "texte": "Des chefs des Banû An-Nadîr, expulsés environ un an et demi plus tôt, poussent Quraysh, Ghatafân et d'autres tribus arabes à s'unir. Environ dix mille hommes marchent sur Médine. Sur le conseil de Salmân, un compagnon venu de Perse, les musulmans creusent une tranchée au nord, le seul côté ouvert de la ville. Les Arabes ne connaissent pas cette défense, et leurs cavaliers restent bloqués.",
+       "source": "Le Nectar cacheté, « L'expédition Ghazwa contre Al Ahzab (les coalisés) »"
+      }
+     ],
+     "retenir": "La sourate 33 porte le nom des Coalisés. Le danger montre qui est sincère : les uns cherchent une excuse, les autres voient leur foi grandir. Après ce siège, Quraysh n'attaquera plus Médine.",
+     "coran": [
+      {
+       "sourate": 33,
+       "debut": 9,
+       "fin": 20,
+       "lien": "EVOQUE",
+       "texte": "Ces versets racontent le siège, la peur, le vent et les excuses des hypocrites."
+      },
+      {
+       "sourate": 33,
+       "debut": 21,
+       "fin": 25,
+       "lien": "EVOQUE",
+       "texte": "Ces versets donnent le Prophète ﷺ en modèle, louent les croyants fidèles à leur promesse et rappellent le départ des Coalisés."
+      },
+      {
+       "sourate": 33,
+       "debut": 26,
+       "fin": 27,
+       "lien": "EVOQUE",
+       "texte": "Ces versets parlent de ceux qui ont soutenu les Coalisés : les Banû Qurayza."
+      }
+     ]
+    },
+    {
+     "id": "calomnie-aicha",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 5 ou 6 de l'Hégire (vers 627, date discutée)",
+     "lieu": "Sur la route de Médine, puis à Médine",
+     "titre": "La calomnie contre 'Aïcha",
+     "resume": "Des hypocrites salissent l'honneur de 'Aïcha. Après un mois d'épreuve, le Coran proclame son innocence.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le collier perdu",
+       "texte": "Au retour d'une expédition, 'Aïcha s'éloigne un moment du camp et s'aperçoit que son collier est tombé. Pendant qu'elle le cherche, on charge son palanquin (la cabine fermée posée sur le chameau) sans voir qu'il est vide. Elle retrouve le collier, mais tout le monde est parti. Elle attend sur place et s'endort.\n\nSafwân ibn Al-Mu'attal, resté en arrière, la trouve le matin. Il la fait monter sur son chameau et marche devant, jusqu'à ce qu'ils rejoignent l'armée à midi. 'Abdullâh ibn Ubayy, le chef des hypocrites, est le principal auteur de la rumeur qui suit.",
+       "source": "Sahih al-Bukhari (2661 et 4141) et Sahih Muslim (2770), d'après 'Aïcha"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un mois d'épreuve, puis la révélation",
+       "texte": "Malade pendant un mois, 'Aïcha ignore ce qu'on dit d'elle. Quand elle l'apprend, elle pleure sans arrêt. Le Prophète ﷺ dit devant tous qu'il ne connaît que du bien de sa famille. Puis il vient la voir : si elle est innocente, Allah le montrera ; si elle a commis une faute, qu'elle demande pardon.\n\n'Aïcha répond par les mots du père de Yûsuf (Joseph) : belle patience, et c'est à Allah qu'elle demande de l'aide. Avant même que le Prophète ﷺ ne se lève, la révélation descend et l'innocente.",
+       "source": "Sahih al-Bukhari (4141 et 4750) et Sahih Muslim (2770), d'après 'Aïcha"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La peine des calomniateurs",
+       "texte": "Après la révélation, le Prophète ﷺ récite ces versets en public. Puis il fait appliquer la peine prévue à deux hommes et une femme qui avaient répété l'accusation. Ce sont des croyants tombés dans l'erreur : Mistah, Hassân ibn Thâbit et, selon certains, Hamna bint Jahsh.",
+       "source": "Sunan Abî Dâwûd (4474 et 4475), d'après 'Aïcha ; hadith jugé bon par Al-Albani"
+      }
+     ],
+     "contextes": [],
+     "retenir": "L'innocence de 'Aïcha est établie par le Coran lui-même. La sourate 24 donne aussi une règle valable pour tous : ne pas croire ni répéter une accusation sans preuve.",
+     "coran": [
+      {
+       "sourate": 24,
+       "debut": 11,
+       "fin": 20,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets innocentent 'Aïcha et reprochent aux croyants d'avoir répété une rumeur sans preuve.",
+       "source": "Sahih al-Bukhari (4750) et Sahih Muslim (2770), d'après 'Aïcha"
+      },
+      {
+       "sourate": 24,
+       "debut": 22,
+       "fin": 22,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Abû Bakr, le père de 'Aïcha, avait juré de ne plus aider son parent Mistah, qui avait répété la rumeur. Le verset l'invite à pardonner, et il reprend son aide.",
+       "source": "Sahih al-Bukhari (2661 et 4750), d'après 'Aïcha"
+      },
+      {
+       "sourate": 24,
+       "debut": 4,
+       "fin": 4,
+       "lien": "EVOQUE",
+       "texte": "Le verset exige quatre témoins de celui qui accuse une femme chaste, et prévoit une peine s'il ne les a pas."
+      }
+     ]
+    },
+    {
+     "id": "pacte-hudaybiya",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Dhû al-Qa'da de l'an 6 de l'Hégire (628)",
+     "lieu": "Al-Hudaybiya, près de La Mecque",
+     "titre": "Le traité d'Al-Hudaybiya",
+     "resume": "Venus pour la 'umra, les musulmans sont arrêtés aux portes de La Mecque. Une trêve difficile devient une victoire.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le serment sous l'arbre",
+       "texte": "Le Prophète ﷺ part pour la 'umra, le petit pèlerinage, avec environ mille quatre cents compagnons. Ils emmènent des bêtes à sacrifier et ne viennent pas pour combattre. Quraysh leur barre pourtant la route, et ils s'arrêtent à Al-Hudaybiya.\n\nLà, sous un arbre, les compagnons prêtent serment au Prophète ﷺ : ils ne fuiront pas. Allah dit dans le Coran qu'Il a agréé ces croyants.",
+       "source": "Coran (48:18) ; Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sahih Muslim (1856), d'après Jâbir"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Pourquoi ce serment ?",
+       "texte": "Il est rapporté que le Prophète ﷺ avait envoyé 'Uthmân à La Mecque pour expliquer qu'ils venaient seulement en pèlerins. 'Uthmân tarda à revenir, et le bruit courut qu'il avait été tué. C'est alors que le Prophète ﷺ demanda le serment. La nouvelle était fausse, et 'Uthmân revint.",
+       "source": "Le Nectar cacheté, « La 'Oumra d'Al-Houdaybiyya »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un traité dur à accepter",
+       "texte": "Suhayl ibn 'Amr négocie pour Quraysh. La guerre s'arrête pour dix ans. Les musulmans rentrent sans faire la 'umra et reviendront l'année suivante. Tout homme de La Mecque qui rejoint le Prophète ﷺ devra être rendu, même s'il est musulman.\n\n'Umar ne comprend pas ces conditions. Les compagnons sont si tristes qu'ils n'ont pas la force de sacrifier leurs bêtes. Sur le conseil de son épouse Umm Salama, le Prophète ﷺ sort, sacrifie la sienne et se fait raser la tête sans rien dire. Tous l'imitent alors.",
+       "source": "Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sunan Abî Dâwûd (2766), pour les dix ans, jugé bon par Al-Albani"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Pourquoi une victoire ?",
+       "texte": "Quraysh accepte pour la première fois de traiter avec les musulmans d'égal à égal. La paix permet aussi aux gens de se rencontrer et de se parler sans crainte. Beaucoup deviennent musulmans : ils étaient mille quatre cents à Al-Hudaybiya, ils seront dix mille à entrer à La Mecque deux ans plus tard.",
+       "source": "Le Nectar cacheté, « Conséquences du pacte de réconciliation »"
+      }
+     ],
+     "retenir": "Ce qui ressemblait à un recul a ouvert plus de portes que les batailles. La sourate 48 apprend à faire confiance à Allah avant de voir le résultat.",
+     "coran": [
+      {
+       "sourate": 48,
+       "debut": 1,
+       "fin": 3,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets annoncent une victoire éclatante. Ils sont révélés au retour, alors que les compagnons sont tristes.",
+       "source": "Sahih al-Bukhari (4177), d'après 'Umar ; Sahih Muslim (1786), d'après Anas"
+      },
+      {
+       "sourate": 48,
+       "debut": 10,
+       "fin": 10,
+       "lien": "EVOQUE",
+       "texte": "Le verset dit que prêter serment au Prophète ﷺ, c'est prêter serment à Allah."
+      },
+      {
+       "sourate": 48,
+       "debut": 18,
+       "fin": 18,
+       "lien": "EVOQUE",
+       "texte": "Allah agrée ceux qui ont prêté serment sous l'arbre et leur promet une victoire proche."
+      },
+      {
+       "sourate": 48,
+       "debut": 27,
+       "fin": 27,
+       "lien": "EVOQUE",
+       "texte": "Le Prophète ﷺ s'était vu en rêve entrer à la Mosquée sacrée. Le verset confirme que cela arrivera."
+      },
+      {
+       "sourate": 60,
+       "debut": 10,
+       "fin": 10,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Des femmes croyantes quittent La Mecque après le traité. Le verset interdit de les renvoyer.",
+       "source": "Sahih al-Bukhari (2711-2712), d'après Al-Miswar et Marwân"
+      }
+     ]
+    },
+    {
+     "id": "relations-puissances-medine",
+     "type": "CONTEXTE",
+     "periode": "MEDINE",
+     "date": "fin de l'an 6 et début de l'an 7 de l'Hégire (628)",
+     "lieu": "Médine, Byzance, Perse, Égypte et Abyssinie",
+     "titre": "Les lettres aux souverains",
+     "resume": "La trêve avec Quraysh permet au Prophète ﷺ d'écrire aux rois de son époque pour les appeler à l'islam.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Héraclius interroge Abû Sufyân",
+       "texte": "Abû Sufyân, encore ennemi du Prophète ﷺ, se trouve en Syrie pour son commerce. Héraclius le fait venir à Jérusalem et l'interroge : sa famille est-elle noble ? A-t-il déjà menti ? Ses partisans augmentent-ils ? Abû Sufyân répond la vérité, par peur de passer pour un menteur.\n\nHéraclius reconnaît dans ces réponses les signes d'un prophète. On lit ensuite la lettre, qui l'appelle à l'islam et cite le verset 3:64. Il n'abandonne pourtant pas sa religion, devant le refus des grands de son empire.",
+       "source": "Sahih al-Bukhari (7) et Sahih Muslim (1773), d'après Ibn 'Abbas, qui le tient d'Abû Sufyân"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Kisrâ déchire la lettre",
+       "texte": "Le Prophète ﷺ envoie une lettre à Kisrâ, le roi de Perse, par 'Abdullâh ibn Hudhâfa. Kisrâ la lit et la déchire. Le Prophète ﷺ demande alors à Allah de les mettre en pièces à leur tour. Quelques années plus tard, l'empire perse disparaît.",
+       "source": "Sahih al-Bukhari (4424), d'après Ibn 'Abbas et Ibn Al-Musayyab"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Deux empires épuisés",
+       "texte": "Byzance et la Perse viennent de se faire la guerre pendant un quart de siècle. La Perse a d'abord pris la Syrie, Jérusalem et l'Égypte. Puis l'empereur Héraclius a renversé la situation, comme la sourate 30 l'avait annoncé. Au moment des lettres, il se rend à Jérusalem pour remercier Dieu de sa victoire. Les deux empires sortent affaiblis de cette guerre.",
+       "source": "Coran (30:1-5) ; Sahih al-Bukhari (2940-2941), d'après Ibn 'Abbas, pour le voyage d'Héraclius"
+      },
+      {
+       "type": "POLITIQUE",
+       "titre": "L'Égypte et l'Abyssinie",
+       "texte": "Les biographes rapportent qu'Al-Muqawqis, le chef de l'Égypte, reçut la lettre avec respect et envoya des cadeaux, sans devenir musulman. Le Négus d'Abyssinie reçut aussi une lettre. Selon Le Nectar cacheté, c'est celui qui avait accueilli les émigrés, et il devint musulman. Mais Anas précise, dans Sahih Muslim, qu'il ne s'agit pas du Négus pour lequel le Prophète ﷺ a prié. Le Nectar cacheté signale aussi une lettre à son successeur : il y a donc sans doute eu deux rois différents.",
+       "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes » ; Sahih Muslim (1774), d'après Anas"
+      }
+     ],
+     "retenir": "Le message ne s'adresse pas seulement aux Arabes. Vingt ans plus tôt, l'Arabie ne comptait pas pour ces empires ; c'est elle, désormais, qui leur écrit.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 64,
+       "fin": 64,
+       "lien": "EVOQUE",
+       "texte": "Le verset invite les gens du Livre à une parole commune : n'adorer qu'Allah. Il est cité dans la lettre à Héraclius."
+      },
+      {
+       "sourate": 30,
+       "debut": 1,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "Révélés à La Mecque, ces versets annonçaient que les Byzantins, vaincus, l'emporteraient quelques années plus tard."
+      }
+     ]
+    },
+    {
+     "id": "khaybar",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Muharram de l'an 7 de l'Hégire (628)",
+     "lieu": "L'oasis de Khaybar, au nord de Médine",
+     "titre": "La campagne de Khaybar",
+     "resume": "L'oasis fortifiée de Khaybar est prise. Ses habitants y restent et partagent leurs récoltes avec les musulmans.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'étendard de 'Alî",
+       "texte": "Le Prophète ﷺ annonce qu'il donnera le lendemain l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Chacun espère être choisi. Au matin, il demande 'Alî, qui souffre des yeux. Il invoque Allah pour lui, et 'Alî guérit.\n\nIl lui demande d'appeler d'abord ces gens à l'islam : guider un seul homme vaut mieux que de posséder les chameaux les plus précieux. Allah donne la victoire par lui.",
+       "source": "Sahih al-Bukhari (4210) et Sahih Muslim (2406), d'après Sahl ibn Sa'd"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Un accord sur les terres, et un retour",
+       "texte": "Après la victoire, le Prophète ﷺ laisse les habitants cultiver les terres de Khaybar, en échange de la moitié des récoltes. L'accord dure aussi longtemps que les musulmans le veulent : 'Umar y mettra fin plus tard.\n\nAu même moment, Ja'far ibn Abî Tâlib et les derniers émigrés d'Abyssinie arrivent par bateau, avec Abû Mûsâ et d'autres musulmans du Yémen. Le Prophète ﷺ leur donne une part du butin, alors qu'ils n'ont pas combattu.",
+       "source": "Sahih al-Bukhari (2338), d'après Ibn 'Umar, pour les terres ; Sahih al-Bukhari (3136 et 4230), d'après Abû Mûsâ"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le trésor caché et Safiyya",
+       "texte": "Les vaincus acceptent de livrer leur or et leurs armes sans rien cacher. Un trésor est pourtant dissimulé, puis retrouvé. Pour cette trahison, Ibn Abî Al-Huqayq est exécuté, et des familles sont faites captives.\n\nParmi elles se trouve Safiyya, la fille du chef Huyayy, dont le mari vient d'être tué. Le Prophète ﷺ l'affranchit et l'épouse ; sa liberté est sa dot. Elle devient l'une des mères des croyants.",
+       "source": "Sunan Abî Dâwûd (3006), d'après Ibn 'Umar ; chaîne jugée bonne par Al-Albani ; Sahih al-Bukhari (4200 et 4211), d'après Anas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La brebis empoisonnée",
+       "texte": "Une femme de Khaybar offre au Prophète ﷺ une brebis empoisonnée. Il en mange. On lui demande s'il faut la tuer, et il répond non. Les biographes ajoutent qu'un compagnon, Bishr ibn Al-Barâ', mourut de ce repas. Selon certains, la femme fut alors exécutée pour ce meurtre. Dans sa dernière maladie, le Prophète ﷺ dira qu'il ressent encore la douleur de ce poison.",
+       "source": "Sahih al-Bukhari (2617), d'après Anas, et (4428), d'après 'Aïcha ; Le Nectar cacheté, « L'affaire de la brebis empoisonnée », pour Bishr"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Une oasis fortifiée",
+       "texte": "Khaybar est une grande oasis protégée par plusieurs forteresses. Ses habitants sont des tribus juives. Des chefs des Banû An-Nadîr s'y sont installés après leur départ de Médine, et ont aidé à réunir les Coalisés contre la ville. La trêve d'Al-Hudaybiya met fin au danger du côté de La Mecque. Le Prophète ﷺ se tourne alors vers Khaybar.",
+       "source": "Le Nectar cacheté, « L'expédition Ghazwa de Khaybar et de Wâdil-Koura »"
+      }
+     ],
+     "retenir": "La promesse faite sous l'arbre se réalise en quelques semaines. Les récoltes de Khaybar améliorent la vie des musulmans, longtemps pauvres depuis l'Hégire.",
+     "coran": [
+      {
+       "sourate": 48,
+       "debut": 15,
+       "fin": 15,
+       "lien": "EVOQUE",
+       "texte": "Des Bédouins absents à Al-Hudaybiya veulent venir quand il y a du butin à prendre. Les exégètes parlent ici de Khaybar."
+      },
+      {
+       "sourate": 48,
+       "debut": 18,
+       "fin": 20,
+       "lien": "EVOQUE",
+       "texte": "Ces versets promettent une victoire proche et beaucoup de butin. Pour la plupart des exégètes, il s'agit de Khaybar."
+      }
+     ]
+    },
+    {
+     "id": "umra-compensation",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Dhû al-Qa'da de l'an 7 de l'Hégire (629)",
+     "lieu": "La Mecque",
+     "titre": "La 'umra promise",
+     "resume": "Un an après Al-Hudaybiya, les musulmans entrent à La Mecque en pèlerins, pour trois jours.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Trois tours au pas rapide",
+       "texte": "Comme le prévoyait le traité, le Prophète ﷺ revient faire la 'umra. Quraysh raconte que les musulmans sont affaiblis par la fièvre de Médine. Le Prophète ﷺ demande donc à ses compagnons de faire les trois premiers tours de la Ka'ba d'un pas vif, et de marcher entre les deux coins que Quraysh ne voit pas. Il ne l'impose pas pour tous les tours, par égard pour eux.",
+       "source": "Sahih al-Bukhari (4256), d'après Ibn 'Abbas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La fille de Hamza",
+       "texte": "Après trois jours, Quraysh demande aux musulmans de partir, et le Prophète ﷺ respecte l'accord. La fille de Hamza, orpheline depuis Uhud, le suit en l'appelant. 'Alî, Ja'far et Zayd veulent chacun s'occuper d'elle. Le Prophète ﷺ la confie à Ja'far, car son épouse est la tante maternelle de l'enfant. Il dit que la tante maternelle est comme la mère.",
+       "source": "Sahih al-Bukhari (4251), d'après Al-Barâ' ibn 'Âzib"
+      }
+     ],
+     "contextes": [],
+     "retenir": "La promesse vue en rêve se réalise, un an plus tard que les compagnons l'attendaient. Le Prophète ﷺ tient parole jusqu'au bout, même envers ceux qui l'avaient chassé.",
+     "coran": [
+      {
+       "sourate": 48,
+       "debut": 27,
+       "fin": 27,
+       "lien": "EVOQUE",
+       "texte": "Le verset promettait une entrée en sécurité dans la Mosquée sacrée. Elle a lieu cette année-là."
+      }
+     ]
+    },
+    {
+     "id": "bataille-muta",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Jumâdâ al-Ûlâ de l'an 8 de l'Hégire (629)",
+     "lieu": "Mu'ta, dans l'actuelle Jordanie",
+     "titre": "La bataille de Mu'ta",
+     "resume": "Trois mille musulmans rencontrent une immense armée byzantine. Leurs trois chefs meurent, et Khâlid sauve l'armée.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Trois chefs, puis Khâlid",
+       "texte": "Le Prophète ﷺ nomme Zayd ibn Hâritha pour diriger l'armée. S'il est tué, ce sera Ja'far, puis 'Abdullâh ibn Rawâha.\n\nÀ Médine, avant que la nouvelle n'arrive, il annonce la mort des trois, l'un après l'autre, les larmes aux yeux. Puis il dit qu'une épée parmi les épées d'Allah a pris l'étendard, et qu'Allah leur a donné la victoire. Cette « épée » est Khâlid ibn Al-Walîd, devenu musulman peu avant.",
+       "source": "Sahih al-Bukhari (4261), d'après Ibn 'Umar, et (4262), d'après Anas"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "La retraite de Khâlid",
+       "texte": "Il est rapporté que Khâlid changea la place des troupes pendant la nuit. L'ennemi crut à l'arrivée de renforts et n'osa pas le poursuivre. L'armée put ainsi rentrer, avec douze morts seulement.",
+       "source": "Le Nectar cacheté, « La fin de la bataille » et « Les tués de part et d'autre »"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Un messager assassiné",
+       "texte": "Selon Le Nectar cacheté, un gouverneur allié de Byzance fait exécuter un messager du Prophète ﷺ, ce qui est alors un acte de guerre. Le Prophète ﷺ envoie trois mille hommes. Il leur interdit de tuer les enfants, les femmes, les vieillards et les ermites, de couper les arbres et de détruire les maisons. Les biographes parlent de deux cent mille ennemis, un chiffre impossible à vérifier.",
+       "source": "Le Nectar cacheté, « La bataille de Moatah »"
+      }
+     ],
+     "retenir": "C'est le premier grand combat contre Byzance, et il explique l'expédition de Tabûk. Le Prophète ﷺ y perd deux hommes très proches : Zayd, qu'il avait élevé, et son cousin Ja'far, revenu d'Abyssinie un an plus tôt.",
+     "coran": []
+    },
+    {
+     "id": "conquete-mecque",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Ramadan de l'an 8 de l'Hégire (janvier 630)",
+     "lieu": "La Mecque",
+     "titre": "La conquête de La Mecque",
+     "resume": "La trêve est rompue. Le Prophète ﷺ entre à La Mecque presque sans combat, retire les idoles et pardonne aux habitants.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La lettre de Hâtib",
+       "texte": "Avant le départ, le compagnon Hâtib ibn Abî Balta'a envoie une lettre à des Mecquois pour les prévenir. Le Prophète ﷺ charge 'Alî et d'autres de rattraper la femme qui la porte.\n\nHâtib explique qu'il n'a pas renié sa foi : il voulait que Quraysh protège sa famille, restée là-bas sans soutien. Le Prophète ﷺ dit qu'il a dit vrai. 'Umar veut le punir, mais le Prophète ﷺ rappelle que Hâtib a combattu à Badr.",
+       "source": "Sahih al-Bukhari (4274) et Sahih Muslim (2494), d'après 'Alî"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'entrée et la fin des idoles",
+       "texte": "Il y a quelques combats, mais le Prophète ﷺ annonce que celui qui entre chez Abû Sufyân, dépose ses armes ou ferme sa porte est en sécurité.\n\nTrois cent soixante idoles entourent la Ka'ba. Il les frappe avec un bâton en récitant que la vérité est venue et que le faux a disparu.",
+       "source": "Sahih Muslim (1780), d'après Abû Hurayra ; Sahih al-Bukhari (4287) et Sahih Muslim (1781), d'après Ibn Mas'ûd"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "« Vous êtes libres »",
+       "texte": "Il est rapporté que le Prophète ﷺ demanda aux Mecquois rassemblés ce qu'ils attendaient de lui. Ils répondirent : du bien, d'un frère généreux. Il reprit alors la parole du prophète Yûsuf (Joseph) à ses frères, sans leur faire de reproche, et leur dit : « Allez, vous êtes libres. » Cette phrase est très célèbre, mais sa chaîne est discutée. Le pardon accordé à la majorité des Mecquois est, lui, bien établi.",
+       "source": "Le Nectar cacheté, « Pas de récrimination contre vous aujourd'hui »"
+      },
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "Les exceptions au pardon",
+       "texte": "Il est rapporté que neuf personnes étaient exclues du pardon, pour des meurtres, des trahisons ou une hostilité acharnée. La plupart furent finalement graciées, comme 'Ikrima, le fils d'Abû Jahl, qui devint musulman. Quelques-unes furent exécutées. Le cas d'Ibn Khatal est établi par un hadith authentique : il s'accrochait aux voiles de la Ka'ba, et le Prophète ﷺ ordonna sa mort. Selon les biographes, il avait tué un homme puis rejoint l'ennemi.",
+       "source": "Le Nectar cacheté, « Exécution de certains des plus grands criminels » ; Sahih al-Bukhari (1846), d'après Anas, pour Ibn Khatal"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "La trêve rompue",
+       "texte": "Le traité d'Al-Hudaybiya permettait à chaque tribu de s'allier au Prophète ﷺ ou à Quraysh. Les Banû Bakr, alliés de Quraysh, attaquent de nuit les Khuzâ'a, alliés des musulmans, et des hommes de Quraysh les aident. Abû Sufyân vient à Médine pour sauver l'accord, sans succès. Le Prophète ﷺ part avec dix mille hommes, en gardant son projet secret.",
+       "source": "Le Nectar cacheté, « L'expédition Ghazwa de conquête de la Mecque »"
+      }
+     ],
+     "retenir": "Huit ans après avoir quitté La Mecque sous la menace, le Prophète ﷺ y revient en vainqueur et choisit le pardon. La Ka'ba retrouve l'adoration d'Allah seul, comme au temps d'Ibrâhîm.",
+     "coran": [
+      {
+       "sourate": 60,
+       "debut": 1,
+       "fin": 1,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset interdit de prendre pour alliés les ennemis d'Allah. Il est révélé après la lettre de Hâtib.",
+       "source": "Sahih al-Bukhari (4274), d'après 'Alî"
+      },
+      {
+       "sourate": 17,
+       "debut": 81,
+       "fin": 81,
+       "lien": "EVOQUE",
+       "texte": "Le Prophète ﷺ récite ces mots devant les idoles. Le verset lui-même est mecquois : il avait été révélé des années plus tôt."
+      },
+      {
+       "sourate": 110,
+       "debut": 1,
+       "fin": 3,
+       "lien": "EVOQUE",
+       "texte": "La sourate parle de la victoire et des gens qui entrent en foule dans l'islam. Pour les exégètes, cette victoire est la conquête de La Mecque."
+      }
+     ]
+    },
+    {
+     "id": "hunayn",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Shawwâl de l'an 8 de l'Hégire (630)",
+     "lieu": "La vallée de Hunayn, puis Al-Ji'râna, près de La Mecque",
+     "titre": "La bataille de Hunayn",
+     "resume": "Fiers de leur nombre, les musulmans sont surpris et reculent. Le Prophète ﷺ reste ferme, et la situation se retourne.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le recul, puis la victoire",
+       "texte": "Les archers de Hawâzin lancent une pluie de flèches, et beaucoup de musulmans reculent. Le Prophète ﷺ, sur sa mule blanche, avance vers l'ennemi en disant qu'il est le Prophète, sans mensonge. Son oncle Al-'Abbâs tient la bride et son cousin Abû Sufyân ibn Al-Hârith tient l'étrier.\n\nÀ sa demande, Al-'Abbâs, qui a la voix forte, appelle ceux qui avaient prêté serment sous l'arbre à Al-Hudaybiya. Ils reviennent aussitôt, et l'ennemi est vaincu.",
+       "source": "Sahih al-Bukhari (4315 à 4317), d'après Al-Barâ' ; Sahih Muslim (1775), d'après Al-'Abbâs"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La parole aux Ansâr",
+       "texte": "Le Prophète ﷺ donne beaucoup de butin à des chefs entrés depuis peu dans l'islam, pour gagner leur cœur, et rien aux Ansâr. Certains de leurs jeunes s'en plaignent. Il les réunit et leur rappelle qu'Allah les a guidés, unis et enrichis par lui.\n\nPuis il leur demande s'ils ne sont pas satisfaits que les gens repartent avec des moutons et des chameaux, et eux avec le Prophète ﷺ. Ils répondent qu'ils sont satisfaits.",
+       "source": "Sahih al-Bukhari (4330), d'après 'Abdullâh ibn Zayd, et (4331), d'après Anas ; Sahih Muslim (1059 et 1061)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Hawâzin et Thaqîf refusent de se soumettre",
+       "texte": "Après la conquête de La Mecque, les tribus de Hawâzin et de Thaqîf se rassemblent derrière Mâlik ibn 'Awf. Il fait venir aussi les femmes, les enfants et les troupeaux, pour que personne ne fuie. Le Prophète ﷺ part avec douze mille hommes, dont deux mille Mecquois, souvent musulmans depuis peu. Jamais son armée n'a été aussi nombreuse.",
+       "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Hounayn »"
+      }
+     ],
+     "retenir": "À Badr, les croyants étaient peu et ont gagné ; à Hunayn, ils étaient nombreux et ont d'abord reculé. Le Coran tire la même leçon des deux batailles : la victoire vient d'Allah.",
+     "coran": [
+      {
+       "sourate": 9,
+       "debut": 25,
+       "fin": 27,
+       "lien": "EVOQUE",
+       "texte": "Ces versets rappellent le jour de Hunayn : le grand nombre n'a servi à rien, puis Allah a fait descendre Sa sérénité et des armées invisibles."
+      }
+     ]
+    },
+    {
+     "id": "expedition-tabouk",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Rajab de l'an 9 de l'Hégire (630)",
+     "lieu": "Tabûk, au nord de l'Arabie",
+     "titre": "L'expédition de Tabûk",
+     "resume": "En pleine chaleur, une longue marche vers le nord montre qui est sincère. Il n'y a pas de bataille.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Donner, s'excuser ou pleurer",
+       "texte": "Le voyage est long, la chaleur est forte et les fruits sont mûrs : partir coûte beaucoup. Chacun donne ce qu'il peut. Des hypocrites se moquent de celui qui donne peu et accusent celui qui donne beaucoup de vouloir se montrer.\n\nDes croyants pauvres viennent demander une monture. Le Prophète ﷺ n'en a pas, et ils repartent en pleurant. Au retour, plus de quatre-vingts hommes lui présentent des excuses. Il les accepte en apparence et laisse à Allah ce qu'ils cachent.",
+       "source": "Coran (9:92) ; Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik, et (4668), d'après Abû Mas'ûd"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ka'b ibn Mâlik dit la vérité",
+       "texte": "Ka'b était en bonne santé et avait de quoi partir. Il a remis ses préparatifs au lendemain jusqu'à ce qu'il soit trop tard. Au retour du Prophète ﷺ, il ne ment pas : il n'a aucune excuse. Deux autres croyants, Murâra ibn Ar-Rabî' et Hilâl ibn Umayya, disent la même chose.\n\nLe Prophète ﷺ interdit aux musulmans de leur parler. L'épreuve dure cinquante nuits. Puis Allah révèle qu'Il accepte leur repentir, et les gens courent leur annoncer la nouvelle. Ka'b dira qu'après l'islam, Allah ne lui a pas fait de plus grand bienfait que d'avoir dit la vérité ce jour-là.",
+       "source": "Sahih al-Bukhari (4418) et Sahih Muslim (2769), d'après Ka'b ibn Mâlik"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "La mort d'Ibn Ubayy",
+       "texte": "Peu après, 'Abdullâh ibn Ubayy, le chef des hypocrites, meurt. Son fils, un croyant sincère, demande au Prophète ﷺ sa tunique pour l'ensevelir et une prière pour lui. Il accepte les deux. 'Umar s'en étonne, mais le Prophète ﷺ accomplit la prière. Un verset lui interdit ensuite de prier sur les hypocrites morts.",
+       "source": "Sahih al-Bukhari (1269 et 4670), d'après Ibn 'Umar"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "La menace byzantine",
+       "texte": "Des nouvelles arrivent à Médine : les Byzantins et leurs alliés arabes, les Ghassanides, prépareraient une armée au nord. Le Prophète ﷺ part à leur rencontre avec trente mille hommes, sa plus grande armée. Il reste une vingtaine de jours à Tabûk, mais aucune armée ne se présente. Des chefs de la région concluent la paix avec lui, et il rentre sans combat.",
+       "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+      }
+     ],
+     "retenir": "Tabûk est la dernière expédition menée par le Prophète ﷺ, et une grande partie de la sourate 9 en parle. Le mensonge a évité une peine aux uns ; la vérité a valu aux autres le pardon d'Allah.",
+     "coran": [
+      {
+       "sourate": 9,
+       "debut": 38,
+       "fin": 42,
+       "lien": "EVOQUE",
+       "texte": "Ces versets reprochent à certains leur lenteur à partir. Si le voyage avait été facile, les hypocrites auraient suivi."
+      },
+      {
+       "sourate": 9,
+       "debut": 79,
+       "fin": 79,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset condamne ceux qui se moquent des croyants qui donnent, peu ou beaucoup.",
+       "source": "Sahih al-Bukhari (4668), d'après Abû Mas'ûd"
+      },
+      {
+       "sourate": 9,
+       "debut": 92,
+       "fin": 92,
+       "lien": "EVOQUE",
+       "texte": "Le verset excuse ceux qui pleuraient de ne pas avoir de monture."
+      },
+      {
+       "sourate": 9,
+       "debut": 117,
+       "fin": 118,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Ces versets annoncent la grâce d'Allah envers le Prophète ﷺ et ceux qui l'ont suivi, puis le repentir accepté des trois hommes.",
+       "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+      },
+      {
+       "sourate": 9,
+       "debut": 84,
+       "fin": 84,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset interdit de prier sur les hypocrites morts, après la mort d'Ibn Ubayy.",
+       "source": "Sahih al-Bukhari (1269 et 4670), d'après Ibn 'Umar"
+      },
+      {
+       "sourate": 9,
+       "debut": 107,
+       "fin": 110,
+       "lien": "EVOQUE",
+       "texte": "Des hypocrites avaient bâti une mosquée pour diviser les croyants. Ces versets interdisent d'y prier ; les biographes rapportent qu'elle fut détruite au retour de Tabûk."
+      }
+     ]
+    },
+    {
+     "id": "delegation-najran",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 9 de l'Hégire (631)",
+     "lieu": "Médine",
+     "titre": "La délégation chrétienne de Najrân",
+     "resume": "Des chrétiens du sud de l'Arabie discutent de 'Îsâ (Jésus) avec le Prophète ﷺ, puis concluent la paix.",
+     "recits": [
+      {
+       "fiabilite": "FAIBLE",
+       "titre": "L'échange sur 'Îsâ (Jésus)",
+       "texte": "Il est rapporté que le Prophète ﷺ les invita à l'islam et que la discussion porta sur 'Îsâ. Pour les musulmans, il est un serviteur et un messager d'Allah, créé sans père, comme Âdam fut créé sans père ni mère. Les chefs de Najrân ne l'acceptèrent pas. Le Prophète ﷺ leur proposa alors la mubâhala dont parle le verset 3:61 : réunir les familles des deux côtés et demander à Allah de maudire ceux qui mentent.",
+       "source": "Le Nectar cacheté, « Les délégations »"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Ils renoncent et choisissent la paix",
+       "texte": "Al-'Âqib et As-Sayyid viennent pour cette invocation. Mais l'un dit à l'autre de ne pas le faire : s'il est vraiment prophète, ni eux ni leurs descendants ne s'en sortiront. Ils acceptent alors de payer ce qu'il leur demande et veulent qu'il envoie avec eux un homme de confiance.\n\nPlusieurs compagnons espèrent être choisis. Le Prophète ﷺ désigne Abû 'Ubayda ibn Al-Jarrâh et dit qu'il est l'homme de confiance de cette communauté.",
+       "source": "Sahih al-Bukhari (4380), d'après Hudhayfa ; Sahih Muslim (2420)"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Najrân, une région chrétienne",
+       "texte": "Najrân est une grande région du sud de l'Arabie, vers le Yémen. Ses habitants sont chrétiens. En l'an 9, alors que de nombreuses tribus envoient des représentants à Médine, une délégation de soixante hommes arrive de Najrân. Elle est conduite par trois chefs : Al-'Âqib, As-Sayyid et leur évêque.",
+       "source": "Le Nectar cacheté, « Les délégations »"
+      }
+     ],
+     "retenir": "Le désaccord sur 'Îsâ est clair et dit sans détour. Il n'empêche ni la discussion ni un accord de paix : les gens de Najrân repartent libres de garder leur religion.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 59,
+       "fin": 61,
+       "lien": "EVOQUE",
+       "texte": "Ces versets comparent la création de 'Îsâ à celle d'Âdam et parlent de la mubâhala. Les exégètes les relient à la venue des gens de Najrân."
+      }
+     ]
+    },
+    {
+     "id": "pelerinage-abou-bakr",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "fin de l'an 9 de l'Hégire (631)",
+     "lieu": "La Mecque et Minâ",
+     "titre": "Le pèlerinage d'Abû Bakr et la fin des idoles",
+     "resume": "Abû Bakr dirige le pèlerinage. On y annonce la fin du culte des idoles à La Mecque et le sort des anciens accords.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "L'annonce de Minâ",
+       "texte": "Le Prophète ﷺ charge Abû Bakr de diriger le pèlerinage, un an avant le sien. Puis il envoie 'Alî réciter en public le début de la sourate 9. À Minâ, le jour du sacrifice, Abû Hurayra et d'autres annoncent aux gens : après cette année, aucun polythéiste ne fera le pèlerinage, et personne ne tournera nu autour de la Ka'ba, comme certains le faisaient.",
+       "source": "Sahih al-Bukhari (4363 et 4655 à 4657), d'après Abû Hurayra"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Que deviennent les accords ?",
+       "texte": "Ceux qui ont rompu leur accord, ou qui n'en ont pas, reçoivent quatre mois pour circuler librement et décider de leur sort. Ceux qui ont respecté le leur le gardent jusqu'à son terme : le Coran l'ordonne (9:4). Il demande aussi de protéger le polythéiste qui cherche asile pour entendre la parole d'Allah, puis de le conduire en lieu sûr (9:6).",
+       "source": "Coran (9:1-6) ; Le Nectar cacheté, « Le pèlerinage d'Abi Bakr »"
+      }
+     ],
+     "retenir": "Ce pèlerinage prépare celui du Prophète ﷺ, l'année suivante. Il aide aussi à lire le début de la sourate 9, souvent cité sans son contexte : des accords rompus, un délai et des exceptions.",
+     "coran": [
+      {
+       "sourate": 9,
+       "debut": 1,
+       "fin": 6,
+       "lien": "EVOQUE",
+       "texte": "Ces versets, récités par 'Alî, fixent le délai de quatre mois, les accords à respecter et le droit d'asile. Le verset 5 se lit avec ceux qui l'entourent : il vise des groupes en guerre qui ont rompu leurs engagements."
+      },
+      {
+       "sourate": 9,
+       "debut": 28,
+       "fin": 28,
+       "lien": "EVOQUE",
+       "texte": "Le verset interdit aux polythéistes de s'approcher de la Mosquée sacrée après cette année."
+      }
+     ]
+    },
+    {
+     "id": "annee-delegations",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "an 9 et an 10 de l'Hégire (630-631)",
+     "lieu": "Médine",
+     "titre": "L'année des délégations",
+     "resume": "Après la conquête de La Mecque, les tribus de toute l'Arabie envoient des représentants au Prophète ﷺ.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Pourquoi les tribus attendaient",
+       "texte": "'Amr ibn Salama, enfant à cette époque, vit près d'un point d'eau où passent les voyageurs. Il raconte que les Arabes attendaient l'issue entre le Prophète ﷺ et Quraysh. Ils disaient : laissez-le avec son peuple ; s'il l'emporte, c'est un vrai prophète. Quand La Mecque est conquise, chaque tribu se hâte de devenir musulmane.",
+       "source": "Sahih al-Bukhari (4302), d'après 'Amr ibn Salama"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les questions de Dimâm",
+       "texte": "Un jour, un homme entre dans la mosquée avec son chameau et demande : « Lequel d'entre vous est Muhammad ? » C'est Dimâm ibn Tha'laba, envoyé par sa tribu. Il prévient que ses questions seront directes. Est-ce Allah qui a envoyé le Prophète ﷺ ? Est-ce Lui qui a ordonné les cinq prières, le jeûne et l'aumône ? À chaque réponse, le Prophète ﷺ dit oui. Dimâm déclare alors qu'il croit, et qu'il est le messager de son peuple. La date de sa venue est discutée.",
+       "source": "Sahih al-Bukhari (63), d'après Anas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Mu'âdh envoyé au Yémen",
+       "texte": "Le Prophète ﷺ envoie aussi des compagnons enseigner au loin. À Mu'âdh ibn Jabal, qui part au Yémen chez des gens du Livre, il demande d'avancer par étapes : d'abord l'adoration d'Allah seul, puis les cinq prières, puis l'aumône, prise aux riches et rendue aux pauvres. Il ne doit pas prendre le meilleur de leurs biens. Et qu'il craigne l'invocation de l'opprimé : rien ne la sépare d'Allah.",
+       "source": "Sahih al-Bukhari (1496) et Sahih Muslim (19), d'après Ibn 'Abbas"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Thaqîf négocie",
+       "texte": "La tribu de Thaqîf, à Tâ'if, avait autrefois chassé le Prophète ﷺ. En l'an 9, elle envoie une délégation. Selon les biographes, elle demande de garder un temps son idole, Al-Lât, et d'être dispensée de la prière. Le Prophète ﷺ refuse. Elle devient finalement musulmane, et l'idole est détruite.",
+       "source": "Le Nectar cacheté, « Les délégations »"
+      }
+     ],
+     "retenir": "Une dizaine d'années après avoir été rejeté à Tâ'if, le Prophète ﷺ voit toute l'Arabie venir à lui. Ces foules nouvelles ont tout à apprendre, y compris la politesse : c'est l'un des sujets de la sourate 49.",
+     "coran": [
+      {
+       "sourate": 110,
+       "debut": 1,
+       "fin": 3,
+       "lien": "EVOQUE",
+       "texte": "La sourate parle des gens qui entrent en foule dans la religion d'Allah : c'est ce que l'on voit pendant ces deux années."
+      },
+      {
+       "sourate": 49,
+       "debut": 1,
+       "fin": 3,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Lors de la venue des Banû Tamîm, Abû Bakr et 'Umar se disputent devant le Prophète ﷺ et haussent la voix. Ces versets enseignent la retenue en sa présence.",
+       "source": "Sahih al-Bukhari (4845 et 4847), d'après Ibn Az-Zubayr et Ibn Abî Mulayka"
+      },
+      {
+       "sourate": 49,
+       "debut": 4,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "Ces versets reprochent à des visiteurs d'appeler le Prophète ﷺ en criant depuis l'extérieur de ses appartements."
+      }
+     ]
+    },
+    {
+     "id": "famille-prophete",
+     "type": "CONTEXTE",
+     "periode": "MEDINE",
+     "date": "de La Mecque à Médine (vers 595-632)",
+     "lieu": "La Mecque et Médine",
+     "titre": "La famille du Prophète ﷺ",
+     "resume": "Ses épouses, ses enfants et ses deuils. Plusieurs passages du Coran parlent de sa maison.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "La mort d'Ibrâhîm",
+       "texte": "Le Prophète ﷺ prend son fils Ibrâhîm dans ses bras et l'embrasse. L'enfant est en train de mourir, et ses yeux se remplissent de larmes. Un compagnon s'en étonne. Il répond que c'est une miséricorde : l'œil pleure, le cœur est triste, mais on ne dit que ce qui satisfait Allah.",
+       "source": "Sahih al-Bukhari (1303) et Sahih Muslim (2315), d'après Anas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Zayd et Zaynab bint Jahsh",
+       "texte": "Zayd ibn Hâritha, que le Prophète ﷺ avait adopté avant l'islam, se plaint de son épouse Zaynab. Le Prophète ﷺ lui dit de craindre Allah et de la garder. Zayd finit par divorcer, et Allah marie Zaynab au Prophète ﷺ. Le Coran en donne la raison : montrer que l'ancienne épouse d'un fils adoptif n'est pas interdite, car l'adoption ne crée pas un lien de sang.\n\nLe Coran lui reproche d'avoir craint ce que les gens diraient. Des exégètes expliquent qu'Allah lui avait annoncé ce mariage et qu'il ne l'avait pas dit. Pour Anas, si le Prophète ﷺ avait dû cacher un verset, il aurait caché celui-là.",
+       "source": "Coran (33:37) ; Sahih al-Bukhari (4787 et 7420), d'après Anas"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "SOCIETE",
+       "titre": "Les mères des croyants",
+       "texte": "Le Prophète ﷺ vit environ vingt-cinq ans avec Khadîja seule. Après sa mort, il épouse Sawda, une veuve, puis 'Aïcha, la fille d'Abû Bakr. À Médine viennent Hafsa, Zaynab bint Khuzayma, Umm Salama, Zaynab bint Jahsh, Juwayriya, Umm Habîba, Safiyya et Maymûna. La plupart sont veuves.\n\nCertains mariages rapprochent des familles ou des tribus. Ces femmes transmettent aussi ce qu'elles voient chez lui, surtout 'Aïcha. Neuf épouses lui survivent. Le Coran les appelle les mères des croyants et permet au Prophète ﷺ seul ce nombre d'épouses (33:6 ; 33:50).",
+       "source": "Le Nectar cacheté, « La maison prophétique » ; Coran (33:6 et 33:50)"
+      },
+      {
+       "type": "SOCIETE",
+       "titre": "Ses enfants",
+       "texte": "Khadîja lui donne des garçons, morts en bas âge, et quatre filles : Zaynab, Ruqayya, Umm Kulthûm et Fâtima. Ruqayya puis Umm Kulthûm épousent 'Uthmân. Fâtima épouse 'Alî ; leurs fils Al-Hasan et Al-Husayn sont les petits-fils du Prophète ﷺ. Mâriya, venue d'Égypte, lui donne Ibrâhîm. Seule Fâtima vit encore à sa mort.",
+       "source": "Le Nectar cacheté, « La maison prophétique »"
+      }
+     ],
+     "retenir": "La vie de famille du Prophète ﷺ n'est pas cachée : le Coran en parle, même quand le sujet est délicat. On y voit un père en deuil, un mari et un homme que la révélation corrige.",
+     "coran": [
+      {
+       "sourate": 33,
+       "debut": 28,
+       "fin": 29,
+       "lien": "EVOQUE",
+       "texte": "Le Prophète ﷺ laisse ses épouses choisir entre les biens de ce monde et une vie simple avec lui. Toutes le choisissent (Sahih al-Bukhari, 4785 et 4786)."
+      },
+      {
+       "sourate": 33,
+       "debut": 37,
+       "fin": 37,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Le verset est révélé au sujet de Zaynab et de Zayd.",
+       "source": "Sahih al-Bukhari (4787), d'après Anas"
+      },
+      {
+       "sourate": 33,
+       "debut": 4,
+       "fin": 5,
+       "lien": "EVOQUE",
+       "texte": "Ces versets demandent d'appeler les enfants adoptés du nom de leur père."
+      },
+      {
+       "sourate": 33,
+       "debut": 6,
+       "fin": 6,
+       "lien": "EVOQUE",
+       "texte": "Le verset appelle les épouses du Prophète ﷺ les mères des croyants."
+      }
+     ]
+    },
+    {
+     "id": "pelerinage-adieu",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Dhû al-Hijja de l'an 10 de l'Hégire (mars 632)",
+     "lieu": "La Mecque, 'Arafa et Minâ",
+     "titre": "Le pèlerinage d'adieu",
+     "resume": "Le Prophète ﷺ accomplit son seul pèlerinage depuis l'Hégire et laisse à une foule immense ses grandes recommandations.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le discours de 'Arafa",
+       "texte": "En l'an 10, le Prophète ﷺ annonce qu'il part en pèlerinage, et une foule vient l'accompagner. À 'Arafa, il s'adresse aux gens. Leur sang et leurs biens sont sacrés, comme ce jour, ce mois et cette ville. Les vengeances et l'usure d'avant l'islam sont abolies, et il commence par celles de sa propre famille.\n\nIl leur demande de craindre Allah au sujet des femmes, et rappelle leurs droits et leurs devoirs. Il leur laisse le Livre d'Allah : s'ils s'y tiennent, ils ne s'égareront pas. Puis il leur demande s'il a transmis le message. Ils en témoignent, et il prend Allah à témoin.",
+       "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Le verset de la religion complète",
+       "texte": "Bien plus tard, un juif dit à 'Umar que si le verset 5:3 avait été révélé à son peuple, ils auraient fait de ce jour une fête. 'Umar répond qu'il connaît le jour et le lieu : c'était un vendredi, et le Prophète ﷺ se tenait debout à 'Arafa.",
+       "source": "Sahih al-Bukhari (45) et Sahih Muslim (3017), d'après 'Umar"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les signes de l'adieu",
+       "texte": "Plusieurs signes annoncent un départ. Pendant le dernier Ramadan, quelques mois plus tôt, Jibrîl révise le Coran deux fois avec le Prophète ﷺ, au lieu d'une. Le Prophète ﷺ reste aussi vingt jours en retraite à la mosquée, au lieu de dix. Pendant le pèlerinage, il demande aux gens d'apprendre de lui leurs rites, car il ne fera peut-être plus d'autre pèlerinage.",
+       "source": "Sahih al-Bukhari (4998), d'après Abû Hurayra ; Sahih Muslim (1297), d'après Jâbir"
+      }
+     ],
+     "contextes": [],
+     "retenir": "Vingt-trois ans après la première révélation, le message est transmis en entier. Le discours de 'Arafa protège ce que la société d'avant l'islam laissait au plus fort : la vie, les biens et les droits des femmes.",
+     "coran": [
+      {
+       "sourate": 5,
+       "debut": 3,
+       "fin": 3,
+       "lien": "CAUSE",
+       "fiabilite": "AUTH",
+       "texte": "Allah annonce que la religion est complète. Ce passage du verset est révélé à 'Arafa, un vendredi.",
+       "source": "Sahih al-Bukhari (45) et Sahih Muslim (3017), d'après 'Umar"
+      },
+      {
+       "sourate": 110,
+       "debut": 1,
+       "fin": 3,
+       "lien": "EVOQUE",
+       "texte": "Ibn 'Abbas y voit l'annonce de la mort prochaine du Prophète ﷺ (Sahih al-Bukhari, 4970). Le Nectar cacheté place sa révélation pendant ce pèlerinage ; la date est discutée."
+      }
+     ]
+    },
+    {
+     "id": "mort-prophete",
+     "type": "EVENEMENT",
+     "periode": "MEDINE",
+     "date": "Rabî' al-Awwal de l'an 11 de l'Hégire (juin 632)",
+     "lieu": "Médine, chambre de 'Aïcha",
+     "titre": "Maladie et mort du Prophète ﷺ",
+     "resume": "Le Prophète ﷺ meurt chez 'Aïcha après une courte maladie. Abû Bakr rappelle à tous qu'Allah, Lui, ne meurt pas.",
+     "recits": [
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les derniers jours",
+       "texte": "Quand la maladie s'aggrave, le Prophète ﷺ demande à ses épouses la permission d'être soigné chez 'Aïcha. Trop faible pour diriger la prière, il ordonne qu'Abû Bakr le remplace. Il met aussi en garde contre ceux qui font des tombes de leurs prophètes des lieux de culte.\n\nLe lundi, pendant la prière de l'aube, il soulève le rideau de la chambre, regarde les musulmans en rangs et sourit. Puis il laisse retomber le rideau. Il meurt ce jour-là.",
+       "source": "Sahih al-Bukhari (1390 et 4442), d'après 'Aïcha, et (680 et 4448), d'après Anas"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les dernières recommandations",
+       "texte": "Un jeudi, alors qu'il souffre beaucoup, il demande de quoi faire écrire un texte pour les siens. Des compagnons sont d'avis différents : pour 'Umar, il souffre, et le Livre d'Allah suffit. Le ton monte, et il leur demande de le laisser. Il recommande de faire sortir les polythéistes d'Arabie et de bien recevoir les délégations.\n\nIl confie tout bas à sa fille Fâtima qu'il va mourir, et elle pleure ; puis qu'elle sera la première des siens à le rejoindre, et elle rit. Il insiste enfin sur la prière et sur le respect des esclaves.",
+       "source": "Sahih al-Bukhari (114, 4431 et 4432), d'après Ibn 'Abbas, et (4433-4434), d'après 'Aïcha ; Sunan Abî Dâwûd (5156), d'après 'Alî ; hadith authentifié par Al-Albani"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "« Le Compagnon le plus haut »",
+       "texte": "'Aïcha raconte qu'il est mort dans sa chambre, appuyé contre elle. Il passait sa main mouillée sur son visage et disait qu'il n'y a de divinité qu'Allah, et que la mort a ses douleurs. Il leva ensuite la main et demanda à rejoindre « le Compagnon le plus haut », jusqu'à son dernier souffle.",
+       "source": "Sahih al-Bukhari (4449), d'après 'Aïcha"
+      },
+      {
+       "fiabilite": "AUTH",
+       "titre": "Les paroles d'Abû Bakr",
+       "texte": "'Umar, bouleversé, affirme que le Prophète ﷺ n'est pas mort. Abû Bakr arrive, découvre son visage, l'embrasse et pleure. Puis il parle aux gens : celui qui adorait Muhammad ﷺ, qu'il sache que Muhammad est mort ; celui qui adorait Allah, qu'il sache qu'Allah est Vivant et ne meurt pas.\n\nIl récite les versets 39:30 et 3:144. C'est comme si les gens les entendaient pour la première fois, et tous se mettent à les réciter.",
+       "source": "Sahih al-Bukhari (1241-1242 et 3667-3668), d'après 'Aïcha et Ibn 'Abbas"
+      }
+     ],
+     "contextes": [
+      {
+       "type": "POLITIQUE",
+       "titre": "Un successeur, puis l'enterrement",
+       "texte": "Le jour même, des Ansâr et des émigrés se réunissent sous l'abri des Banû Sâ'ida et choisissent Abû Bakr pour diriger la communauté. Le Prophète ﷺ est enterré là où il est mort, dans la chambre de 'Aïcha. Sa mort a eu lieu un lundi de Rabî' al-Awwal. Le 12 est la date la plus connue, mais les savants divergent sur le jour exact.",
+       "source": "Sahih al-Bukhari (3668), d'après 'Aïcha, pour le choix d'Abû Bakr ; Le Nectar cacheté, « Préparatifs et modalités de l'enterrement »"
+      }
+     ],
+     "retenir": "La révélation s'arrête, mais le message reste. Les paroles d'Abû Bakr résument toute la mission du Prophète ﷺ : appeler les gens à adorer Allah, le Vivant, et personne d'autre.",
+     "coran": [
+      {
+       "sourate": 3,
+       "debut": 144,
+       "fin": 144,
+       "lien": "EVOQUE",
+       "texte": "Révélé après Uhud, le verset rappelle que Muhammad ﷺ est un messager, et qu'il ne faut pas abandonner la foi s'il meurt. Abû Bakr le récite ce jour-là."
+      },
+      {
+       "sourate": 39,
+       "debut": 30,
+       "fin": 30,
+       "lien": "EVOQUE",
+       "texte": "Révélé à La Mecque, le verset annonce au Prophète ﷺ qu'il mourra, comme tous. Abû Bakr le récite aussi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

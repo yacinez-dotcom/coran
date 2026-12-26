@@ -1,0 +1,27 @@
+{
+ "themes": [
+  {"code": "SIRA", "label": "Sîra et Compagnons", "description": "Vie du Prophète ﷺ (Mecque, Hijra, batailles, vie familiale) et compagnons visés par un verset."},
+  {"code": "OPP", "label": "Opposants", "description": "Chefs de Quraysh, hypocrites, tribus hostiles de Médine."},
+  {"code": "PROPH", "label": "Prophètes et peuples anciens", "description": "Les prophètes envoyés avant Muhammad ﷺ et leurs peuples."},
+  {"code": "RECIT", "label": "Récits hors prophètes", "description": "Luqman, Dhul-Qarnayn, les gens de la Caverne, Al-Khidr, Qaroun, les gens de la fosse…"},
+  {"code": "CROY", "label": "Croyances et coutumes de l'époque", "description": "Jahiliyya (idoles, coutumes), Gens du Livre et autres religions."},
+  {"code": "GHAYB", "label": "Monde invisible", "description": "Anges, djinns, Iblis, le Trône, le Kursi, la Tablette préservée."},
+  {"code": "MORT", "label": "Mort, tombe et Barzakh", "description": "Agonie, ange de la mort, interrogatoire dans la tombe, Barzakh."},
+  {"code": "AKHIRA", "label": "L'Heure, le Jugement, Paradis et Enfer", "description": "Signes de l'Heure, résurrection, Balance, pont, Paradis, Enfer."},
+  {"code": "REGLE", "label": "Évolution des règles", "description": "Changement de qibla, interdiction progressive de l'alcool, versets abrogés ou précisés."}
+ ],
+ "badges": [
+  {"code": "SABAB", "label": "Circonstance de révélation", "description": "Le verset répond à un incident ou à une question précise (asbab an-nuzul)."},
+  {"code": "LIEU", "label": "Lieu", "description": "Le verset mentionne ou vise un lieu."},
+  {"code": "LANGUE", "label": "Langue et style", "description": "Lettres isolées, serment, mot rare ou image."}
+ ],
+ "fiabilite": [
+  {"code": "AUTH", "label": "Authentique", "description": "Coran, Sahih al-Bukhari, Sahih Muslim, ou hadith jugé sahih ou hasan par un spécialiste reconnu."},
+  {"code": "FAIBLE", "label": "Faible ou non établi", "description": "Chaîne de transmission faible ou discutée, ou authenticité non établie. Présenté par « Il est rapporté que… », jamais comme un fait établi."},
+  {"code": "ISRA", "label": "Isra'iliyyat", "description": "Récit issu des traditions juives ou chrétiennes, ni confirmé ni contredit par le Coran et la Sunna."}
+ ],
+ "types": [
+  {"code": "MEC", "label": "Mecquoise", "description": "Révélée avant l'Hégire."},
+  {"code": "MED", "label": "Médinoise", "description": "Révélée après l'Hégire."}
+ ]
+}

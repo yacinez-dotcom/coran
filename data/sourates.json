@@ -1,0 +1,1034 @@
+{
+ "meta": {
+  "ordre": "Mushaf égyptien d'Al-Azhar (1924)",
+  "statut": "vérifié avec les métadonnées Tanzil le 24 décembre 2026"
+ },
+ "sourates": [
+  {
+   "numero": 96,
+   "ordre": 1,
+   "type": "MEC",
+   "nom": "Al-'Alaq",
+   "arabe": "العلق",
+   "sens": "L'Adhérence",
+   "versets": 19
+  },
+  {
+   "numero": 68,
+   "ordre": 2,
+   "type": "MEC",
+   "nom": "Al-Qalam",
+   "arabe": "القلم",
+   "sens": "La Plume",
+   "versets": 52
+  },
+  {
+   "numero": 73,
+   "ordre": 3,
+   "type": "MEC",
+   "nom": "Al-Muzzammil",
+   "arabe": "المزمل",
+   "sens": "L'Enveloppé",
+   "versets": 20
+  },
+  {
+   "numero": 74,
+   "ordre": 4,
+   "type": "MEC",
+   "nom": "Al-Muddaththir",
+   "arabe": "المدثر",
+   "sens": "Le Revêtu d'un manteau",
+   "versets": 56
+  },
+  {
+   "numero": 1,
+   "ordre": 5,
+   "type": "MEC",
+   "nom": "Al-Fâtiha",
+   "arabe": "الفاتحة",
+   "sens": "L'Ouverture",
+   "versets": 7
+  },
+  {
+   "numero": 111,
+   "ordre": 6,
+   "type": "MEC",
+   "nom": "Al-Masad",
+   "arabe": "المسد",
+   "sens": "Les Fibres",
+   "versets": 5
+  },
+  {
+   "numero": 81,
+   "ordre": 7,
+   "type": "MEC",
+   "nom": "At-Takwîr",
+   "arabe": "التكوير",
+   "sens": "L'Obscurcissement",
+   "versets": 29
+  },
+  {
+   "numero": 87,
+   "ordre": 8,
+   "type": "MEC",
+   "nom": "Al-A'lâ",
+   "arabe": "الأعلى",
+   "sens": "Le Très-Haut",
+   "versets": 19
+  },
+  {
+   "numero": 92,
+   "ordre": 9,
+   "type": "MEC",
+   "nom": "Al-Layl",
+   "arabe": "الليل",
+   "sens": "La Nuit",
+   "versets": 21
+  },
+  {
+   "numero": 89,
+   "ordre": 10,
+   "type": "MEC",
+   "nom": "Al-Fajr",
+   "arabe": "الفجر",
+   "sens": "L'Aube",
+   "versets": 30
+  },
+  {
+   "numero": 93,
+   "ordre": 11,
+   "type": "MEC",
+   "nom": "Ad-Duhâ",
+   "arabe": "الضحى",
+   "sens": "Le Jour montant",
+   "versets": 11
+  },
+  {
+   "numero": 94,
+   "ordre": 12,
+   "type": "MEC",
+   "nom": "Ash-Sharh",
+   "arabe": "الشرح",
+   "sens": "L'Ouverture de la poitrine",
+   "versets": 8
+  },
+  {
+   "numero": 103,
+   "ordre": 13,
+   "type": "MEC",
+   "nom": "Al-'Asr",
+   "arabe": "العصر",
+   "sens": "Le Temps",
+   "versets": 3
+  },
+  {
+   "numero": 100,
+   "ordre": 14,
+   "type": "MEC",
+   "nom": "Al-'Âdiyât",
+   "arabe": "العاديات",
+   "sens": "Les Coursiers",
+   "versets": 11
+  },
+  {
+   "numero": 108,
+   "ordre": 15,
+   "type": "MEC",
+   "nom": "Al-Kawthar",
+   "arabe": "الكوثر",
+   "sens": "L'Abondance",
+   "versets": 3
+  },
+  {
+   "numero": 102,
+   "ordre": 16,
+   "type": "MEC",
+   "nom": "At-Takâthur",
+   "arabe": "التكاثر",
+   "sens": "La Course aux richesses",
+   "versets": 8
+  },
+  {
+   "numero": 107,
+   "ordre": 17,
+   "type": "MEC",
+   "nom": "Al-Mâ'ûn",
+   "arabe": "الماعون",
+   "sens": "L'Ustensile",
+   "versets": 7
+  },
+  {
+   "numero": 109,
+   "ordre": 18,
+   "type": "MEC",
+   "nom": "Al-Kâfirûn",
+   "arabe": "الكافرون",
+   "sens": "Les Mécréants",
+   "versets": 6
+  },
+  {
+   "numero": 105,
+   "ordre": 19,
+   "type": "MEC",
+   "nom": "Al-Fîl",
+   "arabe": "الفيل",
+   "sens": "L'Éléphant",
+   "versets": 5
+  },
+  {
+   "numero": 113,
+   "ordre": 20,
+   "type": "MEC",
+   "nom": "Al-Falaq",
+   "arabe": "الفلق",
+   "sens": "L'Aube naissante",
+   "versets": 5
+  },
+  {
+   "numero": 114,
+   "ordre": 21,
+   "type": "MEC",
+   "nom": "An-Nâs",
+   "arabe": "الناس",
+   "sens": "Les Hommes",
+   "versets": 6
+  },
+  {
+   "numero": 112,
+   "ordre": 22,
+   "type": "MEC",
+   "nom": "Al-Ikhlâs",
+   "arabe": "الإخلاص",
+   "sens": "Le Monothéisme pur",
+   "versets": 4
+  },
+  {
+   "numero": 53,
+   "ordre": 23,
+   "type": "MEC",
+   "nom": "An-Najm",
+   "arabe": "النجم",
+   "sens": "L'Étoile",
+   "versets": 62
+  },
+  {
+   "numero": 80,
+   "ordre": 24,
+   "type": "MEC",
+   "nom": "'Abasa",
+   "arabe": "عبس",
+   "sens": "Il s'est renfrogné",
+   "versets": 42
+  },
+  {
+   "numero": 97,
+   "ordre": 25,
+   "type": "MEC",
+   "nom": "Al-Qadr",
+   "arabe": "القدر",
+   "sens": "La Nuit du Destin",
+   "versets": 5
+  },
+  {
+   "numero": 91,
+   "ordre": 26,
+   "type": "MEC",
+   "nom": "Ash-Shams",
+   "arabe": "الشمس",
+   "sens": "Le Soleil",
+   "versets": 15
+  },
+  {
+   "numero": 85,
+   "ordre": 27,
+   "type": "MEC",
+   "nom": "Al-Burûj",
+   "arabe": "البروج",
+   "sens": "Les Constellations",
+   "versets": 22
+  },
+  {
+   "numero": 95,
+   "ordre": 28,
+   "type": "MEC",
+   "nom": "At-Tîn",
+   "arabe": "التين",
+   "sens": "Le Figuier",
+   "versets": 8
+  },
+  {
+   "numero": 106,
+   "ordre": 29,
+   "type": "MEC",
+   "nom": "Quraysh",
+   "arabe": "قريش",
+   "sens": "Quraysh",
+   "versets": 4
+  },
+  {
+   "numero": 101,
+   "ordre": 30,
+   "type": "MEC",
+   "nom": "Al-Qâri'a",
+   "arabe": "القارعة",
+   "sens": "Le Fracas",
+   "versets": 11
+  },
+  {
+   "numero": 75,
+   "ordre": 31,
+   "type": "MEC",
+   "nom": "Al-Qiyâma",
+   "arabe": "القيامة",
+   "sens": "La Résurrection",
+   "versets": 40
+  },
+  {
+   "numero": 104,
+   "ordre": 32,
+   "type": "MEC",
+   "nom": "Al-Humaza",
+   "arabe": "الهمزة",
+   "sens": "Le Calomniateur",
+   "versets": 9
+  },
+  {
+   "numero": 77,
+   "ordre": 33,
+   "type": "MEC",
+   "nom": "Al-Mursalât",
+   "arabe": "المرسلات",
+   "sens": "Les Envoyés",
+   "versets": 50
+  },
+  {
+   "numero": 50,
+   "ordre": 34,
+   "type": "MEC",
+   "nom": "Qâf",
+   "arabe": "ق",
+   "sens": "Qâf",
+   "versets": 45
+  },
+  {
+   "numero": 90,
+   "ordre": 35,
+   "type": "MEC",
+   "nom": "Al-Balad",
+   "arabe": "البلد",
+   "sens": "La Cité",
+   "versets": 20
+  },
+  {
+   "numero": 86,
+   "ordre": 36,
+   "type": "MEC",
+   "nom": "At-Târiq",
+   "arabe": "الطارق",
+   "sens": "L'Astre nocturne",
+   "versets": 17
+  },
+  {
+   "numero": 54,
+   "ordre": 37,
+   "type": "MEC",
+   "nom": "Al-Qamar",
+   "arabe": "القمر",
+   "sens": "La Lune",
+   "versets": 55
+  },
+  {
+   "numero": 38,
+   "ordre": 38,
+   "type": "MEC",
+   "nom": "Sâd",
+   "arabe": "ص",
+   "sens": "Sâd",
+   "versets": 88
+  },
+  {
+   "numero": 7,
+   "ordre": 39,
+   "type": "MEC",
+   "nom": "Al-A'râf",
+   "arabe": "الأعراف",
+   "sens": "Les Murailles",
+   "versets": 206
+  },
+  {
+   "numero": 72,
+   "ordre": 40,
+   "type": "MEC",
+   "nom": "Al-Jinn",
+   "arabe": "الجن",
+   "sens": "Les Djinns",
+   "versets": 28
+  },
+  {
+   "numero": 36,
+   "ordre": 41,
+   "type": "MEC",
+   "nom": "Yâ-Sîn",
+   "arabe": "يس",
+   "sens": "Yâ-Sîn",
+   "versets": 83
+  },
+  {
+   "numero": 25,
+   "ordre": 42,
+   "type": "MEC",
+   "nom": "Al-Furqân",
+   "arabe": "الفرقان",
+   "sens": "Le Discernement",
+   "versets": 77
+  },
+  {
+   "numero": 35,
+   "ordre": 43,
+   "type": "MEC",
+   "nom": "Fâtir",
+   "arabe": "فاطر",
+   "sens": "Le Créateur",
+   "versets": 45
+  },
+  {
+   "numero": 19,
+   "ordre": 44,
+   "type": "MEC",
+   "nom": "Maryam",
+   "arabe": "مريم",
+   "sens": "Marie",
+   "versets": 98
+  },
+  {
+   "numero": 20,
+   "ordre": 45,
+   "type": "MEC",
+   "nom": "Tâ-Hâ",
+   "arabe": "طه",
+   "sens": "Tâ-Hâ",
+   "versets": 135
+  },
+  {
+   "numero": 56,
+   "ordre": 46,
+   "type": "MEC",
+   "nom": "Al-Wâqi'a",
+   "arabe": "الواقعة",
+   "sens": "L'Événement",
+   "versets": 96
+  },
+  {
+   "numero": 26,
+   "ordre": 47,
+   "type": "MEC",
+   "nom": "Ash-Shu'arâ'",
+   "arabe": "الشعراء",
+   "sens": "Les Poètes",
+   "versets": 227
+  },
+  {
+   "numero": 27,
+   "ordre": 48,
+   "type": "MEC",
+   "nom": "An-Naml",
+   "arabe": "النمل",
+   "sens": "Les Fourmis",
+   "versets": 93
+  },
+  {
+   "numero": 28,
+   "ordre": 49,
+   "type": "MEC",
+   "nom": "Al-Qasas",
+   "arabe": "القصص",
+   "sens": "Le Récit",
+   "versets": 88
+  },
+  {
+   "numero": 17,
+   "ordre": 50,
+   "type": "MEC",
+   "nom": "Al-Isrâ'",
+   "arabe": "الإسراء",
+   "sens": "Le Voyage nocturne",
+   "versets": 111
+  },
+  {
+   "numero": 10,
+   "ordre": 51,
+   "type": "MEC",
+   "nom": "Yûnus",
+   "arabe": "يونس",
+   "sens": "Jonas",
+   "versets": 109
+  },
+  {
+   "numero": 11,
+   "ordre": 52,
+   "type": "MEC",
+   "nom": "Hûd",
+   "arabe": "هود",
+   "sens": "Houd",
+   "versets": 123
+  },
+  {
+   "numero": 12,
+   "ordre": 53,
+   "type": "MEC",
+   "nom": "Yûsuf",
+   "arabe": "يوسف",
+   "sens": "Joseph",
+   "versets": 111
+  },
+  {
+   "numero": 15,
+   "ordre": 54,
+   "type": "MEC",
+   "nom": "Al-Hijr",
+   "arabe": "الحجر",
+   "sens": "Al-Hijr",
+   "versets": 99
+  },
+  {
+   "numero": 6,
+   "ordre": 55,
+   "type": "MEC",
+   "nom": "Al-An'âm",
+   "arabe": "الأنعام",
+   "sens": "Les Bestiaux",
+   "versets": 165
+  },
+  {
+   "numero": 37,
+   "ordre": 56,
+   "type": "MEC",
+   "nom": "As-Sâffât",
+   "arabe": "الصافات",
+   "sens": "Les Rangés",
+   "versets": 182
+  },
+  {
+   "numero": 31,
+   "ordre": 57,
+   "type": "MEC",
+   "nom": "Luqmân",
+   "arabe": "لقمان",
+   "sens": "Luqmân",
+   "versets": 34
+  },
+  {
+   "numero": 34,
+   "ordre": 58,
+   "type": "MEC",
+   "nom": "Saba'",
+   "arabe": "سبأ",
+   "sens": "Saba",
+   "versets": 54
+  },
+  {
+   "numero": 39,
+   "ordre": 59,
+   "type": "MEC",
+   "nom": "Az-Zumar",
+   "arabe": "الزمر",
+   "sens": "Les Groupes",
+   "versets": 75
+  },
+  {
+   "numero": 40,
+   "ordre": 60,
+   "type": "MEC",
+   "nom": "Ghâfir",
+   "arabe": "غافر",
+   "sens": "Le Pardonneur",
+   "versets": 85
+  },
+  {
+   "numero": 41,
+   "ordre": 61,
+   "type": "MEC",
+   "nom": "Fussilat",
+   "arabe": "فصلت",
+   "sens": "Les Versets détaillés",
+   "versets": 54
+  },
+  {
+   "numero": 42,
+   "ordre": 62,
+   "type": "MEC",
+   "nom": "Ash-Shûrâ",
+   "arabe": "الشورى",
+   "sens": "La Consultation",
+   "versets": 53
+  },
+  {
+   "numero": 43,
+   "ordre": 63,
+   "type": "MEC",
+   "nom": "Az-Zukhruf",
+   "arabe": "الزخرف",
+   "sens": "L'Ornement",
+   "versets": 89
+  },
+  {
+   "numero": 44,
+   "ordre": 64,
+   "type": "MEC",
+   "nom": "Ad-Dukhân",
+   "arabe": "الدخان",
+   "sens": "La Fumée",
+   "versets": 59
+  },
+  {
+   "numero": 45,
+   "ordre": 65,
+   "type": "MEC",
+   "nom": "Al-Jâthiya",
+   "arabe": "الجاثية",
+   "sens": "L'Agenouillée",
+   "versets": 37
+  },
+  {
+   "numero": 46,
+   "ordre": 66,
+   "type": "MEC",
+   "nom": "Al-Ahqâf",
+   "arabe": "الأحقاف",
+   "sens": "Al-Ahqâf",
+   "versets": 35
+  },
+  {
+   "numero": 51,
+   "ordre": 67,
+   "type": "MEC",
+   "nom": "Adh-Dhâriyât",
+   "arabe": "الذاريات",
+   "sens": "Les Vents qui éparpillent",
+   "versets": 60
+  },
+  {
+   "numero": 88,
+   "ordre": 68,
+   "type": "MEC",
+   "nom": "Al-Ghâshiya",
+   "arabe": "الغاشية",
+   "sens": "L'Enveloppante",
+   "versets": 26
+  },
+  {
+   "numero": 18,
+   "ordre": 69,
+   "type": "MEC",
+   "nom": "Al-Kahf",
+   "arabe": "الكهف",
+   "sens": "La Caverne",
+   "versets": 110
+  },
+  {
+   "numero": 16,
+   "ordre": 70,
+   "type": "MEC",
+   "nom": "An-Nahl",
+   "arabe": "النحل",
+   "sens": "Les Abeilles",
+   "versets": 128
+  },
+  {
+   "numero": 71,
+   "ordre": 71,
+   "type": "MEC",
+   "nom": "Nûh",
+   "arabe": "نوح",
+   "sens": "Noé",
+   "versets": 28
+  },
+  {
+   "numero": 14,
+   "ordre": 72,
+   "type": "MEC",
+   "nom": "Ibrâhîm",
+   "arabe": "إبراهيم",
+   "sens": "Abraham",
+   "versets": 52
+  },
+  {
+   "numero": 21,
+   "ordre": 73,
+   "type": "MEC",
+   "nom": "Al-Anbiyâ'",
+   "arabe": "الأنبياء",
+   "sens": "Les Prophètes",
+   "versets": 112
+  },
+  {
+   "numero": 23,
+   "ordre": 74,
+   "type": "MEC",
+   "nom": "Al-Mu'minûn",
+   "arabe": "المؤمنون",
+   "sens": "Les Croyants",
+   "versets": 118
+  },
+  {
+   "numero": 32,
+   "ordre": 75,
+   "type": "MEC",
+   "nom": "As-Sajda",
+   "arabe": "السجدة",
+   "sens": "La Prosternation",
+   "versets": 30
+  },
+  {
+   "numero": 52,
+   "ordre": 76,
+   "type": "MEC",
+   "nom": "At-Tûr",
+   "arabe": "الطور",
+   "sens": "Le Mont",
+   "versets": 49
+  },
+  {
+   "numero": 67,
+   "ordre": 77,
+   "type": "MEC",
+   "nom": "Al-Mulk",
+   "arabe": "الملك",
+   "sens": "La Royauté",
+   "versets": 30
+  },
+  {
+   "numero": 69,
+   "ordre": 78,
+   "type": "MEC",
+   "nom": "Al-Hâqqa",
+   "arabe": "الحاقة",
+   "sens": "Celle qui montre la vérité",
+   "versets": 52
+  },
+  {
+   "numero": 70,
+   "ordre": 79,
+   "type": "MEC",
+   "nom": "Al-Ma'ârij",
+   "arabe": "المعارج",
+   "sens": "Les Voies d'ascension",
+   "versets": 44
+  },
+  {
+   "numero": 78,
+   "ordre": 80,
+   "type": "MEC",
+   "nom": "An-Naba'",
+   "arabe": "النبأ",
+   "sens": "La Nouvelle",
+   "versets": 40
+  },
+  {
+   "numero": 79,
+   "ordre": 81,
+   "type": "MEC",
+   "nom": "An-Nâzi'ât",
+   "arabe": "النازعات",
+   "sens": "Les Anges qui arrachent",
+   "versets": 46
+  },
+  {
+   "numero": 82,
+   "ordre": 82,
+   "type": "MEC",
+   "nom": "Al-Infitâr",
+   "arabe": "الانفطار",
+   "sens": "La Rupture",
+   "versets": 19
+  },
+  {
+   "numero": 84,
+   "ordre": 83,
+   "type": "MEC",
+   "nom": "Al-Inshiqâq",
+   "arabe": "الانشقاق",
+   "sens": "La Déchirure",
+   "versets": 25
+  },
+  {
+   "numero": 30,
+   "ordre": 84,
+   "type": "MEC",
+   "nom": "Ar-Rûm",
+   "arabe": "الروم",
+   "sens": "Les Romains",
+   "versets": 60
+  },
+  {
+   "numero": 29,
+   "ordre": 85,
+   "type": "MEC",
+   "nom": "Al-'Ankabût",
+   "arabe": "العنكبوت",
+   "sens": "L'Araignée",
+   "versets": 69
+  },
+  {
+   "numero": 83,
+   "ordre": 86,
+   "type": "MEC",
+   "nom": "Al-Mutaffifîn",
+   "arabe": "المطففين",
+   "sens": "Les Fraudeurs",
+   "versets": 36
+  },
+  {
+   "numero": 2,
+   "ordre": 87,
+   "type": "MED",
+   "nom": "Al-Baqara",
+   "arabe": "البقرة",
+   "sens": "La Vache",
+   "versets": 286
+  },
+  {
+   "numero": 8,
+   "ordre": 88,
+   "type": "MED",
+   "nom": "Al-Anfâl",
+   "arabe": "الأنفال",
+   "sens": "Le Butin",
+   "versets": 75
+  },
+  {
+   "numero": 3,
+   "ordre": 89,
+   "type": "MED",
+   "nom": "Âl 'Imrân",
+   "arabe": "آل عمران",
+   "sens": "La Famille d'Imrân",
+   "versets": 200
+  },
+  {
+   "numero": 33,
+   "ordre": 90,
+   "type": "MED",
+   "nom": "Al-Ahzâb",
+   "arabe": "الأحزاب",
+   "sens": "Les Coalisés",
+   "versets": 73
+  },
+  {
+   "numero": 60,
+   "ordre": 91,
+   "type": "MED",
+   "nom": "Al-Mumtahana",
+   "arabe": "الممتحنة",
+   "sens": "L'Éprouvée",
+   "versets": 13
+  },
+  {
+   "numero": 4,
+   "ordre": 92,
+   "type": "MED",
+   "nom": "An-Nisâ'",
+   "arabe": "النساء",
+   "sens": "Les Femmes",
+   "versets": 176
+  },
+  {
+   "numero": 99,
+   "ordre": 93,
+   "type": "MED",
+   "nom": "Az-Zalzala",
+   "arabe": "الزلزلة",
+   "sens": "Le Séisme",
+   "versets": 8
+  },
+  {
+   "numero": 57,
+   "ordre": 94,
+   "type": "MED",
+   "nom": "Al-Hadîd",
+   "arabe": "الحديد",
+   "sens": "Le Fer",
+   "versets": 29
+  },
+  {
+   "numero": 47,
+   "ordre": 95,
+   "type": "MED",
+   "nom": "Muhammad",
+   "arabe": "محمد",
+   "sens": "Muhammad",
+   "versets": 38
+  },
+  {
+   "numero": 13,
+   "ordre": 96,
+   "type": "MED",
+   "nom": "Ar-Ra'd",
+   "arabe": "الرعد",
+   "sens": "Le Tonnerre",
+   "versets": 43
+  },
+  {
+   "numero": 55,
+   "ordre": 97,
+   "type": "MED",
+   "nom": "Ar-Rahmân",
+   "arabe": "الرحمن",
+   "sens": "Le Tout-Miséricordieux",
+   "versets": 78
+  },
+  {
+   "numero": 76,
+   "ordre": 98,
+   "type": "MED",
+   "nom": "Al-Insân",
+   "arabe": "الإنسان",
+   "sens": "L'Homme",
+   "versets": 31
+  },
+  {
+   "numero": 65,
+   "ordre": 99,
+   "type": "MED",
+   "nom": "At-Talâq",
+   "arabe": "الطلاق",
+   "sens": "Le Divorce",
+   "versets": 12
+  },
+  {
+   "numero": 98,
+   "ordre": 100,
+   "type": "MED",
+   "nom": "Al-Bayyina",
+   "arabe": "البينة",
+   "sens": "La Preuve",
+   "versets": 8
+  },
+  {
+   "numero": 59,
+   "ordre": 101,
+   "type": "MED",
+   "nom": "Al-Hashr",
+   "arabe": "الحشر",
+   "sens": "L'Exode",
+   "versets": 24
+  },
+  {
+   "numero": 24,
+   "ordre": 102,
+   "type": "MED",
+   "nom": "An-Nûr",
+   "arabe": "النور",
+   "sens": "La Lumière",
+   "versets": 64
+  },
+  {
+   "numero": 22,
+   "ordre": 103,
+   "type": "MED",
+   "nom": "Al-Hajj",
+   "arabe": "الحج",
+   "sens": "Le Pèlerinage",
+   "versets": 78
+  },
+  {
+   "numero": 63,
+   "ordre": 104,
+   "type": "MED",
+   "nom": "Al-Munâfiqûn",
+   "arabe": "المنافقون",
+   "sens": "Les Hypocrites",
+   "versets": 11
+  },
+  {
+   "numero": 58,
+   "ordre": 105,
+   "type": "MED",
+   "nom": "Al-Mujâdila",
+   "arabe": "المجادلة",
+   "sens": "La Discussion",
+   "versets": 22
+  },
+  {
+   "numero": 49,
+   "ordre": 106,
+   "type": "MED",
+   "nom": "Al-Hujurât",
+   "arabe": "الحجرات",
+   "sens": "Les Appartements",
+   "versets": 18
+  },
+  {
+   "numero": 66,
+   "ordre": 107,
+   "type": "MED",
+   "nom": "At-Tahrîm",
+   "arabe": "التحريم",
+   "sens": "L'Interdiction",
+   "versets": 12
+  },
+  {
+   "numero": 64,
+   "ordre": 108,
+   "type": "MED",
+   "nom": "At-Taghâbun",
+   "arabe": "التغابن",
+   "sens": "La Grande Perte",
+   "versets": 18
+  },
+  {
+   "numero": 61,
+   "ordre": 109,
+   "type": "MED",
+   "nom": "As-Saff",
+   "arabe": "الصف",
+   "sens": "Le Rang",
+   "versets": 14
+  },
+  {
+   "numero": 62,
+   "ordre": 110,
+   "type": "MED",
+   "nom": "Al-Jumu'a",
+   "arabe": "الجمعة",
+   "sens": "Le Vendredi",
+   "versets": 11
+  },
+  {
+   "numero": 48,
+   "ordre": 111,
+   "type": "MED",
+   "nom": "Al-Fath",
+   "arabe": "الفتح",
+   "sens": "La Victoire éclatante",
+   "versets": 29
+  },
+  {
+   "numero": 5,
+   "ordre": 112,
+   "type": "MED",
+   "nom": "Al-Mâ'ida",
+   "arabe": "المائدة",
+   "sens": "La Table servie",
+   "versets": 120
+  },
+  {
+   "numero": 9,
+   "ordre": 113,
+   "type": "MED",
+   "nom": "At-Tawba",
+   "arabe": "التوبة",
+   "sens": "Le Repentir",
+   "versets": 129
+  },
+  {
+   "numero": 110,
+   "ordre": 114,
+   "type": "MED",
+   "nom": "An-Nasr",
+   "arabe": "النصر",
+   "sens": "Le Secours",
+   "versets": 3
+  }
+ ]
+}
