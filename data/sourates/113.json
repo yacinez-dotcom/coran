@@ -1,0 +1,97 @@
+{
+ "numero": 113,
+ "nom": "Al-Falaq",
+ "sens": "L'Aube naissante",
+ "ordre": 20,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Falaq occupe la vingtième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe parmi les sourates mecquoises. C'est l'avis d'Al-Hasan al-Basri, de 'Ikrima et de 'Atâ'. Qatâda et Ibn Kathir la disent médinoise, comme l'un des deux avis rapportés d'Ibn 'Abbas. Un hadith va dans ce sens : 'Uqba ibn 'Âmir, un compagnon de Médine, raconte que le Prophète ﷺ lui parla de versets « révélés cette nuit », comme on n'en avait jamais vu : cette sourate et la suivante, An-Nâs (114).\n\nUn autre événement est souvent cité. À Médine, un homme nommé Labîd ibn al-A'sam ensorcela le Prophète ﷺ : il lui semblait parfois avoir fait une chose qu'il n'avait pas faite. Allah le guérit. Les savants précisent que ce mal toucha son corps et sa vie quotidienne, jamais la révélation qu'il transmettait. Ce hadith de 'Aïcha, chez Al-Bukhari et Muslim, ne parle pas des deux sourates. Mais un récit de Zayd ibn Arqam, authentifié par Al-Albani, dit que Jibrîl descendit alors avec elles. Il est rapporté aussi que chaque verset défit l'un des onze nœuds du sortilège : Ibn Kathir trouve cette version étrange et sans chaîne.\n\nLes sourates 113 et 114 sont appelées al-mu'awwidhatân, « les deux protectrices ». Celle-ci apprend à demander la protection d'Allah seul contre les dangers extérieurs : les créatures nuisibles, la nuit, la sorcellerie et l'envie.",
+  "sources": "Tafsir al-Qurtubi (113:1) et Tafsir Ibn Kathir (sourate 113) ; Sahih Muslim (814), d'après 'Uqba ibn 'Âmir ; Sahih al-Bukhari (3268), d'après 'Aïcha ; 'Abd ibn Humayd, d'après Zayd ibn Arqam (authentifié par Al-Albani, As-Silsila as-Sahiha)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "La demande de refuge auprès d'Allah contre tous les maux"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que signifie le mot falaq ?",
+     "texte": "Le mot « falaq » évoque ce qui se fend et s'ouvre. Pour la plupart des exégètes anciens, dont Mujâhid, Qatâda et Al-Hasan al-Basri, il désigne l'aube, quand la lumière fend l'obscurité de la nuit. C'est l'avis que retiennent At-Tabari et Ibn Kathir. Selon une parole d'Ibn 'Abbas et l'avis d'Ad-Dahhâk, le mot désigne toute la création.\nD'autres anciens, comme Ka'b al-Ahbâr et As-Suddi, y voyaient un lieu de l'Enfer. Un hadith attribué au Prophète ﷺ va dans ce sens, mais Ibn Kathir le juge « munkar », c'est-à-dire rejeté : on ne peut donc pas s'appuyer dessus. Le sens le plus solide reste celui de l'aube.",
+     "source": "Tafsir at-Tabari et Tafsir Ibn Kathir (113:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une protection avant de dormir",
+     "texte": "Le Prophète ﷺ récitait cette sourate chaque soir. Son épouse 'Aïcha raconte que chaque nuit, en se mettant au lit, il réunissait ses deux paumes et y soufflait légèrement. Il y récitait la sourate 112 (Al-Ikhlâs), la sourate 113 (Al-Falaq) et la sourate 114 (An-Nâs). Puis il passait ses mains sur tout ce qu'il pouvait atteindre de son corps, en commençant par la tête, le visage et le devant du corps. Il faisait cela trois fois.\nUn musulman peut suivre cet exemple chaque soir : il demande ainsi la protection d'Allah avec les mots mêmes du Coran.",
+     "source": "Sahih al-Bukhari (5017), d'après 'Aïcha"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La nuit ou la lune ?",
+     "texte": "L'expression « ghâsiq idhâ waqab » a reçu deux explications principales. Pour beaucoup d'exégètes, il s'agit de la nuit quand son obscurité s'étend : c'est un moment où l'on voit moins venir le danger. Pour d'autres, il s'agit de la lune.\nCes derniers s'appuient sur un hadith de 'Aïcha : le Prophète ﷺ regarda la lune et lui dit de chercher refuge auprès d'Allah contre son mal, car c'est elle, « al-ghâsiq idhâ waqab ». Al-Albani juge ce hadith bon et authentique.\nLes deux sens ne s'opposent pas : la lune est le signe de la nuit, et c'est la nuit que sa lumière apparaît. La lune n'a aucun pouvoir par elle-même : on demande protection à Allah seul.",
+     "source": "Tafsir Ibn Kathir (113:3) ; Jami' at-Tirmidhi (3366), d'après 'Aïcha, jugé hasan sahih par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les « souffleuses sur les nœuds »",
+     "texte": "Les « naffâthât » sont celles qui soufflent. Des exégètes anciens comme Mujâhid, 'Ikrima, Al-Hasan al-Basri et Qatâda expliquent qu'il s'agit des sorcières : elles soufflaient sur des nœuds en prononçant des formules, pour nuire à quelqu'un. La demande de protection vise toute sorcellerie, qu'elle vienne d'une femme ou d'un homme.\nL'islam interdit formellement cette pratique. Le Prophète ﷺ l'a citée parmi les sept péchés qui mènent à la perte, juste après le fait d'associer quelqu'un à Allah. La sorcellerie est réelle, mais le Coran précise en 2:102 que les sorciers ne peuvent nuire à personne sans la permission d'Allah. Le croyant se tourne donc vers Allah seul.",
+     "source": "Tafsir Ibn Kathir et Tafsir as-Sa'di (113:4) ; Sahih al-Bukhari (2766) et Sahih Muslim (89), d'après Abu Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ refuse d'agiter les gens",
+     "texte": "'Aïcha raconte comment le Prophète ﷺ apprit qu'il était ensorcelé. Un jour, ou une nuit, il invoqua Allah longuement. Puis il lui annonça qu'Allah avait répondu à sa demande : deux hommes étaient venus à lui, l'un près de sa tête, l'autre près de ses pieds. Ce sont deux anges, selon une autre version du récit. En se parlant, ils nommèrent le coupable, Labîd ibn al-A'sam, de la tribu des Banû Zurayq, et l'endroit où l'objet était caché : le puits de Dharwân.\nLe Prophète ﷺ s'y rendit avec des compagnons. À son retour, 'Aïcha lui demanda pourquoi il n'avait pas sorti l'objet. Il répondit qu'Allah l'avait guéri et qu'il ne voulait pas répandre un mal parmi les gens. Le puits fut ensuite comblé.",
+     "source": "Sahih al-Bukhari (5763) et Sahih Muslim (2189), d'après 'Aïcha ; pour les deux anges, Musnad Ahmad, cité dans Tafsir Ibn Kathir (113:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Envier ou souhaiter le même bien ?",
+     "texte": "L'envie, « hasad », consiste à souhaiter qu'une personne perde le bienfait qu'Allah lui a donné. Elle est blâmable. La « ghibta » est différente : on souhaite obtenir le même bien, sans vouloir que l'autre le perde. Elle est permise.\nLe Prophète ﷺ a dit qu'il n'y a d'envie que dans deux cas : un homme à qui Allah a donné des biens et qui les dépense pour la vérité, et un homme à qui Allah a donné la sagesse, qui juge d'après elle et l'enseigne. Les savants expliquent que « hasad » désigne ici la ghibta.\nPourquoi le verset précise-t-il « quand il envie » ? Al-Qurtubi répond que l'envieux ne nuit que lorsque son envie se montre, en paroles ou en actes. As-Sa'di ajoute que le mauvais œil en fait partie.",
+     "source": "Tafsir al-Qurtubi et Tafsir as-Sa'di (113:5) ; Sahih al-Bukhari (73) et Sahih Muslim (816), d'après 'Abdullah ibn Mas'ud"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

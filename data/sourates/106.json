@@ -1,0 +1,99 @@
+{
+ "numero": 106,
+ "nom": "Quraysh",
+ "sens": "Quraysh",
+ "ordre": 29,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Quraysh occupe la vingt-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). La majorité des savants la dit mecquoise. Al-Qurtubi rapporte toutefois qu'Ad-Dahhâk et Al-Kalbi la disaient médinoise. Aucune cause de révélation précise n'est connue.\n\nQuraysh est la tribu du Prophète ﷺ. Elle vivait à La Mecque, gardait la Ka'ba et tirait ses revenus du commerce. À cette époque, beaucoup de ses membres refusaient l'appel du Prophète ﷺ à adorer Allah seul.\n\nLe sens de cette sourate est lié à celui de la sourate Al-Fîl (105), mais ce sont bien deux sourates séparées. Selon Ibn Ishâq et 'Abd ar-Rahmân ibn Zayd ibn Aslam, Allah a repoussé l'armée de l'éléphant pour que Quraysh reste unie et en sécurité dans sa ville.\n\nLa sourate rappelle à Quraysh les bienfaits d'Allah : l'union, les voyages de commerce, la nourriture et la sécurité. En retour, elle lui demande d'adorer le Seigneur de la Ka'ba, et Lui seul.\n\nIl est rapporté, d'après Umm Hâni', qu'Allah a accordé sept faveurs à Quraysh, dont une sourate qui ne parle que d'eux. Les spécialistes divergent sur ce hadith : Adh-Dhahabi le rejette, Al-Albani l'accepte.",
+  "sources": "Tafsir al-Qurtubi (106:1) ; Tafsir Ibn Kathir (106:1), qui cite Ibn Ishâq et 'Abd ar-Rahmân ibn Zayd ; Al-Hâkim, Al-Mustadrak, d'après Umm Hâni', avec la critique d'Adh-Dhahabi ; Al-Albani, As-Silsila as-Sahîha"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Les bienfaits accordés à Quraysh et l'appel à adorer Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot « îlâf » et le début de la sourate",
+     "texte": "« Îlâf » évoque l'union, l'habitude, et la sécurité qui permet de voyager sans crainte.\n\nEn arabe, la sourate commence par « pour », comme une phrase déjà commencée. Les savants l'expliquent de trois façons :\n\nPour Ibn Ishâq et 'Abd ar-Rahmân ibn Zayd ibn Aslam, ce début se rattache à la sourate Al-Fîl (105) : Allah a repoussé l'armée pour l'union de Quraysh.\n\nPour At-Tabari, c'est une tournure d'étonnement : « Étonnez-vous de l'union de Quraysh ! » Il refuse le lien avec Al-Fîl, car tous les musulmans disent que ce sont deux sourates complètes.\n\nPour Al-Khalîl, ce début se rattache au verset 3 : pour ce bienfait, qu'ils adorent le Seigneur de cette Maison.",
+     "source": "Tafsir Ibn Kathir (106:1) ; Tafsir at-Tabari (106:1) ; Tafsir al-Qurtubi (106:1), pour l'avis d'Al-Khalîl"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les deux voyages de l'année",
+     "texte": "La Mecque se trouve dans une vallée sans cultures (14:37). Ses habitants dépendaient donc du commerce. Al-Qurtubi explique que Quraysh allait au Yémen en hiver, car le climat y est chaud, et en Syrie en été, car il y fait plus frais.\n\nIbn 'Abbas donne une autre explication : ils passaient l'hiver à La Mecque, pour sa chaleur, et l'été à Tâ'if, pour son air agréable. Dans les deux cas, ces déplacements réguliers étaient un bienfait d'Allah.",
+     "source": "Coran (14:37) ; Tafsir al-Qurtubi (106:2)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Hâshim, ses frères et les caravanes",
+     "texte": "Il est rapporté que quatre frères obtinrent des accords pour protéger les caravanes de Quraysh. Hâshim, l'arrière-grand-père du Prophète ﷺ, traita avec la Syrie, 'Abd Shams avec l'Abyssinie, Al-Muttalib avec le Yémen et Nawfal avec la Perse.\n\nUn autre récit, attribué à Ibn 'Abbas, parle d'une famine. Hâshim nourrit alors son peuple avec du pain émietté dans du bouillon. Son nom viendrait de là : « hâshim » veut dire « celui qui brise », ici le pain.",
+     "source": "Tafsir al-Qurtubi (106:2), qui cite Al-Harawi pour les accords et Ibn Fâris pour la famine"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La Maison a un Seigneur",
+     "texte": "« Cette Maison » est la Ka'ba. Quraysh reconnaissait qu'Allah a créé les cieux et la terre (29:61), mais adorait aussi des idoles. Ibn Mas'ûd rapporte que, le jour de la conquête de La Mecque, il y en avait trois cent soixante autour de la Ka'ba.\n\nLe verset leur rappelle que la Maison dont ils sont fiers a un Seigneur, et que Lui seul mérite l'adoration. Ibn Kathir le rapproche du verset 27:91, où le Prophète ﷺ dit avoir reçu l'ordre d'adorer le Seigneur de cette ville.",
+     "source": "Coran (27:91 ; 29:61) ; Tafsir Ibn Kathir (106:3) ; Sahih al-Bukhari (2478) et Sahih Muslim (1781), d'après Ibn Mas'ûd"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'invocation d'Ibrâhîm exaucée",
+     "texte": "Bien avant Quraysh, Ibrâhîm avait installé une partie de sa famille dans cette vallée sans cultures. Il demanda à Allah d'en faire un pays sûr et de donner des fruits à ses habitants (2:126, 14:35-37).\n\nIbn 'Abbas explique le verset par cette invocation. Si les Mecquois mangeaient à leur faim et vivaient en sécurité, c'est parce qu'Allah avait exaucé Ibrâhîm. Or Ibrâhîm avait aussi demandé d'être préservé des idoles, lui et ses enfants (14:35). Quraysh profitait donc de son invocation tout en oubliant son message.",
+     "source": "Coran (2:126 ; 14:35-37) ; Tafsir al-Qurtubi (106:4)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une sécurité qui demande de la reconnaissance",
+     "texte": "Ibn Zayd explique que les tribus arabes s'attaquaient et se pillaient entre elles. Quraysh, elle, était en sécurité grâce au Sanctuaire (28:57).\n\nIbn Kathir en tire une leçon : celui qui adore Allah seul reçoit la sécurité dans ce monde et dans l'au-delà ; celui qui refuse perd les deux. Il cite l'exemple d'une cité qui vivait dans la paix et l'abondance. Elle fut ingrate envers Allah, et elle connut la faim et la peur (16:112).",
+     "source": "Tafsir al-Qurtubi (106:4), pour l'avis d'Ibn Zayd ; Tafsir Ibn Kathir (106:4) ; Coran (16:112 ; 28:57)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

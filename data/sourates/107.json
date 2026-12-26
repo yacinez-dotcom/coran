@@ -1,0 +1,130 @@
+{
+ "numero": 107,
+ "nom": "Al-Mâ'ûn",
+ "sens": "L'Ustensile",
+ "ordre": 17,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Mâ'ûn occupe la dix-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe parmi les sourates mecquoises. Trois avis existent. La plupart des exégètes la disent entièrement mecquoise ; c'est notamment l'avis de 'Atâ'. Qatâda la dit médinoise. Pour d'autres, enfin, les trois premiers versets sont descendus à La Mecque et les quatre derniers à Médine : c'est ce qu'indique le Mushaf égyptien. On rapporte d'Ibn 'Abbas des paroles qui vont dans des sens différents.\n\nAucun récit authentique ne donne de circonstance de révélation. Il est rapporté que les premiers versets viseraient un notable de Quraysh qui repoussait les orphelins, mais les récits ne s'accordent pas sur son nom : Al-'Âs ibn Wâ'il, Al-Walîd ibn al-Mughîra, Abû Sufyân avant sa conversion, ou d'autres encore. Le portrait reste valable pour toute personne qui agit ainsi.\n\nLa sourate montre que la foi se voit dans les actes. Celui qui nie le Jugement ne craint pas de rendre des comptes : il rudoie l'orphelin et ne se soucie pas du pauvre. La deuxième partie avertit des gens qui prient, mais qui négligent leur prière, cherchent à être vus et refusent même un petit service. La relation avec Allah et la bonté envers les gens vont donc ensemble.",
+  "sources": "Tafsir al-Baghawi (107:1) et Tafsir al-Qurtubi (107:1), pour les avis sur le lieu et les personnes ; As-Suyûtî, Al-Itqân (versets mecquois et médinois) ; Tafsir As-Sa'di (sourate 107)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Le rejet du Jugement et la dureté envers les faibles"
+  },
+  {
+   "debut": 4,
+   "fin": 7,
+   "titre": "La prière négligée, l'ostentation et l'avarice"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 4,
+   "fin": 7,
+   "contexte": "Le Mushaf égyptien indique ces versets comme révélés à Médine, au sujet des hypocrites qui priaient pour être vus ; mais la plupart des exégètes considèrent toute la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "en-tête du Mushaf égyptien ; As-Suyûtî, Al-Itqân ; Abû Hayyân, Al-Bahr al-Muhît (sourate 107)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Nier le Jugement, puis mépriser l'orphelin",
+     "texte": "Le mot arabe dîn veut souvent dire « religion ». Ici, Ibn Kathir l'explique par la résurrection et la rétribution : c'est le même sens que dans la Fâtiha, où Allah est le Maître du Jour du dîn (1:4). La sourate passe ensuite tout de suite à l'orphelin et au pauvre. Ce lien n'est pas un hasard. Celui qui ne croit pas au Jugement pense qu'il n'aura jamais de comptes à rendre. Pourquoi aiderait-il quelqu'un qui ne peut rien lui donner en retour ? La foi en l'au-delà se reconnaît donc aussi à la façon de traiter les plus faibles.",
+     "source": "Tafsir Ibn Kathir (107:1) ; Tafsir As-Sa'di (107:1-3) ; Coran (1:4)."
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "De qui parlent ces versets ?",
+     "texte": "Il est rapporté que ces versets viseraient un notable de La Mecque, mais les noms cités ne sont pas les mêmes. Pour Muqâtil, c'est Al-'Âs ibn Wâ'il. Pour As-Suddî, c'est Al-Walîd ibn al-Mughîra. Pour Ad-Dahhâk, c'est 'Amr ibn 'Â'idh, du clan des Makhzûm. Ibn Jurayj raconte qu'Abû Sufyân, avant sa conversion, égorgeait des chameaux chaque semaine : un orphelin lui en demanda un peu, et il le repoussa avec son bâton. Aucun de ces rapporteurs n'a assisté aux faits, et aucun de ces récits n'est établi. Le verset ne donne pas de nom : il décrit un comportement, que chacun peut reconnaître et éviter.",
+     "source": "Tafsir al-Baghawi (107:1) ; Tafsir al-Qurtubi (107:1)."
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Repousser, et non seulement refuser",
+     "texte": "Le verbe arabe yadu''u est très fort. Il ne décrit pas un simple refus, mais un geste brutal : pousser quelqu'un avec violence. Le Coran emploie la même racine pour les gens de l'Enfer, qui y seront poussés avec force (52:13). Le rapprochement fait réfléchir : celui qui repousse l'orphelin risque d'être repoussé à son tour. Le reproche porte donc sur deux fautes. La première est de priver l'orphelin de ce qui lui revient. La seconde est de l'humilier. Même quand on ne peut pas aider, on peut toujours répondre avec douceur.",
+     "source": "Tafsir Ibn Kathir (107:2) ; Tafsir al-Baghawi (107:2) ; Coran (52:13)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'on n'a rien à donner ?",
+     "texte": "Le verset ne reproche pas seulement de ne pas nourrir le pauvre : il reproche de ne pas y encourager les autres. Une personne sans argent n'est donc pas quitte pour autant. Elle peut parler, signaler un besoin, mettre en relation celui qui a et celui qui manque. Le Prophète ﷺ a promis à ce geste une belle récompense : « Celui qui indique un bien a la même récompense que celui qui le fait. » L'indifférence est déjà une faute, et une simple parole peut déjà être une bonne action.",
+     "source": "Sahih Muslim (1893), d'après Abû Mas'ûd al-Ansârî ; Tafsir As-Sa'di (107:3)."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Distraits « de » leur prière, et non « dans » leur prière",
+     "texte": "Avoir l'esprit ailleurs en priant arrive à tout le monde. Ce verset menace-t-il donc chaque croyant ? Non. 'Atâ' ibn Dînâr louait Allah d'avoir dit « distraits de leur prière » ('an) et non « distraits dans leur prière » (fî). Le verset vise ceux qui négligent la prière elle-même. Pour Ibn 'Abbas et Masrûq, ce sont ceux qui la retardent jusqu'à ce que son heure soit passée. Le Prophète ﷺ a décrit la prière de l'hypocrite : il reste assis à surveiller le soleil et, quand celui-ci va se coucher, il se lève et expédie quatre unités en se souvenant à peine d'Allah.",
+     "source": "Tafsir Ibn Kathir (107:4-5), pour la parole de 'Atâ' ibn Dînâr ; At-Tabari (107:5) ; Sahih Muslim (622), d'après Anas ibn Mâlik."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prier pour être vu",
+     "texte": "L'ostentation, riyâ' en arabe, consiste à faire une bonne action pour être vu et admiré. Un verset médinois décrit ainsi les hypocrites : ils se lèvent pour la prière avec paresse, pour se montrer aux gens (4:142). Mais ce danger peut toucher aussi un croyant sincère. Le Prophète ﷺ a dit que c'était ce qu'il craignait le plus pour ses compagnons, et l'a appelé « l'association mineure ». Au Jour de la Résurrection, Allah dira à ces gens d'aller voir ceux à qui ils voulaient plaire : trouveront-ils chez eux une récompense ? Prier devant les autres n'est pas un mal : c'est l'intention qui compte.",
+     "source": "Musnad Ahmad (23630), d'après Mahmûd ibn Labîd (authentifié par Al-Albani) ; Coran (4:142)."
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Al-mâ'ûn : de la zakât jusqu'à l'aiguille",
+     "texte": "Ce mot rare donne son nom à la sourate. Pour 'Ali et Ibn 'Umar, il désigne la zakât, l'aumône obligatoire. Pour Ibn Mas'ûd, ce sont les objets que l'on se prête entre voisins, comme une hache, une marmite ou un seau ; Ibn 'Abbas parle aussi des ustensiles de la maison. 'Ikrima réunit les deux sens : le degré le plus haut du mâ'ûn est la zakât, et le plus bas est le tamis, le seau ou l'aiguille. Ibn Kathir approuve cette explication : le reproche porte sur le refus d'aider, par son argent ou par un service. Prêter une aiguille ne coûte rien ; la refuser en dit long sur un cœur.",
+     "source": "At-Tabari (107:7) ; Tafsir Ibn Kathir (107:7)."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

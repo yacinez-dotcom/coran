@@ -1,0 +1,82 @@
+{
+ "numero": 109,
+ "nom": "Al-Kâfirûn",
+ "sens": "Les Mécréants",
+ "ordre": 18,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Kâfirûn occupe la dix-huitième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe parmi les sourates mecquoises. C'est aussi l'avis d'Ibn Mas'ûd, d'Al-Hasan al-Basri, de 'Ikrima et d'Ibn Kathir. Qatâda et Ad-Dahhâk la disent médinoise, et les deux avis sont rapportés d'Ibn 'Abbas. À La Mecque, les notables de Quraysh cherchent alors à détourner le Prophète ﷺ de l'adoration d'Allah seul, par la pression ou par la négociation.\n\nAucun récit authentique ne donne de circonstance de révélation précise. Il est rapporté, d'après Ibn 'Abbas, que des Qurayshites proposèrent au Prophète ﷺ d'adorer leurs dieux pendant un an, puis d'adorer Allah pendant un an. Une autre version, celle de Sa'îd ibn Mînâ, nomme quatre notables et parle d'un culte partagé. La chaîne de la première est faible et celle de la seconde est interrompue. Ibn Kathir mentionne cette proposition sans la présenter comme certaine.\n\nLa sourate répond à toute idée de compromis dans l'adoration : on ne peut pas adorer Allah et des idoles, même à tour de rôle. Le Prophète ﷺ la récitait souvent avec la sourate Al-Ikhlâs : dans les deux unités de prière avant l'aube, dans celles qui suivent la prière du coucher du soleil, et après les tours de la Ka'ba.",
+  "sources": "Tafsir al-Qurtubi (109:1), pour les avis sur le lieu ; At-Tabari (sourate 109), pour les deux versions ; Tafsir Ibn Kathir (sourate 109) ; Sahih Muslim (726, d'après Abû Hurayra, avant l'aube ; 1218, d'après Jâbir, après le tawâf) ; Musnad Ahmad, d'après Ibn 'Umar (après le coucher du soleil)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Le désaveu total du polythéisme et la séparation des cultes"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un marché proposé au Prophète ﷺ",
+     "texte": "Il est rapporté que quatre notables de Quraysh vinrent trouver le Prophète ﷺ : Al-Walîd ibn al-Mughîra, Al-'Âs ibn Wâ'il, Al-Aswad ibn al-Muttalib et Umayya ibn Khalaf. Ils lui proposèrent de partager les cultes : ils adoreraient ce qu'il adorait, et lui ce qu'ils adoraient. Si sa religion était la meilleure, disaient-ils, ils en auraient leur part ; si c'était la leur, il en aurait la sienne. La sourate serait descendue pour leur répondre. Ce récit vient de Sa'îd ibn Mînâ, qui n'a pas connu le Prophète ﷺ : sa chaîne est interrompue. Il illustre bien le sens de la sourate, mais on ne peut pas affirmer que les faits se sont passés ainsi.",
+     "source": "At-Tabari (sourate 109), d'après Ibn Ishâq, de Sa'îd ibn Mînâ."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une sourate à réciter avant de dormir",
+     "texte": "À qui s'adresse « Ô vous les mécréants » ? Pour Ibn Kathir, l'expression concerne tout mécréant sur la terre, mais ce sont ceux de Quraysh qui reçurent ces paroles en premier. At-Tabari pense à des hommes précis, dont Allah savait qu'ils ne croiraient jamais. La sourate garde en tout cas un rôle dans la vie du croyant. Nawfal al-Ashja'î demanda au Prophète ﷺ quoi dire au moment de se coucher. Il lui conseilla de réciter cette sourate et de s'endormir après l'avoir terminée, « car elle est un désaveu du polythéisme ».",
+     "source": "Tafsir Ibn Kathir (109:1) ; At-Tabari (109:1-6) ; Abû Dawud (5055), d'après Farwa ibn Nawfal, de son père (authentifié par Al-Albani)."
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le dire deux fois ?",
+     "texte": "Les versets 4 et 5 semblent répéter les versets 2 et 3. Ibn Kathir cite plusieurs explications. Pour certains, les premiers parlent du présent, et les suivants de l'avenir : ni maintenant, ni plus tard. Pour d'autres, comme Ibn Qutayba, c'est une insistance, comme dans « avec la difficulté vient la facilité » (94:5-6). Ibn Taymiyya relève un détail de l'arabe : le verset 2 emploie un verbe, « je n'adore pas », alors que le verset 4 emploie un nom, « je ne suis pas un adorateur ». La seconde forme est plus forte : elle exclut même l'idée que cela puisse arriver. Toutes ces lectures ferment la porte au compromis.",
+     "source": "Tafsir Ibn Kathir (109:2-6)."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset dit-il que toutes les religions se valent ?",
+     "texte": "On cite souvent ce verset pour dire que toutes les croyances sont bonnes. Ce n'est pas son sens. Après cinq versets de refus, il conclut : je n'ai aucune part dans votre culte, et vous n'en avez aucune dans le mien. Ibn Kathir le rapproche de 10:41 : « Vous êtes innocents de ce que je fais, et je suis innocent de ce que vous faites. » C'est donc une séparation claire. Elle n'autorise pas pour autant à forcer quelqu'un à croire : le Coran dit qu'il n'y a pas de contrainte en religion (2:256). On peut refuser une croyance avec fermeté, et rester juste envers les personnes.",
+     "source": "Tafsir Ibn Kathir (109:6) ; Coran (10:41, 2:256)."
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset a-t-il été abrogé ?",
+     "texte": "Un verset est dit abrogé quand la règle qu'il contient a été remplacée plus tard par une autre. Plusieurs exégètes, comme Al-Baghawi, l'ont pensé de ce verset : ils y voyaient une forme de trêve avec les polythéistes, remplacée à Médine par les versets sur le combat. Ibn al-Qayyim répond que c'est une erreur. Pour lui, le verset n'a jamais approuvé le polythéisme : il annonce un désaveu, et ce désaveu reste valable en tout temps. Al-Qurtubi cite aussi cet argument : le verset donne une information et non un ordre, et une information ne s'abroge pas.",
+     "source": "Tafsir al-Baghawi (109:6) ; Tafsir al-Qurtubi (109:6) ; Ibn al-Qayyim, Badâ'i' al-Fawâ'id (sur la sourate 109)."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

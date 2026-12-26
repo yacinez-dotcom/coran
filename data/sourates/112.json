@@ -1,0 +1,95 @@
+{
+ "numero": 112,
+ "nom": "Al-Ikhlâs",
+ "sens": "Le Monothéisme pur",
+ "ordre": 22,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Ikhlâs occupe la vingt-deuxième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe comme mecquoise. Les savants divergent. Ibn al-Jawzi rapporte qu'elle est mecquoise selon Ibn Mas'ûd, Al-Hasan al-Basri, 'Atâ' et 'Ikrima. L'avis qu'elle est médinoise est rapporté d'Ibn 'Abbas et de Qatâda. Ibn Kathir la présente comme mecquoise.\n\nElle répond à une question sur Allah, mais les récits ne désignent pas les mêmes personnes. Il est rapporté que des polythéistes demandèrent au Prophète ﷺ l'ascendance de son Seigneur, comme on le faisait pour un homme. Ce récit vient d'Ubayy ibn Ka'b. Sa chaîne est discutée, mais Al-Albani le juge bon (hasan). Il est aussi rapporté, d'après Ibn 'Abbas, que des Juifs lui demandèrent de décrire son Seigneur. Ibn Hajar juge ce second récit bon.\n\nLe mot « ikhlâs » ne figure pas dans la sourate. Il veut dire « rendre pur ». La sourate porte ce nom car elle ne parle que d'Allah, et parce qu'elle purifie la foi de toute association.\n\nEn quatre versets, elle affirme qu'Allah est Unique, que toutes les créatures ont besoin de Lui, qu'Il n'a ni enfant ni parent, et que rien ne Lui est égal. Le Prophète ﷺ a juré qu'elle équivaut au tiers du Coran.",
+  "sources": "Ibn al-Jawzi, Zad al-Masir (sourate 112) ; Tafsir Ibn Kathir (sourate 112) ; Jami' at-Tirmidhi (3364), d'après Ubayy ibn Ka'b ; Al-Bayhaqi, Al-Asma' wa as-Sifat, d'après Ibn 'Abbas, jugé hasan par Ibn Hajar dans Fath al-Bari ; Sahih al-Bukhari (5013), d'après Abû Sa'îd al-Khudri"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "L'unicité absolue d'Allah et Sa perfection sans égal"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi cette sourate équivaut au tiers du Coran",
+     "texte": "Un homme en entendit un autre réciter cette sourate et la répéter sans cesse. Au matin, il alla le raconter au Prophète ﷺ, car il semblait trouver que c'était peu. Le Prophète ﷺ jura alors qu'elle équivaut au tiers du Coran.\nComment le comprendre ? Selon une explication rapportée par Al-Mâziri, le Coran traite de trois grands sujets : les récits, les règles et les attributs d'Allah. Cette sourate est entièrement consacrée au troisième. D'autres savants comprennent que sa récompense égale celle d'un tiers du Coran.\nLa réciter trois fois ne remplace pas pour autant la lecture du Coran entier : le croyant a aussi besoin de ses récits et de ses règles.",
+     "source": "Sahih al-Bukhari (5013), d'après Abû Sa'îd al-Khudri ; explication rapportée par Al-Mâziri"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le chef d'expédition qui terminait par Al-Ikhlâs",
+     "texte": "Le Prophète ﷺ envoya un homme à la tête d'une expédition. Cet homme dirigeait la prière de ses compagnons et terminait toujours sa récitation par cette sourate. À leur retour, ils en parlèrent au Prophète ﷺ, qui leur dit de lui demander pourquoi il faisait cela.\nL'homme répondit que cette sourate décrit le Tout Miséricordieux, et qu'il aimait donc la réciter. Le Prophète ﷺ leur dit alors de lui annoncer qu'Allah l'aime.\nCe récit montre que connaître les attributs d'Allah et aimer en entendre parler est une belle marque de foi.",
+     "source": "Sahih al-Bukhari (7375) et Sahih Muslim (813), d'après 'Aïcha"
+    }
+   ],
+   "noms": [
+    "al-ahad"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le sens du nom As-Samad",
+     "texte": "Le mot « As-Samad » n'apparaît qu'ici dans tout le Coran. Les premiers savants de l'islam en ont donné plusieurs explications. Deux sont les plus connues.\nSelon Ibn 'Abbas, c'est Celui vers qui les créatures se tournent pour leurs besoins et leurs demandes. Il explique aussi que c'est le Maître dont toutes les qualités sont parfaites.\nSelon d'autres paroles des anciens, c'est Celui qui n'a pas de creux. Ash-Sha'bi le dit ainsi : Il ne mange pas et ne boit pas.\nCes sens ne se contredisent pas : Allah n'a besoin de rien ni de personne, et tous ont besoin de Lui. At-Tabarâni, un grand savant du hadith, a cité ces explications et dit qu'elles sont toutes justes.",
+     "source": "Tafsir Ibn Kathir (112:2)"
+    }
+   ],
+   "noms": [
+    "as-samad"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les croyances auxquelles ce verset répond",
+     "texte": "À l'époque de la révélation, plusieurs groupes attribuaient des enfants à Allah. Des polythéistes d'Arabie disaient que les anges étaient Ses filles. Le Coran leur répond au verset 16:57. Le verset 9:30 cite deux autres paroles : des Juifs disaient que 'Uzayr était le fils d'Allah, et les chrétiens le disaient du Messie, 'Îsâ (Jésus).\nLe verset 112:3 répond à toutes ces croyances à la fois. Allah n'a pas d'enfant, et Il n'est l'enfant de personne. Celui qui est engendré a eu un commencement ; Allah, Lui, a toujours existé.",
+     "source": "Coran (9:30 et 16:57) ; Tafsir al-Baghawi (sourate 112)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le démenti et l'insulte du fils d'Adam",
+     "texte": "Dans un hadith qudsi, c'est-à-dire une parole d'Allah rapportée par le Prophète ﷺ, Allah dit que le fils d'Adam L'a démenti et L'a insulté, alors qu'il n'en avait pas le droit.\nLe démenti, c'est de dire qu'Allah ne le ramènera pas à la vie comme Il l'a créé la première fois. Or la première création n'était pas plus facile pour Lui que la seconde.\nL'insulte, c'est de dire qu'Allah S'est donné un enfant. Allah répond en Se décrivant avec les mots mêmes de cette sourate : l'Unique, As-Samad, qui n'a pas engendré, n'a pas été engendré et n'a pas d'égal.",
+     "source": "Sahih al-Bukhari (4974), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rien ne Lui est égal",
+     "texte": "Ce verset rejoint le verset 42:11, qui dit deux choses à la fois : rien ne ressemble à Allah, et Il est Celui qui entend tout et qui voit tout. La première partie interdit de Le comparer à Ses créatures. La seconde affirme Ses attributs.\nLe croyant suit donc une voie simple. Il affirme les noms et les attributs qu'Allah S'est donnés dans le Coran, ou que Son Prophète ﷺ Lui a donnés. Il ne les nie pas, n'en change pas le sens, ne les compare pas à ceux des créatures et ne cherche pas à imaginer comment ils sont.",
+     "source": "Coran (42:11) ; Ibn 'Uthaymin, Al-Qawa'id al-Muthla ; Tafsir as-Sa'di (sourate 112)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

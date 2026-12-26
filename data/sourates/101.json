@@ -1,0 +1,120 @@
+{
+ "numero": 101,
+ "nom": "Al-Qâri'a",
+ "sens": "Le Fracas",
+ "ordre": 30,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Qâri'a occupe la trentième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, tous les savants la considèrent comme mecquoise. Aucune cause de révélation précise n'est connue.\n\nÀ La Mecque, beaucoup refusaient de croire à la résurrection. Le Coran rapporte leurs paroles : qui pourrait redonner vie à des os tombés en poussière (36:78) ? Comment être ressuscité après être devenu terre et ossements (23:82) ? La sourate leur répond en décrivant ce Jour comme une chose certaine.\n\n« Al-Qâri'a » est l'un des noms du Jour de la Résurrection. Ibn Kathir en cite d'autres : Al-Hâqqa, At-Tâmma, As-Sâkhkha et Al-Ghâshiya.\n\nLa sourate commence par l'effroi de ce Jour : les gens seront dispersés et les montagnes perdront leur solidité. Vient ensuite la pesée des œuvres. Celui dont les bonnes œuvres pèsent lourd aura une vie heureuse au Paradis. Celui dont la balance est légère est menacé d'un feu brûlant. La Balance, le Paradis et l'Enfer sont des réalités, et non des images.",
+  "sources": "Tafsir al-Qurtubi (101:1) ; Tafsir Ibn Kathir (101:1) ; Coran (23:82 ; 36:78)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "L'effroi du Jour de la Résurrection"
+  },
+  {
+   "debut": 6,
+   "fin": 11,
+   "titre": "La pesée des œuvres et les deux fins"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot « qâri'a » et sa répétition",
+     "texte": "« Qâri'a » vient d'un verbe qui signifie frapper. Al-Qurtubi explique que les Arabes l'employaient pour un malheur qui s'abat sur les gens. Ce Jour porte ce nom, car il frappe les créatures par ses terreurs.\n\nLe mot revient trois fois, dans les trois premiers versets, avec deux questions. Cette tournure éveille l'attention de celui qui écoute. Elle montre aussi que ce Jour dépasse ce que l'on peut imaginer : seul Allah peut nous en informer, et les versets suivants le font.",
+     "source": "Tafsir al-Qurtubi (101:1)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des papillons, puis des sauterelles",
+     "texte": "Qatâda explique que les papillons cités ici sont ceux qui tombent dans le feu et les lampes. Ibn Kathir retient l'idée de dispersion : les gens iront et viendront, perdus et inquiets de leur sort.\n\nUn autre verset compare les gens qui sortent des tombes à des sauterelles (54:7). Pour Al-Qurtubi, ces deux images décrivent deux moments. D'abord, les gens errent sans direction, comme des papillons. Ensuite, ils avancent vers un but, comme des sauterelles, quand ils répondent à l'appel.",
+     "source": "Tafsir al-Qurtubi (101:4), aussi pour l'avis de Qatâda ; Tafsir Ibn Kathir (101:4) ; Coran (54:7)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les montagnes comme de la laine cardée",
+     "texte": "Le mot « 'ihn » désigne la laine, selon Mujâhid, 'Ikrima, Qatâda et d'autres. Elle est ici cardée, c'est-à-dire démêlée jusqu'à s'effilocher. Ibn Kathir explique que les montagnes commenceront ainsi à se défaire et à disparaître.\n\nOr rien ne paraît plus solide qu'une montagne. D'autres versets décrivent la suite : elles seront réduites en poussière, et la terre deviendra une plaine sans relief (20:105-107). Elles seront mises en marche et deviendront comme un mirage (78:20).",
+     "source": "Tafsir Ibn Kathir (101:5) ; Coran (20:105-107 ; 78:20)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La Balance, une réalité",
+     "texte": "La Balance n'est pas une image. Le Coran et les hadiths l'affirment : Allah l'installera au Jour de la Résurrection. On y croit, sans chercher comment elle est.\n\nPersonne ne sera lésé. Même une œuvre du poids d'une graine de moutarde sera prise en compte (21:47). Allah connaît pourtant toutes les œuvres avant qu'elles soient pesées. La pesée montre donc Sa justice à tous : chacun verra le résultat de ce qu'il a fait.",
+     "source": "Coran (21:47)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qui pèse lourd dans la Balance ?",
+     "texte": "D'après Abû Hurayra, le Prophète ﷺ a parlé de deux paroles légères sur la langue, lourdes dans la Balance et aimées du Tout Miséricordieux : « SubhânAllâhi wa bihamdihi, SubhânAllâhi-l-'Azîm » (Gloire et louange à Allah, gloire à Allah l'Immense).\n\nDans un autre hadith, rapporté par Abû ad-Dardâ', il a dit que rien n'est plus lourd dans la Balance que le bon comportement.\n\nCes œuvres sont à la portée de tous : se souvenir d'Allah et bien se conduire avec les gens.",
+     "source": "Sahih al-Bukhari (6406) et Sahih Muslim (2694), d'après Abû Hurayra ; Sunan Abû Dâwud (4799), d'après Abû ad-Dardâ', jugé sahih par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Sa mère sera Hâwiya »",
+     "texte": "En arabe, le verset dit que « sa mère » sera Hâwiya. Ibn Kathir cite deux explications.\n\nPour Ibn Zayd et At-Tabari, « mère » veut dire refuge. L'enfant se réfugie auprès de sa mère ; lui n'aura pas d'autre refuge que le Feu.\n\nPour Ibn 'Abbas, 'Ikrima, Abû Sâlih et Qatâda, « mère » désigne ici la tête : il tombera dans le Feu la tête la première.\n\n« Hâwiya » est l'un des noms de l'Enfer. Le mot évoque une chute dans un lieu profond.",
+     "source": "Tafsir Ibn Kathir (101:9)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se protéger du Feu, même avec une demi-datte",
+     "texte": "La chaleur de ce Feu est expliquée à la sourate 87. Mais le Prophète ﷺ a aussi enseigné comment s'en protéger. 'Adî ibn Hâtim rapporte qu'il a dit de se préserver du Feu, ne serait-ce qu'avec la moitié d'une datte donnée en aumône.\n\nC'est un grand espoir : aucune bonne œuvre n'est trop petite. Ce que l'on donne sincèrement, même très peu, compte auprès d'Allah.",
+     "source": "Sahih al-Bukhari (1417) et Sahih Muslim (1016), d'après 'Adî ibn Hâtim"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

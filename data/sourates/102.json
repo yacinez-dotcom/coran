@@ -1,0 +1,143 @@
+{
+ "numero": 102,
+ "nom": "At-Takâthur",
+ "sens": "La Course aux richesses",
+ "ordre": 16,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate At-Takâthur compte huit versets et occupe la seizième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). La très grande majorité des exégètes la dit mecquoise, dont Ibn Kathir. Elle date alors des débuts de la prédication, quand le Coran rappelait la résurrection à des notables fiers de leurs biens et de leur clan. As-Suyûtî préfère l'avis médinois, en s'appuyant sur le récit de deux clans de Médine et sur une parole du compagnon Ubayy ibn Ka'b.\n\nAucun récit authentique ne donne de circonstance de révélation. Il est rapporté que deux clans se vantaient d'être les plus nombreux, au point d'aller compter leurs morts au cimetière. Les versions ne s'accordent pas. Pour Muqâtil et Al-Kalbî, il s'agit de deux clans de Quraysh, les Banû 'Abd Manâf et les Banû Sahm. Pour Ibn Burayda, ce sont deux clans des Ansâr, les Banû Hâritha et les Banû al-Hârith. Aucune de ces versions n'est solidement établie.\n\nLa sourate parle de toute façon à chacun. Elle reproche à l'être humain de courir après toujours plus de biens, d'enfants et de prestige, jusqu'à ce que la mort l'arrête. Elle répète deux fois l'avertissement : vous saurez bientôt. Elle annonce ensuite la vue de l'Enfer, puis se termine par une question qui attend tout le monde : qu'avons-nous fait des bienfaits reçus ?",
+  "sources": "Tafsir Ibn Kathir (sourate 102), qui cite Ibn Abî Hâtim d'après Ibn Burayda ; Tafsir al-Baghawi (102:2), d'après Muqâtil et Al-Kalbî ; Tafsir al-Qurtubi (sourate 102) ; As-Suyûtî, Al-Itqân (lieu de révélation)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 2,
+   "titre": "L'illusion de la course aux biens jusqu'à la tombe"
+  },
+  {
+   "debut": 3,
+   "fin": 7,
+   "titre": "La certitude du châtiment et la vision de l'Enfer"
+  },
+  {
+   "debut": 8,
+   "fin": 8,
+   "titre": "L'interrogatoire sur les bienfaits accordés"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Mon bien ! Mon bien ! »",
+     "texte": "Le mot takâthur désigne une rivalité : vouloir plus que les autres, et s'en vanter. Le verset ne dit pas plus de quoi. As-Sa'di en tire une leçon : cela comprend tout ce que l'on accumule, comme l'argent, les enfants, les partisans ou le prestige. 'Abdullah ibn ash-Shikhkhîr arriva un jour auprès du Prophète ﷺ alors qu'il récitait cette sourate. Il l'entendit dire : « Le fils d'Adam dit : mon bien, mon bien ! » Le Prophète ﷺ ajouta que l'on ne possède vraiment que trois choses : la nourriture que l'on a mangée, le vêtement que l'on a usé et l'aumône que l'on a donnée. Seule la dernière nous suit après la mort.",
+     "source": "Sahih Muslim (2958), d'après 'Abdullah ibn ash-Shikhkhîr ; Tafsir As-Sa'di (102:1)."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole d'Ubayy à bien comprendre",
+     "texte": "Le Prophète ﷺ a dit que si le fils d'Adam avait une vallée d'or, il en voudrait une deuxième. Le compagnon Ubayy ibn Ka'b raconte : « Nous pensions que cela faisait partie du Coran, jusqu'à la révélation de At-Takâthur. » Cette phrase peut surprendre. Ibn Hajar en donne l'explication : le sens de ce hadith ressemblait à celui du Coran. Quand la sourate est descendue avec la même idée, plus complète, les compagnons ont su que la première parole était du Prophète ﷺ. D'autres savants pensent que c'était un verset, dont Allah a ensuite abrogé la récitation. Dans les deux cas, rien n'a été perdu ni oublié.",
+     "source": "Sahih al-Bukhari (6440), d'après Ubayy ibn Ka'b ; Ibn Hajar, Fath al-Bari (commentaire de ce hadith)."
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler de « visite » aux tombes ?",
+     "texte": "Mot à mot, le verset dit : « jusqu'à ce que vous ayez visité les tombes ». Certains y ont vu des gens partis compter leurs morts au cimetière. Pour Ibn Kathir, le sens correct est plus simple : la mort vous a surpris, et vous avez été enterrés. At-Tabari le comprend aussi ainsi. Mais pourquoi « visiter » ? Le calife 'Umar ibn 'Abd al-'Azîz fit cette remarque : un visiteur finit toujours par rentrer chez lui. La tombe n'est donc pas la dernière demeure. Celui qui s'y trouve la quittera un jour pour le Paradis ou pour l'Enfer.",
+     "source": "Tafsir Ibn Kathir (102:2), qui cite 'Umar ibn 'Abd al-'Azîz ; At-Tabari (102:2)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi répéter « vous saurez bientôt » ?",
+     "texte": "Les versets 3 et 4 disent presque la même chose. Pour At-Tabari, c'est une insistance : les Arabes répétaient une menace pour la rendre plus forte. Al-Qurtubi rapporte d'Ibn 'Abbas une autre explication : le premier avertissement concerne ce qui attend l'homme dans sa tombe, et le second ce qui l'attend dans l'au-delà. Le châtiment de la tombe est confirmé par la Sunna. 'Aïcha interrogea le Prophète ﷺ à ce sujet, et il répondit que c'était une réalité. Elle ajoute qu'elle ne l'a plus vu terminer une prière sans demander à Allah de l'en protéger. Beaucoup de musulmans font encore cette invocation à la fin de chaque prière.",
+     "source": "At-Tabari (102:3-4) ; Tafsir al-Qurtubi (102:3-4) ; Sahih al-Bukhari (1372), d'après 'Aïcha."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Savoir, voir, vivre : les degrés de la certitude",
+     "texte": "La sourate emploie deux expressions voisines. Au verset 5, 'ilm al-yaqîn est la certitude que donne une information sûre. Au verset 7, 'ayn al-yaqîn est la certitude de celui qui voit de ses propres yeux. Le Coran en cite une troisième, haqq al-yaqîn (69:51), celle de l'expérience vécue. Prenons un feu : on sait qu'il existe parce qu'une personne fiable nous l'a dit, puis on aperçoit ses flammes, puis on sent sa chaleur. Le verset 5 laisse sa phrase en suspens : si vous saviez avec certitude… La suite se devine : cette course aux biens ne vous aurait pas distraits de l'au-delà.",
+     "source": "Tafsir Ibn Kathir (102:5-7) ; Tafsir As-Sa'di (69:51 et 102:5)."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui verra l'Enfer ?",
+     "texte": "Pour At-Tabari, ces mots s'adressent aux polythéistes, qui verront l'Enfer au Jour de la Résurrection. D'autres exégètes, cités par Al-Qurtubi, y voient une annonce pour tous. Ils font le lien avec un autre verset : « Il n'est personne parmi vous qui n'y arrivera » (19:71). L'Enfer serait alors une demeure pour les mécréants, et un simple passage pour les croyants. Le verset 19:72 rassure ces derniers : Allah sauvera ceux qui Le craignaient. Dans les deux cas, la sourate oppose deux regards : celui qui ne quitte pas les richesses, et celui qui, ce Jour-là, ne pourra plus se détourner.",
+     "source": "At-Tabari (102:6) ; Tafsir al-Qurtubi (102:6) ; Coran (19:71-72)."
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quels bienfaits parle-t-on ?",
+     "texte": "Le mot na'îm désigne tout ce qui rend la vie agréable. Les premiers exégètes ont donné des exemples très simples. Pour Ibn Mas'ûd, c'est la sécurité et la santé. Pour Ibn 'Abbas, c'est un corps sain, l'ouïe et la vue. Sa'îd ibn Jubayr va jusqu'à citer une gorgée de miel. Zayd ibn Aslam parle d'un ventre rassasié, d'une boisson fraîche, d'un toit qui donne de l'ombre et d'un bon sommeil. Mujahid résume : c'est tout plaisir de ce monde. At-Tabari ne choisit donc pas un bienfait précis. La question ne concerne pas seulement les riches : chacun a reçu quelque chose.",
+     "source": "At-Tabari (102:8) ; Tafsir Ibn Kathir (102:8)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des dattes, de la viande et de l'eau fraîche",
+     "texte": "Abû Hurayra raconte que le Prophète ﷺ sortit un jour de chez lui et rencontra Abû Bakr et 'Umar. Tous trois étaient dehors pour la même raison : la faim. Ils se rendirent chez un homme des Ansâr. Celui-ci, très heureux de les recevoir, leur apporta une branche de dattes, puis égorgea une bête pour eux. Après le repas, le Prophète ﷺ dit à ses deux compagnons qu'ils seraient interrogés sur ce bienfait au Jour de la Résurrection : la faim les avait fait sortir, et ils rentraient rassasiés. Un seul repas, pris après une vraie faim, compte déjà parmi les bienfaits dont parle ce verset.",
+     "source": "Sahih Muslim (2038), d'après Abû Hurayra."
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question, deux issues",
+     "texte": "Faut-il avoir peur de profiter des bienfaits d'Allah ? As-Sa'di explique que la question portera sur ce que l'on en a fait. Celui qui a remercié Allah, a respecté Ses droits et ne s'est pas servi de ces biens pour Lui désobéir recevra mieux encore dans l'au-delà. Celui qui s'est laissé tromper par eux, sans remercier, ou qui les a employés dans la désobéissance, s'expose au châtiment. Le verset n'interdit donc pas les plaisirs permis. Il termine la sourate par une invitation : passer de « toujours plus » à « merci pour ce que j'ai ».",
+     "source": "Tafsir As-Sa'di (102:8)."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

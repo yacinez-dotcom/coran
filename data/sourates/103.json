@@ -1,0 +1,82 @@
+{
+ "numero": 103,
+ "nom": "Al-'Asr",
+ "sens": "Le Temps",
+ "ordre": 13,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-'Asr est mecquoise et occupe la treizième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle date du début de la mission du Prophète ﷺ. Les premiers musulmans forment alors une petite communauté, dans une ville dont les notables rejettent leur foi. Ils ont besoin de se soutenir les uns les autres.\n\nAucun récit authentique ne rapporte de circonstance précise à l'origine de cette sourate. En trois versets, elle énonce une règle générale. Allah jure par le temps que l'être humain est en perte. Seuls y échappent ceux qui réunissent quatre qualités : la foi, les bonnes œuvres, le conseil mutuel de la vérité et le conseil mutuel de la patience. Les deux premières concernent chacun pour lui-même ; les deux autres le lient à sa communauté.\n\nDes compagnons accordaient une grande place à cette sourate. Abû Madîna ad-Dârimî rapporte que, lorsque deux d'entre eux se rencontraient, ils ne se quittaient pas avant que l'un ait récité Al-'Asr à l'autre ; puis ils se saluaient. L'imam Ash-Shâfi'î a dit à son sujet : « Si les gens méditaient cette sourate, elle leur suffirait. »",
+  "sources": "At-Tabarani, Al-Mu'jam al-Awsat, d'après Abû Madîna ad-Dârimî (authentifié par Al-Albani, As-Silsila as-Sahiha, 2648) ; Tafsir Ibn Kathir (sourate 103), pour la parole d'Ash-Shâfi'î ; Tafsir As-Sa'di (sourate 103)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Le serment par le temps et les quatre conditions du salut"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Al-'asr : le temps, l'après-midi ou la prière ?",
+     "texte": "Le mot arabe al-'asr a plusieurs sens. Selon un avis rapporté d'Ibn 'Abbas, c'est le temps en général. Pour Al-Hasan al-Basri, c'est la fin de l'après-midi, et pour Qatâda la dernière heure du jour. Pour Muqâtil, il s'agit de la prière du 'asr. Ibn Kathir retient le premier sens, le plus connu : le temps dans lequel les êtres humains agissent, en bien ou en mal. At-Tabari ne limite pas non plus le mot à un seul moment. Ce serment prépare la suite : la vie de chacun est faite de temps, et c'est là que se jouent la perte ou le gain.",
+     "source": "At-Tabari (103:1) ; Tafsir al-Baghawi (103:1) ; Tafsir Ibn Kathir (103:1)."
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et nous, par quoi pouvons-nous jurer ?",
+     "texte": "Dans le Coran, Allah jure par le temps, le soleil, la nuit ou l'aube. Il jure par ce qu'Il veut de Sa création, et ces serments montrent l'importance de Ses signes. Le croyant, lui, ne jure que par Allah, car jurer par une chose, c'est lui rendre une forme de grandeur. Ibn 'Umar entendit un homme jurer par la Ka'ba. Il le corrigea et rapporta cette parole du Prophète ﷺ : « Celui qui jure par autre qu'Allah a mécru ou a associé. » Les savants expliquent qu'il s'agit en général d'une association mineure : c'est un péché grave, mais il ne fait pas sortir de l'islam, sauf si l'on vénère cette chose comme on vénère Allah.",
+     "source": "At-Tirmidhi (1535) et Abû Dawud (3251), d'après Ibn 'Umar (authentifié par Al-Albani)."
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une perte, comme dans le commerce",
+     "texte": "Le texte dit « l'homme » (al-insân), mais il parle de tout être humain, homme ou femme : l'exception du verset 3 le montre. Le mot khusr, la perte, s'emploie aussi pour le commerçant qui perd son capital. L'image est parlante : le capital de chacun est le temps de sa vie, et il diminue chaque jour. Le Prophète ﷺ a dit que beaucoup de gens sont perdants dans deux bienfaits : la santé et le temps libre. As-Sa'di précise que cette perte a des degrés : on peut tout perdre, ou seulement une partie de ce que l'on aurait pu gagner.",
+     "source": "Sahih al-Bukhari (6412), d'après Ibn 'Abbas ; Tafsir As-Sa'di (103:2)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quatre conditions qui se complètent",
+     "texte": "As-Sa'di montre comment ces quatre qualités s'enchaînent. Par la foi et les bonnes œuvres, une personne s'améliore elle-même. Par le conseil de la vérité et de la patience, elle aide les autres à s'améliorer. Le verbe tawâsaw exprime un échange : chacun conseille, et chacun accepte d'être conseillé. La patience vient en dernier, car il en faut pour tenir dans la durée. Les savants en distinguent trois formes : la patience pour obéir à Allah, la patience pour s'éloigner de ce qu'Il interdit, et la patience devant les épreuves qu'Il a décrétées.",
+     "source": "Tafsir As-Sa'di (103:3) ; Tafsir Ibn Kathir (103:3)."
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Amr ibn al-'Âs chez Musaylima le menteur",
+     "texte": "Il est rapporté que 'Amr ibn al-'Âs, avant sa conversion, rendit visite à Musaylima, qui se prétendait prophète. Celui-ci lui demanda ce que Muhammad ﷺ avait reçu récemment. 'Amr lui récita cette sourate, courte et éloquente. Musaylima réfléchit, puis affirma en avoir reçu une semblable : quelques phrases rimées et ridicules sur le daman, un petit animal à grandes oreilles. 'Amr lui répondit : « Tu sais bien que je sais que tu mens. » Ibn Kathir cite ce récit sans en donner la chaîne. Sa date pose aussi problème : 'Amr est devenu musulman vers l'an 8 de l'Hégire, alors que Musaylima ne se serait dit prophète que vers l'an 10.",
+     "source": "Tafsir Ibn Kathir (introduction de la sourate 103), qui renvoie à Al-Kharâ'itî."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

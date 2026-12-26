@@ -1,0 +1,89 @@
+{
+ "numero": 108,
+ "nom": "Al-Kawthar",
+ "sens": "L'Abondance",
+ "ordre": 15,
+ "type": "MEC",
+ "intro": {
+  "texte": "Al-Kawthar est la plus courte sourate du Coran : trois versets. Le Mushaf égyptien d'Al-Azhar (1924) la classe parmi les sourates mecquoises, au quinzième rang de l'ordre de révélation. Cet avis est rapporté d'Ibn 'Abbas, de Muqâtil et d'Al-Kalbî. La sourate répond alors aux moqueries des chefs de Quraysh.\n\nD'autres savants, comme Al-Hasan al-Basri, 'Ikrima, Mujahid et Qatâda, la disent médinoise. An-Nawawî et As-Suyûtî préfèrent cet avis, à cause d'un hadith d'Anas : le Prophète ﷺ s'assoupit un instant parmi ses compagnons, releva la tête en souriant et annonça qu'une sourate venait de lui être révélée. Il récita alors Al-Kawthar. Pour concilier les deux avis, certains ont dit qu'elle avait été révélée deux fois.\n\nUne circonstance de révélation est établie pour le verset 3. Ka'b ibn al-Ashraf, un notable de Médine, vint à La Mecque. Des Qurayshites lui demandèrent s'ils valaient mieux que cet homme « coupé » des siens, et il répondit que oui. Le verset 3 leur réplique. Il est rapporté aussi qu'il viserait Al-'Âs ibn Wâ'il, 'Uqba ibn Abî Mu'ayt ou Abû Lahab. Ibn Kathir retient un sens général : il s'adresse à toute personne qui déteste le Prophète ﷺ et son message.\n\nLa sourate console le Prophète ﷺ. Allah lui a donné un bien immense, dont un fleuve au Paradis. En retour, Il l'invite à prier et à sacrifier pour Lui seul.",
+  "sources": "Sahih Muslim (400), d'après Anas ibn Mâlik ; Al-Bazzâr, d'après Ibn 'Abbas (chaîne authentique selon Ibn Kathir ; retenu par Al-Wadi'i, As-Sahih al-Musnad min Asbab an-Nuzul) ; Tafsir Ibn Kathir (sourate 108) ; Tafsir al-Qurtubi et Al-Alûsî, Rûh al-Ma'ânî (avis sur le lieu de révélation)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "L'abondance promise, la gratitude et la fin de l'opposant"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Al-Kawthar : un fleuve ou un immense bien ?",
+     "texte": "En arabe, le mot al-kawthar évoque une très grande abondance. Pour Ibn 'Abbas, c'est tout le bien qu'Allah a donné à Son Prophète ﷺ. Pourtant, beaucoup de gens disaient qu'il s'agissait d'un fleuve du Paradis. On posa donc la question à Sa'îd ibn Jubayr, l'élève d'Ibn 'Abbas. Il répondit que ce fleuve fait partie du bien qu'Allah lui a donné. Les deux explications vont donc ensemble : le fleuve est l'un des cadeaux compris dans cette abondance. Ibn Kathir y ajoute d'autres bienfaits, comme la prophétie et le Coran.",
+     "source": "Sahih al-Bukhari (4966), Sa'îd ibn Jubayr d'après Ibn 'Abbas ; Tafsir Ibn Kathir (108:1)."
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le fleuve du Paradis et le Bassin",
+     "texte": "Le Prophète ﷺ raconte qu'il a vu ce fleuve : ses rives étaient des coupoles de perles creuses, et sa terre sentait le musc. Jibrîl lui dit : « Voici le Kawthar que ton Seigneur t'a donné. » Il ne faut pas le confondre avec le Bassin (al-Hawd), où sa communauté viendra boire au Jour du Jugement. Les deux sont liés : un autre hadith dit que deux conduits venant du Paradis se déversent dans le Bassin. Son eau est plus blanche que le lait et plus douce que le miel, ses coupes sont plus nombreuses que les étoiles, et celui qui y boit n'aura plus jamais soif.",
+     "source": "Sahih al-Bukhari (6581), d'après Anas ibn Mâlik, pour le fleuve ; Sahih Muslim (2300), d'après Abû Dharr, pour le Bassin."
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sacrifier pour Allah seul",
+     "texte": "Le verbe arabe inhar s'emploie surtout pour l'immolation des chameaux, les bêtes les plus précieuses des Arabes. Les polythéistes de La Mecque priaient et sacrifiaient aussi, mais pour leurs idoles. Le verset demande le contraire : que la prière et le sacrifice soient pour Allah seul, en remerciement du Kawthar. C'est l'explication d'Ibn 'Abbas, de Mujahid et de beaucoup d'autres, et celle que retient At-Tabari. Ibn Kathir la juge excellente. D'autres avis y voient un geste de la prière, comme poser les mains sur la poitrine ou les lever. Ibn Kathir les trouve très étranges et ne les retient pas.",
+     "source": "At-Tabari (108:2) ; Tafsir Ibn Kathir (108:2)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est vraiment « coupé » ?",
+     "texte": "Chez les Arabes, quand un homme perdait ses fils, on le disait abtar, « coupé » : son nom allait disparaître avec lui. Ibn 'Abbas raconte que Ka'b ibn al-Ashraf, un notable de Médine, vint à La Mecque. Des Qurayshites lui demandèrent ce qu'il pensait de cet homme « coupé » de son peuple, qui se croyait meilleur qu'eux, alors qu'ils servaient les pèlerins et gardaient la Ka'ba. Ka'b répondit qu'ils valaient mieux que lui. Le verset renverse l'insulte : c'est celui qui déteste le Prophète ﷺ qui est coupé de tout bien. Aujourd'hui, le nom du Prophète ﷺ est prononcé partout, et ses ennemis sont surtout connus pour l'avoir combattu.",
+     "source": "Al-Bazzâr, d'après Ibn 'Abbas (chaîne authentique selon Ibn Kathir) ; Al-Wadi'i, As-Sahih al-Musnad min Asbab an-Nuzul ; Tafsir Ibn Kathir (108:3)."
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "D'autres noms cités pour ce verset",
+     "texte": "Il est rapporté que le verset viserait un homme en particulier, mais les récits ne s'accordent pas. Pour Mujahid, Sa'îd ibn Jubayr et Qatâda, c'est Al-'Âs ibn Wâ'il ; cet avis est aussi rapporté d'Ibn 'Abbas. Ibn Ishâq raconte qu'il disait : « Laissez-le, il n'a pas de descendance ; à sa mort, on l'oubliera. » Pour Shimr ibn 'Atiyya, c'est 'Uqba ibn Abî Mu'ayt. Pour 'Atâ', c'est Abû Lahab, qui se serait réjoui de la mort d'un fils du Prophète ﷺ. Aucun de ces rapporteurs n'a assisté aux faits. Ibn Kathir ne choisit pas un seul nom : le verset concerne tous ceux qui ont eu cette attitude, ceux-là et d'autres.",
+     "source": "Tafsir Ibn Kathir (108:3) ; At-Tabari (108:3) ; Ibn Ishâq, d'après Yazîd ibn Rûmân."
+    }
+   ],
+   "noms": []
+  }
+ }
+}

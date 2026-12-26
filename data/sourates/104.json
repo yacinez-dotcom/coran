@@ -1,0 +1,118 @@
+{
+ "numero": 104,
+ "nom": "Al-Humaza",
+ "sens": "Le Calomniateur",
+ "ordre": 32,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Humaza occupe la trente-deuxième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Selon Al-Qurtubi, tous les savants la considèrent comme mecquoise. À cette époque, des chefs riches de Quraysh se moquaient du Prophète ﷺ et des croyants, souvent plus pauvres. Le Coran rapporte ailleurs leurs moqueries envers le Prophète ﷺ (21:36) et leur mépris pour les croyants modestes (6:53).\n\nIl est rapporté que la sourate vise un homme précis, mais les récits ne donnent pas le même nom. D'après Ad-Dahhâk, Ibn 'Abbas nommait Al-Akhnas ibn Sharîq. Ibn Jurayj nommait Al-Walîd ibn al-Mughîra. Pour Mujâhid, elle ne vise personne en particulier : elle concerne toute personne qui se comporte ainsi. Ce sens est le plus utile au lecteur, car l'avertissement vaut pour toutes les époques.\n\nLa sourate condamne la moquerie et la médisance. Elle décrit ensuite celui qui amasse de l'argent et le compte, comme si ses biens allaient le rendre éternel. Elle se termine par l'Enfer : un Feu réel, allumé par Allah, qui atteint les cœurs et se referme sur les coupables.",
+  "sources": "Tafsir al-Qurtubi (104:1) ; Coran (6:53 ; 21:36)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Le moqueur et l'illusion de la richesse"
+  },
+  {
+   "debut": 4,
+   "fin": 9,
+   "titre": "Le Feu qui atteint les cœurs"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mots pour toutes les moqueries",
+     "texte": "Le verset emploie deux mots proches : « humaza » et « lumaza ». Les deux parlent de ceux qui rabaissent les gens, mais les savants les distinguent de plusieurs façons.\n\nPour Ar-Rabî' ibn Anas, le premier attaque en face et le second dans le dos. Dans une version attribuée à Ibn 'Abbas, c'est l'inverse. Pour Mujâhid, le premier blesse par la main et le regard, le second par la langue.\n\nEnsemble, ces explications couvrent tout : une parole, un geste ou un simple regard peut suffire à mépriser quelqu'un.",
+     "source": "Tafsir Ibn Kathir (104:1) ; Tafsir al-Qurtubi (104:1), pour l'avis d'Ibn 'Abbas"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si ce que je dis est vrai ?",
+     "texte": "Le Prophète ﷺ demanda un jour à ses compagnons s'ils savaient ce qu'est la médisance. Puis il l'expliqua : c'est dire de ton frère ce qui lui déplairait.\n\nOn lui demanda : et si ce que je dis est vrai ? Il répondit que, si c'est vrai, c'est justement de la médisance. Si c'est faux, c'est de la calomnie.\n\nDire la vérité n'est donc pas une excuse pour salir quelqu'un. Un autre verset compare la médisance au fait de manger la chair de son frère mort (49:12).",
+     "source": "Sahih Muslim (2589), d'après Abû Hurayra ; Coran (49:12)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi compter son argent ?",
+     "texte": "Le verset ne condamne pas le fait d'être riche. Il vise celui qui fait de l'argent l'occupation de sa vie.\n\nPour As-Suddî et At-Tabari, il entasse ses biens et les compte, comme celui que décrit le verset 70:18 : il amasse et garde tout. Muhammad ibn Ka'b le décrit ainsi : le jour, son argent l'occupe tout entier ; la nuit, il dort comme un cadavre.\n\nSes journées et ses nuits passent, et il ne reste aucune place pour Allah ni pour les autres.",
+     "source": "Tafsir Ibn Kathir (104:2) ; Coran (70:18)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'argent ne protège pas de la mort",
+     "texte": "Personne ne dit qu'il vivra toujours. Mais certains vivent comme si leur fortune les mettait à l'abri de tout, même de la mort.\n\nLe Coran raconte l'histoire d'un homme qui possédait deux jardins. Fier de ses biens, il disait que son jardin ne périrait jamais (18:35). Puis sa récolte fut détruite, et il se tordait les mains de regret (18:42).",
+     "source": "Coran (18:35 ; 18:42)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Hutama » : ce qui brise",
+     "texte": "« Hutama » est l'un des noms de l'Enfer. Il vient d'un verbe qui signifie briser. Ibn Kathir explique que ce Feu porte ce nom parce qu'il brise ceux qui y sont.\n\nOn peut remarquer un lien avec le premier verset : celui qui brisait la réputation des gens est jeté dans ce qui brise.\n\nLe verbe employé ici veut dire « jeter », comme on jette une chose sans valeur. Celui qui se croyait important grâce à son argent ne l'est plus.",
+     "source": "Tafsir Ibn Kathir (104:4)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler des cœurs ?",
+     "texte": "Muhammad ibn Ka'b explique que le Feu atteint tout le corps, jusqu'au cœur.\n\nAl-Qurtubi donne la raison de cette précision. Dans ce monde, une douleur qui atteint le cœur entraîne la mort. Là-bas, les condamnés ne meurent pas. C'est l'état décrit à la sourate 87 : ni mourir, ni vivre (87:13).\n\nOn peut aussi remarquer que le mépris des gens et l'amour de l'argent se trouvaient justement dans le cœur.",
+     "source": "Tafsir Ibn Kathir (104:7) ; Tafsir al-Qurtubi (104:7)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les « colonnes étendues »",
+     "texte": "Les anciens savants ne comprennent pas tous cette expression de la même façon. Pour As-Suddî, ce sont des colonnes de feu. Pour 'Atiyya al-'Awfî, des colonnes de fer. Pour Abû Sâlih, de longues entraves. Qatâda rapportait qu'ils sont châtiés avec des colonnes dans le Feu, et At-Tabari retient cet avis.\n\nLe sens commun est clair : le Feu est fermé sur eux, et ils n'en sortent pas. La nature exacte de ces colonnes appartient au monde invisible : Allah seul la connaît.",
+     "source": "Tafsir Ibn Kathir (104:9)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

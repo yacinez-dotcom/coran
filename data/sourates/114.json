@@ -1,0 +1,109 @@
+{
+ "numero": 114,
+ "nom": "An-Nâs",
+ "sens": "Les Hommes",
+ "ordre": 21,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate An-Nâs occupe la vingt et unième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après Al-Falaq (113). Dans l'ordre de lecture du Mushaf, elle est la toute dernière sourate du Coran. Le Mushaf égyptien la classe comme mecquoise, mais les savants divergent. Ibn al-Jawzi rapporte les deux avis, tous deux transmis d'Ibn 'Abbas par des voies différentes. Ibn Kathir dit que les sourates 113 et 114 sont médinoises.\n\nCes deux sourates, « les deux protectrices », vont ensemble. L'introduction de la sourate 113 présente leur lien avec l'ensorcellement du Prophète ﷺ. Un compagnon, Abû Sa'îd al-Khudri, raconte aussi que le Prophète ﷺ demandait protection contre les djinns et le mauvais œil. Quand ces deux sourates furent révélées, il les adopta et laissa les autres formules.\n\nLes deux sourates se complètent. Al-Falaq demande protection contre des dangers extérieurs : la nuit, la sorcellerie, l'envie. An-Nâs vise un mal qui agit à l'intérieur : les mauvaises pensées que le diable souffle dans les cœurs. C'est un mal discret, qui peut toucher la foi elle-même.\n\nPour y faire face, la sourate nomme Allah de trois façons : le Seigneur des hommes, leur Roi et leur seul vrai Dieu. Ibn Kathir explique que celui qui cherche refuge doit se tourner vers Celui qui possède ces trois attributs. Le croyant apprend ainsi à ne pas lutter seul.",
+  "sources": "Ibn al-Jawzi, Zad al-Masir (sourate 114) ; Tafsir Ibn Kathir (sourates 113 et 114) ; Jami' at-Tirmidhi (2058), d'après Abû Sa'îd al-Khudri, authentifié par Al-Albani"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "La demande de refuge auprès d'Allah contre les suggestions du diable"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « le Seigneur des hommes » ?",
+     "texte": "Allah est le Seigneur de toute chose : des anges, des djinns, des animaux et des étoiles. Pourquoi la sourate ne cite-t-elle ici que les hommes ? Al-Qurtubi donne deux raisons. La première est que les hommes ont été honorés parmi les créatures : les nommer rappelle cet honneur, et rappelle aussi que même les plus grands d'entre eux ont un Seigneur. La seconde est que la sourate ordonne de chercher refuge contre le mal des hommes. En les citant, Allah rappelle qu'Il est leur Seigneur, et que c'est donc Lui qui protège contre eux. Ibn al-Jawzi rapporte les deux mêmes raisons.",
+     "source": "Tafsir al-Qurtubi (114:1) ; Ibn al-Jawzi, Zad al-Masir (sourate 114)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "2": {
+   "interet": [],
+   "noms": [
+    "al-malik"
+   ]
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui chuchote et qui se retire",
+     "texte": "Deux mots décrivent ici le diable. « Al-waswâs » est celui qui chuchote : il glisse une mauvaise idée dans le cœur, sans bruit. « Al-khannâs » est celui qui recule et se retire.\nIbn 'Abbas, le cousin du Prophète ﷺ, explique comment les deux vont ensemble : le diable se tient sur le cœur de l'homme ; quand l'homme est distrait et oublie Allah, il chuchote ; quand l'homme évoque Allah, il se retire. C'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ. Son élève Mujâhid a donné la même explication.\nLe nom même du diable montre donc sa faiblesse : se souvenir d'Allah suffit à le faire reculer.",
+     "source": "Tafsir at-Tabari et Tafsir Ibn Kathir (114:4), d'après Ibn 'Abbas (parole authentifiée par Al-Albani)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le qarîn, un djinn auprès de chaque homme",
+     "texte": "Le Prophète ﷺ a appris à ses compagnons que chacun d'eux a auprès de lui un compagnon parmi les djinns, qu'on appelle le « qarîn ». Ils lui demandèrent : « Toi aussi ? » Il répondit que oui, mais qu'Allah l'avait aidé contre lui, et que ce djinn ne lui ordonnait plus que le bien. Des savants comprennent que ce djinn est devenu musulman ; d'autres, que le Prophète ﷺ est à l'abri de son mal.\nUne autre version du hadith ajoute que chacun a aussi un compagnon parmi les anges. Le qarîn ne peut pas forcer l'homme : il ne fait que suggérer.",
+     "source": "Sahih Muslim (2814), d'après 'Abdullah ibn Mas'ud"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mauvaises pensées sont pardonnées",
+     "texte": "Il arrive à tout le monde d'avoir une mauvaise pensée sans l'avoir voulue. Est-ce un péché ? Le Prophète ﷺ a rassuré les croyants : Allah pardonne à sa communauté ce que les âmes se suggèrent à elles-mêmes, tant que la personne ne le fait pas et ne le dit pas.\nUne pensée qui passe dans le cœur, et que l'on n'accepte pas, n'est donc pas comptée contre nous. Ce qui compte est ce que l'on en fait. Le croyant n'a pas à paniquer ni à se croire mauvais : il demande refuge à Allah, comme l'enseigne cette sourate, et passe à autre chose.",
+     "source": "Sahih al-Bukhari (5269) et Sahih Muslim (127), d'après Abu Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Safiyya et les deux hommes des Ansâr",
+     "texte": "Pendant les dix derniers jours du Ramadan, le Prophète ﷺ faisait une retraite dans la mosquée. Son épouse Safiyya vint lui rendre visite, puis il se leva pour la raccompagner. Deux hommes des Ansâr, les musulmans de Médine, passèrent près d'eux. Il leur dit de ne pas se presser : c'était Safiyya bint Huyayy.\nLes deux hommes furent gênés, car ils n'auraient jamais pensé du mal de lui. Il leur expliqua que le diable circule en l'homme comme le sang, et qu'il craignait qu'il ne jette quelque chose dans leurs cœurs.\nIl leur évitait ainsi un soupçon qui aurait pu leur nuire.",
+     "source": "Sahih al-Bukhari (2035) et Sahih Muslim (2175), d'après Safiyya"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des djinns et des hommes",
+     "texte": "Ce verset se comprend de deux façons. Selon la première, il décrit ceux qui chuchotent : il y a des diables parmi les djinns et parmi les hommes. Qatâda disait de chercher refuge auprès d'Allah contre les deux. Al-Hasan al-Basri précisait que le diable des djinns souffle dans les cœurs, tandis que celui des hommes agit ouvertement. Ibn Kathir relie cette explication au verset 6:112, qui parle des diables « des hommes et des djinns ».\nSelon la seconde, retenue par At-Tabari, le verset décrit ceux qui subissent ces suggestions : le diable souffle dans le cœur des djinns comme dans celui des hommes.\nQuelle que soit la lecture choisie, le verset 6:112 rappelle qu'une mauvaise influence peut aussi venir d'une personne.",
+     "source": "Tafsir at-Tabari, Tafsir al-Qurtubi et Tafsir Ibn Kathir (114:6)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}

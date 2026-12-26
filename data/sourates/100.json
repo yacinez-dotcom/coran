@@ -1,0 +1,176 @@
+{
+ "numero": 100,
+ "nom": "Al-'Adiyat",
+ "sens": "Les Coursiers",
+ "ordre": 14,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-'Adiyat occupe la quatorzième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), qui la classe parmi les sourates mecquoises. C'est aussi ce qu'indiquent Ibn Kathir et, avant lui, Ibn Mas'ûd, Al-Hasan al-Basri, 'Ikrima et 'Atâ'. D'autres, comme Anas ibn Mâlik et Qatâda, l'ont dite médinoise ; les deux avis sont rapportés d'Ibn 'Abbas. Si elle est mecquoise, elle date des débuts de la prédication, quand les croyants étaient encore peu nombreux face à l'hostilité de Quraysh.\n\nAucun récit authentique ne donne de circonstance de révélation. Il est rapporté que le Prophète ﷺ avait envoyé des cavaliers et qu'il resta un mois sans nouvelles d'eux ; la sourate serait alors descendue. Mais la chaîne de ce récit est faible, et il suppose une révélation à Médine, car les musulmans n'envoyaient pas de troupes avant l'Hégire.\n\nLa sourate s'ouvre sur un serment par des coursiers lancés à toute vitesse. Elle décrit ensuite l'être humain : ingrat envers son Seigneur et très attaché aux biens. Elle se termine par un rappel de la Résurrection : les tombes seront vidées, les secrets des cœurs seront dévoilés, et rien n'échappera à la connaissance d'Allah.",
+  "sources": "Tafsir Ibn Kathir (sourate 100) ; Tafsir al-Qurtubi et Ash-Shawkani, Fath al-Qadir (avis sur le lieu de révélation) ; Al-Bazzar, d'après Ibn 'Abbas (récit des cavaliers, chaîne faible à cause de Hafs ibn Jumay')"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Le serment par les coursiers lancés dans l'effort"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "L'ingratitude de l'homme et son amour excessif des richesses"
+  },
+  {
+   "debut": 9,
+   "fin": 11,
+   "titre": "La Résurrection et le dévoilement des cœurs"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chevaux au combat ou chameaux du pèlerinage ?",
+     "texte": "Le texte arabe parle seulement de « ceux qui courent en haletant ». De quels animaux s'agit-il ? Pour Mujahid, 'Ikrima, 'Atâ' et Qatâda, ce sont des chevaux de combat. Pour 'Ali et Ibn Mas'ûd, ce sont les chameaux des pèlerins, entre 'Arafa, Muzdalifa et Mina. On rapporte qu'Ibn 'Abbas pensait d'abord aux chevaux. 'Ali lui fit remarquer qu'à Badr, les musulmans n'en avaient que deux, et Ibn 'Abbas se rangea à son avis. At-Tabari préfère pourtant les chevaux : selon lui, le mot dabh, ce souffle bruyant de la course, convient au cheval et non au chameau. La traduction du site suit ce sens.",
+     "source": "At-Tabari (100:1) ; Tafsir Ibn Kathir (100:1)."
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi une charge à l'aube ?",
+     "texte": "Chez les Arabes, on attaquait souvent au lever du jour, quand l'adversaire dormait encore. Les versets 2 à 5 suivent cette scène comme un film : les étincelles sous les sabots, l'assaut, la poussière, puis l'arrivée au milieu du groupe. Plus tard, à Médine, le Prophète ﷺ attendait lui aussi l'aube, mais pour une autre raison. Anas raconte qu'il n'attaquait pas de nuit : il attendait le matin et écoutait. S'il entendait l'appel à la prière, il renonçait à attaquer, car il y avait là des musulmans. L'attente servait donc à épargner des vies.",
+     "source": "Sahih al-Bukhari (610) et Sahih Muslim (382), d'après Anas ibn Mâlik."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire jam' ?",
+     "texte": "Le mot arabe jam' veut dire « rassemblement ». Son sens dépend de la réponse donnée au premier verset. S'il s'agit de chevaux de combat, c'est la troupe ennemie, au milieu de laquelle ils pénètrent. S'il s'agit des chameaux du pèlerinage, c'est Muzdalifa, un lieu proche de La Mecque. On l'appelle aussi Jam', car les pèlerins s'y rassemblent la nuit, après leur station à 'Arafa. Ibn Kathir signale encore une autre lecture possible : les montures arrivent toutes ensemble au milieu de ce lieu. Le même mot peut ainsi évoquer un champ de bataille ou un lieu d'adoration.",
+     "source": "At-Tabari (100:5) ; Tafsir Ibn Kathir (100:5)."
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Kanûd : compter les malheurs, oublier les bienfaits",
+     "texte": "Voici ce que le serment annonçait : l'homme est kanûd envers son Seigneur. La plupart des premiers exégètes, dont Ibn 'Abbas et Mujahid, expliquent ce mot par « très ingrat ». Al-Hasan al-Basri en donne un portrait resté célèbre : c'est celui qui compte ses malheurs et oublie les bienfaits de son Seigneur. Les Arabes employaient aussi ce mot pour une terre qui ne fait rien pousser. L'image est claire : elle reçoit la pluie, mais ne donne rien en retour. Le verset décrit une tendance de l'être humain, que la foi et la reconnaissance permettent de corriger.",
+     "source": "At-Tabari (100:6) ; Tafsir al-Baghawi (100:6) ; Tafsir Ibn Kathir (100:6)."
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une définition attribuée au Prophète ﷺ",
+     "texte": "Il est rapporté que le Prophète ﷺ aurait lui-même expliqué le mot kanûd : ce serait celui qui mange seul, frappe son serviteur et refuse son aide aux autres. Ce récit est cité par Ibn Abî Hâtim, d'après le compagnon Abû Umâma. Mais sa chaîne passe par Ja'far ibn az-Zubayr, un transmetteur que les spécialistes du hadith ont abandonné. Ibn Kathir la juge donc faible. At-Tabari rapporte la même explication par une autre voie, mais comme une parole d'Abû Umâma lui-même. On ne peut donc pas attribuer ces mots au Prophète ﷺ. Ils restent un bon exemple d'ingratitude : garder pour soi ce que l'on a reçu.",
+     "source": "Ibn Abî Hâtim et At-Tabari (100:6), d'après Abû Umâma ; Tafsir Ibn Kathir (100:6)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est le témoin ?",
+     "texte": "Le texte arabe dit seulement : « Et il en est témoin. » Qui est ce témoin ? Pour Qatâda et Sufyân ath-Thawrî, c'est Allah : Il voit l'ingratitude de l'homme. At-Tabari retient ce sens, et Al-Baghawi l'attribue à la plupart des exégètes. Pour Muhammad ibn Ka'b al-Qurazî, c'est l'homme lui-même : sa façon de vivre montre son ingratitude, même s'il ne la reconnaît pas. Ibn Kathir juge ce sens possible. La traduction et le résumé affichés sur ce site suivent ce second avis. Les deux idées sont vraies : Allah est témoin de tout, et nos actes parlent pour nous.",
+     "source": "At-Tabari (100:7) ; Tafsir al-Baghawi (100:7) ; Tafsir Ibn Kathir (100:7)."
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une vallée d'or ne suffit pas",
+     "texte": "Le mot arabe khayr signifie d'habitude « le bien ». Ici, il désigne la richesse, comme dans le verset sur le testament (2:180). Le Prophète ﷺ a décrit cet amour des biens par une image : si le fils d'Adam avait une vallée d'or, il en voudrait deux ; seule la terre remplira sa bouche, et Allah accepte le repentir de celui qui revient à Lui. La terre est celle de la tombe : ce désir ne s'arrête souvent qu'avec la mort. L'islam n'interdit pas de posséder des biens. Le verset vise un attachement si fort qu'il rend avare et fait oublier l'au-delà.",
+     "source": "Sahih al-Bukhari (6439) et Sahih Muslim (1048), d'après Anas ibn Mâlik ; Tafsir Ibn Kathir (100:8) ; Coran (2:180)."
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment les corps sortiront-ils des tombes ?",
+     "texte": "Les notables de La Mecque se moquaient : comment des os en poussière pourraient-ils revivre ? Le Prophète ﷺ a décrit cette scène. Allah fera descendre du ciel une eau, et les morts pousseront comme poussent les plantes. Tout le corps humain se décompose, sauf un os situé au bas de la colonne vertébrale : c'est à partir de lui que la création sera reconstituée au Jour de la Résurrection. Il s'agit donc d'une résurrection réelle des corps, et pas seulement des âmes. Celui qui n'a vécu que pour ses biens sortira de sa tombe sans eux.",
+     "source": "Sahih al-Bukhari (4935) et Sahih Muslim (2955), d'après Abû Hurayra."
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi dévoiler ce que cachent les cœurs ?",
+     "texte": "Sur terre, on ne juge les gens que sur ce que l'on voit. Une même action peut pourtant cacher deux intentions opposées : donner pour plaire à Allah, ou donner pour être admiré. Ce Jour-là, ce qui était caché dans les poitrines apparaîtra : la foi ou l'hypocrisie, la sincérité ou le désir d'être vu. Le Prophète ﷺ a dit que les actes ne valent que par les intentions, et que chacun n'aura que ce qu'il a eu l'intention de faire. Ce verset peut effrayer, mais il console aussi : un bien que personne n'a remarqué n'est jamais perdu.",
+     "source": "Sahih al-Bukhari (1) et Sahih Muslim (1907), d'après 'Umar ibn al-Khattâb."
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « ce Jour-là », si Allah sait déjà tout ?",
+     "texte": "Allah connaît parfaitement Ses serviteurs, depuis toujours et à chaque instant. Sa connaissance ne commence pas au Jour du Jugement et n'augmente pas avec le temps. Pourquoi le verset précise-t-il alors « ce Jour-là » ? Parce que c'est le jour où cette connaissance aura sa conséquence visible : chacun sera rétribué pour ses actes, apparents et cachés. As-Sa'di l'explique ainsi : le verset parle de la connaissance liée à la rétribution. Aujourd'hui, un injuste peut croire que personne ne sait. Ce Jour-là, nul ne pourra plus le croire. Al-Khabîr, le nom d'Allah présent ici, désigne Celui qui connaît le fond des choses.",
+     "source": "Tafsir As-Sa'di (100:11) ; Tafsir Ibn Kathir (100:9-11)."
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-khabir"
+   ]
+  }
+ }
+}

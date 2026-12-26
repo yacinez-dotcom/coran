@@ -1,0 +1,103 @@
+{
+ "numero": 105,
+ "nom": "Al-Fîl",
+ "sens": "L'Éléphant",
+ "ordre": 19,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Fîl est mecquoise et occupe la dix-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle descend au début de la mission, mais elle raconte un événement plus ancien, dont les habitants de La Mecque gardaient encore le souvenir : l'année de l'Éléphant.\n\nAbraha, qui gouvernait le Yémen pour les Abyssins, marcha sur La Mecque avec une armée et au moins un éléphant pour détruire la Ka'ba. Allah fit échouer son expédition. Des années plus tard, le Prophète ﷺ rappela lui-même qu'Allah avait retenu l'éléphant loin de La Mecque. Il est rapporté qu'Abraha voulait attirer les pèlerins vers une grande église bâtie à San'â', et qu'il partit en guerre après la profanation de cette église. Ces détails viennent surtout d'Ibn Ishâq.\n\nSelon l'avis le plus connu, le Prophète ﷺ est né cette année-là. Le compagnon Qays ibn Makhrama disait : « Je suis né, comme le Messager d'Allah ﷺ, l'année de l'Éléphant. » At-Tirmidhi juge ce récit bon ; d'autres spécialistes trouvent sa chaîne faible, mais une parole d'Ibn 'Abbas va dans le même sens.\n\nLa sourate rappelle à Quraysh un bienfait et lui adresse un avertissement : Celui qui a protégé la Ka'ba sans leur aide peut aussi protéger Son Messager ﷺ. Des savants, comme Al-Farrâ', relient son sens à la sourate Quraysh (106), qui parle de la sécurité et des voyages de commerce des Mecquois.",
+  "sources": "Sahih al-Bukhari (2434) et Sahih Muslim (1355), d'après Abû Hurayra (l'éléphant retenu) ; At-Tirmidhi (3619), d'après Qays ibn Makhrama ; Tafsir Ibn Kathir (sourate 105), qui cite Ibn Ishâq ; Tafsir al-Qurtubi (106:1), pour l'avis d'Al-Farrâ'"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "L'échec de l'expédition d'Abraha et l'anéantissement des gens de l'Éléphant"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "L'expédition d'Abraha dans les livres de sîra",
+     "texte": "Il est rapporté qu'Abraha fit bâtir à San'â', au Yémen, une église immense appelée Al-Qullays, pour y attirer les pèlerins. Un Arabe la profana une nuit. Furieux, Abraha marcha sur La Mecque avec une armée et un grand éléphant. En chemin, ses hommes prirent des chameaux de 'Abd al-Muttalib, le grand-père du Prophète ﷺ. Celui-ci vint les réclamer. Abraha s'étonna qu'il ne parle pas de la Ka'ba. Il répondit : « Je suis le maître des chameaux ; la Maison a un Seigneur qui la défendra. » Près de La Mecque, l'éléphant s'agenouilla et refusa d'avancer. Tourné vers une autre direction, il se levait aussitôt. Ces détails viennent d'Ibn Ishâq, sans chaîne authentique ; l'événement lui-même est certain, puisque le Coran le raconte.",
+     "source": "Ibn Ishâq, cité par Ibn Kathir (sourate 105) ; Al-Mubarakfuri, Le Nectar cacheté (chapitre sur l'expédition d'Abraha)."
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Celui qui a retenu l'éléphant »",
+     "texte": "Près de soixante ans plus tard, le Prophète ﷺ se rendait à La Mecque pour la 'umra avec ses compagnons, l'année d'Al-Hudaybiya. Au col qui descend vers la ville, sa chamelle Al-Qaswâ' s'agenouilla. Les gens crièrent pour la faire lever et dirent qu'elle s'entêtait. Il répondit : « Elle ne s'est pas entêtée, ce n'est pas dans son caractère. Celui qui a retenu l'éléphant l'a retenue. » Il ajouta qu'il accepterait toute demande de Quraysh qui respecte ce qu'Allah a rendu sacré. Puis il pressa sa chamelle, et elle se leva d'un bond. Ce voyage se termina par un traité de paix. Dans les deux cas, La Mecque fut préservée d'un combat.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân ibn al-Hakam."
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« N'as-tu pas vu ? »",
+     "texte": "Mot à mot, le verset demande : « N'as-tu pas vu ce que ton Seigneur a fait ? » Le Prophète ﷺ ne pouvait pas l'avoir vu : selon l'avis le plus connu, il est né cette année-là. En arabe, « voir » veut aussi dire « savoir avec certitude ». L'événement était si célèbre que les Arabes comptaient les années à partir de lui. Des habitants âgés de La Mecque pouvaient encore le raconter. La question ne demande donc pas une réponse : elle rappelle à tous ce que personne ne pouvait nier.",
+     "source": "At-Tabari (105:1) ; Tafsir Ibn Kathir (sourate 105)."
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Abâbîl n'est pas un nom d'oiseau",
+     "texte": "On croit souvent que les abâbîl sont une espèce d'oiseaux. En arabe, ce mot décrit leur façon d'arriver. Pour Ibn Mas'ûd, il veut dire « par groupes ». Pour Ibn 'Abbas et Ad-Dahhâk, ils se suivaient les uns après les autres. Pour Qatâda et Al-Hasan al-Basri, ils étaient très nombreux. Le Coran ne dit ni leur espèce ni leur couleur. Les premiers exégètes en ont donné des descriptions différentes, qui ne s'accordent pas. Ce que le verset met en avant, c'est le contraste : une armée avec un éléphant, vaincue par des oiseaux venus en foule.",
+     "source": "At-Tabari (105:3)."
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De vraies pierres, ou une épidémie ?",
+     "texte": "Le mot sijjîl désigne de l'argile durcie comme la pierre. Il apparaît aussi dans l'histoire du peuple de Lût (11:82), et un autre verset parle à leur sujet de « pierres d'argile » (51:33). D'anciens récits disent que la variole fut vue pour la première fois en Arabie cette année-là, et que les pierres la provoquaient. Au début du XXe siècle, Muhammad 'Abduh alla plus loin : les oiseaux pouvaient être des moustiques ou des mouches porteurs de microbes. Des savants l'ont critiqué, car rien dans le texte ne l'indique. Les exégètes anciens, comme At-Tabari et Ibn Kathir, ont compris le verset simplement : de vrais oiseaux et de vraies pierres.",
+     "source": "At-Tabari (105:4) ; Tafsir Ibn Kathir (105:4) ; Muhammad 'Abduh, Tafsir Juz' 'Amma (avis critiqué) ; Coran (11:82, 51:33)."
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Que devinrent les survivants ?",
+     "texte": "Le verset compare l'armée à des feuilles de céréales que le bétail a mâchées : il n'en reste rien d'utile. Il est rapporté que tous ne moururent pas sur le coup. D'après Ibn Ishâq, les survivants s'enfuirent et tombaient le long de la route, à chaque point d'eau. Abraha, touché lui aussi, serait mort en arrivant à San'â' ; selon 'Atâ' ibn Yasâr, il mourut avant d'y arriver. On raconte aussi que 'Aïcha vit à La Mecque le conducteur de l'éléphant et son compagnon, devenus aveugles et réduits à mendier. Ces récits varient dans leurs détails, mais ils décrivent tous une armée brisée, incapable de revenir.",
+     "source": "Tafsir Ibn Kathir (105:4-5), qui cite Ibn Ishâq et 'Atâ' ibn Yasâr."
+    }
+   ],
+   "noms": []
+  }
+ }
+}
