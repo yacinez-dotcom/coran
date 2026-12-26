@@ -1,0 +1,772 @@
+{
+ "numero": 39,
+ "nom": "Az-Zumar",
+ "sens": "Les Groupes",
+ "ordre": 59,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Az-Zumar occupe la cinquante-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Saba'. Ibn Kathir la classe comme mecquoise. Des savants pensent que quelques versets, autour du verset 53, ont été révélés à Médine.\n\nSon nom vient du mot « zumar », qui veut dire « groupes ». Ce mot est employé aux versets 71 et 73, qui décrivent les hommes conduits par groupes, les uns vers l'Enfer, les autres vers le Paradis.\n\n'Aïcha rapporte que le Prophète ﷺ ne dormait pas avant d'avoir récité la sourate Az-Zumar et la sourate Al-Isrâ'.\n\nÀ La Mecque, des hommes adorent des idoles et disent qu'elles les rapprochent d'Allah (39:3). Ils reconnaissent pourtant qu'Allah a créé les cieux et la terre (39:38). Ils cherchent à faire peur au Prophète ﷺ avec leurs idoles (39:36).\n\nUne idée revient dans la sourate : adorer Allah seul, avec sincérité (39:2 ; 39:11 ; 39:14). Elle porte aussi un verset d'espoir, où Allah demande à ceux qui ont commis des fautes de ne pas désespérer de Sa miséricorde (39:53).\n\nLa sourate commence par appeler à adorer Allah seul (1 à 4), puis elle évoque la création et la reconnaissance envers Allah (5 à 7). Elle parle de l'homme dans le malheur et de celui qui prie la nuit (8 à 10), avant de rappeler l'exigence d'un culte sincère (11 à 16). Elle décrit ceux qui suivent la meilleure parole (17 à 20), puis la pluie, les cœurs et le Coran (21 à 23). Les versets rappellent les peuples d'avant et un Coran en arabe (24 à 28), donnent l'exemple des deux esclaves (29 à 31) et opposent le mensonge et la vérité (32 à 35).\n\nAllah suffit à Son serviteur (36 à 41). La sourate parle de l'âme, du sommeil et de l'intercession, c'est-à-dire parler en faveur de quelqu'un auprès d'Allah (42 à 44). Elle décrit ceux qui n'aiment pas entendre citer Allah seul (45 à 48) et l'homme qui oublie d'où vient le bienfait (49 à 52). Elle lance un appel à ne pas désespérer (53 à 59), puis présente Allah comme le Créateur de toute chose (60 à 63) et rappelle Sa grandeur (64 à 67). Elle se termine par la Corne et le Jugement (68 à 70), et par les groupes devant les portes (71 à 75).",
+  "sources": "Tafsir Ibn Kathir (39:1 ; 39:53) ; Sunan at-Tirmidhi (3405), d'après 'Aïcha (jugé authentique par Al-Albani) ; Coran (39:1-75)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Adorer Allah seul"
+  },
+  {
+   "debut": 5,
+   "fin": 7,
+   "titre": "La création et la reconnaissance"
+  },
+  {
+   "debut": 8,
+   "fin": 10,
+   "titre": "Le malheur, l'oubli et la prière de nuit"
+  },
+  {
+   "debut": 11,
+   "fin": 16,
+   "titre": "Un culte sincère"
+  },
+  {
+   "debut": 17,
+   "fin": 20,
+   "titre": "Ceux qui suivent la meilleure parole"
+  },
+  {
+   "debut": 21,
+   "fin": 23,
+   "titre": "La pluie, les cœurs et le Coran"
+  },
+  {
+   "debut": 24,
+   "fin": 28,
+   "titre": "Les peuples d'avant et un Coran en arabe"
+  },
+  {
+   "debut": 29,
+   "fin": 31,
+   "titre": "L'exemple des deux esclaves"
+  },
+  {
+   "debut": 32,
+   "fin": 35,
+   "titre": "Le mensonge et la vérité"
+  },
+  {
+   "debut": 36,
+   "fin": 41,
+   "titre": "Allah suffit à Son serviteur"
+  },
+  {
+   "debut": 42,
+   "fin": 44,
+   "titre": "L'âme, le sommeil et l'intercession"
+  },
+  {
+   "debut": 45,
+   "fin": 48,
+   "titre": "Quand Allah est cité seul"
+  },
+  {
+   "debut": 49,
+   "fin": 52,
+   "titre": "L'homme oublie d'où vient le bienfait"
+  },
+  {
+   "debut": 53,
+   "fin": 59,
+   "titre": "Ne pas désespérer de la miséricorde d'Allah"
+  },
+  {
+   "debut": 60,
+   "fin": 63,
+   "titre": "Allah, Créateur de toute chose"
+  },
+  {
+   "debut": 64,
+   "fin": 67,
+   "titre": "La grandeur d'Allah"
+  },
+  {
+   "debut": 68,
+   "fin": 70,
+   "titre": "La Corne et le Jugement"
+  },
+  {
+   "debut": 71,
+   "fin": 75,
+   "titre": "Les groupes devant les portes"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 52,
+   "fin": 54,
+   "contexte": "Il est rapporté que ces versets furent révélés à Médine : 'Umar raconte que le verset 53 descendit après l'arrivée du Prophète ﷺ dans cette ville, et dit l'avoir envoyé par écrit à Hishâm ibn al-'Âs. Un autre récit, d'Ibn 'Abbas, relie ce verset à des polythéistes venus interroger le Prophète ﷺ.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 39) ; Tafsir Ibn Kathir (39:53)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comme les proches d'un roi",
+     "texte": "Ibn Kathir explique la croyance des polythéistes de cette époque. Ils avaient fait des statues qui, selon eux, représentaient les anges proches d'Allah. Ils les adoraient pour que ces anges parlent en leur faveur, afin d'avoir la victoire et de quoi vivre.\n\nIls imaginaient les anges auprès d'Allah comme les proches d'un roi, qui interviennent auprès de lui. Ibn Kathir répond que les anges sont des serviteurs soumis à Allah : ils ne parlent en faveur de quelqu'un qu'avec Sa permission. Il ajoute que tous les prophètes ont rejeté cette croyance.\n\nLes paroles de ces polythéistes pendant le pèlerinage sont racontées à la sourate 12 (12:106).",
+     "source": "Tafsir Ibn Kathir (39:3) ; Coran (12:106)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La nuit et le jour se suivent",
+     "texte": "Ibn Kathir explique l'image du verset : Allah fait alterner la nuit et le jour. Ils se suivent sans s'arrêter, comme si chacun poursuivait l'autre. Cette explication est rapportée d'Ibn 'Abbas, de Mujâhid, de Qatâda et d'As-Suddî. Ibn Kathir cite un verset semblable de la sourate 7 (7:54).\n\nIl explique aussi la fin du verset : malgré Sa puissance, Allah pardonne à celui qui a désobéi puis se repent.",
+     "source": "Tafsir Ibn Kathir (39:5) ; Coran (7:54)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-ghaffar"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que sont les trois ténèbres ?",
+     "texte": "Ibn 'Abbas, Mujâhid, Qatâda et d'autres savants anciens expliquent cette expression : le ventre de la mère, l'utérus, et le placenta qui protège l'enfant.\n\nLes étapes de la formation de l'enfant sont expliquées à la sourate 80 (80:19). Les huit bêtes du verset, quatre couples, sont présentées à la sourate 6 (6:143).",
+     "source": "Tafsir Ibn Kathir (39:6) ; Coran (6:143 ; 80:19)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'Allah aime pour Ses serviteurs",
+     "texte": "Ibn Kathir explique qu'Allah n'a besoin de personne. Il n'aime pas que Ses serviteurs refusent de croire, et Il ne leur ordonne pas cela. Il aime qu'ils soient reconnaissants, et Il leur donne alors davantage.\n\nLe hadith sur Allah, qui n'a besoin d'aucune créature, est présenté à la sourate 35 (35:15). La responsabilité de chacun est expliquée dans la même sourate (35:18).",
+     "source": "Tafsir Ibn Kathir (39:7) ; Coran (35:15 ; 35:18)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghani",
+    "ar-rida",
+    "al-alim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À quelles heures de la nuit ?",
+     "texte": "Le mot « qânit » décrit la personne dont parle le verset. Ibn Mas'ûd l'explique : celui qui obéit à Allah et à Son messager. D'autres y voient l'humilité dans la prière.\n\nLes savants anciens ont plusieurs avis sur les heures citées. Pour Ibn 'Abbas et As-Suddî, c'est le milieu de la nuit. Pour Qatâda, c'est le début, le milieu et la fin de la nuit.",
+     "source": "Tafsir Ibn Kathir (39:9)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entre la crainte et l'espoir",
+     "texte": "Le Prophète ﷺ rendit visite à un jeune homme qui allait mourir. Il lui demanda comment il se sentait. Le jeune homme répondit qu'il espérait en Allah et qu'il craignait pour ses péchés.\n\nLe Prophète ﷺ dit que, si ces deux sentiments sont réunis dans le cœur d'un serviteur à un tel moment, Allah lui donne ce qu'il espère et le protège de ce qu'il craint. Ibn Kathir cite ce hadith et ajoute que, à l'approche de la mort, l'espoir doit être le plus fort.",
+     "source": "Tafsir Ibn Kathir (39:9) ; Sunan at-Tirmidhi (983), d'après Anas (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense sans mesure",
+     "texte": "Al-Awzâ'î, un savant ancien, explique la fin du verset : la récompense de ceux qui patientent n'est ni pesée ni mesurée. As-Suddî précise qu'il s'agit de la récompense au Paradis.\n\nLe verset rappelle aussi que la terre d'Allah est vaste. 'Atâ' l'explique ainsi : si l'on vous appelle à désobéir à Allah, partez. Selon Ibn Kathir, 'Atâ' citait alors un verset sur l'émigration (4:97).",
+     "source": "Tafsir Ibn Kathir (39:10) ; Coran (4:97)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le premier de sa communauté",
+     "texte": "Le verset parle du « premier » à se soumettre à Allah. D'autres prophètes sont pourtant venus avant le Prophète ﷺ. As-Suddî explique qu'il s'agit du premier de sa communauté.\n\nCette expression et le lien entre tous les prophètes sont expliqués à la sourate 6 (6:163).",
+     "source": "Tafsir Ibn Kathir (39:12) ; Coran (6:163)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une séparation",
+     "texte": "Le début du verset ressemble à une permission d'adorer ce que l'on veut. Le Résumé de l'Exégèse précise que c'est une menace, pas une autorisation.\n\nQue veut dire « perdre sa famille » ? Ibn Kathir explique que ces hommes seront séparés de leurs proches et ne les retrouveront plus, que ces proches soient au Paradis ou non. Le verset parle de ceux qui ont adoré d'autres qu'Allah et ont refusé Son message.",
+     "source": "Tafsir Ibn Kathir (39:15) ; Résumé de l'Exégèse (39:15)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Trois hommes loin des idoles",
+     "texte": "Il est rapporté que ce verset fut révélé à propos de trois hommes : Zayd ibn 'Amr ibn Nufayl, Abû Dharr et Salmân al-Fârisî. Cet avis vient de Zayd ibn Aslam, un savant ancien.\n\nPour Ibn Kathir, le verset ne se limite pas à eux. Il concerne aussi tous ceux qui se sont éloignés des idoles et sont revenus vers Allah. La bonne nouvelle est pour eux tous, dans ce monde et dans l'au-delà.",
+     "source": "Tafsir Ibn Kathir (39:17)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Écouter, comprendre, agir",
+     "texte": "Ibn Kathir explique que ces personnes ne font pas qu'entendre : elles comprennent la parole et la mettent en pratique. Il rapproche ce verset de l'ordre donné au prophète Mûsâ (Moïse) à propos de la Torah : dire à son peuple d'en suivre le meilleur (7:145).\n\nPour lui, les gens « doués de raison », à la fin du verset, sont ceux qui ont une raison saine et une nature droite.",
+     "source": "Tafsir Ibn Kathir (39:18) ; Coran (7:145)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des demeures les unes au-dessus des autres",
+     "texte": "Le mot « ghuraf » désigne des demeures élevées. Ibn Kathir explique qu'elles sont bâties sur plusieurs niveaux, et que des rivières coulent en dessous, là où leurs habitants le veulent. Il rappelle que c'est une promesse d'Allah, et qu'Il tient Ses promesses.\n\nLe hadith qui compare ces demeures à une étoile vue à l'horizon est présenté à la sourate 17 (17:21).",
+     "source": "Tafsir Ibn Kathir (39:20) ; Coran (17:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une image de la vie",
+     "texte": "Ibn Kathir voit dans ces plantes une image de la vie de ce monde. Elle est d'abord verte et belle, puis elle vieillit et se termine. Pour lui, l'homme heureux est celui dont la fin est bonne.\n\nIl cite une image semblable dans la sourate 18, celle d'une végétation que la pluie fait pousser et que le vent disperse ensuite (18:45).",
+     "source": "Tafsir Ibn Kathir (39:21) ; Coran (18:45)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un livre qui se ressemble et se répète",
+     "texte": "Le verset décrit le Coran avec deux mots. « Mutashâbih » veut dire que ses parties se ressemblent. « Mathânî » veut dire répété. Ad-Dahhâk explique que les paroles y sont répétées pour que les gens comprennent. Ibn Zayd donne un exemple : les récits des prophètes Mûsâ (Moïse), Sâlih et Hûd reviennent à plusieurs endroits.\n\nUn autre avis est rapporté de Sufyân ibn 'Uyayna : « mathânî » désigne les passages qui vont par deux, comme ceux qui parlent des croyants puis des mécréants, ou du Paradis puis de l'Enfer.\n\nLes « sept versets répétés » sont expliqués à la sourate 15 (15:87).",
+     "source": "Tafsir Ibn Kathir (39:23) ; Coran (15:87)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Écouter comme les compagnons",
+     "texte": "Ibn Kathir décrit ceux qui craignent Allah : les avertissements du Coran les font frissonner, puis l'espoir de Sa miséricorde les apaise.\n\nIl explique que les compagnons vivaient cela en écoutant le Prophète ﷺ. Ils restaient calmes et respectueux, sans crier et sans faire semblant. Qatâda dit que leur peau frissonne, que leurs yeux pleurent et que leurs cœurs s'apaisent.",
+     "source": "Tafsir Ibn Kathir (39:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-kalam",
+    "al-hidayah"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une question sans réponse écrite",
+     "texte": "Dans le texte arabe, le verset pose une question sur une seule personne : celle qui subit le châtiment. L'autre personne, celle qui est en sécurité, n'est pas citée. Ibn Kathir explique que c'est une façon de parler connue des Arabes : une partie suffit pour comprendre l'ensemble.\n\nLa réponse est claire : ces deux personnes ne sont pas égales. Ibn Kathir cite un autre verset qui nomme les deux côtés (41:40).",
+     "source": "Tafsir Ibn Kathir (39:24) ; Coran (41:40)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un texte sans détour",
+     "texte": "Le mot « 'iwaj » désigne ce qui est tordu ou dévié. Ibn Kathir explique que le Coran n'a ni déviation ni confusion : il est en arabe clair, et il apporte une explication et une preuve.\n\nIl explique aussi le but cité à la fin du verset : prendre au sérieux les avertissements du Coran, et agir pour recevoir ce qu'il promet.",
+     "source": "Tafsir Ibn Kathir (39:28)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Plusieurs maîtres, ou un seul",
+     "texte": "Le mot « mutashâkisûn » décrit des associés qui se disputent. Le mot « salam » décrit ici un homme qui dépend d'un seul maître, sans partage.\n\nIbn 'Abbas et Mujâhid disent que cet exemple parle du polythéiste et de celui qui adore Allah seul. L'image parlait aux Mecquois de cette époque, car l'esclavage existait dans leur société.",
+     "source": "Tafsir Ibn Kathir (39:29)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset récité par Abû Bakr",
+     "texte": "Ce verset annonce au Prophète ﷺ qu'il mourra, comme tous les hommes. Des années plus tard, le jour de sa mort, des compagnons bouleversés n'arrivaient pas à y croire. Abû Bakr récita ce verset, avec un verset de la sourate 3 (3:144).\n\nCe jour est raconté dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (39:30) ; Sahih al-Bukhari (3667-3668), d'après 'Aïcha ; Coran (3:144)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La question d'Az-Zubayr",
+     "texte": "Quand ce verset fut révélé, le compagnon Az-Zubayr demanda au Prophète ﷺ si les disputes de ce monde allaient reprendre dans l'au-delà. Il répondit que oui. Az-Zubayr dit alors que l'affaire était grave.\n\nPour certains savants, le verset parle des croyants et des mécréants. Ibn Kathir retient un sens général : il concerne toutes les disputes, comme celle de l'opprimé et de son oppresseur, citée par Ibn 'Abbas. Allah jugera avec justice.",
+     "source": "Tafsir Ibn Kathir (39:31) ; Sunan at-Tirmidhi (3236), d'après Az-Zubayr (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui apporte la vérité, et qui y croit ?",
+     "texte": "Les savants anciens ont plusieurs avis. Pour Mujâhid et Qatâda, celui qui apporte la vérité est le Prophète ﷺ. Pour As-Suddî, c'est l'ange Jibrîl (Gabriel), et le Prophète ﷺ est celui qui y croit. Pour Ibn Zayd, le Prophète ﷺ apporte la vérité, et les musulmans y croient.\n\nUn autre avis rapporté de Mujâhid parle de tous les croyants qui suivent le Coran. Ibn Kathir explique que cet avis inclut tous les croyants, et que le Prophète ﷺ est le premier concerné : il a apporté la vérité et il y a cru.",
+     "source": "Tafsir Ibn Kathir (39:33)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils veulent lui faire peur",
+     "texte": "Ibn Kathir explique que des polythéistes menaçaient le Prophète ﷺ avec leurs idoles. Le verset répond qu'Allah suffit à celui qui L'adore et compte sur Lui.\n\nIl cite un hadith où le Prophète ﷺ parle d'un homme heureux : celui qui a été guidé vers l'islam, qui a de quoi vivre et qui s'en contente.",
+     "source": "Tafsir Ibn Kathir (39:36) ; Sunan at-Tirmidhi (2349), d'après Fadâla ibn 'Ubayd (jugé authentique par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hidayah"
+   ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même réponse que Hûd",
+     "texte": "Ibn Kathir explique que ces polythéistes reconnaissaient qu'Allah est le Créateur. Pourtant, ils adoraient des idoles qui ne peuvent ni aider ni nuire.\n\nIl rapproche la réponse du Prophète ﷺ de celle du prophète Hûd. Le peuple de Hûd disait que ses divinités avaient fait du mal à son prophète. Hûd répondit qu'il comptait sur Allah (11:54-56).\n\nCette scène est expliquée à la sourate 11 (11:56). L'enseignement du Prophète ﷺ à Ibn 'Abbas sur ce sujet est présenté à la sourate 10 (10:107).",
+     "source": "Tafsir Ibn Kathir (39:38) ; Coran (10:107 ; 11:54-56)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole avant de dormir",
+     "texte": "Ibn Kathir cite un hadith pour expliquer ce verset. Le Prophète ﷺ a enseigné une invocation à dire en se couchant. On demande à Allah de faire miséricorde à son âme s'Il la garde, et de la protéger, comme Il protège les hommes pieux, s'Il la renvoie. Cette invocation reprend l'idée du verset.\n\nLe sommeil, appelé « petite mort », est expliqué à la sourate 6 (6:60).",
+     "source": "Tafsir Ibn Kathir (39:42) ; Sahih al-Bukhari (6320) et Sahih Muslim (2714), d'après Abû Hurayra ; Coran (6:60)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des cœurs qui se ferment",
+     "texte": "Le verbe « ishma'azzat » décrit la réaction des cœurs de ces polythéistes. Mujâhid l'explique par « se contracter ». As-Suddî parle d'un rejet. Qatâda y voit le refus de croire et l'orgueil.\n\nIbn Kathir explique que ces hommes refusaient de suivre la parole « il n'y a de divinité qu'Allah ». Il cite un verset de la sourate 37 qui décrit le même orgueil (37:35).",
+     "source": "Tafsir Ibn Kathir (39:45) ; Coran (37:35)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des mots repris dans la prière de nuit",
+     "texte": "'Aïcha raconte que le Prophète ﷺ commençait sa prière de nuit par une invocation. Il y appelait Allah Seigneur des anges Jibrîl (Gabriel), Mîkâ'îl (Michel) et Isrâfîl. Il reprenait ensuite les mots de ce verset. Puis il demandait à Allah de le guider vers la vérité, là où les gens sont en désaccord.\n\nIbn Kathir cite ce hadith à propos de ce verset.",
+     "source": "Tafsir Ibn Kathir (39:46) ; Sahih Muslim (770), d'après 'Aïcha"
+    }
+   ],
+   "noms": [
+    "al-aalim"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un cadeau, ou une épreuve ?",
+     "texte": "Ibn Kathir explique la parole de cet homme. Il pense avoir reçu ce bienfait parce qu'il le mérite : pour lui, c'est la preuve qu'il a une place particulière auprès d'Allah. Qatâda la comprend de façon proche : cet homme croit qu'il y a un bien en lui.\n\nLe verset répond par le mot « fitna », qui veut dire ici une épreuve. Ibn Kathir précise que le bienfait montre si l'homme obéit ou désobéit, alors qu'Allah le sait déjà.\n\nQârûn a dit une parole semblable, expliquée à la sourate 28 (28:78).",
+     "source": "Tafsir Ibn Kathir (39:49) ; Coran (28:78)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une question sur le passé",
+     "texte": "Ibn 'Abbas raconte que des polythéistes avaient commis de nombreuses fautes graves : des meurtres et des adultères. Ils vinrent dire au Prophète ﷺ que son message était bon, et lui demandèrent si leurs actes passés pouvaient être effacés. Ce verset fut révélé, ainsi qu'un passage de la sourate 25 (25:68).\n\nIbn Kathir explique que ce pardon de tous les péchés est lié au repentir. Il ajoute que personne ne doit désespérer de la miséricorde d'Allah. Ibn Mas'ûd disait que ce verset est celui qui donne le plus d'espoir.",
+     "source": "Sahih al-Bukhari (4810) et Sahih Muslim (122), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (39:53) ; Coran (25:68)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'homme qui avait tué cent personnes",
+     "texte": "Le Prophète ﷺ a raconté l'histoire d'un homme des fils d'Israël qui avait tué quatre-vingt-dix-neuf personnes. Il demanda à un moine s'il pouvait se repentir. Le moine répondit non, et l'homme le tua aussi. Il continua à chercher une réponse. On lui conseilla d'aller vers un village où vivaient des gens de bien. Il mourut en chemin.\n\nLes anges de la miséricorde et ceux du châtiment se disputèrent à son sujet. On mesura la distance : il était plus proche du village des gens de bien, et il fut pardonné. Ibn Kathir cite ce récit à propos du verset.",
+     "source": "Sahih al-Bukhari (3470) et Sahih Muslim (2766), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (39:53)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La gratitude et le regret",
+     "texte": "Le Prophète ﷺ a dit que celui qui entre au Paradis voit la place qu'il aurait eue en Enfer s'il avait mal agi : il en est encore plus reconnaissant. Celui qui entre en Enfer voit la place qu'il aurait eue au Paradis s'il avait bien agi, et il le regrette.\n\nIbn Kathir explique que le verset parle du regret de celui qui a refusé de se repentir et s'est moqué de la foi.",
+     "source": "Sahih al-Bukhari (6569), d'après Abû Hurayra ; Tafsir Ibn Kathir (39:56)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah sait déjà ce qu'ils diront",
+     "texte": "Ibn 'Abbas explique qu'Allah annonce dans ces versets ce que ces hommes diront, avant qu'ils ne le disent. Il rappelle un autre verset : s'ils revenaient sur terre, ils referaient la même chose (6:28).\n\nCe souhait de revenir est expliqué à la sourate 6 (6:28).",
+     "source": "Tafsir Ibn Kathir (39:58) ; Coran (6:28)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire un visage assombri ?",
+     "texte": "Le verset parle de visages assombris au Jour de la résurrection. Le Résumé de l'Exégèse explique que c'est le signe du sort qui attend ces hommes. Le verset ne parle pas de la couleur de peau.\n\nIbn Kathir précise leur mensonge : ils ont dit qu'Allah a un associé ou un enfant. Il explique aussi le mot « orgueilleux », à la fin du verset : ils ont refusé de se soumettre à la vérité.",
+     "source": "Tafsir Ibn Kathir (39:60) ; Résumé de l'Exégèse (39:60)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [],
+   "noms": [
+    "al-khaliq",
+    "al-wakil"
+   ]
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des clés ou des trésors ?",
+     "texte": "Les savants anciens expliquent le mot « maqâlîd » de deux façons. Pour Mujâhid, Qatâda et Ibn Zayd, ce sont les clés. Mujâhid dit que le mot vient du persan. Pour As-Suddî, ce sont les trésors des cieux et de la terre.\n\nIbn Kathir explique que les deux avis mènent au même sens : toutes les affaires sont dans la main d'Allah.",
+     "source": "Tafsir Ibn Kathir (39:63)"
+    }
+   ],
+   "noms": []
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une proposition refusée",
+     "texte": "Il est rapporté que des polythéistes proposèrent au Prophète ﷺ d'adorer leurs divinités. En échange, ils adoreraient Allah avec lui. Ce verset aurait été révélé pour leur répondre. Ce récit est attribué à Ibn 'Abbas.\n\nUn récit proche est présenté à la sourate 109 (109:1).",
+     "source": "Tafsir Ibn Kathir (39:64) ; Coran (109:1)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un avertissement, pas un reproche",
+     "texte": "Ce verset ne dit pas que le Prophète ﷺ ou les prophètes d'avant ont associé quelqu'un à Allah. Il emploie une phrase avec « si » pour montrer la gravité de cette faute.\n\nIbn Kathir rapproche ce passage d'un verset de la sourate 6, où cette façon de parler est expliquée (6:88).",
+     "source": "Tafsir Ibn Kathir (39:64) ; Coran (6:88)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Où sont les rois de la terre ?",
+     "texte": "Le Prophète ﷺ a dit qu'Allah saisira la terre et pliera le ciel de Sa main droite, puis dira qu'Il est le Roi, et demandera où sont les rois de la terre.\n\nIbn Kathir explique comment les anciens recevaient ces textes : ils y croyaient comme ils sont venus, sans demander comment et sans en changer le sens.\n\nIl cite Ibn 'Abbas : ceux qui n'ont pas mesuré la grandeur d'Allah sont ceux qui ne croyaient pas à Son pouvoir sur eux. Celui qui croit qu'Allah est capable de toute chose L'a estimé comme il se doit.",
+     "source": "Tafsir Ibn Kathir (39:67) ; Sahih al-Bukhari (4812) et Sahih Muslim (2787), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-yadayn"
+   ]
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sera épargné ?",
+     "texte": "Le verset dit que certains seront épargnés au premier souffle, mais il ne dit pas qui. Ibn Kathir cite un hadith qui parle des martyrs. Il signale qu'un des hommes qui l'ont transmis est inconnu. On ne peut donc pas l'affirmer.\n\nCe qui se passe entre les deux souffles est expliqué à la sourate 36 (36:51). La Corne est présentée à la sourate 6 (6:73).",
+     "source": "Tafsir Ibn Kathir (39:68) ; Coran (6:73 ; 36:51)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le registre et les témoins",
+     "texte": "Qatâda explique que le registre cité dans ce verset est celui des actes. Ibn 'Abbas dit que les prophètes témoigneront qu'ils ont transmis le message à leurs peuples.\n\nQui sont les autres témoins ? Pour Ibn Kathir, ce sont les anges qui ont noté les actes, bons et mauvais. Le Résumé de l'Exégèse parle de la communauté du Prophète ﷺ.\n\nIbn Kathir cite un autre verset sur la justice de ce Jour : Allah ne lèse personne, et Il multiplie la bonne action (4:40).",
+     "source": "Tafsir Ibn Kathir (39:69) ; Résumé de l'Exégèse (39:69) ; Coran (4:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "an-nur",
+    "al-adl"
+   ]
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun avec ceux qui lui ressemblent",
+     "texte": "Le mot « zumar », qui donne son nom à la sourate, veut dire des groupes qui se suivent. Ibn Kathir explique que chacun sera avec ceux qui lui ressemblent : les prophètes avec les prophètes, les martyrs avec les martyrs, les savants avec les savants.\n\nLe Prophète ﷺ a dit que le premier groupe à entrer au Paradis brillera comme la pleine lune, et que ceux qui suivront brilleront comme l'étoile la plus lumineuse. Il n'y aura entre eux ni désaccord ni haine.",
+     "source": "Tafsir Ibn Kathir (39:73) ; Sahih al-Bukhari (3246) et Sahih Muslim (2834), d'après Abû Hurayra"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les huit portes du Paradis",
+     "texte": "Le verset parle des portes du Paradis, sans dire combien il y en a. Le Prophète ﷺ a dit qu'il y en a huit. L'une d'elles s'appelle Ar-Rayyân : seuls ceux qui jeûnaient y entreront.\n\nD'autres portes, et la question d'Abû Bakr à leur sujet, sont présentées à la sourate 92 (92:17).",
+     "source": "Sahih al-Bukhari (3257), d'après Sahl ibn Sa'd ; Tafsir Ibn Kathir (39:73) ; Coran (92:17)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La louange, au début et à la fin",
+     "texte": "Le verset ne dit pas qui prononce la louange. Ibn Kathir explique que c'est toute la création : elle loue Allah pour la justice de Son jugement.\n\nQatâda remarque que la création commence par la louange, dans le premier verset de la sourate 6 (6:1), et que ce verset la termine aussi par la louange.",
+     "source": "Tafsir Ibn Kathir (39:75) ; Coran (6:1)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "54": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "71": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
