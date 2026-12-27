@@ -1,0 +1,843 @@
+{
+ "numero": 43,
+ "nom": "Az-Zukhruf",
+ "sens": "Les ornements",
+ "ordre": 63,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Az-Zukhruf occupe la soixante-troisième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ash-Shûrâ. Al-Qurtubi dit que les savants la classent comme mecquoise. Muqâtil met à part un seul verset, qu'il dit révélé à Médine (43:45).\n\nLe mot « zukhruf » désigne des ornements, comme des objets en or. Il se trouve au verset 35. Ce passage dit que l'or et l'argent de ce monde ne durent pas.\n\nÀ La Mecque, des gens disent suivre la religion de leurs ancêtres (43:22). Ils demandent pourquoi le Coran n'a pas été révélé à un homme puissant de La Mecque ou de Taïf (43:31). Ils disent aussi que les anges sont des filles d'Allah, et la sourate répond à cette croyance (43:15-19). La sourate cite trois prophètes : Ibrâhîm (Abraham), qui refuse les idoles de son peuple ; Mûsâ (Moïse), que Pharaon méprise ; 'Îsâ (Jésus), serviteur d'Allah.\n\nLe texte s'ouvre sur un Livre en arabe et rappelle les peuples anciens qui se moquaient des messagers (1 à 8). Il présente ensuite Celui qui a créé la terre et les montures (9 à 14), avant de répondre à ceux qui prennent les anges pour des filles (15 à 19). Il critique le fait de suivre ses ancêtres sans réfléchir (20 à 25). Ibrâhîm, lui, refuse les idoles de son peuple (26 à 28).\n\nLa sourate répond ensuite à la question sur la richesse du messager (29 à 32) et rappelle que l'or et l'argent ne durent pas (33 à 35). Celui qui s'écarte du rappel reçoit un démon pour compagnon (36 à 39), tandis que le Prophète ﷺ est invité à s'attacher à la révélation (40 à 45).\n\nVient le récit de Mûsâ devant Pharaon (46 à 50), où Pharaon se vante de son royaume (51 à 56). 'Îsâ est donné en exemple (57 à 60) et appelle à adorer Allah (61 à 66).\n\nLa fin décrit les amis réunis au Paradis (67 à 73) et le sort de ceux qui n'aimaient pas la vérité (74 à 80). Elle affirme qu'Allah n'a pas d'enfant (81 à 85) et demande qui pourra intercéder, c'est-à-dire demander le pardon d'Allah pour quelqu'un d'autre (86 à 89).",
+  "sources": "Tafsir al-Qurtubi (43:1) ; Tafsir al-Marâghî (introduction de la sourate 43) ; note de la traduction (43:35) ; Coran (43:1-89)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "Un Livre en arabe et des peuples qui se moquaient"
+  },
+  {
+   "debut": 9,
+   "fin": 14,
+   "titre": "Celui qui a créé la terre et les montures"
+  },
+  {
+   "debut": 15,
+   "fin": 19,
+   "titre": "Des anges pris pour des filles"
+  },
+  {
+   "debut": 20,
+   "fin": 25,
+   "titre": "Suivre ses ancêtres sans réfléchir"
+  },
+  {
+   "debut": 26,
+   "fin": 28,
+   "titre": "Ibrâhîm refuse les idoles"
+  },
+  {
+   "debut": 29,
+   "fin": 32,
+   "titre": "Pourquoi lui et pas un homme riche ?"
+  },
+  {
+   "debut": 33,
+   "fin": 35,
+   "titre": "L'or et l'argent ne durent pas"
+  },
+  {
+   "debut": 36,
+   "fin": 39,
+   "titre": "Un démon pour compagnon"
+  },
+  {
+   "debut": 40,
+   "fin": 45,
+   "titre": "S'attacher à la révélation"
+  },
+  {
+   "debut": 46,
+   "fin": 50,
+   "titre": "Mûsâ devant Pharaon"
+  },
+  {
+   "debut": 51,
+   "fin": 56,
+   "titre": "Pharaon se vante de son royaume"
+  },
+  {
+   "debut": 57,
+   "fin": 60,
+   "titre": "'Îsâ donné en exemple"
+  },
+  {
+   "debut": 61,
+   "fin": 66,
+   "titre": "'Îsâ appelle à adorer Allah"
+  },
+  {
+   "debut": 67,
+   "fin": 73,
+   "titre": "Les amis réunis au Paradis"
+  },
+  {
+   "debut": 74,
+   "fin": 80,
+   "titre": "Ceux qui n'aimaient pas la vérité"
+  },
+  {
+   "debut": 81,
+   "fin": 85,
+   "titre": "Allah n'a pas d'enfant"
+  },
+  {
+   "debut": 86,
+   "fin": 89,
+   "titre": "Qui pourra intercéder ?"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 45,
+   "fin": 45,
+   "contexte": "Il est rapporté de Muqâtil que ce verset fut révélé à Médine. Al-Qurtubi dit pourtant que les savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (43:1) ; Tafsir al-Marâghî (introduction de la sourate 43)"
+  }
+ ],
+ "versets": {
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La Mère du Livre",
+     "texte": "L'expression arabe « Umm al-Kitâb » veut dire la Mère du Livre. Ibn 'Abbas et Mujâhid expliquent qu'elle désigne la Table gardée. La Table gardée est expliquée à la sourate 85 (85:22).\n\nLe verset décrit le Coran avec deux mots. Le premier, « 'aliyy », veut dire élevé : pour Qatâda, le Coran a un rang noble. Le second, « hakîm », veut dire ici qu'il ne contient ni confusion ni erreur.",
+     "source": "Tafsir Ibn Kathir (43:4) ; Coran (85:22)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un rappel qui n'a pas été retiré",
+     "texte": "Qatâda explique que si le Coran avait été retiré quand les premiers l'ont rejeté, ces gens auraient péri. Allah, par Sa miséricorde, a continué à les appeler pendant une vingtaine d'années. Ibn Kathir trouve cette explication très belle.\n\nIl cite aussi l'avis d'Ibn 'Abbas et de Mujâhid : ces gens pensaient-ils qu'Allah les laisserait sans les punir, alors qu'ils n'obéissaient pas ?",
+     "source": "Tafsir Ibn Kathir (43:5)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'exemple des anciens",
+     "texte": "Le verset parle de l'exemple (« mathal ») des premiers peuples. Ibn Kathir rapporte trois explications. Pour Mujâhid, c'est leur manière d'agir. Pour Qatâda, c'est leur châtiment. Pour d'autres, c'est la leçon qu'ils laissent à ceux qui viennent après eux.\n\nIbn Kathir rapproche ce dernier sens d'un autre verset de cette sourate, qui parle de Pharaon et de son peuple (43:56).",
+     "source": "Tafsir Ibn Kathir (43:8) ; Coran (43:56)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils savaient qui a créé la terre",
+     "texte": "Ibn Kathir explique que ces polythéistes reconnaissaient qu'Allah seul a créé les cieux et la terre. Pourtant, ils adoraient aussi des idoles. Cette contradiction est aussi expliquée à la sourate 27 (27:60).",
+     "source": "Tafsir Ibn Kathir (43:9) ; Coran (27:60)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que dire sur une monture ?",
+     "texte": "Le mot « muqrinîn » veut dire ici « capables de maîtriser ». C'est l'explication d'Ibn 'Abbas et de Qatâda. Sans l'aide d'Allah, l'homme ne pourrait pas dominer ces bêtes.\n\nLe verset enseigne une parole à dire une fois installé sur sa monture. Le Prophète ﷺ la récitait en partant en voyage, comme cela est présenté à la sourate 11 (11:41).",
+     "source": "Tafsir Ibn Kathir (43:13) ; Coran (11:41)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le Prophète ﷺ a ri",
+     "texte": "'Ali monta un jour sur une bête et récita les paroles de ces versets. Il loua Allah, puis Lui demanda pardon. Ensuite, il rit. On lui demanda pourquoi.\n\nIl répondit qu'il avait vu le Prophète ﷺ faire la même chose, puis rire. Le Prophète ﷺ lui avait expliqué qu'Allah S'étonne de Son serviteur quand il Lui demande pardon, en sachant que Lui seul pardonne les péchés.\n\nIbn Kathir explique que ce verset fait penser à un autre voyage, le retour vers Allah après la mort.",
+     "source": "Tafsir Ibn Kathir (43:14) ; Sunan Abî Dâwûd (2602) et Sunan at-Tirmidhi (3446), d'après 'Ali (jugé authentique par At-Tirmidhi)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ajab"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une part donnée à Allah",
+     "texte": "Le mot « juz' » veut dire une part. La note de la traduction indique que, pour la majorité des exégètes, le verset parle des anges, que ces hommes appelaient « filles d'Allah ».\n\nIbn Kathir rapproche aussi ce verset d'une autre coutume : des polythéistes partageaient leurs bêtes et leurs récoltes entre Allah et leurs idoles. Ce partage est expliqué à la sourate 6 (6:136).",
+     "source": "Tafsir Ibn Kathir (43:15) ; note de la traduction (43:15) ; Coran (6:136)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ et les filles",
+     "texte": "Le verset décrit des hommes qui avaient honte à la naissance d'une fille. Le Prophète ﷺ a enseigné le contraire. Il a dit que celui qui prend soin de deux filles jusqu'à ce qu'elles soient grandes sera tout près de lui le Jour de la résurrection. En disant cela, il a joint ses doigts.\n\nLe mépris de ces hommes pour les filles est expliqué à la sourate 53 (53:21).",
+     "source": "Sahih Muslim (2631), d'après Anas ; Coran (53:21)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Al-Qurtubi rapporte deux explications. Pour Ibn 'Abbas, celles qui grandissent parmi les parures sont les femmes. Pour Ad-Dahhâk et Ibn Zayd, il s'agit des idoles : elles étaient faites d'or et d'argent, ornées de bijoux, et elles ne parlent pas.\n\nCe passage répond à des hommes qui méprisaient les filles et disaient pourtant qu'Allah en avait. C'est ce mépris que le Coran condamne (16:58-59).",
+     "source": "Tafsir al-Qurtubi (43:18) ; Coran (16:58-59)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une excuse sans preuve",
+     "texte": "Ibn Kathir explique que ces hommes adoraient des idoles qui représentaient des anges. Ils disaient que, si Allah ne le voulait pas, Il les en aurait empêchés.\n\nIbn Kathir répond qu'Allah a envoyé des messagers et des Livres pour demander de n'adorer que Lui (16:36). Cette excuse est aussi expliquée à la sourate 6 (6:148).",
+     "source": "Tafsir Ibn Kathir (43:20) ; Coran (6:148 ; 16:36)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui a plusieurs sens",
+     "texte": "Le mot « umma » désigne souvent une communauté. Ibn Kathir explique qu'il veut dire ici une religion, comme dans un verset de la sourate 21 (21:92).\n\nCes hommes n'avaient pas de preuve pour adorer des idoles : ils imitaient seulement leurs pères et leurs grands-pères.",
+     "source": "Tafsir Ibn Kathir (43:22) ; Coran (21:92)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même réponse à chaque époque",
+     "texte": "Ibn Kathir explique que les peuples d'avant avaient dit la même chose à leurs messagers. Il cite un passage de la sourate 51 : chaque messager a été traité de magicien ou de fou, comme si ces peuples s'étaient transmis cette parole (51:52-53).\n\nLes gens de Pharaon ont donné la même raison à Mûsâ (Moïse), et cela est expliqué à la sourate 10 (10:78).",
+     "source": "Tafsir Ibn Kathir (43:23) ; Coran (10:78 ; 51:52-53)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'ancêtre que Quraysh oubliait",
+     "texte": "Les Mecquois disaient suivre leurs ancêtres. Ibn Kathir rappelle que Quraysh se réclamait d'Ibrâhîm (Abraham), pour la famille et pour la religion. Pourtant, Ibrâhîm avait refusé les idoles de son père et de son peuple.\n\nLe nom de son père est expliqué à la sourate 6 (6:74), et sa douceur envers lui est expliquée à la sourate 19 (19:42).",
+     "source": "Tafsir Ibn Kathir (43:26) ; Coran (6:74 ; 19:42)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une parole transmise aux enfants",
+     "texte": "Le mot « 'aqib » désigne ici les descendants d'Ibrâhîm. Pour 'Ikrima, Mujâhid, Qatâda et d'autres, la parole qu'il leur a laissée est « il n'y a de dieu qu'Allah ». Ils ajoutent qu'il y a toujours eu, parmi ses descendants, des gens pour la dire.\n\nPour Ibn Zayd, il s'agit de la parole de l'islam. Ibn Kathir explique que ces deux avis ont le même sens.",
+     "source": "Tafsir Ibn Kathir (43:28)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui étaient ces hommes importants ?",
+     "texte": "Les deux cités du verset sont La Mecque et Taïf. Les savants ne donnent pas tous les mêmes noms. Ceux qui reviennent souvent sont Al-Walîd ibn al-Mughîra pour La Mecque et 'Urwa ibn Mas'ûd pour Taïf.\n\nIbn Kathir conclut que ces Mecquois parlaient d'un homme important de l'une des deux villes, quel qu'il soit. Cette objection est aussi expliquée à la sourate 6 (6:124).",
+     "source": "Tafsir Ibn Kathir (43:31) ; Coran (6:124)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun a besoin des autres",
+     "texte": "Le mot « sukhriyyan » est expliqué ici par As-Suddî : les hommes travaillent les uns pour les autres, car chacun a besoin de l'autre. Il ne s'agit pas de moquerie, même si un mot proche en arabe a ce sens.\n\nIbn Kathir explique que ce n'est pas aux hommes de choisir qui sera prophète. Allah sait à qui Il confie Son message.",
+     "source": "Tafsir Ibn Kathir (43:32)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des escaliers en argent",
+     "texte": "Le mot « ma'ârij » veut dire ici des escaliers. Ibn Kathir explique pourquoi Allah n'a pas donné de telles maisons à tous ceux qui Le rejettent : beaucoup de gens auraient cru que la richesse prouve l'amour d'Allah, et ils auraient abandonné la foi pour l'argent.\n\nIl rapporte cette explication d'Ibn 'Abbas, d'Al-Hasan et de Qatâda. Cette erreur sur la richesse est aussi expliquée à la sourate 89 (89:15).",
+     "source": "Tafsir Ibn Kathir (43:33) ; Coran (89:15)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'aile d'un moustique",
+     "texte": "Le Prophète ﷺ a dit que si ce monde valait l'aile d'un moustique auprès d'Allah, Il n'en aurait pas donné une gorgée d'eau à celui qui Le rejette.\n\nIl a aussi interdit de boire et de manger dans de la vaisselle d'or ou d'argent. Il a expliqué que les croyants l'auront dans l'au-delà.\n\nL'histoire de 'Umar et de la natte du Prophète ﷺ est racontée à la sourate 20 (20:131).",
+     "source": "Tafsir Ibn Kathir (43:35) ; Sunan at-Tirmidhi (2320), d'après Sahl ibn Sa'd (jugé authentique par Al-Albani) ; Sahih al-Bukhari (5426) et Sahih Muslim (2067), d'après Hudhayfa ; Coran (20:131)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Fermer les yeux sur le rappel",
+     "texte": "Le verbe arabe du verset, « ya'shu », vient d'un mot qui décrit une vue faible. Ibn Kathir explique qu'il s'agit ici du cœur : cet homme se détourne du rappel et fait comme s'il ne le voyait pas.\n\nIbn Kathir cite un verset semblable : quand des gens se sont détournés, Allah a détourné leurs cœurs (61:5). Le compagnon djinn présent auprès de chaque homme est expliqué à la sourate 114 (114:4).",
+     "source": "Tafsir Ibn Kathir (43:36) ; Coran (61:5 ; 114:4)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les deux orients",
+     "texte": "Le verset dit en arabe « les deux orients » (« al-mashriqayn »). Ibn Kathir explique que cela veut dire l'orient et l'occident. L'arabe désigne parfois deux choses par le nom d'une seule : « les deux lunes » pour le soleil et la lune, « les deux pères » pour le père et la mère.\n\nCe Jour-là, cet homme regrettera d'avoir suivi le démon qui l'accompagnait. Ce démon l'abandonnera, comme l'explique la sourate 50 (50:27).",
+     "source": "Tafsir Ibn Kathir (43:38) ; Coran (50:27)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que le Prophète ﷺ a vu de son vivant",
+     "texte": "Les versets 41 et 42 citent deux possibilités : le Prophète ﷺ meurt avant la punition de ses adversaires, ou il la voit. As-Suddî explique qu'Allah lui a donné la victoire sur eux avant sa mort. At-Tabari retient cet avis.\n\nCette promesse est aussi expliquée à la sourate 40 (40:77).",
+     "source": "Tafsir Ibn Kathir (43:42) ; Coran (40:77)"
+    }
+   ],
+   "noms": [
+    "al-muqtadir"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un honneur ou un rappel ?",
+     "texte": "Le mot « dhikr » a ici deux explications. Pour Ibn 'Abbas, Mujâhid et Qatâda, il veut dire un honneur : le Coran est venu dans la langue de Quraysh. Pour d'autres, il veut dire un rappel. Ibn Kathir précise que ce rappel s'adresse aussi aux autres peuples.\n\nCet honneur est aussi une responsabilité. Le verset annonce que chacun sera interrogé sur ce qu'il a fait de ce Livre.",
+     "source": "Tafsir Ibn Kathir (43:44)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment interroger les messagers d'avant ?",
+     "texte": "Ces messagers étaient morts depuis longtemps. Ibn Kathir rapporte deux explications. Pour Mujâhid, Qatâda et As-Suddî, il s'agit d'interroger les peuples qui ont reçu ces messagers. Pour Ibn Zayd, le Prophète ﷺ pouvait les interroger pendant le Voyage nocturne, car les prophètes furent réunis pour lui. At-Tabari retient le premier avis.\n\nLa réponse est la même dans les deux cas. Tous les messagers ont demandé de n'adorer qu'Allah (16:36). Le Voyage nocturne est raconté dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (43:45) ; Coran (16:36)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un signe après l'autre",
+     "texte": "Ibn Kathir explique que ces signes n'ont pas fait changer les gens de Pharaon. À chaque épreuve, ils venaient supplier Mûsâ (Moïse).\n\nLa liste des neuf signes est donnée à la sourate 17 (17:101), et les fléaux sont expliqués à la sourate 7 (7:133).",
+     "source": "Tafsir Ibn Kathir (43:48) ; Coran (7:133 ; 17:101)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi l'appeler magicien ?",
+     "texte": "Ces gens demandent l'aide de Mûsâ et l'appellent pourtant « magicien ». At-Tabari explique que ce mot veut dire ici « savant ». Chez eux, les savants étaient les magiciens, et la magie n'était pas mal vue.\n\nIbn Kathir ajoute qu'ils ne voulaient pas l'insulter : ils avaient besoin de lui. Ils promettaient de croire et de laisser partir les fils d'Israël, puis ils ne tenaient pas parole.",
+     "source": "Tafsir Ibn Kathir (43:49)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des jardins et des cours d'eau",
+     "texte": "Qatâda explique que les gens de Pharaon avaient vraiment des jardins et des cours d'eau. Pharaon s'en sert pour paraître supérieur à Mûsâ (Moïse) et à ceux qui le suivent. Il les présente comme des gens pauvres et faibles.\n\nIbn Kathir rapproche ce verset d'un autre passage, où Pharaon rassemble son peuple et se dit leur seigneur le plus haut (79:23-25).",
+     "source": "Tafsir Ibn Kathir (43:51) ; Coran (79:23-25)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pharaon se trompe sur Mûsâ",
+     "texte": "Le mot « mahîn » veut dire faible, selon Qatâda et As-Suddî. Ibn Kathir répond à Pharaon : il a menti. Mûsâ était noble, sincère et bien guidé.\n\nPharaon se moque aussi de sa façon de parler. Or Mûsâ avait demandé à Allah de l'aider à se faire comprendre, et Allah avait accepté sa demande. Pour Ibn Kathir, une difficulté à parler n'est pas une faute, et on ne peut pas la reprocher à quelqu'un.\n\nLa demande de Mûsâ est expliquée à la sourate 20 (20:27).",
+     "source": "Tafsir Ibn Kathir (43:52) ; Coran (20:27)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des bracelets pour preuve",
+     "texte": "Le mot « aswira » désigne des bracelets, portés aux poignets comme parure. C'est l'explication d'Ibn 'Abbas et de Qatâda.\n\nIbn Kathir remarque que Pharaon juge sur l'apparence : il demande de l'or et une escorte d'anges, et il ne regarde pas les signes de Mûsâ. Des Mecquois ont aussi demandé à voir des anges, et cela est expliqué à la sourate 15 (15:7).",
+     "source": "Tafsir Ibn Kathir (43:53) ; Coran (15:7)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot pour la colère d'Allah",
+     "texte": "Le verbe du verset, « âsafûnâ », veut dire ici « ils Nous ont mis en colère ». Ibn 'Abbas, Mujâhid, Qatâda et d'autres l'expliquent ainsi.\n\nLe même verbe peut parler de tristesse dans d'autres phrases, mais ce n'est pas le sens ici.",
+     "source": "Tafsir Ibn Kathir (43:55)"
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "L'objection d'Ibn az-Ziba'râ",
+     "texte": "Il est rapporté que le Prophète ﷺ récita à des chefs de Quraysh un verset : les idoles et ceux qui les adorent iront dans le Feu (21:98). Ibn az-Ziba'râ, un homme de Quraysh, crut trouver une réponse : des chrétiens adorent 'Îsâ (Jésus), ira-t-il aussi dans le Feu ? Les autres furent contents de cette objection. Un autre verset répondit que ceux à qui Allah a promis le bien en seront éloignés (21:101).\n\nCe récit vient du biographe Ibn Ishâq. Le verbe « yasiddûn », au verset 57, veut dire qu'ils riaient, selon Ibn 'Abbas et Mujâhid.",
+     "source": "Tafsir Ibn Kathir (43:57) ; Coran (21:98 ; 21:101)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Discuter pour avoir raison",
+     "texte": "Ibn Kathir explique que ces hommes savaient que leur objection ne tenait pas : ils adoraient des idoles, et non 'Îsâ. Ils cherchaient seulement la dispute.\n\nLe Prophète ﷺ a dit qu'un peuple qui s'égare après avoir été guidé tombe dans les disputes. Il récita ensuite ce verset.",
+     "source": "Tafsir Ibn Kathir (43:58) ; Sunan at-Tirmidhi (3253), d'après Abû Umâma (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des anges à la place des hommes ?",
+     "texte": "Le verbe « yakhlufûn » a deux explications. Pour As-Suddî, ces anges prendraient la place des hommes sur la terre.\n\nPour Ibn 'Abbas et Qatâda, ils se suivraient les uns après les autres, comme les générations humaines. Ibn Kathir remarque que le second sens contient déjà le premier.",
+     "source": "Tafsir Ibn Kathir (43:60)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "'Îsâ, un signe de l'Heure",
+     "texte": "Ibn Kathir explique que le verset parle de 'Îsâ (Jésus), car les versets d'avant parlent de lui. Sa descente sur terre annoncera que l'Heure est proche. C'est l'avis d'Ibn 'Abbas, d'Abû Hurayra et de Mujâhid. Une autre lecture du verset emploie le mot « 'alam », qui veut dire un signe.\n\nLe Prophète ﷺ a annoncé que le fils de Maryam (Marie) descendra et jugera avec justice. Son retour est raconté dans la page Prophètes du site.\n\nUn autre avis dit que le verset parle du Coran. Ibn Kathir ne le retient pas.",
+     "source": "Tafsir Ibn Kathir (43:61) ; Sahih al-Bukhari (3448) et Sahih Muslim (155), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que 'Îsâ venait expliquer",
+     "texte": "Le mot « hikma » veut souvent dire la sagesse. Ibn Kathir explique qu'il désigne ici la mission de prophète.\n\n'Îsâ vient éclairer les fils d'Israël sur une partie de leurs désaccords. At-Tabari précise qu'il s'agit des questions de religion, et non des affaires de ce monde. Ibn Kathir trouve cette explication bonne.",
+     "source": "Tafsir Ibn Kathir (43:63)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des groupes en désaccord",
+     "texte": "Ibn Kathir explique que des groupes se sont divisés au sujet de 'Îsâ. Certains ont dit qu'il était le serviteur et le messager d'Allah. D'autres ont dit qu'il était Son fils, ou qu'il était Dieu.\n\nL'islam retient le premier avis. Ces désaccords sont expliqués à la sourate 19 (19:37).",
+     "source": "Tafsir Ibn Kathir (43:65) ; Coran (19:37)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les amitiés qui restent",
+     "texte": "Ibn Kathir explique que l'amitié fondée sur Allah continue dans l'au-delà. Le Prophète ﷺ a dit que, le Jour de la résurrection, Allah demandera où sont ceux qui s'aimaient pour Lui. Il leur donnera Son ombre, le jour où il n'y aura pas d'autre ombre.\n\nLe choix des amis est expliqué à la sourate 25 (25:28), et un autre hadith sur ceux qui s'aiment pour Allah est cité à la sourate 10 (10:62).",
+     "source": "Tafsir Ibn Kathir (43:67) ; Sahih Muslim (2566), d'après Abû Hurayra ; Coran (10:62 ; 25:28)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un appel qui rassure",
+     "texte": "Il est rapporté que, le Jour de la résurrection, les gens auront peur. Une voix appellera alors les serviteurs d'Allah et leur dira de ne pas craindre. Tous espéreront être concernés. La voix précisera ensuite qu'elle parle de ceux qui ont cru.\n\nCe récit vient de Sulaymân, le père d'Al-Mu'tamir. Ce n'est pas une parole du Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (43:68)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Entrer avec les siens",
+     "texte": "Le mot « azwâj » a deux explications. Pour Ibn Kathir, il veut dire ici « ceux qui vous ressemblent » dans la foi. La note de la traduction donne aussi un autre sens : « vos épouses ».\n\nLe mot « tuhbarûn » veut dire qu'ils seront dans le bien-être et le bonheur.",
+     "source": "Tafsir Ibn Kathir (43:70) ; note de la traduction (43:70)"
+    }
+   ],
+   "noms": []
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des plats et des coupes",
+     "texte": "Le mot « sihâf » désigne des plats pour la nourriture. Le mot « akwâb » désigne des coupes sans bec et sans anse. Ibn Kathir explique la fin du verset : les gens du Paradis n'en sortiront pas, et ils n'auront pas envie d'en partir.\n\nL'interdiction de la vaisselle d'or dans ce monde est expliquée au verset 35 de cette sourate (43:35).",
+     "source": "Tafsir Ibn Kathir (43:71) ; Coran (43:35)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les œuvres et la miséricorde",
+     "texte": "Ibn Kathir explique que les bonnes œuvres sont une cause pour recevoir la miséricorde d'Allah. C'est par cette miséricorde que l'on entre au Paradis. Les œuvres comptent aussi pour le rang de chacun au Paradis.\n\nLe hadith sur ce sujet est présenté à la sourate 35 (35:35).",
+     "source": "Tafsir Ibn Kathir (43:72) ; Coran (35:35)"
+    }
+   ],
+   "noms": []
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Mâlik, le gardien de l'Enfer",
+     "texte": "Mâlik est l'ange qui garde l'Enfer. Ya'lâ rapporte qu'il a entendu le Prophète ﷺ réciter ce verset sur sa chaire (l'endroit d'où il parlait aux gens).\n\nLes gardiens de l'Enfer sont expliqués à la sourate 74 (74:30), et l'état de ceux qui y restent est expliqué à la sourate 87 (87:13).",
+     "source": "Tafsir Ibn Kathir (43:77) ; Sahih al-Bukhari (4819), d'après Ya'lâ ; Coran (74:30 ; 87:13)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des plans contre le Prophète ﷺ",
+     "texte": "Mujâhid explique que ces hommes préparaient une ruse, et qu'Allah l'a fait échouer. Les polythéistes utilisaient des ruses pour repousser la vérité, et ces ruses se sont retournées contre eux.\n\nIbn Kathir rapproche ce verset d'un passage de la sourate 27, sur ceux qui complotèrent contre le prophète Sâlih (27:50). La réponse d'Allah aux complots est expliquée à la sourate 86 (86:16).",
+     "source": "Tafsir Ibn Kathir (43:79) ; Coran (27:50 ; 86:16)"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [],
+   "noms": [
+    "as-sami"
+   ]
+  },
+  "81": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une supposition impossible",
+     "texte": "Ibn Kathir explique que le verset fait une supposition impossible : Allah n'a pas d'enfant. Dire « si » ne veut pas dire que la chose peut arriver. Il cite un verset semblable de la sourate 39 (39:4).\n\nPour As-Suddî, le sens est que le Prophète ﷺ serait le premier à adorer cet enfant s'il existait, mais il n'existe pas. At-Tabari retient cet avis. Pour Mujâhid, le verset veut dire que le Prophète ﷺ est le premier à adorer Allah seul.\n\nLes croyances sur un enfant d'Allah sont expliquées à la sourate 112 (112:3).",
+     "source": "Tafsir Ibn Kathir (43:81) ; Coran (39:4 ; 112:3)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "84": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Adoré dans le ciel et sur la terre",
+     "texte": "Ibn Kathir explique que les habitants du ciel et ceux de la terre adorent Allah. Le verset ne dit pas qu'Allah se trouve en tout lieu. Un verset semblable est expliqué à la sourate 6 (6:3).",
+     "source": "Tafsir Ibn Kathir (43:84) ; Coran (6:3)"
+    }
+   ],
+   "noms": [
+    "al-ilah",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "86": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les idoles ne peuvent rien demander",
+     "texte": "Intercéder, c'est demander à Allah un bien pour quelqu'un. Ibn Kathir explique que les idoles n'ont pas ce pouvoir. Celui qui témoigne de la vérité en la connaissant pourra intercéder, si Allah le lui permet.\n\nLes conditions de l'intercession sont expliquées à la sourate 74 (74:48).",
+     "source": "Tafsir Ibn Kathir (43:86) ; Coran (74:48)"
+    }
+   ],
+   "noms": []
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La plainte du Prophète ﷺ",
+     "texte": "Le mot « qîlihi » veut dire « sa parole ». Pour Ibn Mas'ûd, Mujâhid et Qatâda, c'est la parole du Prophète ﷺ : il invoque Allah et se plaint à Lui de ceux qui le rejettent.\n\nIbn Kathir rapproche ce verset d'une autre plainte du Prophète ﷺ : son peuple a délaissé le Coran. Le sens du mot « délaisser » est expliqué à la sourate 25 (25:30).",
+     "source": "Tafsir Ibn Kathir (43:88) ; Coran (25:30)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas répondre à l'insulte",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ ne doit pas répondre aux paroles blessantes par des paroles semblables. Il doit pardonner et chercher à rapprocher ces gens, par ses paroles et par ses actes. Plus tard, beaucoup de gens sont entrés dans l'islam.\n\nUne réponse calme à l'ignorant est aussi expliquée à la sourate 25 (25:63).",
+     "source": "Tafsir Ibn Kathir (43:89) ; Coran (25:63)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "64": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "82": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
