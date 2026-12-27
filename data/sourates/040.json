@@ -1,0 +1,804 @@
+{
+ "numero": 40,
+ "nom": "Ghâfir",
+ "sens": "Celui qui pardonne",
+ "ordre": 60,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ghâfir occupe la soixantième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Az-Zumar. Al-Qurtubi la classe comme mecquoise. Il rapporte que, pour Ibn 'Abbas et Qatâda, deux versets furent révélés à Médine (40:56-57).\n\nSon nom, « ghâfir », veut dire « Celui qui pardonne ». Ce mot se trouve au verset 3, qui parle d'Allah. La sourate s'appelle aussi Al-Mu'min, « Le Croyant », à cause d'un homme de la famille de Pharaon qui cachait sa foi (40:28).\n\nElle commence par les lettres Hâ-Mîm, comme les six sourates qui la suivent dans le Mushaf (41 à 46). Des savants anciens appelaient ce groupe « Âl Hâ-Mîm », la famille de Hâ-Mîm. Ibn Mas'ûd le comparait à une étoffe précieuse.\n\nÀ La Mecque, des hommes contestent les versets d'Allah sans preuve (40:4 ; 40:35 ; 40:56 ; 40:69). La sourate demande au Prophète ﷺ d'être patient (40:55 ; 40:77). Le récit central raconte que Pharaon veut tuer le prophète Mûsâ (Moïse) (40:26). Un croyant de la famille de Pharaon prend la parole pour défendre Mûsâ (40:28-44). Un verset parle de l'invocation : Allah demande à Ses serviteurs de L'invoquer et promet de leur répondre (40:60).\n\nLa sourate s'ouvre sur Celui qui pardonne et accepte le repentir (1 à 3), puis elle parle de ceux qui contestent les versets d'Allah (4 à 6) et des anges qui prient pour les croyants (7 à 9). Elle décrit le regret de ceux qui ont refusé de croire (10 à 12) et le Jour de la rencontre (13 à 17). Elle dit qu'Allah connaît ce que cachent les cœurs (18 à 20) et rappelle la fin des peuples d'avant (21 et 22).\n\nLe récit de Mûsâ face à Pharaon commence ensuite (23 à 27), suivi de l'intervention du croyant de la famille de Pharaon (28 à 35), de la tour de Pharaon (36 et 37) et de l'appel du croyant (38 à 44). Allah protège ce croyant (45 et 46). Puis viennent la dispute des chefs et de leurs suiveurs (47 à 50), la promesse faite aux messagers (51 à 55) et un rappel sur ceux qui contestent sans preuve (56 à 59).\n\nLa sourate évoque l'invocation et les bienfaits d'Allah (60 à 65), les étapes de la vie (66 à 68) et ce que deviendront ceux qui contestent (69 à 76). Elle mentionne les messagers dont l'histoire n'est pas racontée (77 et 78), les bêtes et les bateaux (79 à 81), et une foi qui vient trop tard (82 à 85).",
+  "sources": "Tafsir al-Qurtubi (40:1) ; Tafsir Ibn Kathir (40:1) ; Coran (40:1-85)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Celui qui pardonne et accepte le repentir"
+  },
+  {
+   "debut": 4,
+   "fin": 6,
+   "titre": "Ceux qui contestent les versets d'Allah"
+  },
+  {
+   "debut": 7,
+   "fin": 9,
+   "titre": "Les anges prient pour les croyants"
+  },
+  {
+   "debut": 10,
+   "fin": 12,
+   "titre": "Le regret de ceux qui ont refusé de croire"
+  },
+  {
+   "debut": 13,
+   "fin": 17,
+   "titre": "Le Jour de la rencontre"
+  },
+  {
+   "debut": 18,
+   "fin": 20,
+   "titre": "Allah connaît ce que cachent les cœurs"
+  },
+  {
+   "debut": 21,
+   "fin": 22,
+   "titre": "La fin des peuples d'avant"
+  },
+  {
+   "debut": 23,
+   "fin": 27,
+   "titre": "Mûsâ face à Pharaon"
+  },
+  {
+   "debut": 28,
+   "fin": 35,
+   "titre": "Le croyant de la famille de Pharaon"
+  },
+  {
+   "debut": 36,
+   "fin": 37,
+   "titre": "La tour de Pharaon"
+  },
+  {
+   "debut": 38,
+   "fin": 44,
+   "titre": "L'appel du croyant"
+  },
+  {
+   "debut": 45,
+   "fin": 46,
+   "titre": "Allah protège ce croyant"
+  },
+  {
+   "debut": 47,
+   "fin": 50,
+   "titre": "La dispute des chefs et de leurs suiveurs"
+  },
+  {
+   "debut": 51,
+   "fin": 55,
+   "titre": "La promesse faite aux messagers"
+  },
+  {
+   "debut": 56,
+   "fin": 59,
+   "titre": "Ceux qui contestent sans preuve"
+  },
+  {
+   "debut": 60,
+   "fin": 65,
+   "titre": "L'invocation et les bienfaits d'Allah"
+  },
+  {
+   "debut": 66,
+   "fin": 68,
+   "titre": "Les étapes de la vie"
+  },
+  {
+   "debut": 69,
+   "fin": 76,
+   "titre": "Ce que deviendront ceux qui contestent"
+  },
+  {
+   "debut": 77,
+   "fin": 78,
+   "titre": "Des messagers dont l'histoire n'est pas racontée"
+  },
+  {
+   "debut": 79,
+   "fin": 81,
+   "titre": "Les bêtes et les bateaux"
+  },
+  {
+   "debut": 82,
+   "fin": 85,
+   "titre": "Une foi qui vient trop tard"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 56,
+   "fin": 57,
+   "contexte": "Il est rapporté d'Ibn 'Abbas et de Qatâda que ces deux versets furent révélés à Médine. D'autres savants classent toute la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (40:1) ; Tafsir al-Marâghî (introduction de la sourate 40)"
+  }
+ ],
+ "versets": {
+  "2": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le pardon cité avant le châtiment",
+     "texte": "Ce verset cite d'abord le pardon et l'accueil du repentir, puis le châtiment. Ibn Kathir explique que l'espoir et la crainte sont ainsi réunis, comme dans un passage de la sourate 15 (15:49-50).\n\nL'expression « dhû at-tawl » vient juste après. Pour Ibn 'Abbas, Mujâhid et Qatâda, elle désigne Celui qui est riche et qui donne largement. Pour 'Ikrima, elle parle de Celui qui accorde des bienfaits.",
+     "source": "Tafsir Ibn Kathir (40:3) ; Coran (15:49-50)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La lettre de 'Umar",
+     "texte": "Il est rapporté que le calife 'Umar apprit qu'un homme de Syrie, qui venait souvent le voir, buvait du vin. Il lui écrivit une lettre avec les mots de ce verset. Il demanda ensuite à ses compagnons de prier pour cet homme. L'homme relut la lettre plusieurs fois, pleura et cessa de boire.\n\n'Umar dit alors aux autres d'agir de la même façon quand un frère fait une faute : l'aider, prier pour lui, et ne pas aider Satan contre lui.",
+     "source": "Tafsir Ibn Kathir (40:3)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "at-tawwab",
+    "al-ilah"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Leurs voyages et leur richesse",
+     "texte": "Le mot « taqallub » désigne les allées et venues de ces hommes dans les pays. Ibn Kathir explique qu'il s'agit de leurs biens, de leur confort et de leur réussite. Le Prophète ﷺ ne doit pas s'y tromper, car cette réussite ne dure pas.\n\nIbn Kathir cite un verset semblable de la sourate 3 (3:196-197).",
+     "source": "Tafsir Ibn Kathir (40:4) ; Coran (3:196-197)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il n'est pas le premier à être rejeté",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Avant lui, des peuples ont déjà rejeté leurs prophètes, à commencer par celui de Nûh (Noé). Chaque peuple a voulu tuer son messager, et certains l'ont fait.\n\nCes peuples se servaient aussi de faux arguments pour écarter la vérité, alors qu'elle était claire.",
+     "source": "Tafsir Ibn Kathir (40:5)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prier pour quelqu'un qui n'est pas là",
+     "texte": "Dans ce verset, les anges qui portent le Trône et ceux qui l'entourent demandent pardon pour les croyants. Ces croyants ne sont pas avec eux.\n\nIbn Kathir rapproche cette invocation d'un hadith. Le Prophète ﷺ a dit que, lorsqu'un musulman prie pour son frère absent, un ange répond : « Amen, et la même chose pour toi. »",
+     "source": "Tafsir Ibn Kathir (40:7) ; Sahih Muslim (2732), d'après Abû ad-Dardâ'"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une famille réunie",
+     "texte": "Ibn Kathir explique cette demande des anges. Ils prient pour que les croyants et leurs proches croyants soient réunis au Paradis, dans des demeures voisines, et soient heureux d'être ensemble.\n\nAllah élève celui qui a le rang le plus bas, sans rien enlever à celui qui a le rang le plus haut. C'est un bienfait de Sa part. Ibn Kathir cite un verset semblable dans la sourate 52 (52:21).",
+     "source": "Tafsir Ibn Kathir (40:8) ; Coran (52:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux morts et deux vies",
+     "texte": "Ibn Mas'ûd explique ce verset par un autre passage, dans la sourate 2 (2:28). La première mort correspond à l'état qui précède la naissance. Vient ensuite la vie dans ce monde, puis la mort, puis la résurrection. Ibn 'Abbas, Ad-Dahhâk et Qatâda partagent cette explication.\n\nD'autres avis existent au sujet de ce verset. Ibn Kathir retient celui d'Ibn Mas'ûd, car les autres compteraient trois vies et trois morts, et non deux.",
+     "source": "Tafsir Ibn Kathir (40:11) ; Coran (2:28)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "al-ali",
+    "al-kabir"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui rencontrera qui ?",
+     "texte": "« Le Jour de la rencontre » est l'un des noms du Jour de la résurrection. Les savants anciens l'expliquent de plusieurs façons. Pour Ibn Zayd, les hommes se rencontreront ce Jour-là. Pour Qatâda et As-Suddî, ce sont les habitants du ciel et ceux de la terre. Pour Maymûn ibn Mihrân, ce sont l'opprimé et son oppresseur.\n\nIbn Kathir explique que ce nom peut contenir tous ces sens à la fois. Chacun rencontrera aussi ce qu'il a fait, en bien ou en mal.",
+     "source": "Tafsir Ibn Kathir (40:15)"
+    }
+   ],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question, une seule réponse",
+     "texte": "Ce Jour-là, personne ne pourra se cacher. Une question sera posée : à qui appartient la royauté aujourd'hui ? La note de la traduction précise que, pour certains commentateurs, la question et la réponse viennent toutes les deux d'Allah.\n\nUn hadith proche, où Allah demande où sont les rois de la terre, est présenté à la sourate 39 (39:67).",
+     "source": "Tafsir Ibn Kathir (40:16) ; note de la traduction (40:16) ; Coran (39:67)"
+    }
+   ],
+   "noms": [
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des cœurs serrés",
+     "texte": "L'image des cœurs remontés jusqu'aux gorges montre la peur de ce Jour, comme l'explique Qatâda. Le mot « kâzimîn » veut dire que les gens resteront silencieux : personne ne parlera sans la permission d'Allah. Ibn Jurayj donne un autre sens : ils pleureront.\n\nLe nom « Al-Âzifa », donné à ce Jour dans le verset, est expliqué à la sourate 53 (53:57).",
+     "source": "Tafsir Ibn Kathir (40:18) ; Coran (53:57)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un regard que personne ne voit",
+     "texte": "Ibn 'Abbas donne un exemple : un homme regarde une femme quand personne ne fait attention à lui, et baisse les yeux dès qu'on le remarque. Ad-Dahhâk pense aussi à celui qui dit avoir vu une chose qu'il n'a pas vue, ou l'inverse.\n\nIbn Kathir explique le but de ce verset : savoir qu'Allah voit tout aide à se conduire avec pudeur, même quand on est seul.",
+     "source": "Tafsir Ibn Kathir (40:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les traces qu'ils ont laissées",
+     "texte": "Le mot « âthâr » veut dire des traces. Ibn Kathir explique qu'il s'agit ici des bâtiments, des monuments et des palais de ces peuples. Les Mecquois n'avaient rien construit de semblable.\n\nIl cite un verset de la sourate 30, qui dit que ces peuples avaient cultivé et peuplé la terre plus qu'eux (30:9). Une comparaison proche est expliquée à la sourate 34 (34:45).",
+     "source": "Tafsir Ibn Kathir (40:21) ; Coran (30:9 ; 34:45)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "al-qawi"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un second ordre",
+     "texte": "Pharaon avait déjà fait tuer des garçons avant la naissance de Mûsâ (Moïse). Qatâda explique que ce verset parle d'un nouvel ordre, donné après le premier.\n\nIbn Kathir en précise le but. Pharaon voulait humilier ce peuple, réduire son nombre et lui faire croire que Mûsâ lui portait malheur. Le premier ordre est expliqué à la sourate 28 (28:4).",
+     "source": "Tafsir Ibn Kathir (40:25) ; Coran (28:4)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pharaon donne des leçons",
+     "texte": "Pharaon affirme craindre pour la religion et pour l'ordre du pays. Ibn Kathir rappelle un proverbe à ce sujet : « Pharaon est devenu prédicateur ». On le dit de quelqu'un qui fait semblant de s'inquiéter pour les gens.\n\nEn demandant que Mûsâ appelle son Seigneur, Pharaon montre qu'il ne craint pas Allah.",
+     "source": "Tafsir Ibn Kathir (40:26)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander protection à Allah",
+     "texte": "Menacé de mort, Mûsâ demande la protection d'Allah. Il L'appelle « mon Seigneur et votre Seigneur ». Il rappelle ainsi qu'Allah est aussi le Seigneur de ceux qui l'écoutent.\n\nIbn Kathir rapproche ce verset d'un hadith. Lorsque le Prophète ﷺ craignait le mal d'un groupe, il demandait à Allah de l'en protéger.",
+     "source": "Tafsir Ibn Kathir (40:27) ; Sunan Abî Dâwûd (1537), d'après Abû Mûsâ al-Ash'arî (jugé authentique par Al-Albani)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un homme qui cachait sa foi",
+     "texte": "Le Coran ne donne pas le nom de cet homme. Pour Ibn Kathir, l'avis le plus connu est qu'il était égyptien, de la famille de Pharaon. As-Suddî dit que c'était un cousin de Pharaon.\n\nDes savants ont pensé qu'il faisait partie des Enfants d'Israël. Ibn Kathir n'est pas d'accord : Pharaon l'a écouté et n'a pas tué Mûsâ (Moïse), alors qu'il aurait vite puni un homme de ce peuple. Cet homme n'a montré sa foi que ce jour-là, quand Pharaon a parlé de tuer Mûsâ.",
+     "source": "Tafsir Ibn Kathir (40:28)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Abû Bakr dit les mêmes mots",
+     "texte": "On demanda au compagnon 'Abdullâh ibn 'Amr quelle était la pire chose que les polythéistes avaient faite au Prophète ﷺ. Il raconta une scène près de la Ka'ba.\n\nLe Prophète ﷺ priait lorsque 'Uqba ibn Abî Mu'ayt lui passa un vêtement autour du cou et serra très fort. Abû Bakr arriva, repoussa 'Uqba et récita les mots de ce verset : va-t-on tuer un homme parce qu'il dit que son Seigneur est Allah ?",
+     "source": "Sahih al-Bukhari (3856 et 4815), d'après 'Abdullâh ibn 'Amr ; Tafsir Ibn Kathir (40:28)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pharaon savait",
+     "texte": "Pharaon affirme qu'il dit ce qu'il pense et qu'il montre le bon chemin. Ibn Kathir explique qu'il ment deux fois.\n\nPharaon savait que Mûsâ disait vrai. Un autre verset montre que ces hommes niaient les signes alors qu'au fond d'eux ils en étaient convaincus (27:14). Et Pharaon ne guidait pas son peuple : il l'a égaré (20:79).",
+     "source": "Tafsir Ibn Kathir (40:29) ; Coran (20:79 ; 27:14)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Jour où l'on s'appellera",
+     "texte": "Le mot « tanâd » veut dire s'appeler les uns les autres. Les savants anciens donnent plusieurs explications à ces appels. Pour Qatâda, les gens du Paradis s'appelleront entre eux, et ceux de l'Enfer aussi. D'autres pensent aux paroles échangées entre les gens du Paradis et ceux de l'Enfer, racontées à la sourate 7 (7:44 ; 7:50).\n\nAl-Baghawi réunit tous ces avis, et Ibn Kathir approuve ce choix.",
+     "source": "Tafsir Ibn Kathir (40:32) ; Coran (7:44 ; 7:50)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Yûsuf, messager en Égypte",
+     "texte": "Le croyant rappelle aux Égyptiens le prophète Yûsuf (Joseph), venu avant Mûsâ. Ibn Kathir explique que Yûsuf occupait un haut poste en Égypte et qu'il appelait les gens à Allah. Ils lui obéissaient à cause de ce poste, et non parce qu'ils croyaient à son message.\n\nSon histoire est racontée à la sourate 12. Elle dit comment il a reçu ce poste (12:54-56).",
+     "source": "Tafsir Ibn Kathir (40:34) ; Coran (12:54-56)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ruse pour garder son peuple",
+     "texte": "Ibn Kathir explique que Pharaon voulait tromper ses sujets. Il faisait croire qu'il cherchait un moyen d'atteindre le Dieu de Mûsâ (Moïse), pour faire passer Mûsâ pour un menteur.\n\nLe verset se termine par le mot « tabâb ». Ibn 'Abbas et Mujâhid l'expliquent par la perte : cette ruse n'a servi à rien. La construction de cette tour et le rôle de Hâmân sont expliqués à la sourate 28 (28:38).",
+     "source": "Tafsir Ibn Kathir (40:37) ; Coran (28:38)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une mesure pour le mal, aucune pour le bien",
+     "texte": "Ibn Kathir explique les deux parties de ce verset. La mauvaise action est comptée une seule fois, à sa juste valeur. La récompense du croyant qui fait le bien n'est pas mesurée : elle est très grande et ne se termine pas. L'homme et la femme sont concernés de la même façon.\n\nLa façon dont les actes sont comptés est expliquée à la sourate 6 (6:160).",
+     "source": "Tafsir Ibn Kathir (40:40) ; Coran (6:160)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-ghaffar"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des idoles qui ne répondent pas",
+     "texte": "L'expression « lâ jarama » ouvre le verset. As-Suddî et At-Tabari l'expliquent par « en vérité ».\n\nLe croyant parle ensuite des idoles de son peuple. Qatâda dit qu'une idole ne peut ni aider ni nuire. As-Suddî ajoute qu'elle ne répond pas à celui qui l'appelle, ni dans ce monde ni dans l'au-delà. Ibn Kathir cite un verset semblable dans la sourate 35 (35:14).",
+     "source": "Tafsir Ibn Kathir (40:43) ; Coran (35:14)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Protégé dans les deux vies",
+     "texte": "Ibn Kathir explique que ce croyant a été protégé deux fois. Dans ce monde, Allah l'a sauvé avec Mûsâ (Moïse). Dans l'au-delà, Il le sauve par le Paradis.\n\nLe Coran ne raconte pas comment cet homme a échappé aux gens de Pharaon.",
+     "source": "Tafsir Ibn Kathir (40:45)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Entre la mort et la résurrection",
+     "texte": "Ibn Kathir explique que ce verset est une preuve importante sur ce qui se passe entre la mort et la résurrection. Ce temps s'appelle le « barzakh ». Le verset parle des gens de Pharaon, et il concerne leurs âmes.\n\nIl cite un hadith à ce sujet. Après sa mort, chacun voit sa place matin et soir : au Paradis pour les gens du Paradis, en Enfer pour les gens de l'Enfer. Le Prophète ﷺ a dit que cela dure jusqu'au Jour de la résurrection.",
+     "source": "Tafsir Ibn Kathir (40:46) ; Sahih al-Bukhari (1379) et Sahih Muslim (2866), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Personne ne porte la part d'un autre",
+     "texte": "Ceux qui ont suivi demandent à leurs chefs de prendre une part de leur peine. Ibn Kathir explique la réponse des chefs : ils ne peuvent rien porter à la place des autres, car chacun a déjà la sienne. Allah a jugé, et chacun reçoit ce qu'il mérite.\n\nUne dispute semblable et la responsabilité de chaque groupe sont expliquées à la sourate 34 (34:33).",
+     "source": "Tafsir Ibn Kathir (40:48) ; Coran (34:33)"
+    }
+   ],
+   "noms": [
+    "al-hakam"
+   ]
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et les prophètes qui ont été tués ?",
+     "texte": "Allah promet Son aide aux messagers dans ce monde. Pourtant, des prophètes ont été tués, comme Yahyâ (Jean-Baptiste) et Zakariyâ (Zacharie). At-Tabari pose cette question et donne deux réponses. Dans la première, la promesse est générale, mais elle ne se réalise pas de cette façon pour chacun. Dans la seconde, l'aide d'Allah peut venir après leur mort, quand justice leur est rendue.\n\nIbn Kathir ajoute que l'aide du Jour de la résurrection sera plus grande encore. Pour Mujâhid, les « témoins » de ce Jour sont les anges.",
+     "source": "Tafsir Ibn Kathir (40:51)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un ordre pour toute la communauté",
+     "texte": "Ce verset demande au Prophète ﷺ d'être patient, de demander pardon et de glorifier son Seigneur. Ibn Kathir explique que l'ordre de demander pardon encourage toute la communauté à le faire.\n\nIl précise aussi le sens de deux mots de la fin du verset : « 'ashî » désigne la fin de la journée et le début de la nuit, « ibkâr » désigne le début de la journée.",
+     "source": "Tafsir Ibn Kathir (40:55)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'orgueil empêche",
+     "texte": "Ibn Kathir explique ce que font ces hommes : ils repoussent la vérité avec des arguments faux et des doutes sans fondement. Leur orgueil les empêche de suivre la vérité et de respecter celui qui l'apporte. Ils n'obtiendront pas ce qu'ils cherchent.\n\nAt-Tabari explique la fin du verset : Allah dit au Prophète ﷺ de Lui demander protection contre un état comme le leur.",
+     "source": "Tafsir Ibn Kathir (40:56)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils acceptent le plus grand et refusent le plus petit",
+     "texte": "Beaucoup d'Arabes de cette époque reconnaissaient qu'Allah avait créé les cieux et la terre. Pourtant, ils refusaient de croire à la résurrection.\n\nIbn Kathir montre que ce n'est pas logique : Celui qui a fait une chose aussi grande peut redonner la vie aux morts. Il cite un verset semblable dans la sourate 46 (46:33).",
+     "source": "Tafsir Ibn Kathir (40:57) ; Coran (46:33)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Invoquer, c'est adorer",
+     "texte": "Le verset parle d'abord d'invoquer Allah, puis de L'adorer. Le Prophète ﷺ a expliqué le lien entre ces deux idées. Il a dit que l'invocation est l'adoration, puis il a récité ce verset.\n\nIbn Kathir rapporte aussi une parole de Sufyân ath-Thawrî, un savant ancien. Selon lui, Allah aime celui qui Lui demande beaucoup.",
+     "source": "Tafsir Ibn Kathir (40:60) ; Sunan at-Tirmidhi (3247), d'après An-Nu'mân ibn Bashîr (jugé authentique par Al-Albani)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois réponses possibles",
+     "texte": "Allah promet de répondre à celui qui L'invoque. Que penser quand on ne voit rien venir ? Le Prophète ﷺ a répondu à cette question. Lorsqu'un musulman demande une chose qui n'est ni un péché ni une rupture avec sa famille, Allah lui donne une de ces trois choses : ce qu'il demande, une récompense gardée pour l'au-delà, ou la protection contre un mal semblable.\n\nLes compagnons dirent qu'ils allaient donc demander beaucoup. Le Prophète ﷺ leur répondit qu'Allah donne plus encore.",
+     "source": "Musnad Ahmad (11133), d'après Abû Sa'îd al-Khudrî (jugé authentique par Al-Albani)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "62": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-khaliq",
+    "al-ilah"
+   ]
+  },
+  "64": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-musawwir",
+    "ar-razzaq"
+   ]
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une louange après l'attestation",
+     "texte": "Ibn 'Abbas conseillait ceci : après avoir dit « Lâ ilâha illa Allâh », dire « Al-hamdu li-llâhi rabbi l-'âlamîn ». Il s'appuyait sur ce verset, qui réunit les deux idées.\n\nLa première phrase veut dire qu'il n'y a de divinité digne d'adoration qu'Allah. La seconde est une louange à Allah, le Seigneur des mondes.",
+     "source": "Tafsir Ibn Kathir (40:65)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hayy",
+    "al-ilah"
+   ]
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous n'arrivent pas à la vieillesse",
+     "texte": "Le verset cite les étapes de la vie, de la naissance à la vieillesse. Il rappelle aussi que certains meurent avant. Ibn Kathir explique que cela peut arriver avant la naissance, dans l'enfance, dans la jeunesse ou à l'âge adulte. Chacun vit jusqu'au terme fixé par Allah.\n\nIbn Jurayj explique la fin du verset : réfléchir à ces étapes aide à se souvenir de la résurrection. Les étapes dans le ventre de la mère sont expliquées à la sourate 80 (80:19).",
+     "source": "Tafsir Ibn Kathir (40:67) ; Coran (80:19)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata",
+    "al-irada",
+    "al-kalam"
+   ]
+  },
+  "74": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils nient ce qu'ils adoraient",
+     "texte": "On demande à ces hommes où sont leurs idoles. Ils répondent qu'elles ont disparu. Ibn Kathir explique qu'elles ne leur ont servi à rien. Ils disent ensuite qu'ils n'invoquaient rien avant. Pour Ibn Kathir, ils nient ainsi leur ancien culte.\n\nIl cite un verset semblable, où des hommes jurent qu'ils n'ont rien associé à Allah. Ce serment est expliqué à la sourate 6 (6:23).",
+     "source": "Tafsir Ibn Kathir (40:74) ; Coran (6:23)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle joie est critiquée ?",
+     "texte": "Ce verset ne parle pas de toute joie. Il précise qu'il s'agit d'une joie « sans droit ». Le Résumé de l'Exégèse explique que c'était la satisfaction que ces hommes tiraient de l'adoration de leurs idoles.\n\nLe verset emploie aussi un mot de la même famille que « marah ». Ibn Kathir l'explique par l'insolence et l'orgueil. La différence entre la joie et l'orgueil est aussi expliquée à la sourate 28 (28:76).",
+     "source": "Tafsir Ibn Kathir (40:75) ; Résumé de l'Exégèse (40:75) ; Coran (28:76)"
+    }
+   ],
+   "noms": []
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse qu'il a vue se réaliser",
+     "texte": "À La Mecque, le Prophète ﷺ doit être patient face à ceux qui le rejettent. Le verset dit qu'il verra peut-être une partie de ce qui leur est promis, ou qu'il mourra avant.\n\nIbn Kathir explique qu'il en a vu une partie. Les chefs de ses adversaires sont morts à la bataille de Badr. Ensuite, La Mecque et le reste de l'Arabie lui ont été ouverts de son vivant. La bataille de Badr est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (40:77)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus nombreux que ceux que l'on connaît",
+     "texte": "Le Coran ne raconte que l'histoire de certains messagers. Ibn Kathir précise que ceux dont l'histoire n'est pas racontée sont bien plus nombreux.\n\nLe verset parle aussi des signes, c'est-à-dire des miracles. Un messager ne peut pas en apporter un de lui-même : il faut la permission d'Allah. Ibn Kathir explique que ce signe montre alors qu'il dit vrai. La demande d'un signe par des Mecquois est expliquée à la sourate 17 (17:59).",
+     "source": "Tafsir Ibn Kathir (40:78) ; Coran (17:59)"
+    }
+   ],
+   "noms": []
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À chaque bête son usage",
+     "texte": "Ibn Kathir détaille ce que les hommes tirent de ces bêtes. Le chameau sert de monture et porte les charges dans les longs voyages. La vache sert à labourer la terre. Le mouton donne sa laine. Les trois donnent leur viande et leur lait. Avec la laine et les poils, on fabrique des vêtements et des objets pour la maison.\n\nL'obéissance de ces animaux est expliquée à la sourate 36 (36:71).",
+     "source": "Tafsir Ibn Kathir (40:79) ; Coran (36:71)"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sur la terre et sur la mer",
+     "texte": "Al-Baghawi explique le besoin dont parle le verset : les bêtes portent les charges d'un pays à l'autre, là où les gens veulent aller.\n\nLe verset cite ensemble les bêtes et les bateaux. Al-Baghawi l'explique ainsi : les chameaux portent les hommes sur la terre, et les bateaux les portent sur la mer. Il cite un verset semblable dans la sourate 17 (17:70).",
+     "source": "Tafsir al-Baghawi (40:80) ; Coran (17:70)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quel savoir étaient-ils fiers ?",
+     "texte": "Des peuples d'avant ont préféré ce qu'ils croyaient savoir aux preuves apportées par leurs messagers. Mujâhid rapporte ce qu'ils affirmaient : ils pensaient en savoir plus que les messagers, et ils disaient qu'il n'y aurait ni résurrection ni châtiment.\n\nPour As-Suddî, ce qu'ils prenaient pour un savoir était en réalité de l'ignorance. Ibn Kathir explique la fin du verset : ce qu'ils jugeaient impossible, et dont ils se moquaient, est arrivé.",
+     "source": "Tafsir Ibn Kathir (40:83)"
+    }
+   ],
+   "noms": []
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Jusqu'à quand peut-on se repentir ?",
+     "texte": "Ces peuples ont attendu de voir le châtiment pour dire qu'ils croyaient. Ibn Kathir rapproche leur situation de celle de Pharaon, qui a dit croire au moment où il se noyait (10:90-91).\n\nIl cite ensuite un hadith. Le Prophète ﷺ a dit qu'Allah accepte le repentir du serviteur tant que son âme n'est pas arrivée à la gorge, c'est-à-dire tant qu'il n'est pas en train de mourir. Avant ce moment, le repentir reste possible, quel que soit l'âge.",
+     "source": "Tafsir Ibn Kathir (40:84-85) ; Coran (10:90-91) ; Sunan at-Tirmidhi (3537), d'après Ibn 'Umar (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "49": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "66": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
