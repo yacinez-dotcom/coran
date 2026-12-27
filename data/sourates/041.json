@@ -1,0 +1,611 @@
+{
+ "numero": 41,
+ "nom": "Fussilat",
+ "sens": "Exposés clairement",
+ "ordre": 61,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Fussilat occupe la soixante et unième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ghâfir. Al-Marâghî la classe comme mecquoise.\n\nLe mot « fussilat » veut dire « exposés clairement ». Il se trouve au verset 3, qui parle des versets du Coran. La sourate s'appelle aussi « Hâ-Mîm As-Sajda ». Ibn 'Ashûr explique ce nom : elle commence par les lettres Hâ-Mîm, comme d'autres sourates, mais elle contient en plus un verset où l'on se prosterne (41:38).\n\nÀ La Mecque, des hommes disent que leurs cœurs sont fermés à ce message (41:5). Ils demandent aux autres de ne pas écouter le Coran et de faire du bruit pendant sa lecture (41:26). Il est rapporté que 'Utba ibn Rabî'a, un chef de Quraysh, vint faire des offres au Prophète ﷺ pour qu'il arrête son appel. Le Prophète ﷺ lui répondit en récitant le début de cette sourate. Ce récit se trouve dans la page Sîra du site.\n\nUn verset connu de la sourate demande de répondre au mal par le bien (41:34).\n\nLa sourate s'ouvre sur un Coran en arabe que beaucoup refusent d'écouter (1 à 5). Elle rappelle que le Prophète ﷺ est un homme qui reçoit la révélation (6 à 8). Elle parle de la création de la terre et des cieux (9 à 12), puis de la fin des 'Ad et des Thamûd (13 à 18).\n\nElle décrit le jour où la peau témoignera (19 à 24) et cite ceux qui empêchent d'écouter le Coran (25 à 29). Les anges viennent auprès de ceux qui restent droits (30 à 32). La sourate invite à répondre au mal par le bien (33 à 36) et montre des signes dans le ciel et sur la terre (37 à 39).\n\nElle présente le Coran comme un livre que le faux n'atteint pas (40 à 43), un guide et une guérison (44 à 46). Elle rappelle ce que seul Allah sait (47 et 48). Elle parle de l'homme dans l'aisance et dans l'épreuve (49 à 51), puis des signes montrés aux hommes (52 à 54).",
+  "sources": "Tafsir al-Marâghî (introduction de la sourate 41) ; At-Tahrîr wa-t-Tanwîr, Ibn 'Ashûr (introduction de la sourate 41) ; Tafsir Ibn Kathir (41:5) ; Coran (41:1-54)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Un Coran que beaucoup refusent d'écouter"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Un homme qui reçoit la révélation"
+  },
+  {
+   "debut": 9,
+   "fin": 12,
+   "titre": "La création de la terre et des cieux"
+  },
+  {
+   "debut": 13,
+   "fin": 18,
+   "titre": "La fin des 'Ad et des Thamûd"
+  },
+  {
+   "debut": 19,
+   "fin": 24,
+   "titre": "Le jour où la peau témoignera"
+  },
+  {
+   "debut": 25,
+   "fin": 29,
+   "titre": "Ceux qui empêchent d'écouter le Coran"
+  },
+  {
+   "debut": 30,
+   "fin": 32,
+   "titre": "Les anges auprès de ceux qui restent droits"
+  },
+  {
+   "debut": 33,
+   "fin": 36,
+   "titre": "Répondre au mal par le bien"
+  },
+  {
+   "debut": 37,
+   "fin": 39,
+   "titre": "Des signes dans le ciel et sur la terre"
+  },
+  {
+   "debut": 40,
+   "fin": 43,
+   "titre": "Un livre que le faux n'atteint pas"
+  },
+  {
+   "debut": 44,
+   "fin": 46,
+   "titre": "Un guide et une guérison"
+  },
+  {
+   "debut": 47,
+   "fin": 48,
+   "titre": "Ce que seul Allah sait"
+  },
+  {
+   "debut": 49,
+   "fin": 51,
+   "titre": "L'homme dans l'aisance et dans l'épreuve"
+  },
+  {
+   "debut": 52,
+   "fin": 54,
+   "titre": "Les signes montrés aux hommes"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [],
+   "noms": [
+    "ar-rahman",
+    "ar-rahim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot qui donne son nom à la sourate",
+     "texte": "Le mot « fussilat » parle des versets du Coran. Ibn Kathir l'explique ainsi : leurs sens sont exposés en détail et leurs règles sont solides. Le Coran est en arabe, avec des mots clairs.\n\nIbn Kathir rapproche ce verset du début de la sourate 11. On y trouve un mot de la même famille (11:1).",
+     "source": "Tafsir Ibn Kathir (41:3) ; Coran (11:1)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun de son côté",
+     "texte": "Ces hommes donnent trois excuses pour refuser le message. Ils disent que leurs cœurs sont couverts, que leurs oreilles n'entendent pas, et qu'une barrière les sépare du Prophète ﷺ. Ibn Kathir explique la fin du verset : que chacun suive sa voie, ils ne le suivront pas.\n\nLes mots « akinna » (des voiles) et « waqr » (une surdité) sont expliqués à la sourate 6 (6:25).",
+     "source": "Tafsir Ibn Kathir (41:5) ; Coran (6:25)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-wahid",
+    "al-ilah"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La zakât, déjà à La Mecque ?",
+     "texte": "Les savants anciens comprennent le mot « zakât » de deux façons dans ce verset. Pour Ibn 'Abbas et 'Ikrima, il s'agit de la pureté du cœur : ces hommes refusent d'attester qu'il n'y a de divinité digne d'adoration qu'Allah. Pour Qatâda, ils refusent de donner l'aumône de leurs biens. At-Tabari retient cet avis.\n\nIbn Kathir pose une question : l'aumône obligatoire a été fixée à Médine, alors que cette sourate est mecquoise. Il propose une réponse : donner était déjà demandé à La Mecque, et les règles précises, comme les quantités, sont venues à Médine.",
+     "source": "Tafsir Ibn Kathir (41:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense sans fin",
+     "texte": "L'expression arabe est « ghayr mamnûn ». Pour Mujâhid, elle veut dire que cette récompense ne s'arrête pas et ne diminue pas. As-Suddî la comprend autrement : elle n'est pas présentée aux croyants comme une faveur. Des savants n'ont pas accepté cet avis, car le Paradis est bien une faveur d'Allah.\n\nLa sourate 95 emploie la même expression. L'explication y parle du croyant devenu âgé (95:6).",
+     "source": "Tafsir Ibn Kathir (41:8) ; Coran (95:6)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La terre d'abord, ou le ciel ?",
+     "texte": "Un homme vint voir Ibn 'Abbas : il pensait que des versets se contredisaient. Dans cette sourate, la terre est créée avant le ciel. Dans la sourate 79, la terre est étendue après le ciel (79:30).\n\nIbn 'Abbas répondit que ce sont des étapes différentes. La terre fut créée en premier, puis le ciel. Ensuite, la terre fut étendue : l'eau et les pâturages en sortirent (79:31).",
+     "source": "Tafsir Ibn Kathir (41:9) ; Sahih al-Bukhari (commentaire de la sourate 41), d'après Ibn 'Abbas ; Coran (79:30-31)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À chaque région ses richesses",
+     "texte": "Le verset parle de la subsistance placée sur la terre. Ibn Kathir explique qu'il s'agit de ce dont les habitants ont besoin, et des lieux que l'on cultive. Mujâhid et 'Ikrima ajoutent que chaque région a reçu des choses qu'on ne trouve pas dans une autre.\n\nLes quatre jours cités comprennent les deux jours du verset précédent. La durée des jours de la création est expliquée à la sourate 10 (10:3).",
+     "source": "Tafsir Ibn Kathir (41:10) ; Coran (10:3)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le ciel et la terre répondent",
+     "texte": "Ibn 'Abbas explique l'ordre donné par Allah : au ciel, de montrer son soleil, sa lune et ses étoiles ; à la terre, de faire sortir ses rivières et ses fruits. Tous deux ont obéi. At-Tabari retient cette explication.\n\nPour Ibn Kathir, la fumée dont parle le verset est la vapeur de l'eau, montée quand la terre fut créée.",
+     "source": "Tafsir Ibn Kathir (41:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-alim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Utba demande d'arrêter",
+     "texte": "Il est rapporté que 'Utba ibn Rabî'a, un chef de Quraysh, écoutait le Prophète ﷺ réciter le début de cette sourate. Quand il entendit ce verset, il lui demanda de s'arrêter, au nom de leurs liens de parenté. Il rentra ensuite chez lui, sans retourner voir les Quraysh.\n\nIbn Kathir signale une faiblesse dans la chaîne de ce récit. Dans une autre version, celle d'Ibn Ishâq, 'Utba écoute en silence. Les offres de 'Utba sont racontées dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (41:5)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un vent contre des hommes fiers de leur force",
+     "texte": "Le mot « sarsar » décrit ce vent. On l'a expliqué par sa violence, par son froid ou par son bruit. Ibn Kathir pense qu'il avait les trois à la fois.\n\nCe vent était très fort. Il répondait ainsi à la force dont les 'Ad se vantaient au verset précédent (41:15). Les « jours funestes » sont expliqués à la sourate 54 (54:19).",
+     "source": "Tafsir Ibn Kathir (41:16) ; Coran (41:15 ; 54:19)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Guidés, et pourtant perdus",
+     "texte": "Le verset dit que les Thamûd ont été guidés, mais qu'ils ont préféré ne pas voir. Ibn 'Abbas, Sa'îd ibn Jubayr et Qatâda expliquent ce verbe : Allah leur a montré clairement le chemin. Ath-Thawrî le comprend comme un appel.\n\nIbn Kathir précise que ce chemin leur a été montré par leur prophète Sâlih. Ils l'ont traité de menteur et ont tué la chamelle, qui était le signe de sa mission.",
+     "source": "Tafsir Ibn Kathir (41:17)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois hommes près de la Ka'ba",
+     "texte": "Ibn Mas'ûd raconte que trois hommes parlaient près de la Ka'ba. Ils venaient de deux tribus : Quraysh et Thaqîf.\n\nL'un demanda si Allah entendait leurs paroles. Le deuxième dit qu'Il les entendait s'ils parlaient fort, mais pas s'ils parlaient bas. Le troisième répondit que, s'Il entendait l'un, Il entendait aussi l'autre. Ce verset fut alors révélé.\n\nUn hadith sur le témoignage des membres du corps est raconté à la sourate 36 (36:65).",
+     "source": "Sahih al-Bukhari (4817) et Sahih Muslim (2775), d'après Ibn Mas'ûd ; Coran (36:65)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Penser du bien d'Allah",
+     "texte": "Ces hommes pensaient qu'Allah ignorait une grande partie de leurs actes. C'est cette idée qui les a perdus. Al-Hasan al-Basrî explique que les actes suivent ce que l'on pense d'Allah : le croyant pense du bien de Lui, et il fait le bien.\n\nJâbir a entendu le Prophète ﷺ dire, trois jours avant sa mort, que chacun devait mourir en pensant du bien d'Allah. Cela veut dire : en espérant Sa miséricorde et Son pardon.",
+     "source": "Tafsir Ibn Kathir (41:23) ; Sahih Muslim (2877), d'après Jâbir"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Faire du bruit pour couvrir le Coran",
+     "texte": "Des Mecquois se mettent d'accord pour ne pas écouter le Coran. Mujâhid décrit ce que faisaient les Quraysh pendant que le Prophète ﷺ récitait : ils sifflaient, frappaient dans leurs mains et parlaient de façon confuse. Ibn 'Abbas comprend le mot autrement : dire du mal du Coran.\n\nIbn Kathir oppose cette attitude à l'ordre donné aux croyants : écouter le Coran en silence. Cet ordre est expliqué à la sourate 7 (7:204).",
+     "source": "Tafsir Ibn Kathir (41:26) ; Coran (7:204)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces deux-là ?",
+     "texte": "Ces hommes demandent à voir ceux qui les ont égarés, parmi les djinns et parmi les hommes. 'Ali explique qu'il s'agit d'Iblîs et du fils d'Âdam qui a tué son frère. As-Suddî dit pourquoi : Iblîs appelle à tout mal, et ce fils d'Âdam fut le premier à tuer.\n\nLe récit des deux fils d'Âdam se trouve dans la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (41:29)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire rester droit ?",
+     "texte": "Le mot arabe est « istiqâma ». Pour Abû Bakr, c'est ne se tourner vers aucune autre divinité qu'Allah. Pour 'Umar, c'est obéir à Allah sans chercher à se dérober.\n\nUn homme, Sufyân ibn 'Abdillâh, demanda au Prophète ﷺ une parole sur l'islam qui lui suffirait. Le Prophète ﷺ lui répondit de dire qu'il croit en Allah, puis de rester droit.",
+     "source": "Tafsir Ibn Kathir (41:30) ; Sahih Muslim (38), d'après Sufyân ibn 'Abdillâh"
+    },
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des paroles pour rassurer",
+     "texte": "Quand les anges descendent-ils ? Pour Mujâhid, As-Suddî et Zayd ibn Aslam, c'est au moment de la mort. Pour Ibn 'Abbas, c'est le jour où l'on sort des tombes. Ibn Kathir préfère un avis qui réunit ces moments.\n\nMujâhid explique aussi leurs paroles. Ne pas craindre concerne ce qui vient ensuite, dans l'au-delà. Ne pas s'attrister concerne ce que l'on laisse : ses enfants, sa famille, ses biens.",
+     "source": "Tafsir Ibn Kathir (41:30)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des compagnons de toute une vie",
+     "texte": "Ibn Kathir explique ce que disent les anges. Dans ce monde, ils étaient auprès des croyants : ils les guidaient et les protégeaient, avec la permission d'Allah.\n\nAprès la mort, ils restent avec eux, pour qu'ils ne soient pas seuls dans la tombe. Ils les rassurent le Jour de la résurrection et les accompagnent jusqu'au Paradis.",
+     "source": "Tafsir Ibn Kathir (41:31)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "'Aïcha, Ibn 'Umar et 'Ikrima l'appliquent aux muezzins, ceux qui appellent à la prière. Ibn Kathir fait une remarque : la sourate est mecquoise, et l'appel à la prière n'a commencé qu'à Médine.\n\nPour lui, le verset a donc un sens général. Il parle de toute personne qui appelle au bien et qui le fait elle-même. Le Prophète ﷺ est le premier concerné.",
+     "source": "Tafsir Ibn Kathir (41:33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand un ennemi devient proche",
+     "texte": "Ibn Kathir cite une parole de 'Umar : si quelqu'un désobéit à Allah en nous faisant du tort, la meilleure réponse est d'obéir à Allah dans notre façon de le traiter.\n\nIl explique l'effet de cette conduite : le bien peut rapprocher de nous celui qui a fait du mal. Le mot « hamîm » désigne un ami proche, qui montre de l'affection.",
+     "source": "Tafsir Ibn Kathir (41:34)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux adversaires, deux réponses",
+     "texte": "Ibn Kathir compare deux adversaires. Un homme qui fait du mal peut changer quand on lui fait du bien. Satan, lui, ne change pas : on demande à Allah de nous protéger de lui.\n\nIbn Kathir ajoute que le Coran réunit ces deux conseils dans deux autres sourates (7:199-200 ; 23:96-98). Un récit sur 'Umar et la colère se trouve à la sourate 7 (7:199).",
+     "source": "Tafsir Ibn Kathir (41:36) ; Coran (7:199-200 ; 23:96-98)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le soleil et la lune sont des créatures",
+     "texte": "Ibn Kathir explique que le soleil et la lune sont les plus beaux astres que l'on voit. Allah rappelle donc qu'ils sont Ses créatures et qu'ils Lui obéissent.\n\nUn hadith va dans le même sens. Le soleil s'éclipsa le jour où mourut Ibrâhîm, le fils du Prophète ﷺ. Des gens dirent que c'était à cause de cette mort. Le Prophète ﷺ répondit que le soleil et la lune sont deux signes d'Allah, et qu'ils ne s'éclipsent ni pour la mort ni pour la vie de quelqu'un.",
+     "source": "Tafsir Ibn Kathir (41:37) ; Sahih al-Bukhari (1060) et Sahih Muslim (915), d'après Al-Mughîra ibn Shu'ba"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À quel moment se prosterner ?",
+     "texte": "On se prosterne en récitant ce passage. Al-Qurtubi rapporte que les savants sont d'accord sur cette prosternation, mais pas sur l'endroit exact.\n\nPour Ibn Mas'ûd et Mâlik, on se prosterne à la fin du verset 37. Pour Ibn 'Abbas, Abû Hanîfa et Ash-Shâfi'î, c'est à la fin du verset 38. Le signe du Mushaf est placé au verset 38. Chacun peut suivre sur ce point un savant de confiance.",
+     "source": "Tafsir al-Qurtubi (41:37)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une terre qui semble morte",
+     "texte": "Le mot « khâshi'a » décrit ici une terre sans plantes. Ibn Kathir l'explique ainsi : elle est comme morte. Avec la pluie, elle donne des cultures et des fruits. Celui qui la fait revivre peut aussi faire revivre les morts.\n\nCette comparaison est également expliquée à la sourate 50 (50:11).",
+     "source": "Tafsir Ibn Kathir (41:39) ; Coran (50:11)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata",
+    "al-qadir"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une permission ? Non, un avertissement",
+     "texte": "Le verset parle de ceux qui dévient au sujet des versets d'Allah. Ibn 'Abbas explique ce mot : ils donnent aux paroles un sens qui n'est pas le leur. Pour Qatâda, il s'agit du refus de croire et de l'entêtement.\n\nLe verset dit ensuite aux gens de faire ce qu'ils veulent. Mujâhid et Ad-Dahhâk expliquent que ce n'est pas une permission, mais un avertissement : Allah voit tout. Le mot « ilhâd » (dévier) est expliqué à la sourate 7 (7:180).",
+     "source": "Tafsir Ibn Kathir (41:40) ; Coran (7:180)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "al-hakim",
+    "al-hamid"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mêmes paroles qu'avant lui",
+     "texte": "Qatâda et As-Suddî expliquent ce verset : ce que l'on dit au Prophète ﷺ, on l'a déjà dit aux messagers avant lui. Ils ont été traités de menteurs et ils ont patienté. Il doit donc patienter comme eux. At-Tabari retient cette explication.\n\nIbn Kathir précise la fin du verset : le pardon est pour celui qui se repent, et la punition pour celui qui persiste dans son refus.",
+     "source": "Tafsir Ibn Kathir (41:43)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une excuse dans tous les cas",
+     "texte": "Le mot « a'jamî » désigne ce qui n'est pas en arabe. Ibn Kathir explique que ces hommes auraient trouvé une excuse dans tous les cas : le Coran est en arabe et ils le refusent, mais dans une autre langue ils l'auraient refusé aussi.\n\nLe verset les compare à des gens que l'on appelle de loin. At-Tabari explique cette image : ils entendent une voix lointaine, sans comprendre ce qu'elle dit.\n\nLe verset dit aussi que le Coran est une guérison pour les croyants. Ce point est expliqué à la sourate 17 (17:82).",
+     "source": "Tafsir Ibn Kathir (41:44) ; Coran (17:82)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Mûsâ aussi a été rejeté",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Mûsâ (Moïse) avait reçu un Livre, et des gens l'ont traité de menteur et lui ont fait du mal.\n\nLe verset parle d'une parole déjà prononcée par Allah. Ibn Kathir l'explique ainsi : Allah a décidé de reporter le jugement à un moment fixé. Il précise aussi que ces hommes ne sont sûrs de rien : ils rejettent le Coran alors qu'ils doutent de ce qu'ils disent.",
+     "source": "Tafsir Ibn Kathir (41:45)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "46": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-adl"
+   ]
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De l'Heure jusqu'au plus petit fruit",
+     "texte": "Le verset cite d'abord l'Heure, c'est-à-dire la fin du monde. Il cite ensuite un fruit qui sort de son enveloppe et une naissance. Ibn Kathir explique que rien n'échappe à Allah, même pas la plus petite chose, sur la terre ou dans le ciel.\n\nÀ la fin du verset, le mot « âdhannâka » veut dire « nous T'avons informé ». Ceux qui adoraient des idoles diront qu'aucun d'eux ne témoigne plus pour elles. La question sur la date de l'Heure est expliquée à la sourate 7 (7:187).",
+     "source": "Tafsir Ibn Kathir (41:47) ; Coran (7:187)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire que rien de bon ne viendra plus",
+     "texte": "Ibn Kathir explique ce que ressent cet homme quand un malheur le touche : il pense qu'aucun bien ne pourra plus lui arriver.\n\nLe verset décrit une réaction humaine. Un hadith parle d'une autre façon de vivre ces moments : remercier dans la joie et patienter dans la peine. Ce hadith est présenté à la sourate 34 (34:19).",
+     "source": "Tafsir Ibn Kathir (41:49) ; Coran (34:19)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une longue invocation, puis l'oubli",
+     "texte": "Le verset parle d'une invocation « 'arîd », un mot qui veut dire large. Ibn Kathir l'explique : dans le malheur, cet homme demande beaucoup et longtemps la même chose. Quand tout va bien, il s'éloigne et n'obéit plus.\n\nIbn Kathir cite un verset semblable de la sourate 10 : l'homme appelle Allah couché, assis ou debout, puis il fait comme s'il ne L'avait jamais appelé (10:12). Le reproche porte sur l'oubli qui suit, et non sur le fait de demander.",
+     "source": "Tafsir Ibn Kathir (41:51) ; Coran (10:12)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des signes au loin et en eux-mêmes",
+     "texte": "Le mot « âfâq » désigne les horizons, les régions lointaines. Ibn Kathir explique que les signes montrés dans ces régions sont les conquêtes et l'arrivée de l'islam dans d'autres pays.\n\nPour Mujâhid, Al-Hasan et As-Suddî, les signes « en eux-mêmes » sont des événements vécus par les Quraysh, comme la bataille de Badr et la prise de La Mecque. Ce verset mecquois annonce donc des événements venus plus tard.\n\nIbn Kathir cite un autre sens possible : la façon dont le corps de l'homme est fait, qui montre la sagesse d'Allah.",
+     "source": "Tafsir Ibn Kathir (41:53)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "ash-shahid"
+   ]
+  },
+  "54": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-muhit"
+   ]
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "50": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
