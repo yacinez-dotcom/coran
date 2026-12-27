@@ -1,0 +1,649 @@
+{
+ "numero": 42,
+ "nom": "Ash-Shûrâ",
+ "sens": "La consultation",
+ "ordre": 62,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ash-Shûrâ occupe la soixante-deuxième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Fussilat. Ibn Kathir la classe comme mecquoise. Al-Qurtubi rapporte que, pour Ibn 'Abbas et Qatâda, quatre versets furent révélés à Médine, à partir du verset 23.\n\nLe mot « shûrâ » veut dire « consultation ». Ce mot se trouve au verset 38 : les croyants se consultent pour décider de leurs affaires.\n\nLa sourate commence par les lettres Hâ-Mîm, comme les autres sourates du groupe 40 à 46. Elle est la seule à y ajouter trois autres lettres, 'Ayn-Sîn-Qâf, au verset 2.\n\nLe Prophète ﷺ doit avertir La Mecque et ceux qui vivent autour (42:7). La sourate rappelle que la révélation qu'il reçoit n'est pas nouvelle : Allah a aussi envoyé une révélation aux prophètes avant lui (42:3). Elle cite Nûh (Noé), Ibrâhîm (Abraham), Mûsâ (Moïse) et 'Îsâ (Jésus), qui ont reçu le même ordre : garder la religion et ne pas se diviser (42:13). Un verset connu affirme que rien ne ressemble à Allah, et qu'Il entend et voit tout (42:11).\n\nLa sourate s'ouvre sur une révélation comme celle des prophètes d'avant (1 à 6), puis sur l'avertissement donné à La Mecque et à ses environs (7 à 9). Elle rappelle que rien ne ressemble à Allah (10 à 12). Elle parle d'une même religion depuis Nûh (13 à 15), puis de l'Heure que certains veulent hâter (16 à 19).\n\nElle oppose le choix de ce monde à celui de l'au-delà (20 à 22). Le Prophète ﷺ délivre un message sans salaire (23 à 26). Viennent ensuite la pluie, les malheurs et le pardon (27 à 31), les bateaux sur la mer (32 à 35) et ceux qui se consultent (36 à 39).\n\nLa sourate parle aussi du droit de se défendre et du pardon (40 à 43). Elle cite ceux qui voudront revenir en arrière (44 à 46) et demande de répondre à l'appel d'Allah à temps (47 et 48). Elle présente les enfants comme un don d'Allah (49 et 50) et explique comment Allah parle aux hommes (51 à 53).",
+  "sources": "Tafsir Ibn Kathir (42:1) ; Tafsir al-Qurtubi (42:1) ; Tafsir al-Marâghî (introduction de la sourate 42) ; Coran (42:1-53)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Une révélation comme celle des prophètes d'avant"
+  },
+  {
+   "debut": 7,
+   "fin": 9,
+   "titre": "Avertir La Mecque et ses environs"
+  },
+  {
+   "debut": 10,
+   "fin": 12,
+   "titre": "Rien ne ressemble à Allah"
+  },
+  {
+   "debut": 13,
+   "fin": 15,
+   "titre": "Une même religion depuis Nûh"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "L'Heure que certains veulent hâter"
+  },
+  {
+   "debut": 20,
+   "fin": 22,
+   "titre": "Choisir ce monde ou l'au-delà"
+  },
+  {
+   "debut": 23,
+   "fin": 26,
+   "titre": "Un message sans salaire"
+  },
+  {
+   "debut": 27,
+   "fin": 31,
+   "titre": "La pluie, les malheurs et le pardon"
+  },
+  {
+   "debut": 32,
+   "fin": 35,
+   "titre": "Les bateaux sur la mer"
+  },
+  {
+   "debut": 36,
+   "fin": 39,
+   "titre": "Ceux qui se consultent"
+  },
+  {
+   "debut": 40,
+   "fin": 43,
+   "titre": "Se défendre ou pardonner"
+  },
+  {
+   "debut": 44,
+   "fin": 46,
+   "titre": "Ceux qui voudront revenir en arrière"
+  },
+  {
+   "debut": 47,
+   "fin": 48,
+   "titre": "Répondre à l'appel d'Allah à temps"
+  },
+  {
+   "debut": 49,
+   "fin": 50,
+   "titre": "Les enfants, un don d'Allah"
+  },
+  {
+   "debut": 51,
+   "fin": 53,
+   "titre": "Comment Allah parle aux hommes"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 23,
+   "fin": 27,
+   "contexte": "Il est rapporté que ces versets furent révélés à Médine : c'est l'avis d'Al-Marâghî. Ibn 'Abbas et Qatâda parlent de quatre versets à partir du verset 23. Ibn Kathir trouve cela peu probable pour le verset 23, car la sourate est mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 42) ; Tafsir al-Qurtubi (42:1) ; Tafsir Ibn Kathir (42:23)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment la révélation venait-elle ?",
+     "texte": "Al-Hârith ibn Hishâm demanda au Prophète ﷺ comment il recevait la révélation. Le Prophète ﷺ lui répondit qu'elle venait parfois comme le son d'une cloche. C'était la manière la plus difficile pour lui. Une fois ce son terminé, il avait retenu les paroles.\n\nD'autres fois, l'ange se présentait sous la forme d'un homme. Il parlait au Prophète ﷺ, qui retenait ses mots.\n\n'Aïcha rapporte avoir vu le Prophète ﷺ recevoir la révélation par un jour de grand froid. Quand la révélation s'arrêtait, son front ruisselait de sueur.",
+     "source": "Tafsir Ibn Kathir (42:3) ; Sahih al-Bukhari (2) et Sahih Muslim (2333), d'après 'Aïcha"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "al-ali",
+    "al-azim"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi les cieux se fendraient-ils ?",
+     "texte": "Ibn 'Abbas, Qatâda et As-Suddî expliquent que les cieux manquent de se fendre à cause de la grandeur d'Allah.\n\nLa note de la traduction mentionne un autre avis. Les cieux seraient près de se fendre à cause de ceux qui attribuent un enfant à Allah (19:88-90).\n\nLe verset parle aussi des anges qui demandent pardon pour les habitants de la terre. La prière des anges pour les croyants est expliquée à la sourate 40 (40:7).",
+     "source": "Tafsir Ibn Kathir (42:5) ; note de la traduction (42:5) ; Coran (19:88-90 ; 40:7)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-hafiz"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La ville qu'il aimait",
+     "texte": "Le verset appelle La Mecque « Umm al-Qurâ », ce qui signifie la Mère des cités. Ibn Kathir explique ce nom : elle est plus noble que les autres villes.\n\nIl rapporte un hadith. 'Abdullâh ibn 'Adî a vu le Prophète ﷺ debout à Al-Hazwara, un endroit du marché de La Mecque. En s'adressant à la ville, le Prophète ﷺ lui a dit qu'elle était la meilleure terre d'Allah et celle qu'Allah aimait le plus. Il a ajouté qu'il ne l'aurait pas quittée si on ne l'avait pas forcé à partir.\n\nL'expression « Umm al-Qurâ » est aussi expliquée à la sourate 6 (6:92).",
+     "source": "Tafsir Ibn Kathir (42:7) ; Sunan at-Tirmidhi (3925), d'après 'Abdullâh ibn 'Adî (jugé authentique par Al-Albani) ; Coran (6:92)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "al-wali",
+    "al-ihya-wal-imata",
+    "al-qadir"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire en cas de désaccord ?",
+     "texte": "Ibn Kathir explique que ce verset s'applique à tous les désaccords. Quand un différend survient, on le ramène au Coran et à l'enseignement du Prophète ﷺ (la Sunna).\n\nIl cite un verset semblable dans la sourate 4 (4:59).",
+     "source": "Tafsir Ibn Kathir (42:10) ; Coran (4:59)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni comparer, ni nier",
+     "texte": "Ibn Kathir relie les deux parties du verset. Allah a créé les hommes et les bêtes par couples. Lui n'a ni couple ni semblable : Il est unique.\n\nLe verset dit ensuite qu'Il entend et qu'Il voit. Ces deux idées vont ensemble : on affirme ce qu'Allah dit de Lui-même, sans Le comparer à Ses créatures.\n\nCette règle est aussi expliquée à la sourate 112 (112:4).",
+     "source": "Tafsir Ibn Kathir (42:11) ; Coran (112:4)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Cinq prophètes dans un seul verset",
+     "texte": "Le verset réunit cinq prophètes : Nûh (Noé), Ibrâhîm (Abraham), Mûsâ (Moïse), 'Îsâ (Jésus) et le Prophète ﷺ. Ibn Kathir remarque que Nûh est le premier messager envoyé après Âdam, et que le Prophète ﷺ est le dernier. Un autre verset cite les cinq ensemble (33:7).\n\nLeur message commun est d'adorer Allah seul. Leurs lois pouvaient être différentes (5:48).\n\nLe hadith qui compare les prophètes à des frères est présenté à la sourate 10 (10:72).",
+     "source": "Tafsir Ibn Kathir (42:13) ; Coran (5:48 ; 10:72 ; 33:7)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dix phrases en un seul verset",
+     "texte": "Ibn Kathir compte dix phrases dans ce verset, et chacune a un sens complet. Il ne connaît qu'un autre verset construit ainsi : le verset du Trône (2:255).\n\nIl en explique plusieurs. Le Prophète ﷺ doit dire qu'il croit à tous les Livres révélés, sans faire de différence entre les prophètes. Il doit juger avec justice. Chacun répond de ses propres actes.",
+     "source": "Tafsir Ibn Kathir (42:15) ; Coran (2:255)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faire revenir les croyants en arrière",
+     "texte": "Pour Ibn 'Abbas et Mujâhid, ce verset parle d'hommes qui discutaient avec les croyants pour les détourner de leur foi. Ils espéraient les voir revenir à ce qu'ils étaient avant l'islam.",
+     "source": "Tafsir Ibn Kathir (42:16)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghadab"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une balance descendue avec le Livre",
+     "texte": "Le mot « mîzân » veut dire balance. Mujâhid et Qatâda expliquent qu'il désigne ici la justice. Ibn Kathir cite deux passages semblables (55:7-9 ; 57:25).\n\nLa Balance du Jour du jugement est expliquée à la sourate 7 (7:8).",
+     "source": "Tafsir Ibn Kathir (42:17) ; Coran (7:8 ; 55:7-9 ; 57:25)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander la date pour se moquer",
+     "texte": "Ibn Kathir explique que ces hommes demandent quand viendra l'Heure par moquerie, car ils n'y croient pas. Les croyants, eux, la prennent au sérieux et s'y préparent.\n\nLe hadith de l'homme qui demanda la date de l'Heure est raconté à la sourate 72 (72:25).",
+     "source": "Tafsir Ibn Kathir (42:18) ; Coran (72:25)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Doux envers tous",
+     "texte": "Le nom « Latîf » décrit ici la bonté et la douceur d'Allah. Ibn Kathir explique qu'Il n'oublie personne : Il donne de quoi vivre à celui qui fait le bien comme à celui qui fait le mal. Il cite un verset semblable de la sourate 11 (11:6).",
+     "source": "Tafsir Ibn Kathir (42:19) ; Coran (11:6)"
+    }
+   ],
+   "noms": [
+    "al-latif",
+    "al-qawi",
+    "al-aziz"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux champs à cultiver",
+     "texte": "Le mot « harth » veut dire un champ cultivé ou sa récolte. Ibn Kathir explique que c'est une image des actes : on récolte ce que l'on a semé. Allah aide celui qui travaille pour l'au-delà, et Il multiplie sa récompense.\n\nCelui qui ne cherche que ce monde n'en reçoit que ce qu'Allah veut lui donner. Les conditions d'un effort accepté sont expliquées à la sourate 17 (17:19).",
+     "source": "Tafsir Ibn Kathir (42:20) ; Coran (17:19)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des règles qu'Allah n'a pas données",
+     "texte": "Ibn Kathir explique que des Arabes d'avant l'islam suivaient des règles inventées. Ils s'interdisaient certaines bêtes, et se permettaient la viande d'animaux trouvés morts, le sang et les jeux de hasard.\n\nCes bêtes interdites sont expliquées à la sourate 10 (10:59). L'histoire de 'Amr ibn Luhayy, qui a commencé cette coutume, est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (42:21) ; Coran (10:59)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle affection demande-t-il ?",
+     "texte": "Ibn 'Abbas fut interrogé sur ce verset. Sa'îd ibn Jubayr répondit avant lui qu'il s'agissait de la famille du Prophète ﷺ. Ibn 'Abbas lui dit alors qu'il avait répondu trop vite.\n\nLe Prophète ﷺ avait des liens de parenté avec tous les clans de Quraysh. Il leur demandait seulement de respecter ces liens.\n\nIbn Kathir retient cette explication. Il ajoute que la famille du Prophète ﷺ mérite aussi le respect et le bien, comme d'autres textes le montrent.",
+     "source": "Sahih al-Bukhari (4818), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (42:23)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ash-shakur"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "S'il avait inventé le Coran",
+     "texte": "Des Mecquois accusaient le Prophète ﷺ d'avoir inventé le Coran. Ibn Kathir explique la réponse du verset : s'il l'avait fait, Allah aurait fermé son cœur et lui aurait retiré le Coran. Or cela n'est jamais arrivé : il a transmis ce qu'il a reçu.\n\nIbn Kathir cite un passage semblable dans la sourate 69 (69:44-47).",
+     "source": "Tafsir Ibn Kathir (42:24) ; Coran (69:44-47)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La joie d'avoir retrouvé sa chamelle",
+     "texte": "Le Prophète ﷺ a raconté l'histoire d'un homme dans le désert. Il perd sa chamelle, avec toute sa nourriture et son eau. Sans espoir, il s'allonge à l'ombre d'un arbre. Soudain, la chamelle est là, près de lui.\n\nLe Prophète ﷺ a dit qu'Allah Se réjouit du repentir de Son serviteur plus encore que cet homme qui retrouve sa bête.",
+     "source": "Tafsir Ibn Kathir (42:25) ; Sahih Muslim (2747), d'après Anas"
+    }
+   ],
+   "noms": [
+    "at-tawwab",
+    "al-afuww",
+    "al-farah"
+   ]
+  },
+  "26": {
+   "interet": [],
+   "noms": [
+    "al-mujib"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand la richesse fait oublier les autres",
+     "texte": "Ibn Kathir explique que trop de richesse pousserait des gens à faire du tort aux autres et à se vanter.\n\nQatâda rapporte une parole ancienne : la meilleure vie est celle qui ne fait pas oublier Allah et qui ne rend pas injuste.",
+     "source": "Tafsir Ibn Kathir (42:27)"
+    }
+   ],
+   "noms": [
+    "al-khabir",
+    "al-basir"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Umar et la sécheresse",
+     "texte": "Il est rapporté qu'un homme vint parler au calife 'Umar pendant une sécheresse. Il lui dit que la pluie ne tombait plus et que les gens avaient perdu espoir.\n\n'Umar lui répondit que la pluie allait venir. Il lui récita ce verset, qui parle de la pluie envoyée par Allah après le désespoir des gens. Ce récit vient de Qatâda, un savant né après la mort de 'Umar.",
+     "source": "Tafsir Ibn Kathir (42:28)"
+    }
+   ],
+   "noms": [
+    "al-wali",
+    "al-hamid"
+   ]
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset qui se termine par le pardon",
+     "texte": "Le verset relie des malheurs aux fautes des hommes, puis il dit qu'Allah pardonne beaucoup. Ibn Kathir explique cette fin : Allah ne punit pas toutes les fautes, Il en efface un grand nombre.\n\nIl cite un hadith qui console : pour le croyant, les peines effacent des fautes. Ce hadith est présenté à la sourate 11 (11:11).\n\nCe verset ne permet pas de dire à quelqu'un pourquoi il souffre : des prophètes aussi ont connu la maladie et le deuil.",
+     "source": "Tafsir Ibn Kathir (42:30) ; Coran (11:11)"
+    }
+   ],
+   "noms": [
+    "al-afuww"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des montagnes sur l'eau",
+     "texte": "Le mot « jawârî » désigne les bateaux qui avancent sur la mer. Selon Mujâhid, Al-Hasan et As-Suddî, le mot « a'lâm » veut dire ici des montagnes.\n\nIbn Kathir explique cette image : les bateaux sont sur la mer comme les montagnes sont sur la terre.",
+     "source": "Tafsir Ibn Kathir (42:32)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand le vent s'arrête",
+     "texte": "À cette époque, un bateau à voile avait besoin du vent. Sans lui, il restait immobile sur l'eau.\n\nLe verset parle aussi de celui qui est patient et reconnaissant. Ibn Kathir explique ces deux mots : être patient quand la vie est dure, et être reconnaissant quand elle est facile.",
+     "source": "Tafsir Ibn Kathir (42:33)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pardonner quand on est en colère",
+     "texte": "Ibn Kathir explique que ces croyants ont pour habitude de pardonner quand ils sont en colère, plutôt que de chercher à se venger.\n\nIl cite une parole de 'Aïcha. Elle rapporte que le Prophète ﷺ ne s'est jamais vengé pour une offense faite à sa propre personne. Il ne réagissait que lorsqu'un interdit d'Allah était violé.",
+     "source": "Tafsir Ibn Kathir (42:37) ; Sahih al-Bukhari (6126), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Décider ensemble",
+     "texte": "Le mot « shûrâ » veut dire consultation et donne son nom à cette sourate. Ibn Kathir explique que ces croyants ne prennent pas de décision sur une affaire sans demander l'avis des autres.\n\nLe Prophète ﷺ lui-même consultait ses compagnons, et le Coran le lui a demandé (3:159). Plus tard, 'Umar, blessé et sur le point de mourir, confia le choix du calife suivant à six compagnons. Ils choisirent 'Uthmân.",
+     "source": "Tafsir Ibn Kathir (42:38) ; Coran (3:159)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Assez fort pour pardonner",
+     "texte": "Ibn Kathir explique que ces croyants ne se laissent pas écraser : ils peuvent se défendre contre une injustice. Quand ils sont en position de force, ils peuvent aussi pardonner.\n\nIl cite un exemple. Pendant un voyage, le Prophète ﷺ dormait sous un arbre. Un homme prit son épée et lui demanda qui le protégerait contre lui. Le Prophète ﷺ répondit : « Allah. » Il ne punit pas cet homme.",
+     "source": "Tafsir Ibn Kathir (42:39) ; Sahih al-Bukhari (2910) et Sahih Muslim (843), d'après Jâbir"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La justice, et mieux que la justice",
+     "texte": "Ibn Kathir trouve deux idées dans ce verset. La première est la justice : on peut répondre à un tort, mais sans dépasser ce que l'on a subi.\n\nLa seconde idée est le pardon. Il est encouragé, et Allah promet Lui-même la récompense à celui qui pardonne.\n\nIbn Kathir cite un verset semblable (16:126) et un hadith : Allah augmente l'honneur de celui qui pardonne.",
+     "source": "Tafsir Ibn Kathir (42:40) ; Coran (16:126) ; Sahih Muslim (2588), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Abû Bakr et l'homme qui l'insultait",
+     "texte": "Un homme insulta Abû Bakr devant le Prophète ﷺ. Abû Bakr se tut deux fois. La troisième fois, il répondit, et le Prophète ﷺ se leva.\n\nAbû Bakr lui demanda s'il était fâché contre lui. Le Prophète ﷺ expliqua qu'un ange répondait à la place d'Abû Bakr tant que celui-ci se taisait. Quand Abû Bakr répondit, Satan arriva, et le Prophète ﷺ ne voulut pas rester assis en présence de Satan.\n\nLe verset 41 rappelle que celui qui se défend contre une injustice n'a rien à se reprocher.",
+     "source": "Tafsir Ibn Kathir (42:43) ; Sunan Abî Dâwûd (4896), d'après Sa'îd ibn al-Musayyib (jugé bon par Al-Albani) ; Coran (42:41)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un regard que l'on cache",
+     "texte": "Le verset parle d'un « regard caché ». Mujâhid explique que ces hommes garderont les yeux baissés, à cause de la honte. Ibn Kathir ajoute qu'ils regarderont à la dérobée, à cause de la peur.\n\nL'expression « perdre sa famille » est expliquée à la sourate 39 (39:15).",
+     "source": "Tafsir Ibn Kathir (42:45) ; Coran (39:15)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où se cacher ce Jour-là ?",
+     "texte": "Le mot « malja' » désigne un refuge, comme une forteresse. Pour Ibn Kathir, le mot « nakîr » veut dire ici qu'on ne pourra ni se cacher, ni se rendre méconnaissable. Le Résumé de l'Exégèse le comprend autrement : on ne pourra pas nier ses fautes.\n\nIbn Kathir cite un passage semblable de la sourate 75 : le seul refuge sera auprès d'Allah (75:10-12).",
+     "source": "Tafsir Ibn Kathir (42:47) ; Résumé de l'Exégèse (42:47) ; Coran (75:10-12)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Transmettre, sans être responsable du reste",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ est chargé de transmettre le message, et non de rendre les gens croyants. Il cite deux versets semblables (2:272 ; 13:40).\n\nCette mission est aussi expliquée à la sourate 50 (50:45).",
+     "source": "Tafsir Ibn Kathir (42:48) ; Coran (2:272 ; 13:40 ; 50:45)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [],
+   "noms": [
+    "al-khaliq",
+    "al-wahhab"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des prophètes dans chaque situation",
+     "texte": "Al-Baghawi donne un exemple de prophète pour chaque situation citée par ces versets. Lût (Loth) n'a eu que des filles. Ibrâhîm (Abraham) n'a eu que des fils. Le Prophète ﷺ a eu des fils et des filles. Yahyâ (Jean-Baptiste) et 'Îsâ (Jésus) n'ont pas eu d'enfant.\n\nAl-Baghawi précise que ce sont des exemples, et que ces versets parlent de tout le monde.\n\nLe verset 49 cite les filles en premier. Or des Arabes de cette époque avaient honte d'avoir une fille, et certains allaient jusqu'à la tuer. La sourate 81 parle de cette coutume (81:8).",
+     "source": "Tafsir al-Baghawi (42:50) ; Coran (42:49 ; 81:8)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-qadir"
+   ]
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois façons de recevoir la parole d'Allah",
+     "texte": "Ibn Kathir explique les trois façons dont un prophète reçoit la parole d'Allah. La première est une inspiration : Allah met une parole dans le cœur du prophète, qui sait qu'elle vient de Lui. La deuxième est de derrière un voile : Mûsâ (Moïse) a entendu Allah sans Le voir. La troisième est l'envoi d'un ange, comme Jibrîl (Gabriel).\n\nLa demande de Mûsâ de voir Allah est expliquée à la sourate 7 (7:143). La venue de la révélation au Prophète ﷺ est racontée au verset 3 de cette sourate (42:3).",
+     "source": "Tafsir Ibn Kathir (42:51) ; Coran (7:143 ; 42:3)"
+    }
+   ],
+   "noms": [
+    "al-ali",
+    "al-hakim",
+    "al-kalam"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Coran appelé esprit",
+     "texte": "Le mot « rûh » veut dire esprit. Ibn Kathir explique qu'il désigne ici le Coran.\n\nLe verset dit que le Prophète ﷺ ne connaissait ni le Livre ni la foi avant cette révélation. Ibn Kathir précise le sens de ces mots : il n'en connaissait pas les détails, que le Coran lui a ensuite appris.\n\nCe point est aussi expliqué à la sourate 93 (93:7).",
+     "source": "Tafsir Ibn Kathir (42:52) ; Coran (93:7)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
