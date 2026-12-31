@@ -1,0 +1,277 @@
+{
+ "numero": 79,
+ "nom": "An-Nâzi'ât",
+ "sens": "Ceux qui arrachent",
+ "ordre": 81,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate An-Nâzi'ât est la quatre-vingt-unième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate An-Naba'. Elle compte 46 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du premier mot du verset 1. Pour Ibn Mas'ûd, Ibn 'Abbas et d'autres savants, ce mot désigne les anges qui prennent les âmes au moment de la mort. Ibn Kathir retient cet avis et dit que c'est celui de la majorité.\n\nLe verset 2 parle d'âmes prises avec douceur. La note de la traduction précise qu'il s'agit de celles des croyants.\n\nSelon Al-Marâghî, la sourate précédente, An-Naba', avertit du châtiment du Jour de la résurrection. Dans la sourate An-Nâzi'ât, Allah jure que la résurrection est vraie.\n\nLa sourate raconte aussi une partie de l'histoire de Mûsâ (Moïse) et de Pharaon (79:15-26). Al-Marâghî explique que ce récit console le Prophète ﷺ, que son peuple refusait de croire. Le récit avertit aussi les Mecquois : Pharaon était plus puissant qu'eux, et sa puissance ne l'a pas protégé.\n\nLa sourate commence par des serments par les anges (1 à 5). Elle parle du Jour de la résurrection et de ceux qui en doutent (6 à 14), puis de Mûsâ et de Pharaon (15 à 26).\n\nElle présente ensuite le ciel et la terre comme des signes (27 à 33), puis deux choix de vie et leur suite (34 à 41). La fin parle de l'Heure, dont seul Allah connaît le moment (42 à 46).",
+  "sources": "Tafsir Ibn Kathir (79:1) ; Tafsir al-Marâghî (introduction de la sourate 79 ; 79:15-26) ; note de la traduction (79:2) ; Coran (79:1-46)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Des serments par les anges"
+  },
+  {
+   "debut": 6,
+   "fin": 14,
+   "titre": "Le Jour de la résurrection et ceux qui en doutent"
+  },
+  {
+   "debut": 15,
+   "fin": 26,
+   "titre": "Mûsâ et Pharaon"
+  },
+  {
+   "debut": 27,
+   "fin": 33,
+   "titre": "Le ciel et la terre comme signes"
+  },
+  {
+   "debut": 34,
+   "fin": 41,
+   "titre": "Deux choix de vie"
+  },
+  {
+   "debut": 42,
+   "fin": 46,
+   "titre": "Quand viendra l'Heure ?"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "D'autres explications anciennes",
+     "texte": "Le verset ne nomme pas « ceux qui arrachent ». La majorité des savants y voit les anges, et Ibn Kathir retient cet avis.\n\nD'autres explications existent. Pour Mujâhid, il s'agit de la mort. Pour Al-Hasan al-Basrî et Qatâda, il s'agit des étoiles. Pour 'Atâ' ibn Abî Rabâh, il s'agit des arcs utilisés au combat.\n\nLes anges qui aident l'ange de la mort sont présentés à la sourate 6 (6:61), et l'ange de la mort à la sourate 32 (32:11).",
+     "source": "Tafsir Ibn Kathir (79:1) ; Coran (6:61 ; 32:11)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset sur lequel les savants s'accordent",
+     "texte": "Pour ce verset, Ibn Kathir ne connaît pas de désaccord : il s'agit des anges. Il cite 'Ali, Mujâhid, Qatâda et d'autres.\n\nAl-Hasan al-Basrî précise que les anges agissent sur l'ordre de leur Seigneur, du ciel vers la terre. Ils ne décident donc rien par eux-mêmes.\n\nLa sourate 92 explique pourquoi Allah jure par Ses créatures (92:1).",
+     "source": "Tafsir Ibn Kathir (79:5) ; Coran (92:1)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mots pour deux souffles",
+     "texte": "Les versets 6 et 7 emploient deux mots : « râjifa » et « râdifa ». Ibn 'Abbas, Mujâhid, Al-Hasan al-Basrî et Qatâda expliquent qu'il s'agit du premier et du second souffle dans la Corne.\n\nMujâhid rapproche le premier mot d'un verset de la sourate 73, où la terre et les montagnes tremblent (73:14).\n\nLa Corne est présentée à la sourate 6 (6:73). Ce qui se passe entre les deux souffles est expliqué à la sourate 36 (36:51).",
+     "source": "Tafsir Ibn Kathir (79:7) ; Coran (6:73 ; 36:51 ; 73:14)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « al-hâfira » ?",
+     "texte": "Ibn Kathir explique que ces paroles sont celles de polythéistes de Quraysh, qui niaient la résurrection. Pour Mujâhid, le mot « hâfira » désigne les tombes : ces hommes trouvent impossible de revivre après la tombe.\n\nAu verset 12, ils parlent d'un retour perdant. Muhammad ibn Ka'b explique qu'ils voulaient dire : si Allah nous fait revivre, nous serons perdants.\n\nLe refus de croire à la résurrection est présenté à la sourate 50 (50:3).",
+     "source": "Tafsir Ibn Kathir (79:10 ; 79:12) ; Coran (50:3)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La surface de la terre",
+     "texte": "Le mot « sâhira » a reçu beaucoup d'explications. Pour Ibn 'Abbas, Sa'îd ibn Jubayr et Qatâda, il désigne la terre. Pour 'Ikrima, Al-Hasan al-Basrî et Ad-Dahhâk, il désigne sa surface.\n\nIbn Kathir retient ce sens : les morts étaient sous la terre, et ils se retrouvent à sa surface. Il juge étranges les avis qui parlent d'un lieu précis.",
+     "source": "Tafsir Ibn Kathir (79:14)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi raconter cette histoire ici ?",
+     "texte": "Al-Marâghî explique que ce récit console le Prophète ﷺ, que son peuple refusait de croire. Mûsâ (Moïse) a connu la même épreuve.\n\nLe récit est aussi un avertissement pour les Mecquois : Pharaon était plus puissant qu'eux, et sa puissance ne l'a pas protégé.\n\nL'arrivée de Mûsâ dans la vallée de Tuwâ est racontée à la sourate 20 (20:12).",
+     "source": "Tafsir al-Marâghî (79:15-26) ; Coran (20:12)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "an-nida",
+    "al-kalam"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question plutôt qu'un ordre",
+     "texte": "Mûsâ doit parler à Pharaon en lui posant une question. Ibn Kathir explique le sens de cette question : accepterais-tu de suivre un chemin qui te purifie, en obéissant à Allah ?\n\nPharaon était un tyran, et pourtant il est invité à changer.\n\nÀ la sourate 20, Allah demande à Mûsâ et à Hârûn (Aaron) de parler à Pharaon avec douceur (20:44).",
+     "source": "Tafsir Ibn Kathir (79:18) ; Coran (20:44 ; 79:17-19)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Deux paroles de Pharaon",
+     "texte": "Il est rapporté que, selon Ibn 'Abbas et Mujâhid, Pharaon a dit cette parole environ quarante ans après une autre.\n\nDans la première, il affirmait à son peuple qu'il ne lui connaissait pas d'autre dieu que lui-même (28:38). Le Coran rapporte les deux paroles, mais il ne donne pas la durée qui les sépare.\n\nLa question des divinités de Pharaon est expliquée à la sourate 7 (7:127).",
+     "source": "Tafsir Ibn Kathir (79:24) ; Coran (7:127 ; 28:38)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La dernière et la première",
+     "texte": "Les mots arabes « al-âkhira » et « al-ûlâ » veulent dire « la dernière » et « la première ». Ibn Kathir retient ce sens : l'au-delà et la vie de ce monde. Il cite un autre avis : les deux paroles de Pharaon, la première et la seconde.\n\nLe mot « nakâl » désigne une punition qui sert de leçon aux autres. Le verset 26 parle de cette leçon.\n\nCe qui arriva au corps de Pharaon est expliqué à la sourate 10 (10:92).",
+     "source": "Tafsir Ibn Kathir (79:25) ; Coran (10:92 ; 79:26)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse par une question",
+     "texte": "Aux versets 10 à 12, des Mecquois trouvaient impossible de revivre après la mort.\n\nLa note de la traduction précise que la question de ce verset s'adresse à ceux qui nient la résurrection. Elle les invite à réfléchir : Celui qui a créé le ciel peut redonner la vie.\n\nLe même raisonnement est expliqué à la sourate 40 (40:57).",
+     "source": "note de la traduction (79:27) ; Coran (40:57 ; 79:10-12)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « étendue » ?",
+     "texte": "Ibn Kathir explique le mot « dahâhâ » par les versets qui suivent : Allah a fait sortir de la terre son eau et ses pâturages. C'est l'avis d'Ibn 'Abbas, et At-Tabari le retient.\n\nLa terre avait été créée avant le ciel, et elle fut étendue après.\n\nLa sourate 41 raconte la question posée à Ibn 'Abbas sur cet ordre (41:9).\n\nL'image des montagnes est expliquée à la sourate 78 (78:7).",
+     "source": "Tafsir Ibn Kathir (79:30) ; Coran (41:9 ; 78:7 ; 79:31-32)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« At-Tâmma », ce qui dépasse tout",
+     "texte": "Pour Ibn 'Abbas, « at-tâmma » est un nom du Jour de la résurrection. Ibn Kathir explique ce nom : ce Jour dépasse tous les autres événements par son importance. Il cite un verset de la sourate 54 qui va dans le même sens (54:46).\n\nUn autre nom de ce Jour, « as-sâkhkha », est expliqué à la sourate 80 (80:33).",
+     "source": "Tafsir Ibn Kathir (79:34) ; Coran (54:46 ; 80:33)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une crainte qui aide à bien agir",
+     "texte": "Ibn Kathir explique que cette personne pense au moment où elle sera devant son Seigneur. Cette pensée l'aide à résister à ses passions et à revenir à l'obéissance.\n\nLe mot « hawâ » désigne le désir. Le Résumé de l'Exégèse précise qu'il s'agit des désirs interdits : le verset ne demande pas de renoncer à tout ce que l'on aime. Avoir envie de quelque chose et y résister, c'est justement ce que le verset décrit.\n\nLa sourate 45 parle de celui qui suit toujours son désir (45:23).",
+     "source": "Tafsir Ibn Kathir (79:40) ; Résumé de l'Exégèse (79:40) ; Coran (45:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même Jibrîl et le Prophète ﷺ ne le savent pas",
+     "texte": "Ibn Kathir explique que seul Allah connaît le moment exact de l'Heure. Il cite un hadith : l'ange Jibrîl interrogea le Prophète ﷺ à ce sujet, et le Prophète ﷺ répondit que celui qu'on interroge n'en sait pas plus que celui qui interroge.\n\nLe Résumé de l'Exégèse ajoute que l'important est de s'y préparer.\n\nLa réponse du Prophète ﷺ à un homme qui lui demandait la date est racontée à la sourate 72 (72:25). Ceux qui posaient la question à La Mecque sont présentés à la sourate 7 (7:187).",
+     "source": "Tafsir Ibn Kathir (79:44) ; Sahih Muslim (8) ; Résumé de l'Exégèse (79:43) ; Coran (7:187 ; 72:25)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une soirée ou une matinée",
+     "texte": "Le mot « 'ashiyya » désigne la seconde partie de la journée, de midi au coucher du soleil. Le mot « duhâ » désigne la matinée, du lever du soleil au milieu du jour. Cette explication est attribuée à Ibn 'Abbas.\n\nQatâda dit que la vie de ce monde paraîtra très courte à ceux qui verront l'au-delà.\n\nUne image semblable est expliquée à la sourate 10 (10:45).",
+     "source": "Tafsir Ibn Kathir (79:46) ; Coran (10:45)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
