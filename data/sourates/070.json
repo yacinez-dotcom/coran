@@ -1,0 +1,267 @@
+{
+ "numero": 70,
+ "nom": "Al-Ma'ârij",
+ "sens": "Les Voies d'ascension",
+ "ordre": 79,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Ma'ârij est la soixante-dix-neuvième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Hâqqa. Elle compte 44 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du verset 3, qui appelle Allah le Maître des « ma'ârij ». Pour Mujâhid, ce mot désigne les degrés du ciel. Pour Qatâda, il désigne les bienfaits et les faveurs d'Allah.\n\nLa sourate s'ouvre sur une personne qui réclame le châtiment. Ibn 'Abbas dit qu'il s'agit d'An-Nadr ibn al-Hârith, un homme de Quraysh opposé au Prophète ﷺ.\n\nAl-Marâghî explique que cette sourate complète la précédente : elle continue de parler du Jour de la résurrection.\n\nLa sourate parle aussi du caractère de l'homme. Il s'inquiète dans la difficulté et garde pour lui dans l'aisance (70:19-21). Elle cite ensuite des actes qui aident à changer. Le premier et le dernier de ces actes sont la prière (70:22-34).\n\nAu début, une personne réclame le châtiment, et le Prophète ﷺ est appelé à patienter (1 à 7). Le texte parle ensuite du Jour où chacun pensera à soi (8 à 18).\n\nLa suite présente le caractère de l'homme et les qualités des croyants (19 à 35). La fin parle de ceux qui se pressent autour du Prophète ﷺ sans croire (36 à 44).",
+  "sources": "Tafsir Ibn Kathir (70:1 ; 70:3) ; Tafsir al-Marâghî (introduction de la sourate 70) ; As-Sunan al-Kubrâ d'An-Nasâ'i (11556), d'après Ibn 'Abbas ; Coran (70:1-44)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "Réclamer le châtiment"
+  },
+  {
+   "debut": 8,
+   "fin": 18,
+   "titre": "Le Jour où chacun pensera à soi"
+  },
+  {
+   "debut": 19,
+   "fin": 35,
+   "titre": "Le caractère de l'homme et les qualités des croyants"
+  },
+  {
+   "debut": 36,
+   "fin": 44,
+   "titre": "Se presser sans croire"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui réclame le châtiment ?",
+     "texte": "Ibn 'Abbas dit que cette personne est An-Nadr ibn al-Hârith, un homme de Quraysh. An-Nadr est présenté à la sourate 31 (31:6).\n\nMujâhid rapproche ce verset d'une demande citée à la sourate 8 : des mécréants demandaient à Allah de les châtier si le message était vrai (8:32).\n\nIbn Kathir explique que le châtiment annoncé aura bien lieu, même si on le réclame par défi.",
+     "source": "As-Sunan al-Kubrâ d'An-Nasâ'i (11556), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (70:1) ; Coran (8:32 ; 31:6)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jour de cinquante mille ans",
+     "texte": "Le mot « l'Esprit » peut désigner l'ange Jibrîl. Ibn Kathir cite aussi une autre explication : les âmes des hommes, qui montent au ciel après la mort.\n\nLes savants expliquent les cinquante mille ans de plusieurs façons. Pour Ibn 'Abbas, dans l'avis le plus répandu, et pour Ad-Dahhâk, il s'agit du Jour de la résurrection. Pour Mujâhid et 'Ikrima, il s'agit de la durée de ce monde. Personne ne sait ce qu'il en reste, sauf Allah.\n\nUn homme interrogea Ibn 'Abbas sur ce jour. Il répondit qu'Allah le connaît mieux, et qu'il n'aimait pas parler du Livre d'Allah sans savoir.\n\nUn autre verset parle d'un jour de mille ans. Il est expliqué à la sourate 32 (32:5).",
+     "source": "Tafsir Ibn Kathir (70:4) ; Coran (32:5)"
+    }
+   ],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une belle patience",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ est appelé à patienter face à deux choses. Son peuple le traite de menteur, et réclame le châtiment tout de suite parce qu'il n'y croit pas.\n\nL'expression « belle patience » est expliquée à la sourate 12 (12:18). Une demande semblable, faite par moquerie, est expliquée à la sourate 42 (42:18).",
+     "source": "Tafsir Ibn Kathir (70:5) ; Coran (12:18 ; 42:18)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une image pour le ciel",
+     "texte": "Le mot « muhl » a deux explications. Pour Ibn 'Abbas, Mujâhid et d'autres, il désigne ce qui reste au fond de l'huile.\n\nLa traduction du site choisit un autre sens, le métal fondu. Elle donne le premier sens en note.\n\nL'image de la laine pour les montagnes, au verset 9, est expliquée à la sourate 101 (101:5).",
+     "source": "Tafsir Ibn Kathir (70:8) ; note de la traduction (70:8) ; Coran (70:9 ; 101:5)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les plus proches ne pourront pas aider",
+     "texte": "Le mot « fasîla » désigne les proches. Pour Mujâhid et As-Suddî, c'est la tribu. Pour 'Ikrima, c'est la branche de la tribu à laquelle on appartient. L'imâm Mâlik dit que c'est la mère.\n\nIbn Kathir explique que rien ne pourra servir de rachat ce Jour-là, même tout ce qui se trouve sur la terre. Ce passage parle de celui qui a refusé de croire.\n\nLa sourate 80 explique ce moment entre les proches (80:34). La sourate 52 parle des familles croyantes réunies au Paradis (52:21).",
+     "source": "Tafsir Ibn Kathir (70:11) ; Coran (52:21 ; 80:34)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Garder tout pour soi",
+     "texte": "Le verbe « aw'â » veut dire « mettre dans un récipient et le fermer ». Ibn Kathir explique que le verset vise celui qui amasse de l'argent et refuse de donner ce qui est obligatoire, comme la zakât (l'aumône obligatoire).\n\nLe Prophète ﷺ dit à Asmâ', la fille d'Abû Bakr, de ne pas tout garder enfermé. Sinon, Allah retiendrait aussi Ses bienfaits.\n\nPosséder des biens n'est pas interdit. La sourate 104 explique ce qui est reproché (104:2).",
+     "source": "Tafsir Ibn Kathir (70:18) ; Sahih al-Bukhari (1434) et Sahih Muslim (1029), d'après Asmâ' bint Abî Bakr ; Coran (104:2)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot expliqué par la suite",
+     "texte": "Le mot « halû' » est expliqué par les deux versets suivants. L'homme s'agite quand un malheur le touche, et il garde tout quand il reçoit un bien. Ibn Kathir explique que ce passage parle d'une tendance naturelle de l'homme.\n\nLe verset 21 vise celui qui devient avare et ne donne pas ce qu'il doit. Le Prophète ﷺ a cité une avarice de ce genre parmi les pires défauts.\n\nLes versets 22 à 34 montrent que l'homme peut changer, en commençant par la prière.\n\nÉprouver de la peine ou de l'inquiétude n'est pas en soi un péché. La sourate 12 parle du chagrin du prophète Ya'qûb (Jacob) (12:18).",
+     "source": "Tafsir Ibn Kathir (70:19 ; 70:21) ; Sunan Abû Dawud (2511), d'après Abû Hurayra, authentifié par Al-Albani ; Coran (12:18 ; 70:20-34)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire prier avec constance ?",
+     "texte": "Le mot « dâ'imûn » a trois explications. Pour Ibn Mas'ûd, Masrûq et Ibrâhîm an-Nakha'î, il s'agit de respecter les heures de la prière et ce qui y est obligatoire. Pour 'Uqba ibn 'Âmir, il s'agit de rester calme et concentré dans la prière.\n\nD'autres y voient la régularité. 'Aïcha rapporte que le Prophète ﷺ a dit que l'action la plus aimée d'Allah est la plus régulière, même si elle est petite.\n\nIbn Kathir remarque que la liste des qualités commence par la prière et se termine par elle (70:34), ce qui montre son importance.",
+     "source": "Tafsir Ibn Kathir (70:23 ; 70:34) ; Sahih al-Bukhari (6465) et Sahih Muslim (783), d'après 'Aïcha ; Coran (70:34)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des qualités déjà présentées",
+     "texte": "Plusieurs des qualités citées ici se trouvent aussi au début de la sourate 23. Ibn Kathir fait ce rapprochement.\n\nLe verset 30 parle d'une époque où l'esclavage existait. Ce point est expliqué à la sourate 23 (23:6).\n\nCelui qui demande et celui qui est privé, cités au verset 25, sont présentés à la sourate 51 (51:19).",
+     "source": "Tafsir Ibn Kathir (70:34) ; Coran (23:6 ; 51:19 ; 70:25)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dire ce que l'on a vu, sans rien changer",
+     "texte": "Ibn Kathir explique ce que veut dire être droit dans son témoignage : ne rien ajouter, ne rien enlever et ne rien cacher.\n\nIl cite un verset de la sourate 2 sur celui qui cache son témoignage (2:283).\n\nLe Résumé de l'Exégèse précise que ni la parenté ni l'hostilité ne doivent changer ce que l'on dit.",
+     "source": "Tafsir Ibn Kathir (70:33) ; Résumé de l'Exégèse (70:33) ; Coran (2:283)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des groupes autour du Prophète ﷺ",
+     "texte": "Le mot « 'izîn » désigne des groupes séparés. Qatâda explique que ces gens se tenaient en groupes autour du Prophète ﷺ, sans s'intéresser au Livre d'Allah.\n\nAl-Hasan al-Basrî dit qu'ils demandaient : « Qu'a dit cet homme ? »\n\nLe même mot se trouve dans un hadith. Le Prophète ﷺ vit un jour ses compagnons assis en plusieurs cercles, et leur demanda pourquoi ils étaient en groupes séparés.",
+     "source": "Tafsir Ibn Kathir (70:37) ; Sahih Muslim (430), d'après Jâbir ibn Samura"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'argument de la première création",
+     "texte": "Ces hommes savent de quoi ils ont été créés : une simple goutte.\n\nIbn Kathir explique l'argument : ils reconnaissent cette première création, et recommencer est plus facile. Ils ne peuvent donc pas dire que la résurrection est impossible.\n\nCet argument est aussi expliqué à la sourate 75 (75:37).",
+     "source": "Tafsir Ibn Kathir (70:39) ; Coran (75:37)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-qaadir"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Remplacer par meilleurs qu'eux",
+     "texte": "Ce verset a deux explications. Pour Ibn Kathir, il parle du Jour de la résurrection : Allah peut recréer les hommes avec des corps meilleurs que ceux de ce monde. Il s'appuie sur d'autres versets (56:60-61 ; 75:3-4).\n\nPour At-Tabari, il s'agit d'un autre peuple, qui obéirait à Allah. La traduction du site suit ce second avis.\n\nLes levants et les couchants, au verset 40, sont expliqués à la sourate 37 (37:5).",
+     "source": "Tafsir Ibn Kathir (70:41) ; Coran (37:5 ; 56:60-61 ; 70:40 ; 75:3-4)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Vers quoi couraient-ils ?",
+     "texte": "Le mot « nusub » a deux explications. Pour Ibn 'Abbas, Mujâhid et Ad-Dahhâk, il désigne un étendard vers lequel on court.\n\nDans une autre explication, il désigne des idoles. Avant l'islam, des Arabes se pressaient vers leur idole, chacun voulant la toucher le premier. La traduction du site suit ce second sens.\n\nLe verset compare à cette course celle des hommes qui sortiront de leurs tombes vers le lieu du jugement.",
+     "source": "Tafsir Ibn Kathir (70:43)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
