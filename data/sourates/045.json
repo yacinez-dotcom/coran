@@ -1,0 +1,373 @@
+{
+ "numero": 45,
+ "nom": "Al-Jâthiya",
+ "sens": "L'agenouillée",
+ "ordre": 65,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Jâthiya occupe la soixante-cinquième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ad-Dukhân. Al-Qurtubi rapporte que, pour Al-Hasan, Jâbir et 'Ikrima, toute la sourate est mecquoise. Ibn 'Abbas et Qatâda mettent à part un seul verset (45:14). La sourate commence par les lettres Hâ-Mîm, comme les autres sourates du groupe 40 à 46.\n\nLe mot « jâthiya » veut dire « agenouillée ». Il se trouve au verset 28 et décrit chaque communauté, à genoux le Jour de la Résurrection, avant d'être jugée. Ibn Kathir explique que les gens seront à genoux à cause de la grandeur de ce moment.\n\nÀ La Mecque, le Prophète ﷺ fait face à des opposants qui entendent les versets et s'en moquent (45:8-9). Ils disent qu'il n'y a pas d'autre vie et que seul le temps les fait mourir (45:24). Ils demandent aussi que leurs ancêtres reviennent (45:25).\n\nFace à ces refus, la sourate montre les signes d'Allah dans la création : les cieux, la terre, les animaux, la nuit et le jour, la pluie et les vents (45:3-5). Elle parle aussi des fils d'Israël, qui ont reçu le Livre et des prophètes (45:16-17).\n\nLa sourate s'ouvre sur des signes dans le ciel et sur la terre (1 à 6), avant d'évoquer ceux qui entendent et se moquent (7 à 11). Elle rappelle ensuite la mer et la terre mises au service des hommes (12 à 13), puis invite à pardonner à ceux qui font du tort (14 à 15).\n\nUne voie claire à suivre est présentée (16 à 20), suivie par le cas de celui qui suit ses désirs (21 à 23). Le texte répond ensuite à ceux qui disent que tout finit avec la mort (24 à 26).\n\nLa suite montre chaque communauté à genoux (27 à 29). Deux groupes reçoivent alors deux réponses différentes (30 à 35). La sourate se termine par la louange au Seigneur des cieux et de la terre (36 à 37).",
+  "sources": "Tafsir al-Qurtubi (45:1) ; Tafsir Ibn Kathir (45:28) ; note de la traduction (45:28) ; Coran (45:1-37)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Des signes dans le ciel et sur la terre"
+  },
+  {
+   "debut": 7,
+   "fin": 11,
+   "titre": "Ceux qui entendent et se moquent"
+  },
+  {
+   "debut": 12,
+   "fin": 13,
+   "titre": "La mer et la terre au service des hommes"
+  },
+  {
+   "debut": 14,
+   "fin": 15,
+   "titre": "Pardonner à ceux qui font du tort"
+  },
+  {
+   "debut": 16,
+   "fin": 20,
+   "titre": "Une voie claire à suivre"
+  },
+  {
+   "debut": 21,
+   "fin": 23,
+   "titre": "Celui qui suit ses désirs"
+  },
+  {
+   "debut": 24,
+   "fin": 26,
+   "titre": "Ceux qui disent que tout finit avec la mort"
+  },
+  {
+   "debut": 27,
+   "fin": 29,
+   "titre": "Chaque communauté à genoux"
+  },
+  {
+   "debut": 30,
+   "fin": 35,
+   "titre": "Deux groupes, deux réponses"
+  },
+  {
+   "debut": 36,
+   "fin": 37,
+   "titre": "Louange au Seigneur des cieux et de la terre"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 14,
+   "fin": 14,
+   "contexte": "Il est rapporté d'Ibn 'Abbas et de Qatâda que ce verset fait exception, et qu'il fut révélé à Médine. Pour Al-Hasan, Jâbir et 'Ikrima, toute la sourate est mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (45:1)"
+  }
+ ],
+ "versets": {
+  "2": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire, être sûr, réfléchir",
+     "texte": "Trois versets de suite se terminent de façon proche. Le verset 3 parle de ceux qui croient. Le verset 4 parle de ceux qui croient avec certitude. Le verset 5 parle de ceux qui raisonnent.\n\nIbn Kathir y voit une progression, d'un bon état vers un état encore meilleur. Il rapproche ces versets d'un verset de la sourate 2, qui cite les mêmes signes (2:164).",
+     "source": "Tafsir Ibn Kathir (45:3 à 45:5) ; Coran (2:164)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La pluie appelée subsistance",
+     "texte": "Dans le texte arabe, la pluie est appelée « rizq », c'est-à-dire subsistance : ce qui permet de vivre. Ibn Kathir explique que la nourriture vient grâce à elle.\n\nLe verset parle aussi des vents. Certains viennent de la mer, d'autres de la terre. Certains soufflent le jour, d'autres la nuit. Certains apportent la pluie. Les vents qui fécondent sont expliqués à la sourate 15 (15:22).",
+     "source": "Tafsir Ibn Kathir (45:5) ; Coran (15:22)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Il est rapporté que ce verset parle d'un homme précis, mais les récits ne donnent pas le même nom. Al-Qurtubi cite An-Nadr ibn Al-Hârith, Al-Hârith ibn Kalada, ou Abû Jahl et ses compagnons. An-Nadr est aussi présenté à la sourate 31 (31:6).\n\nLe mot « affâk » désigne quelqu'un qui ment beaucoup. Le mot « athîm » désigne quelqu'un qui fait le mal, en paroles et en actes.",
+     "source": "Tafsir al-Qurtubi (45:7) ; Tafsir Ibn Kathir (45:7) ; Coran (31:6)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Connaître un verset et s'en moquer",
+     "texte": "Ibn Kathir explique que cet homme retient une partie du Coran, puis la rejette et en fait un sujet de moquerie. Le verset 8 précise qu'il a bien entendu les versets récités devant lui.\n\nUne autre façon de refuser le Coran, en faisant du bruit, est expliquée à la sourate 41 (41:26).",
+     "source": "Tafsir Ibn Kathir (45:9) ; Coran (41:26 ; 45:8)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tout vient de Lui",
+     "texte": "Le verset contient un petit mot arabe, « minhu », qui veut dire « venant de Lui ». Ibn Kathir l'explique ainsi : tous ces bienfaits viennent d'Allah seul, sans associé. Il cite un verset de la sourate 16 qui dit la même chose (16:53).\n\nIbn Kathir donne des exemples de ce qui sert aux hommes : les étoiles, les montagnes, les mers et les rivières. Des bienfaits visibles et cachés sont présentés à la sourate 31 (31:20).",
+     "source": "Tafsir Ibn Kathir (45:13) ; Coran (16:53 ; 31:20)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Patienter face aux offenses",
+     "texte": "Ibn Kathir explique que cet ordre concerne le début de l'islam. Les croyants devaient supporter les offenses avec patience, pour rapprocher les cœurs. Il rapporte cette explication d'Ibn 'Abbas et de Qatâda.\n\nEn arabe, le verset parle de ceux qui n'attendent pas les « jours d'Allah ». Pour Mujâhid, ce sont des gens qui ne font pas attention aux bienfaits d'Allah. Le pardon est aussi expliqué à la sourate 42 (42:40).",
+     "source": "Tafsir Ibn Kathir (45:14) ; Coran (42:40)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "'Umar insulté à La Mecque",
+     "texte": "Il est rapporté qu'un polythéiste insulta 'Umar ibn al-Khattâb à La Mecque, avant l'Hégire. 'Umar voulut s'en prendre à lui, et ce verset fut révélé.\n\nLe savant Ibn al-'Arabî dit que ce récit n'est pas authentique.",
+     "source": "Tafsir al-Qurtubi (45:1 et 45:14)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se diviser après avoir reçu la science",
+     "texte": "Ibn Kathir explique que les fils d'Israël avaient reçu des preuves claires. Leur division ne venait pas d'un manque de science, mais de la rivalité entre eux. Il y voit un avertissement pour les musulmans : ne pas faire la même chose.\n\nLe verset 16 dit que les fils d'Israël ont été favorisés, et le sens de cette expression est expliqué à la sourate 44 (44:32).",
+     "source": "Tafsir Ibn Kathir (45:17) ; Coran (44:32)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le premier sens du mot charia",
+     "texte": "En arabe, « sharî'a » désigne au départ un endroit où l'on vient boire de l'eau. Un mot de la même famille, « shâri' », désigne la route, car elle mène au but. Al-Qurtubi explique que, dans la religion, ce mot désigne ce qu'Allah a demandé à Ses serviteurs de suivre.\n\nPour Ibn 'Abbas, le mot veut dire ici une voie qui guide. Pour Qatâda, il désigne les ordres, les interdits et les obligations. Pour Ibn Zayd, il désigne la religion, car elle est le chemin du salut.",
+     "source": "Tafsir al-Qurtubi (45:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "al-wali"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un verset répété toute une nuit",
+     "texte": "Il est rapporté que Tamîm ad-Dârî, un compagnon du Prophète ﷺ, passa une nuit entière à prier en répétant ce verset, jusqu'au matin.\n\nIbn Kathir cite ce récit d'après At-Tabarânî, sans dire s'il est authentique. Il rapproche ce verset d'un autre, qui dit que les gens du Feu et les gens du Paradis ne sont pas égaux (59:20).",
+     "source": "Tafsir Ibn Kathir (45:21) ; Coran (59:20)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand le désir décide de tout",
+     "texte": "Ibn Kathir explique que cet homme fait ce qui lui plaît et laisse ce qui ne lui plaît pas. Son désir devient son seul guide.\n\nL'expression « 'alâ 'ilm » (en connaissance) a deux explications. La première : Allah savait que cet homme méritait d'être laissé dans l'erreur. La seconde : cet homme avait reçu la science et les preuves avant de s'égarer. Un exemple d'avant l'islam est raconté à la sourate 25 (25:43).",
+     "source": "Tafsir Ibn Kathir (45:23) ; Coran (25:43)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi ne pas maudire le temps ?",
+     "texte": "Le mot « dahr » veut dire le temps. Avant l'islam, des Arabes accusaient le temps quand un malheur arrivait, et ils le maudissaient.\n\nLe Prophète ﷺ rapporte une parole d'Allah qui interdit cela : l'homme insulte le temps, alors que c'est Allah qui fait tourner la nuit et le jour.\n\nAsh-Shâfi'î explique que le temps ne décide de rien. C'est Allah qui décide. Ibn Kathir précise que « le temps » n'est pas un nom d'Allah.",
+     "source": "Tafsir Ibn Kathir (45:24) ; Sahih al-Bukhari (4826) et Sahih Muslim (2246), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La réponse à leur demande",
+     "texte": "Au verset 25, ces hommes demandent que leurs ancêtres reviennent. Ibn Kathir explique la réponse : Allah réunira les gens le Jour de la Résurrection, et non dans ce monde.\n\nCelui qui a créé une première fois peut créer de nouveau (30:27). La même demande est expliquée à la sourate 44 (44:36).",
+     "source": "Tafsir Ibn Kathir (45:26) ; Coran (30:27 ; 44:36)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot qui donne son nom à la sourate",
+     "texte": "Le mot « jâthiya » a deux explications. Pour Mujâhid et Al-Hasan al-Basrî, il veut dire « à genoux ». Pour 'Ikrima, il veut dire que chaque communauté sera à part. Ibn Kathir trouve le premier sens meilleur.\n\nLe verset parle aussi du livre de chaque communauté. Ibn Kathir explique qu'il s'agit du registre de ses actes. Ce registre est aussi expliqué à la sourate 39 (39:69).",
+     "source": "Tafsir Ibn Kathir (45:28) ; Coran (39:69)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des anges qui écrivent",
+     "texte": "Le verbe « nastansikh » vient d'un mot qui veut dire copier, écrire. Ibn Kathir explique qu'Allah ordonnait aux anges de noter les actes des hommes. Rien n'est ajouté et rien n'est oublié.\n\nIl rapporte aussi une explication d'Ibn 'Abbas : les anges comparent ce qu'ils ont noté avec ce qui est écrit dans la Table gardée, et les deux sont identiques. Ce que les anges notent est expliqué à la sourate 50 (50:18).",
+     "source": "Tafsir Ibn Kathir (45:29) ; Coran (50:18)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Paradis appelé miséricorde",
+     "texte": "En arabe, le verset dit qu'Allah fait entrer les croyants dans Sa miséricorde. Ibn Kathir explique que ce mot désigne ici le Paradis. Il cite un hadith : Allah dit au Paradis qu'il est Sa miséricorde, et qu'Il l'accorde à qui Il veut.\n\nLe lien entre les œuvres et la miséricorde est expliqué à la sourate 35 (35:35).",
+     "source": "Tafsir Ibn Kathir (45:30) ; Sahih al-Bukhari (4850), d'après Abû Hurayra ; Coran (35:35)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah peut-Il oublier ?",
+     "texte": "Non : un autre verset dit qu'Allah n'oublie pas (20:52). Ibn Kathir explique le mot du verset 34 : Allah laissera ces gens, comme on laisse une chose oubliée. C'est la réponse à leur propre oubli, car ils ne se sont pas préparés à ce Jour.\n\nDans un hadith, Allah rappelle à un homme les bienfaits qu'il a reçus. Il lui demande s'il pensait Le rencontrer un jour. L'homme répond que non. Allah le laisse alors, au sens expliqué plus haut.",
+     "source": "Tafsir Ibn Kathir (45:34) ; Sahih Muslim (2968), d'après Abû Hurayra ; Coran (20:52)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La grandeur n'appartient qu'à Lui",
+     "texte": "Le mot « kibriyâ' » veut dire la grandeur. Mujâhid l'explique ici par l'autorité, le pouvoir. Ibn Kathir explique que tout a besoin d'Allah et se soumet à Lui.\n\nDans un hadith, Allah dit que la puissance et la grandeur Lui appartiennent, et qu'Il punira celui qui veut les Lui disputer. Le croyant évite donc l'orgueil.",
+     "source": "Tafsir Ibn Kathir (45:37) ; Sahih Muslim (2620), d'après Abû Sa'îd et Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-kibriya",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "11": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "15": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
