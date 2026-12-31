@@ -1,0 +1,152 @@
+{
+ "numero": 88,
+ "nom": "Al-Ghâshiya",
+ "sens": "L'Enveloppante",
+ "ordre": 68,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Ghâshiya est la soixante-huitième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle vient juste après la sourate Adh-Dhâriyât. Al-Qurtubi dit que tous les savants la classent comme mecquoise.\n\nSon nom vient d'un verbe qui veut dire couvrir ou envelopper. Pour Ibn 'Abbas, Qatâda et Ibn Zayd, c'est un des noms du Jour de la Résurrection. Ibn Kathir explique que ce Jour enveloppe tous les gens.\n\nLa sourate s'ouvre par une question. Al-Marâghî explique qu'elle sert à éveiller l'attention de celui qui écoute. Le Prophète ﷺ récitait la sourate Al-A'lâ et cette sourate dans la prière des deux fêtes et dans celle du vendredi.\n\nLe texte invite à regarder ce que les Arabes avaient autour d'eux : les chameaux, le ciel, les montagnes et la terre (88:17-20). Il précise aussi le rôle du Prophète ﷺ : rappeler, sans contraindre (88:21-22).\n\nLe début parle du Jour qui enveloppe tout (1 à 7). Le texte décrit ensuite des visages heureux (8 à 16).\n\nLa suite invite chacun à regarder autour de soi (17 à 20). Le passage final ordonne de rappeler sans contraindre (21 à 26).",
+  "sources": "Tafsir al-Qurtubi (88:1) ; Tafsir Ibn Kathir (88:1) ; Tafsir al-Marâghî (88:1) ; Sahih Muslim (878), d'après An-Nu'mân ibn Bashîr ; Coran (88:1-26)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "Le Jour qui enveloppe tout"
+  },
+  {
+   "debut": 8,
+   "fin": 16,
+   "titre": "Des visages heureux"
+  },
+  {
+   "debut": 17,
+   "fin": 20,
+   "titre": "Regarder autour de soi"
+  },
+  {
+   "debut": 21,
+   "fin": 26,
+   "titre": "Rappeler sans contraindre"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qui enveloppe ?",
+     "texte": "Le mot « ghâshiya » veut dire « celle qui enveloppe ». Pour la plupart des exégètes, ce mot désigne le Jour de la Résurrection.\n\nSa'îd ibn Jubayr et Muhammad ibn Ka'b pensent au Feu. Ils s'appuient sur un verset de la sourate 14 qui emploie le même verbe (14:50).\n\nUn autre nom de ce Jour a donné son nom à la sourate 101.",
+     "source": "Tafsir al-Qurtubi (88:1) ; Tafsir Ibn Kathir (88:1) ; Coran (14:50 ; 101:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une fatigue de quel monde ?",
+     "texte": "Ce verset contient deux mots arabes. L'un parle de travail et l'autre de fatigue. Les anciens savants se demandent où cela se passe.\n\nPour Al-Hasan al-Basrî et Qatâda, ces deux mots parlent de l'au-delà. Pour 'Ikrima et As-Suddî, le premier mot parle des péchés commis dans ce monde, et le second de la fatigue dans l'au-delà.\n\nLe sort des bonnes actions de ceux qui n'ont pas cru est expliqué à la sourate 25 (25:23).",
+     "source": "Tafsir al-Baghawi (88:3) ; Tafsir Ibn Kathir (88:3) ; Coran (25:23)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une plante que les Mecquois connaissaient",
+     "texte": "Mujâhid, 'Ikrima et Qatâda expliquent le mot « darî' ». C'est une plante épineuse qui pousse au ras du sol. Les Quraysh l'appelaient « shibriq », et « darî' » quand elle était sèche.\n\nAl-Kalbî précise que les bêtes ne s'en approchent plus quand elle est sèche. Ibn Zayd distingue la plante de ce monde et celle de l'au-delà, qui n'est pas de même nature.\n\nZaqqoum, un arbre de l'Enfer, est expliqué à la sourate 56 (56:52).",
+     "source": "Tafsir al-Baghawi (88:6) ; Coran (56:52)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un lieu sans parole vide",
+     "texte": "Le mot « lâghiya » désigne une parole vide, qui n'apporte rien. Ibn Kathir cite d'autres versets du Coran qui disent la même chose.\n\nDans la sourate 19 et dans la sourate 56, on n'entend au Paradis que des paroles de paix (19:62 ; 56:25-26).\n\nLa sourate 52 ajoute qu'il n'y a aucune parole qui soit un péché (52:23).",
+     "source": "Tafsir Ibn Kathir (88:11) ; Coran (19:62 ; 52:23 ; 56:25-26)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Coupes, coussins et tapis",
+     "texte": "Trois mots de ces versets parlent du confort. Le mot « akwâb » désigne des coupes. Ibn Kathir explique qu'elles sont déjà prêtes pour celui qui veut boire.\n\nLe mot « namâriq » désigne des coussins, selon Ibn 'Abbas, 'Ikrima et Qatâda. Le mot « zarâbiyy » désigne des tapis, selon Ibn 'Abbas et Ad-Dahhâk. Ils sont étendus à plusieurs endroits, pour celui qui veut s'asseoir.\n\nLa forme des coupes est expliquée à la sourate 43 (43:71).",
+     "source": "Tafsir Ibn Kathir (88:14 à 88:16) ; Coran (43:71)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi commencer par le chameau ?",
+     "texte": "Ibn Kathir explique que le chameau était la bête la plus utilisée par les Arabes. Il est très fort et porte de lourdes charges, mais il obéit à une personne plus faible que lui. Il donne aussi sa viande, son poil et son lait.\n\nLe juge Shurayh, un savant ancien, invitait les gens à sortir avec lui pour regarder comment les chameaux ont été créés.\n\nCe bienfait est aussi expliqué à la sourate 36 (36:71).",
+     "source": "Tafsir Ibn Kathir (88:17) ; Coran (36:71)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le voyageur et les questions d'un bédouin",
+     "texte": "Ibn Kathir imagine un bédouin en voyage. Il voit son chameau sous lui, le ciel au-dessus, les montagnes devant et la terre en dessous. Tout l'invite à penser au Créateur.\n\nIbn Kathir cite un hadith. Un bédouin vint demander au Prophète ﷺ qui avait créé le ciel, la terre et les montagnes. Le Prophète ﷺ répondit : Allah. L'homme lui demanda alors, par Celui qui les a créés, si c'était bien Allah qui l'avait envoyé. Le Prophète ﷺ répondit oui.\n\nL'homme l'interrogea aussi sur la prière, l'aumône, le jeûne et le pèlerinage. Dans une autre version, il dit son nom : Dimâm ibn Tha'laba.",
+     "source": "Tafsir Ibn Kathir (88:20) ; Sahih Muslim (12) et Sahih al-Bukhari (63), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Il rappelle, il ne force pas",
+     "texte": "Le mot « musaytir » désigne celui qui domine et qui force. Pour Ibn 'Abbas et Mujâhid, le sens est que le Prophète ﷺ n'est pas là pour soumettre les gens par la force. Ibn Zayd explique qu'il n'est pas celui qui les oblige à croire.\n\nLe compte de chacun revient à Allah, comme le dit la fin de la sourate (88:26). Ibn Kathir explique ce dernier verset : Allah rendra le bien pour le bien et le mal pour le mal.\n\nLa question de forcer quelqu'un à croire est expliquée à la sourate 10 (10:99).",
+     "source": "Tafsir Ibn Kathir (88:22 et 88:26) ; Coran (10:99)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}
