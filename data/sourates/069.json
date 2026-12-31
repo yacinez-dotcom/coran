@@ -1,0 +1,281 @@
+{
+ "numero": 69,
+ "nom": "Al-Hâqqa",
+ "sens": "Celle qui montre la vérité",
+ "ordre": 78,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Hâqqa est la soixante-dix-huitième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Mulk. Elle compte 52 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du premier verset. « Al-Hâqqa » est un des noms du Jour de la résurrection. Ibn Kathir explique pourquoi : ce jour-là, ce qu'Allah a promis et ce dont Il a averti deviendra réel.\n\nLa sourate s'ouvre sur ce nom, suivi de deux questions (69:2-3). Selon Ibn Kathir, ces questions montrent l'importance de ce Jour. Le verset 4 lui donne un autre nom : « Al-Qâri'a », qui est aussi le titre de la sourate 101.\n\nLa sourate rappelle des peuples anciens qui ont refusé d'écouter leurs messagers (69:4-12).\n\nDes Mecquois disaient que le Prophète ﷺ était un poète ou un devin. La sourate leur répond que le Coran vient du Seigneur de la création (69:41-43).\n\nLa sourate commence par le nom de ce Jour et le rappel des peuples anciens (1 à 12). Elle parle ensuite de ce qui arrivera ce Jour-là (13 à 18).\n\nLa suite présente celui qui reçoit son livre dans la main droite (19 à 24), puis celui qui le reçoit dans la main gauche (25 à 37). La fin affirme que le Coran n'est la parole ni d'un poète ni d'un devin (38 à 52).",
+  "sources": "Tafsir Ibn Kathir (69:1) ; Tafsir al-Marâghî (introduction de la sourate 69) ; Coran (69:1-52 ; 101:1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 12,
+   "titre": "Le nom de ce Jour et les peuples anciens"
+  },
+  {
+   "debut": 13,
+   "fin": 18,
+   "titre": "Ce qui arrivera ce Jour-là"
+  },
+  {
+   "debut": 19,
+   "fin": 24,
+   "titre": "Le livre reçu dans la main droite"
+  },
+  {
+   "debut": 25,
+   "fin": 37,
+   "titre": "Le livre reçu dans la main gauche"
+  },
+  {
+   "debut": 38,
+   "fin": 52,
+   "titre": "Ni la parole d'un poète, ni celle d'un devin"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "5": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot, plusieurs explications",
+     "texte": "Le mot « tâghiya » vient d'un verbe qui veut dire « dépasser la limite ». Pour Qatâda, il désigne le cri qui a frappé les Thamûd. At-Tabari retient cet avis.\n\nPour Mujâhid, il désigne leurs péchés. Pour As-Suddî, il désigne l'homme qui tua la chamelle de Sâlih. La faute de cet homme et celle de son peuple sont expliquées à la sourate 91 (91:14).\n\nLe nom « Al-Qâri'a », au verset 4, est expliqué à la sourate 101 (101:1).",
+     "source": "Tafsir Ibn Kathir (69:5) ; Coran (69:4 ; 91:14 ; 101:1)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sept nuits et huit jours sans arrêt",
+     "texte": "Le mot « husûm » veut dire « qui se suivent sans arrêt », selon Ibn Mas'ûd, Ibn 'Abbas et d'autres savants. Le Prophète ﷺ a dit qu'il fut secouru par le vent d'est, et que les 'Âd furent détruits par le vent d'ouest.\n\nL'image des troncs de palmiers est expliquée à la sourate 54 (54:20). La même sourate explique qu'aucun jour ne porte malheur (54:19).",
+     "source": "Tafsir Ibn Kathir (69:7) ; Sahih al-Bukhari (1035) et Sahih Muslim (900), d'après Ibn 'Abbas ; Coran (54:19 ; 54:20)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi un seul messager ?",
+     "texte": "Le verset 9 cite plusieurs peuples, mais le verset 10 parle « du messager » au singulier. Ibn Kathir explique que chaque peuple a refusé le messager qui lui avait été envoyé.\n\nIl ajoute que refuser un seul messager revient à les refuser tous. Pour le montrer, il cite des versets de la sourate 26 (26:105 ; 26:123 ; 26:141).\n\nLes cités renversées du verset 9 sont présentées à la sourate 53 (53:53).",
+     "source": "Tafsir Ibn Kathir (69:10) ; Coran (26:105 ; 26:123 ; 26:141 ; 53:53 ; 69:9)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une oreille qui retient",
+     "texte": "L'expression « udhun wâ'iya » veut dire « une oreille qui retient ». Ibn 'Abbas parle d'une oreille qui entend et retient. Qatâda parle d'une oreille qui comprend ce qu'elle entend et en tire profit.\n\nIbn Kathir explique que cette expression est générale : elle concerne toute personne qui comprend et retient ce rappel.\n\nLe signe laissé par l'arche de Nûh (Noé) est expliqué à la sourate 54 (54:15).",
+     "source": "Tafsir Ibn Kathir (69:12) ; Coran (54:15)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une seule fois suffit",
+     "texte": "Le verset précise que l'on soufflera « une seule fois ». Ibn Kathir explique pourquoi : rien ne s'oppose à l'ordre d'Allah, il n'a donc pas besoin d'être répété.\n\nPour Ar-Rabî' et le Résumé de l'Exégèse, il s'agit du dernier souffle. La Corne est présentée à la sourate 6 (6:73). Ce qui se passe entre les souffles est expliqué à la sourate 36 (36:51).",
+     "source": "Tafsir Ibn Kathir (69:13) ; Résumé de l'Exégèse (69:13) ; Coran (6:73 ; 36:51)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les anges qui portent le Trône",
+     "texte": "Le mot « arjâ' » désigne les bords du ciel, selon Ibn 'Abbas. Les « huit » qui portent le Trône sont huit anges, selon le Résumé de l'Exégèse. Sa'îd ibn Jubayr et d'autres comprennent huit rangs d'anges.\n\nLe Prophète ﷺ a reçu la permission de parler d'un de ces anges. Entre le lobe de son oreille et son épaule, il y a une distance de sept cents ans de marche.\n\nLe Trône est présenté à la sourate 85 (85:15). Les anges qui le portent demandent pardon pour les croyants : la sourate 40 en parle (40:7).",
+     "source": "Tafsir Ibn Kathir (69:17) ; Résumé de l'Exégèse (69:17) ; Sunan Abû Dawud (4727), d'après Jâbir ibn 'Abdillâh, authentifié par Al-Albani ; Coran (40:7 ; 85:15)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des fautes pardonnées en secret",
+     "texte": "Le mot « hâ'umu » veut dire « prenez, tenez ». Ibn Kathir explique la joie de cette personne : elle veut que tous lisent son livre.\n\nIl cite un hadith rapporté par Ibn 'Umar. Au Jour de la résurrection, Allah rapprochera le croyant et le couvrira. Il lui fera reconnaître ses fautes, et le croyant pensera qu'il est perdu. Allah lui dira qu'Il a caché ces fautes dans ce monde, et qu'Il les lui pardonne ce Jour-là. Le croyant recevra ensuite le livre de ses bonnes actions.\n\nLes livres où sont écrits les actes sont présentés à la sourate 81 (81:10).",
+     "source": "Tafsir Ibn Kathir (69:19) ; Sahih al-Bukhari (2441) et Sahih Muslim (2768), d'après Ibn 'Umar ; Coran (81:10)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Penser ou être sûr ?",
+     "texte": "Le verbe arabe « zanna » veut souvent dire « penser, supposer ». Ibn Kathir explique qu'il veut dire ici « être sûr » : cette personne était certaine, pendant sa vie, que ce Jour viendrait.\n\nIl cite un autre verset où ce verbe a le même sens (2:46). La traduction du site suit cette explication.",
+     "source": "Tafsir Ibn Kathir (69:20) ; Coran (2:46)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole pour les honorer",
+     "texte": "Ibn Kathir explique que cette parole est dite aux gens du Paradis pour les honorer. Elle cite leurs œuvres passées.\n\nPourtant, c'est par la miséricorde et la grâce d'Allah que l'on entre au Paradis. La sourate 35 explique la place des œuvres (35:35).",
+     "source": "Tafsir Ibn Kathir (69:24) ; Coran (35:35)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ni l'argent ni le pouvoir",
+     "texte": "Le mot « sultân » a deux sens possibles ici : le pouvoir, ou l'argument. La note de la traduction donne les deux explications.\n\nIbn Kathir explique que ni son argent ni son rang n'ont protégé cet homme : il se retrouve seul. Une idée proche, à propos de l'argent, est expliquée à la sourate 104 (104:3).",
+     "source": "note de la traduction (69:29) ; Tafsir Ibn Kathir (69:29) ; Coran (104:3)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [],
+   "noms": [
+    "al-azim"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le droit d'Allah et le droit des gens",
+     "texte": "Les versets 33 et 34 citent deux fautes ensemble : ne pas croire en Allah, et ne pas encourager à nourrir le pauvre.\n\nIbn Kathir explique ce lien. Allah a un droit sur les hommes : L'adorer sans rien Lui associer. Les hommes ont aussi des droits entre eux : se faire du bien et s'entraider. C'est pourquoi la prière et l'aumône sont ordonnées ensemble.\n\nCelui qui n'a rien à donner peut encourager les autres : la sourate 107 l'explique (107:3).",
+     "source": "Tafsir Ibn Kathir (69:34) ; Coran (69:33 ; 107:3)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est ce noble messager ?",
+     "texte": "Les versets 38 et 39 sont un serment. Ibn Kathir explique qu'Allah jure par ce que les gens voient et par ce qu'ils ne voient pas.\n\nLe « noble messager » du verset 40 est ici le Prophète ﷺ. À la sourate 81, la même expression désigne l'ange Jibrîl (81:19).\n\nIbn Kathir explique que le Coran est la parole d'Allah. Il est attribué à l'un ou à l'autre parce que chacun l'a transmis fidèlement. Un messager porte la parole de celui qui l'envoie : il ne la compose pas.",
+     "source": "Tafsir Ibn Kathir (69:40 ; 69:43) ; Coran (69:38-39 ; 81:19)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Umar écoute cette sourate",
+     "texte": "Il est rapporté que 'Umar ibn al-Khattâb, avant de devenir musulman, trouva le Prophète ﷺ à la mosquée et se plaça derrière lui. Le Prophète ﷺ récitait cette sourate, et 'Umar admira le texte.\n\n'Umar se dit que c'était un poète, comme le disaient les Quraysh. Il entendit alors le verset 41. Il pensa ensuite à un devin, et il entendit le verset 42. Il dit que l'islam entra alors dans son cœur.\n\nLa chaîne de ce récit est interrompue : l'homme qui le rapporte, Shurayh ibn 'Ubayd, n'a pas connu 'Umar.\n\nL'accusation d'être poète est expliquée à la sourate 36 (36:69).",
+     "source": "Musnad Ahmad (107), chaîne interrompue ; Tafsir Ibn Kathir (69:43) ; Coran (36:69 ; 69:41-42)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une supposition qui prouve sa sincérité",
+     "texte": "Ce passage commence par « si » : il parle d'une chose qui n'est jamais arrivée. Ibn Kathir explique la conclusion : le Prophète ﷺ est véridique, et Allah l'a soutenu par des preuves claires. S'il avait inventé une parole, personne n'aurait pu le protéger.\n\nAu verset 46, le mot « watîn » désigne la veine à laquelle le cœur est attaché, selon Ibn 'Abbas.\n\nLa réponse à l'accusation d'avoir inventé le Coran est expliquée à la sourate 46 (46:8).",
+     "source": "Tafsir Ibn Kathir (69:46 ; 69:47) ; Coran (46:8 ; 69:44-47)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La vérité de la certitude",
+     "texte": "L'expression « haqq al-yaqîn » veut dire mot à mot « la vérité de la certitude ». Ibn Kathir explique qu'elle désigne une information vraie, sans aucun doute.\n\nLes degrés de la certitude sont expliqués à la sourate 102 (102:5).\n\nLe verset 52 demande de glorifier le nom d'Allah. Un ordre semblable et deux paroles à dire sont présentés à la sourate 56 (56:96).",
+     "source": "Tafsir Ibn Kathir (69:51) ; Coran (56:96 ; 69:52 ; 102:5)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-azim"
+   ]
+  },
+  "43": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
