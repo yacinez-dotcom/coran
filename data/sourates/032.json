@@ -1,0 +1,326 @@
+{
+ "numero": 32,
+ "nom": "As-Sajda",
+ "sens": "La Prosternation",
+ "ordre": 75,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate As-Sajda est la soixante-quinzième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Mu'minûn. Elle compte 30 versets. Ibn Kathir la classe comme mecquoise. Le Mushaf égyptien met à part les versets 16 à 20.\n\nSon nom veut dire « La Prosternation ». Le verset 15 parle de croyants qui se prosternent quand on leur rappelle les versets d'Allah.\n\nLa sourate s'ouvre sur trois lettres : « Alif, Lâm, Mîm ». Elles sont présentées à la sourate 31 (31:1).\n\nAbû Hurayra raconte que le Prophète ﷺ récitait cette sourate le vendredi, pendant la prière de l'aube, avec la sourate Al-Insân (sourate 76). Jâbir raconte que le Prophète ﷺ ne dormait pas avant d'avoir récité cette sourate et la sourate Al-Mulk (sourate 67).\n\nDes Mecquois disaient que le Prophète ﷺ avait inventé le Coran (32:3). Ils ne croyaient pas à la résurrection (32:10). La sourate répond à ces deux refus.\n\nLa sourate commence par rappeler que le Livre vient du Seigneur (1 à 3). Elle évoque ensuite la création du monde et de l'homme (4 à 9), puis elle parle de ceux qui refusent de croire à la résurrection (10 à 14).\n\nLa suite décrit ceux qui se prosternent et se lèvent la nuit (15 à 17). Elle montre que le croyant et celui qui désobéit ne sont pas égaux (18 à 22). La sourate parle de Mûsâ (Moïse) et des guides de son peuple (23 à 25). Elle s'achève sur des signes sur la terre et sur l'attente du jugement (26 à 30).",
+  "sources": "Tafsir Ibn Kathir (32:1) ; Mushaf égyptien (en-tête de la sourate 32) ; Sahih al-Bukhari (891) et Sahih Muslim (880), d'après Abû Hurayra ; Sunan at-Tirmidhi (2892), d'après Jâbir, authentifié par Al-Albani ; Coran (31:1 ; 32:1-30)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Un Livre qui vient du Seigneur"
+  },
+  {
+   "debut": 4,
+   "fin": 9,
+   "titre": "La création du monde et de l'homme"
+  },
+  {
+   "debut": 10,
+   "fin": 14,
+   "titre": "Ceux qui refusent de croire à la résurrection"
+  },
+  {
+   "debut": 15,
+   "fin": 17,
+   "titre": "Se prosterner et se lever la nuit"
+  },
+  {
+   "debut": 18,
+   "fin": 22,
+   "titre": "Deux chemins qui ne sont pas égaux"
+  },
+  {
+   "debut": 23,
+   "fin": 25,
+   "titre": "Mûsâ et les guides de son peuple"
+  },
+  {
+   "debut": 26,
+   "fin": 30,
+   "titre": "Des signes, puis l'attente du jugement"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 16,
+   "fin": 20,
+   "contexte": "Le Mushaf égyptien et Al-Marâghî les signalent comme révélés à Médine. Al-Kalbî et Muqâtil ne le disent que des versets 18 à 20. Ibn Kathir, lui, dit que la sourate est mecquoise et ne signale pas d'exception.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 32) ; Tafsir al-Marâghî (introduction de la sourate 32) ; Tafsir al-Qurtubi (32:1) ; Tafsir Ibn Kathir (32:1)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un peuple sans avertisseur",
+     "texte": "Des Mecquois disaient que le Prophète ﷺ avait inventé le Coran. Ibn Kathir explique la réponse du verset : ce message est la vérité, venue de son Seigneur. Il sert à avertir un peuple qui n'avait pas reçu d'avertisseur avant lui.\n\nLa sourate 36 explique qui est ce peuple et pourquoi ce message s'adresse aussi à tous les hommes (36:6). La réponse à l'accusation d'avoir inventé le Coran se trouve à la sourate 46 (46:8).",
+     "source": "Tafsir Ibn Kathir (32:3) ; Coran (36:6 ; 46:8)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "4": {
+   "interet": [],
+   "noms": [
+    "al-istiwa"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un jour de mille ans",
+     "texte": "Ibn Kathir explique que l'ordre d'Allah descend du plus haut des cieux jusqu'à la terre, et que les actes des hommes montent vers le ciel.\n\nMujâhid, Qatâda et Ad-Dahhâk expliquent les mille ans : la descente couvre une distance de cinq cents ans de marche, et la remontée une distance de cinq cents ans aussi. Ce trajet se fait pourtant en un clin d'œil.\n\nLes six jours de la création, cités au verset 4, sont expliqués à la sourate 10 (10:3). L'établissement d'Allah au-dessus du Trône est expliqué à la sourate 7 (7:54).",
+     "source": "Tafsir Ibn Kathir (32:5) ; Coran (7:54 ; 10:3 ; 32:4)"
+    }
+   ],
+   "noms": [
+    "at-tadbir",
+    "al-uluw"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-aalim",
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Entendre, voir et comprendre",
+     "texte": "Le mot « af'ida » veut dire « cœurs ». Ibn Kathir explique qu'il désigne ici la raison, ce qui permet de comprendre.\n\nPour lui, remercier Allah pour l'ouïe, la vue et la raison, c'est les employer à Lui obéir : l'homme heureux est celui qui le fait.\n\nL'argile dont Âdam (Adam) fut créé est présentée à la sourate 15 (15:26). L'expression « Mon Esprit », proche de celle de ce verset, y est aussi expliquée (15:29). Les étapes dans le ventre de la mère sont expliquées à la sourate 80 (80:19).",
+     "source": "Tafsir Ibn Kathir (32:9) ; Coran (15:26 ; 15:29 ; 80:19)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se perdre dans la terre",
+     "texte": "Le verbe « dalalnâ » veut dire « nous nous sommes perdus ». Ibn Kathir l'explique : les corps se défont, se mêlent à la terre et disparaissent. Les Mecquois en concluaient qu'on ne peut pas revivre.\n\nIbn Kathir répond que cela est difficile pour les hommes, mais pas pour Celui qui les a créés à partir de rien. La sourate 50 répond aussi à cette idée que les corps seraient perdus (50:4).",
+     "source": "Tafsir Ibn Kathir (32:10) ; Coran (50:4)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui est l'ange de la mort ?",
+     "texte": "Ibn Kathir explique qu'il s'agit d'un ange précis. Le Coran ne donne pas son nom. Des récits l'appellent Azrâ'îl, et Ibn Kathir dit que ce nom est connu, cité par Qatâda et d'autres.\n\nCet ange a des aides, présentés à la sourate 6 (6:61). Le verset rappelle que la mort n'est pas la fin : on retourne ensuite à son Seigneur.",
+     "source": "Tafsir Ibn Kathir (32:11) ; Coran (6:61)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une certitude qui arrive trop tard",
+     "texte": "Ibn Kathir explique la tête baissée de ces gens par la honte. Ils disent être sûrs maintenant, et demandent à revenir sur terre. Ibn Kathir rapproche ce verset de la sourate 6, qui explique pourquoi cette demande n'est pas acceptée (6:28).\n\nAu verset 14, l'oubli ne veut pas dire qu'Allah oublie : ce point est expliqué à la sourate 45 (45:34). Le moment jusqu'où le repentir est accepté est expliqué à la sourate 40 (40:85).",
+     "source": "Tafsir Ibn Kathir (32:12 ; 32:14) ; Coran (6:28 ; 40:85 ; 45:34)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "al-hidayah",
+    "al-irada"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset qui donne son nom à la sourate",
+     "texte": "Le Mushaf porte un signe de prosternation à la fin de ce verset : on se prosterne en le récitant.\n\nIbn Kathir explique que ces croyants écoutent les versets et leur obéissent, en paroles et en actes, sans orgueil. La façon de faire cette prosternation est expliquée à la sourate 96 (96:19).",
+     "source": "Mushaf (signe de prosternation au verset 32:15) ; Tafsir Ibn Kathir (32:15) ; Coran (96:19)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle prière leur fait quitter le lit ?",
+     "texte": "Anas ibn Mâlik dit que ce verset fut révélé à propos de l'attente de la prière du soir, appelée « al-'atama » (la prière de 'ishâ'). Pour Mujâhid et Al-Hasan al-Basrî, il s'agit de la prière de la nuit. Pour Ad-Dahhâk, il s'agit de la prière du soir et de celle de l'aube, faites en groupe.\n\nLe Prophète ﷺ a cité à Mu'âdh ibn Jabal des portes du bien : le jeûne, l'aumône et la prière au milieu de la nuit. Il a ensuite récité ce verset.\n\nLa prière de la nuit est recommandée et non obligatoire : ce point est expliqué à la sourate 73 (73:20).",
+     "source": "Sunan at-Tirmidhi (3196), d'après Anas ibn Mâlik, authentifié par Al-Albani ; Sunan at-Tirmidhi (2616), d'après Mu'âdh ibn Jabal, authentifié par Al-Albani ; Tafsir Ibn Kathir (32:16) ; Coran (73:20)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense cachée",
+     "texte": "Le Prophète ﷺ rapporte qu'Allah a préparé pour Ses serviteurs pieux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu et ce qu'aucun cœur n'a imaginé. Abû Hurayra citait ce verset à la suite de ce hadith.\n\nAl-Hasan al-Basrî explique le lien avec le verset 16 : ces gens ont caché leurs bonnes actions, et Allah leur a caché leur récompense.\n\nLa place des œuvres dans l'entrée au Paradis est expliquée à la sourate 35 (35:35).",
+     "source": "Sahih al-Bukhari (4779) et Sahih Muslim (2824), d'après Abû Hurayra ; Tafsir Ibn Kathir (32:17) ; Coran (32:16 ; 35:35)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "'Alî et 'Uqba",
+     "texte": "Il est rapporté que ce verset fut révélé à propos de 'Alî ibn Abî Tâlib et de 'Uqba ibn Abî Mu'ayt, un notable de La Mecque opposé au Prophète ﷺ.\n\nIbn Kathir cite cette explication d'après 'Atâ' ibn Yasâr et As-Suddî, qui n'étaient pas des compagnons du Prophète ﷺ.\n\nLe mot « fâsiq » désigne celui qui est sorti de l'obéissance à son Seigneur. Le sens du verset est général. 'Uqba est aussi cité à la sourate 40 (40:28).",
+     "source": "Tafsir Ibn Kathir (32:18) ; Coran (40:28)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une épreuve pour revenir",
+     "texte": "Le verset parle d'un châtiment « plus proche », avant celui de l'au-delà. Pour Ibn 'Abbas, il s'agit des épreuves de ce monde, envoyées pour que les gens se repentent.\n\nPour Ibn Mas'ûd, il s'agit des années de famine qui ont touché Quraysh, ou de la défaite de Badr selon un autre récit. Pour Al-Barâ' ibn 'Âzib, il s'agit du châtiment de la tombe. La famine de La Mecque est expliquée à la sourate 44 (44:10).\n\nCe passage parle de ceux qui refusent de croire. Une maladie ou un malheur n'est donc pas la preuve qu'une personne est punie. Le Prophète ﷺ a dit que la fatigue, la maladie, le souci et la tristesse qui touchent un musulman effacent une partie de ses fautes.",
+     "source": "Tafsir Ibn Kathir (32:21) ; Sahih al-Bukhari (5641) et Sahih Muslim (2573), d'après Abû Sa'îd al-Khudrî et Abû Hurayra ; Coran (44:10)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une rencontre avec Mûsâ",
+     "texte": "De quelle rencontre parle le verset ? Pour Qatâda, il s'agit de la nuit du Voyage nocturne. Le Prophète ﷺ a raconté qu'il vit Mûsâ (Moïse) cette nuit-là : un homme grand, au teint brun et aux cheveux bouclés.\n\nLa note de la traduction précise que c'est l'avis de la majorité des exégètes. D'autres y voient une rencontre au Jour de la résurrection.\n\nDans la suite du verset, le guide pour les fils d'Israël est le Livre donné à Mûsâ, la Torah, selon Ibn Kathir. Le Voyage nocturne est présenté à la sourate 17 (17:1).",
+     "source": "Sahih al-Bukhari (3239) et Sahih Muslim (165), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (32:23) ; note de la traduction (32:23) ; Coran (17:1)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La patience et la certitude",
+     "texte": "Le verset donne deux qualités de ces guides : la patience et la certitude. Qatâda et Sufyân ath-Thawrî expliquent cette patience : ils ont su se détacher des biens de ce monde.\n\nIbn Kathir rapporte une parole de savants : c'est par la patience et la certitude que l'on devient un guide dans la religion.\n\nLes différends cités au verset 25 sont expliqués à la sourate 45 (45:17).",
+     "source": "Tafsir Ibn Kathir (32:24) ; Coran (32:25 ; 45:17)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette terre aride ?",
+     "texte": "Le mot « juruz » désigne une terre sans plantes. Dans un avis d'Ibn 'Abbas et de Mujâhid, il s'agit d'une terre du Yémen. Pour Al-Hasan, il s'agit de villages entre le Yémen et le Shâm (la région de la Syrie).\n\nD'autres ont cité l'Égypte, où arrive l'eau du Nil. Ibn Kathir explique que l'Égypte est un exemple, mais que le verset ne parle pas d'elle seule.\n\nLa terre qui revit avec la pluie est aussi une image de la résurrection, expliquée à la sourate 50 (50:11).",
+     "source": "Tafsir Ibn Kathir (32:27) ; Coran (50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Jugement ou conquête ?",
+     "texte": "Le mot « fath » peut vouloir dire « victoire », « conquête » ou « jugement ». Certains ont pensé à la conquête de La Mecque.\n\nIbn Kathir n'est pas d'accord et explique pourquoi. Lors de cette conquête, le Prophète ﷺ accepta la conversion de près de deux mille Mecquois. Or, au jour dont parle le verset, croire ne servira plus à rien.\n\nPour lui, le mot désigne donc le jugement d'Allah. Le même sens est expliqué à la sourate 34 (34:26). Le moment jusqu'où le repentir est accepté est expliqué à la sourate 40 (40:85).",
+     "source": "Tafsir Ibn Kathir (32:29) ; Coran (34:26 ; 40:85)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
