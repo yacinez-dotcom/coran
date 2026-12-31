@@ -1,0 +1,286 @@
+{
+ "numero": 52,
+ "nom": "At-Tûr",
+ "sens": "Le Mont",
+ "ordre": 76,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate At-Tûr est la soixante-seizième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate As-Sajda. Elle compte 49 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom veut dire « Le Mont » et vient du premier verset. Ibn Kathir explique que le mot « tûr » désigne une montagne couverte d'arbres, comme celle où Allah parla à Mûsâ (Moïse).\n\nLa sourate s'ouvre sur plusieurs serments. Selon Ibn Kathir, leur but est d'affirmer que le châtiment annoncé aura bien lieu.\n\nJubayr ibn Mut'im raconte qu'il entendit le Prophète ﷺ réciter cette sourate pendant la prière du coucher du soleil (maghrib). Il n'était pas encore musulman. Il dit que la foi commença alors à entrer dans son cœur.\n\nUmm Salama, une épouse du Prophète ﷺ, était malade pendant le pèlerinage. Il lui dit de faire le tour de la Ka'ba sur une monture, derrière les gens. Elle l'entendit réciter cette sourate pendant qu'il priait près de la Ka'ba.\n\nDes Mecquois disaient que le Prophète ﷺ était un devin, un possédé ou un poète (52:29-30). La sourate leur répond par une suite de questions (52:30-43).\n\nLe texte commence par des serments, puis parle du Jour du jugement (1 à 16). Il décrit les croyants au Paradis, réunis avec leur famille (17 à 28).\n\nIl répond ensuite à ceux qui accusent le Prophète ﷺ (29 à 34) et pose des questions sur la création et sur Allah (35 à 43). La fin appelle à patienter et à prier (44 à 49).",
+  "sources": "Tafsir Ibn Kathir (52:1) ; Tafsir al-Marâghî (introduction de la sourate 52) ; Sahih al-Bukhari (765 ; 4023) et Sahih Muslim (463), d'après Jubayr ibn Mut'im ; Sahih al-Bukhari (1633) et Sahih Muslim (1276), d'après Umm Salama ; Coran (52:1-49)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 16,
+   "titre": "Des serments, puis le Jour du jugement"
+  },
+  {
+   "debut": 17,
+   "fin": 28,
+   "titre": "Les croyants réunis au Paradis"
+  },
+  {
+   "debut": 29,
+   "fin": 34,
+   "titre": "Ni devin, ni possédé, ni poète"
+  },
+  {
+   "debut": 35,
+   "fin": 43,
+   "titre": "Des questions sur la création et sur Allah"
+  },
+  {
+   "debut": 44,
+   "fin": 49,
+   "titre": "Patienter et prier"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel livre s'agit-il ?",
+     "texte": "L'expression « kitâb mastûr » veut dire « un livre écrit ». Ibn Kathir donne deux explications : il s'agit de la Table gardée, ou des Livres révélés, écrits et récités aux gens.\n\nLa note de la traduction cite un autre avis : ce livre serait la Torah, car le premier verset parle du mont où Mûsâ (Moïse) la reçut.\n\nLa Table gardée est expliquée à la sourate 85 (85:22). Le mont Sinaï est présenté à la sourate 95 (95:2).",
+     "source": "Tafsir Ibn Kathir (52:2) ; note de la traduction (52:2) ; Coran (52:1 ; 85:22 ; 95:2)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La Maison peuplée",
+     "texte": "L'expression « al-bayt al-ma'mûr » veut dire « la Maison peuplée ». Le Prophète ﷺ l'a vue pendant l'Ascension. Chaque jour, soixante-dix mille anges y entrent, et ils n'y reviennent pas ensuite.\n\nIbn Kathir explique que cette maison est pour les habitants du septième ciel ce que la Ka'ba est pour les gens de la terre. La note de la traduction signale un autre avis : il pourrait s'agir de la Ka'ba elle-même.\n\nL'Ascension est aussi présentée à la sourate 53 (53:14).",
+     "source": "Sahih al-Bukhari (3207) et Sahih Muslim (164), d'après Mâlik ibn Sa'sa'a ; Tafsir Ibn Kathir (52:4) ; note de la traduction (52:4) ; Coran (53:14)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une mer pleine ou une mer en feu ?",
+     "texte": "Le mot « masjûr » a plusieurs explications. Pour Qatâda, il veut dire « pleine », et At-Tabari retient cet avis.\n\nPour Mujâhid et Sa'îd ibn Jubayr, il s'agit de la mer qui sera en feu au Jour du jugement. Dans un avis d'Ibn 'Abbas, la mer est « retenue », pour ne pas couvrir la terre.\n\nUn mot de la même famille est expliqué à la sourate 81 (81:6).",
+     "source": "Tafsir Ibn Kathir (52:6) ; Coran (81:6)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le ciel qui s'agite",
+     "texte": "Le mot « mawr » désigne un mouvement. Pour Ibn 'Abbas et Qatâda, le ciel sera agité. Pour Mujâhid, il tournera, et At-Tabari retient ce sens.\n\nLe déplacement des montagnes, cité au verset 10, est expliqué à la sourate 27 (27:88).",
+     "source": "Tafsir Ibn Kathir (52:9) ; Coran (27:88 ; 52:10)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Parents et enfants réunis",
+     "texte": "Ibn 'Abbas explique qu'Allah élève les enfants du croyant jusqu'à son rang, même s'ils ont fait moins d'œuvres que lui, pour qu'il soit heureux de les voir. Le parent ne perd rien de sa récompense. Dans un autre avis rapporté d'Ibn 'Abbas, les enfants morts petits rejoignent aussi leurs parents croyants.\n\nLe bien va aussi dans l'autre sens. Le Prophète ﷺ a dit qu'un homme verra son rang élevé au Paradis grâce à la demande de pardon de son enfant pour lui.\n\nLe mot « rahîn » veut dire que chacun est tenu par ses propres actes : personne ne porte la faute d'un autre.\n\nUne demande des anges pour les familles est expliquée à la sourate 40 (40:8). Ce qui profite à une personne après sa mort est expliqué à la sourate 53 (53:39).",
+     "source": "Tafsir Ibn Kathir (52:21) ; Musnad Ahmad, d'après Abû Hurayra, chaîne jugée authentique par Ibn Kathir ; Coran (40:8 ; 53:39)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une coupe sans mauvaises paroles",
+     "texte": "Le mot « laghw » désigne une parole vide. Mujâhid explique que les gens du Paradis ne s'insulteront pas et ne s'accuseront pas.\n\nIbn Kathir compare cette boisson avec le vin de ce monde. La boisson du Paradis ne pousse pas à dire de mauvaises paroles. Les défauts du vin de ce monde sont cités à la sourate 56 (56:19).",
+     "source": "Tafsir Ibn Kathir (52:23) ; Coran (56:19)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'invocation de 'Aïcha",
+     "texte": "Ibn Kathir rapporte que 'Aïcha, l'épouse du Prophète ﷺ, récita les versets 27 et 28. Elle demanda ensuite à Allah de lui accorder Sa faveur et de la protéger du châtiment.\n\nElle L'appela par les deux noms cités dans le verset : « Al-Barr » et « Ar-Rahîm ». « Al-Barr » veut dire « Celui qui fait le bien ».\n\nSelon Al-A'mash, un des hommes qui transmettent ce récit, elle fit cette demande pendant sa prière.",
+     "source": "Tafsir Ibn Kathir (52:28) ; Coran (52:27)"
+    }
+   ],
+   "noms": [
+    "al-barr",
+    "ar-rahim"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Attendre sa mort",
+     "texte": "Il est rapporté que des chefs de Quraysh se réunirent à Dâr an-Nadwa, la maison où ils prenaient leurs décisions, pour parler du Prophète ﷺ. L'un d'eux proposa de l'enfermer et d'attendre sa mort, comme étaient morts avant lui les poètes Zuhayr et An-Nâbigha.\n\nCe verset aurait été révélé à ce sujet. Ce récit vient d'Ibn Ishâq, un biographe du Prophète ﷺ, qui ne nomme pas l'une de ses sources.\n\nL'expression « rayb al-manûn » désigne les malheurs du temps, et ici la mort, selon Ibn Kathir. La réponse à l'accusation d'être poète est expliquée à la sourate 36 (36:69).",
+     "source": "Sîra d'Ibn Hishâm (récit de la réunion à Dâr an-Nadwa, d'après Ibn Ishâq) ; Tafsir Ibn Kathir (52:30) ; Coran (36:69)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des accusations qui se contredisent",
+     "texte": "Le mot « ahlâm » désigne ici la raison. La note de la traduction explique l'argument : on ne peut pas être à la fois devin, possédé et poète.\n\nIbn Kathir ajoute que ces hommes savaient au fond d'eux-mêmes que leurs paroles étaient fausses.\n\nLes devins de l'Arabie ancienne sont présentés à la sourate 81 (81:25). L'accusation d'être possédé est expliquée à la sourate 68 (68:2). Le défi du verset 34, produire un texte semblable au Coran, est expliqué à la sourate 10 (10:38).",
+     "source": "note de la traduction (52:32) ; Tafsir Ibn Kathir (52:32) ; Coran (10:38 ; 52:34 ; 68:2 ; 81:25)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le cœur de Jubayr",
+     "texte": "Jubayr ibn Mut'im raconte qu'il entendit le Prophète ﷺ réciter cette sourate pendant la prière du coucher du soleil (maghrib). Quand il entendit les versets 35 à 37, il eut l'impression que son cœur allait s'envoler.\n\nIbn Kathir précise que Jubayr n'était pas encore musulman. Il était venu après la bataille de Badr pour négocier la libération de prisonniers. Entendre ces versets fit partie de ce qui l'amena à l'islam.\n\nIbn Kathir explique la question du verset : ces gens ne sont pas apparus sans créateur, et ils ne se sont pas créés eux-mêmes. C'est donc Allah qui les a créés.",
+     "source": "Sahih al-Bukhari (4854), d'après Jubayr ibn Mut'im ; Tafsir Ibn Kathir (52:35) ; Coran (52:35-37)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une échelle vers le ciel ?",
+     "texte": "Le mot « sullam » désigne une échelle. Ibn Kathir explique l'argument : ces hommes n'ont aucun moyen de monter écouter ce qui se dit dans le ciel. S'ils prétendent le contraire, ils doivent apporter une preuve claire.\n\nLe verset 39 répond à une croyance de polythéistes arabes, qui disaient que les anges étaient les filles d'Allah. Elle est expliquée à la sourate 53 (53:21).\n\nLes djinns qui cherchaient à écouter le ciel sont présentés à la sourate 72 (72:8).",
+     "source": "Tafsir Ibn Kathir (52:38) ; Coran (52:39 ; 53:21 ; 72:8)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Refuser ce que l'on voit",
+     "texte": "Le mot « markûm » veut dire « entassé ». Ibn Kathir explique que ces hommes refusaient même ce qu'ils auraient pu voir de leurs yeux.\n\nIl rapproche ce verset de la sourate 15 : s'ils montaient au ciel par une porte ouverte, ils diraient qu'on les a ensorcelés (15:14-15).\n\nLe verset 47 parle d'un châtiment avant celui de l'au-delà. Cette idée est expliquée à la sourate 32 (32:21).",
+     "source": "Tafsir Ibn Kathir (52:44 ; 52:47) ; Coran (15:14-15 ; 32:21)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que dire quand on se lève ?",
+     "texte": "Ibn Kathir explique le début du verset : le Prophète ﷺ est sous le regard et la protection d'Allah. Il peut donc supporter le mal que ces gens lui font.\n\nL'expression « lorsque tu te lèves » a trois explications. Pour Ad-Dahhâk, il s'agit de se lever pour la prière.\n\nPour Abû al-Jawzâ', il s'agit de se lever de son sommeil, et At-Tabari retient cet avis. Un hadith dit que celui qui se réveille la nuit, évoque Allah, puis L'invoque, est exaucé.\n\nPour Mujâhid, il s'agit de se lever d'une assemblée. Abû Barza raconte que le Prophète ﷺ, en quittant une assemblée, louait Allah et Lui demandait pardon. Il expliqua que ces paroles effacent ce qui a pu être dit de mauvais dans cette assemblée.",
+     "source": "Tafsir Ibn Kathir (52:48) ; Sahih al-Bukhari (1154), d'après 'Ubâda ibn as-Sâmit ; Sunan Abû Dawud (4859), d'après Abû Barza al-Aslamî, authentifié par Al-Albani"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-aynayn"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux unités de prière avant l'aube",
+     "texte": "L'expression « idbâr an-nujûm » désigne le moment où les étoiles disparaissent. Ibn Kathir cite une explication rapportée d'Ibn 'Abbas : il s'agit des deux unités de prière faites avant la prière obligatoire de l'aube.\n\n'Aïcha raconte que le Prophète ﷺ ne tenait à aucune prière non obligatoire autant qu'à celles-ci. Il a dit qu'elles valent mieux que ce monde et tout ce qu'il contient.\n\nCes deux unités sont recommandées et non obligatoires, selon Ibn Kathir. La prière de la nuit est expliquée à la sourate 73 (73:20).",
+     "source": "Tafsir Ibn Kathir (52:49) ; Sahih al-Bukhari (1169) et Sahih Muslim (724 ; 725), d'après 'Aïcha ; Coran (73:20)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
