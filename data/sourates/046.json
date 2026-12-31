@@ -1,0 +1,388 @@
+{
+ "numero": 46,
+ "nom": "Al-Ahqâf",
+ "sens": "Les dunes",
+ "ordre": 66,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Ahqâf est la soixante-sixième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle vient juste après la sourate Al-Jâthiya. Al-Qurtubi dit que tous les savants la classent comme mecquoise. Al-Marâghî met à part trois versets, qu'il dit révélés à Médine : les versets 10, 15 et 35.\n\nSon nom, « ahqâf », désigne des collines de sable, selon Ibn Zayd. Ce mot se trouve au verset 21. C'est dans ce lieu que vivait le peuple des 'Âd, à qui Allah envoya le prophète Hûd. Qatâda situe ces dunes au Yémen, près de la mer.\n\nLa sourate commence par les lettres Hâ-Mîm. C'est la dernière des sept sourates de suite qui débutent ainsi, de la sourate 40 à la sourate 46.\n\nÀ La Mecque, des gens disent que le Coran est de la magie, ou que le Prophète ﷺ l'a inventé (46:7-8). Ils affirment aussi que, si ce message était bon, des gens modestes ne l'auraient pas suivi avant eux (46:11).\n\nLa sourate contient des passages bien connus. Elle invite à la bonté envers les parents (46:15). Elle rapporte aussi le moment où des djinns écoutent le Coran (46:29-32).\n\nLe début rappelle que le Livre est révélé et que le monde est créé avec sagesse (1 à 3), avant de montrer que les fausses divinités ne répondent pas (4 à 6). Le texte s'adresse ensuite à ceux qui parlent de magie (7 à 9) et évoque un témoin parmi les fils d'Israël (10 à 12).\n\nLa partie centrale appelle à être bon envers ses parents (13 à 16), puis parle de celui qui rejette ses parents et la foi (17 à 20).\n\nLa suite rapporte l'histoire de Hûd et du nuage au-dessus des dunes (21 à 25), puis rappelle le sort de peuples plus forts que La Mecque (26 à 28). Le récit évoque des djinns qui écoutent le Coran (29 à 32), avant d'appeler à patienter comme les grands messagers (33 à 35).",
+  "sources": "Tafsir al-Qurtubi (46:1) ; Tafsir al-Marâghî (introduction de la sourate 46) ; Tafsir Ibn Kathir (46:21) ; Coran (46:1-35)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Un Livre révélé et un monde créé avec sagesse"
+  },
+  {
+   "debut": 4,
+   "fin": 6,
+   "titre": "Des divinités qui ne répondent pas"
+  },
+  {
+   "debut": 7,
+   "fin": 9,
+   "titre": "Ceux qui parlent de magie"
+  },
+  {
+   "debut": 10,
+   "fin": 12,
+   "titre": "Un témoin parmi les fils d'Israël"
+  },
+  {
+   "debut": 13,
+   "fin": 16,
+   "titre": "Être bon envers ses parents"
+  },
+  {
+   "debut": 17,
+   "fin": 20,
+   "titre": "Celui qui rejette ses parents et la foi"
+  },
+  {
+   "debut": 21,
+   "fin": 25,
+   "titre": "Hûd et le nuage au-dessus des dunes"
+  },
+  {
+   "debut": 26,
+   "fin": 28,
+   "titre": "Des peuples plus forts que La Mecque"
+  },
+  {
+   "debut": 29,
+   "fin": 32,
+   "titre": "Des djinns écoutent le Coran"
+  },
+  {
+   "debut": 33,
+   "fin": 35,
+   "titre": "Patienter comme les grands messagers"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 10,
+   "fin": 10,
+   "contexte": "Al-Marâghî compte ce verset parmi ceux révélés à Médine. Mais Al-Qurtubi dit que tous les savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 46) ; Tafsir al-Qurtubi (46:1)"
+  },
+  {
+   "debut": 15,
+   "fin": 15,
+   "contexte": "Al-Marâghî compte ce verset parmi ceux révélés à Médine. Mais Al-Qurtubi dit que tous les savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 46) ; Tafsir al-Qurtubi (46:1)"
+  },
+  {
+   "debut": 35,
+   "fin": 35,
+   "contexte": "Al-Marâghî compte ce verset parmi ceux révélés à Médine. Mais Al-Qurtubi dit que tous les savants classent la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 46) ; Tafsir al-Qurtubi (46:1)"
+  }
+ ],
+ "versets": {
+  "2": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un monde qui a un but et une fin",
+     "texte": "L'expression arabe « bi-l-haqq » veut dire ici « avec un but vrai ». Ibn Kathir explique que les cieux et la terre n'ont pas été créés en vain, ni par jeu.\n\nL'expression « ajal musammâ » désigne un terme fixé. Il s'agit d'une durée décidée d'avance, qui n'augmente pas et ne diminue pas.",
+     "source": "Tafsir Ibn Kathir (46:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une trace de savoir",
+     "texte": "Le verset demande aux polythéistes une preuve : un livre plus ancien, ou une « athâra » de savoir. Les anciens savants expliquent ce mot de plusieurs façons.\n\nPour Abû Bakr ibn 'Ayyâsh, il s'agit d'un reste de savoir. Pour Mujâhid, c'est un savoir transmis par quelqu'un. Une explication rapportée d'Ibn 'Abbas y voit une preuve claire. Ibn Kathir juge ces sens proches les uns des autres.",
+     "source": "Tafsir Ibn Kathir (46:4)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Abandonnés par ce qu'ils adoraient",
+     "texte": "Ibn Kathir rapproche ce verset de deux autres passages du Coran. Dans la sourate 19, les divinités renient l'adoration de ceux qui comptaient sur elles (19:81-82). Ibn Kathir explique qu'elles les abandonneront au moment où ils en auront le plus besoin.\n\nDans la sourate 29, Ibrâhîm (Abraham) dit à son peuple que les liens créés autour des idoles se briseront le Jour de la Résurrection (29:25).",
+     "source": "Tafsir Ibn Kathir (46:6) ; Coran (19:81-82 ; 29:25)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse qui laisse une porte ouverte",
+     "texte": "Des opposants accusent le Prophète ﷺ d'avoir inventé le Coran. Ibn Kathir explique la réponse : s'il l'avait inventé, Allah l'aurait puni et personne n'aurait pu le protéger. Il cite un passage de la sourate 69 qui dit la même chose (69:44-47). La même accusation est expliquée à la sourate 25 (25:4).\n\nLe verset se termine par deux noms d'Allah liés au pardon. Ibn Kathir y voit un appel : même après cette accusation, ces gens peuvent revenir vers Allah, et Il leur pardonnera.",
+     "source": "Tafsir Ibn Kathir (46:8) ; Coran (25:4 ; 69:44-47)"
+    }
+   ],
+   "noms": [
+    "ash-shahid",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Il n'est pas le premier messager",
+     "texte": "Le mot « bid' » désigne une chose nouvelle, sans exemple avant elle. Pour Ibn 'Abbas, Mujâhid et Qatâda, le sens est : je ne suis pas le premier messager.\n\nLe Prophète ﷺ dit ensuite qu'il ne sait pas ce qui sera fait de lui. Al-Hasan al-Basrî explique que cela concerne ce monde : le Prophète ﷺ ne savait pas s'il serait chassé de sa ville ou tué, comme des prophètes avant lui. Pour l'au-delà, il savait qu'il irait au Paradis. Ibn Kathir retient cette explication.\n\nUne autre explication, rapportée d'Ibn 'Abbas, dit qu'Allah lui a donné la réponse plus tard, dans la sourate 48 (48:2).",
+     "source": "Tafsir Ibn Kathir (46:9) ; Coran (48:2)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est ce témoin ?",
+     "texte": "Sa'd ibn Abî Waqqâs raconte que le Prophète ﷺ a annoncé le Paradis à 'Abdullâh ibn Salâm, un savant juif de Médine devenu musulman. Le récit ajoute que ce verset parle de lui. Un rapporteur précise qu'il ne sait pas si ces derniers mots font partie du hadith ou viennent de l'imam Mâlik. Ibn 'Abbas, Mujâhid et Qatâda disent aussi que le témoin est cet homme.\n\nMasrûq et Ash-Sha'bî ne partagent pas cet avis : la sourate est mecquoise, et cet homme est devenu musulman à Médine. Ibn Kathir explique que le mot « témoin » est général. Il peut donc désigner 'Abdullâh ibn Salâm et d'autres que lui. D'autres savants des fils d'Israël sont présentés à la sourate 26 (26:197).",
+     "source": "Sahih al-Bukhari (3812) et Sahih Muslim (2483), d'après Sa'd ibn Abî Waqqâs ; Tafsir Ibn Kathir (46:10) ; Coran (26:197)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des croyants jugés trop modestes",
+     "texte": "Ibn Kathir précise de qui parlent les opposants. Ils visent des croyants modestes ou esclaves, comme Bilâl, 'Ammâr, Suhayb et Khabbâb. Ces opposants pensaient avoir un rang spécial auprès d'Allah. Pour eux, une bonne chose devait leur arriver en premier.\n\nIbn Kathir relie cette attitude à une parole du Prophète ﷺ : l'orgueil, c'est rejeter la vérité et mépriser les gens. Le même reproche est expliqué à la sourate 6 (6:53).",
+     "source": "Tafsir Ibn Kathir (46:11) ; Sahih Muslim (91), d'après 'Abdullâh ibn Mas'ûd ; Coran (6:53)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trente mois : un calcul de 'Ali",
+     "texte": "Le verset compte trente mois pour la grossesse et l'allaitement ensemble. Un autre verset parle de deux ans pour l'allaitement, soit vingt-quatre mois (31:14).\n\n'Ali a comparé les deux versets. Il reste six mois : c'est la durée la plus courte d'une grossesse. 'Uthmân et d'autres compagnons ont accepté ce raisonnement. Ibn Kathir le trouve solide.\n\nLa fatigue de la mère est expliquée à la sourate 31 (31:14).",
+     "source": "Tafsir Ibn Kathir (46:15) ; Coran (31:14)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'invocation de l'âge de quarante ans",
+     "texte": "Le verset cite l'âge de quarante ans. Ibn Kathir explique qu'à cet âge, l'intelligence et la compréhension sont arrivées à maturité.\n\nIl y voit un conseil : celui qui atteint quarante ans renouvelle son repentir et revient vers Allah. L'invocation du verset réunit trois générations : la personne qui parle, ses parents et ses enfants.",
+     "source": "Tafsir Ibn Kathir (46:15) ; Coran (46:15)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "ar-rida"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Aïcha corrige une erreur",
+     "texte": "Après la mort du Prophète ﷺ, un homme affirma que ce verset parlait de 'Abd ar-Rahmân, le fils d'Abû Bakr. 'Aïcha, sa sœur, répondit que rien dans le Coran n'avait été révélé au sujet de leur famille, sauf les versets qui l'ont innocentée, elle.\n\nIbn Kathir explique que le verset est général. Il parle de toute personne qui rejette ses parents et la vérité. Il rappelle que 'Abd ar-Rahmân devint musulman et fut un homme de bien. Le mot « uff » est expliqué à la sourate 17 (17:23).",
+     "source": "Sahih al-Bukhari (4827) ; Tafsir Ibn Kathir (46:17) ; Coran (17:23)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset qui faisait réfléchir 'Umar",
+     "texte": "Ibn Kathir rapporte que 'Umar ibn al-Khattâb se passait de beaucoup de bons plats et de bonnes boissons. Il craignait de ressembler à ceux que ce verset critique.\n\nDans un hadith, le Prophète ﷺ dit à 'Umar, au sujet des Perses et des Byzantins, que les bonnes choses leur ont été données d'avance, dans ce monde. Cette rencontre est racontée à la sourate 20 (20:131).\n\nLes bonnes choses restent permises : c'est ce que dit un verset de la sourate 7 (7:32).",
+     "source": "Tafsir Ibn Kathir (46:20) ; Sahih al-Bukhari (2468) et Sahih Muslim (1479), d'après 'Umar ; Coran (7:32 ; 20:131)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le pays des dunes",
+     "texte": "Ibn Kathir explique que ce récit console le Prophète ﷺ, que son propre peuple rejette. Hûd a vécu la même chose avant lui.\n\nLe mot « ahqâf » est le pluriel de « hiqf ». Pour Ibn Zayd, c'est une colline de sable. Pour 'Ikrima, le mot désigne une montagne et une grotte. Qatâda dit que les 'Âd vivaient dans des dunes au-dessus de la mer, à Ash-Shihr, au Yémen. Ce peuple est présenté à la sourate 7 (7:65).",
+     "source": "Tafsir Ibn Kathir (46:21) ; Coran (7:65)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand le Prophète ﷺ voyait un nuage",
+     "texte": "Le mot « 'ârid » désigne ici un nuage qui apparaît à l'horizon. Ibn Kathir explique que les 'Âd manquaient de pluie : ils se réjouirent en le voyant.\n\n'Aïcha raconte que l'inquiétude se voyait sur le visage du Prophète ﷺ quand il voyait un nuage ou du vent. Elle lui demanda pourquoi, alors que les gens étaient contents. Il répondit qu'un peuple avait été puni par le vent, et il cita la parole des 'Âd.\n\nQuand le vent soufflait fort, il demandait à Allah le bien de ce vent et Sa protection contre son mal. Quand la pluie tombait, il était soulagé. Le vent des 'Âd est expliqué à la sourate 54 (54:19).",
+     "source": "Tafsir Ibn Kathir (46:24-25) ; Sahih al-Bukhari (4828 et 4829) et Sahih Muslim (899), d'après 'Aïcha ; Coran (54:19)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelles cités autour de La Mecque ?",
+     "texte": "Le verset parle aux habitants de La Mecque. Ibn Kathir nomme les peuples concernés.\n\nLes 'Âd vivaient dans les dunes, au sud. Les Thamûd vivaient entre La Mecque et la Syrie. Le peuple de Saba' vivait au Yémen.\n\nMadyan se trouvait sur la route de Gaza. Le lac du peuple de Lût (Loth) était aussi sur le chemin des Mecquois. Ils passaient donc près de plusieurs de ces lieux pendant leurs voyages. Les ruines du peuple de Lût sont présentées à la sourate 37 (37:137).",
+     "source": "Tafsir Ibn Kathir (46:27) ; Coran (37:137)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ou plusieurs rencontres ?",
+     "texte": "Ibn 'Abbas parle d'une première écoute, à Nakhla, entre La Mecque et Tâ'if. Le Prophète ﷺ ne savait pas que des djinns étaient présents. Ce récit est expliqué à la sourate 72 (72:1).\n\nIbn Mas'ûd raconte une autre nuit : les compagnons cherchèrent le Prophète ﷺ jusqu'au matin. Il revint du côté de Hirâ et leur dit que des djinns l'avaient appelé, et qu'il leur avait récité le Coran.\n\nIbn Kathir pense que les djinns sont venus plusieurs fois. Il remarque aussi leur politesse : ils se demandent les uns aux autres de se taire pour écouter.",
+     "source": "Sahih al-Bukhari (4921) et Sahih Muslim (449), d'après Ibn 'Abbas ; Sahih Muslim (450), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (46:29) ; Coran (72:1)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi citent-ils Mûsâ ?",
+     "texte": "Les djinns citent Mûsâ (Moïse), et non 'Îsâ (Jésus), qui est venu après lui. Ibn Kathir explique que la Torah contient les lois.\n\nL'Évangile donné à 'Îsâ contient surtout des exhortations, c'est-à-dire des conseils pour adoucir les cœurs, et peu de lois nouvelles. Il complète la Torah.\n\nIbn Kathir fait un rapprochement avec Waraqa ibn Nawfal. Quand le Prophète ﷺ lui raconta la première révélation, Waraqa reconnut l'ange envoyé à Mûsâ.",
+     "source": "Tafsir Ibn Kathir (46:30) ; Sahih al-Bukhari (3), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les djinns croyants iront-ils au Paradis ?",
+     "texte": "Ibn Kathir voit dans ce verset une preuve que le Prophète ﷺ est envoyé aux hommes et aux djinns.\n\nLe verset promet aux djinns croyants le pardon et la protection contre le châtiment, sans citer le Paradis. Certains savants en ont déduit que leur récompense s'arrête là.\n\nIbn Kathir pense que les djinns croyants entrent au Paradis, comme les croyants parmi les hommes. Il s'appuie sur la sourate 55, qui s'adresse aux deux groupes et promet deux jardins à celui qui craint son Seigneur (55:46-47).",
+     "source": "Tafsir Ibn Kathir (46:31) ; Coran (55:46-47)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [],
+   "noms": [
+    "al-qaadir",
+    "al-qadir",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les messagers pleins de résolution ?",
+     "texte": "L'expression arabe est « ulû al-'azm ». Le mot « 'azm » veut dire la résolution : décider et tenir bon.\n\nIbn Kathir rapporte que les savants ne donnent pas tous la même liste. L'avis le plus connu cite cinq messagers : Nûh (Noé), Ibrâhîm (Abraham), Mûsâ (Moïse), 'Îsâ (Jésus) et le Prophète ﷺ.\n\nUn autre avis dit que l'expression peut désigner tous les messagers. Le verset qui réunit ces cinq prophètes est expliqué à la sourate 42 (42:13).",
+     "source": "Tafsir Ibn Kathir (46:35) ; Coran (42:13)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un seul mot pour finir : balâgh",
+     "texte": "Le mot « balâgh » veut dire un message transmis. Il est seul dans la phrase arabe, et At-Tabarî propose deux lectures.\n\nSelon la première, ce Coran est un message. Selon la seconde, ce court séjour sur terre est lui-même un message. Ibn Kathir rapporte les deux lectures sans choisir.\n\nL'expression sur la vie qui paraîtra courte est expliquée à la sourate 10 (10:45).",
+     "source": "Tafsir Ibn Kathir (46:35) ; Coran (10:45)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
