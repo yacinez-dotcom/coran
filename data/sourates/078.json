@@ -1,0 +1,264 @@
+{
+ "numero": 78,
+ "nom": "An-Naba'",
+ "sens": "La Nouvelle",
+ "ordre": 80,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate An-Naba' est la quatre-vingtième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Ma'ârij. Elle compte 40 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du verset 2, qui parle d'une grande nouvelle. Pour Qatâda et Ibn Zayd, cette nouvelle est la résurrection après la mort. Pour Mujâhid, c'est le Coran.\n\nLa sourate s'ouvre sur une question (78:1). Ibn Kathir explique que des Mecquois s'interrogeaient sur le Jour de la résurrection parce qu'ils le niaient. Le verset leur en fait le reproche.\n\nAl-Marâghî explique le lien avec la sourate précédente : les deux parlent de la résurrection que des Mecquois refusaient de croire.\n\nLa sourate leur répond en citant ce qu'ils ont sous les yeux : la terre, les montagnes, le sommeil, la nuit et le jour, le soleil et la pluie (78:6-16).\n\nLe début pose la question sur la grande nouvelle (1 à 5). Le texte présente ensuite des signes que chacun peut voir (6 à 16).\n\nLa suite parle du Jour du jugement et de ceux qui l'ont nié (17 à 30), puis de la récompense des croyants (31 à 36). La fin parle du Jour où personne ne parlera sans permission (37 à 40).",
+  "sources": "Tafsir Ibn Kathir (78:1 ; 78:2) ; Tafsir al-Marâghî (introduction de la sourate 78) ; Coran (78:1-40)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "La question sur la grande nouvelle"
+  },
+  {
+   "debut": 6,
+   "fin": 16,
+   "titre": "Des signes que chacun peut voir"
+  },
+  {
+   "debut": 17,
+   "fin": 30,
+   "titre": "Le Jour du jugement et ceux qui l'ont nié"
+  },
+  {
+   "debut": 31,
+   "fin": 36,
+   "titre": "La récompense des croyants"
+  },
+  {
+   "debut": 37,
+   "fin": 40,
+   "titre": "Le Jour où personne ne parlera sans permission"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux avis opposés",
+     "texte": "Le verset dit que les gens ne sont pas d'accord sur cette nouvelle. Ibn Kathir explique qu'il y a deux groupes : ceux qui y croient et ceux qui la refusent.\n\nLes versets 4 et 5 répètent le même avertissement, « ils sauront ». Il s'adresse à ceux qui nient la résurrection.\n\nUne répétition semblable est expliquée à la sourate 102 (102:3).",
+     "source": "Tafsir Ibn Kathir (78:3 ; 78:5) ; Coran (78:4-5 ; 102:3)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une image prise à la tente",
+     "texte": "Le mot « awtâd » désigne des piquets, comme ceux que l'on plante pour tenir une tente. Ibn Kathir explique l'image : Allah a placé les montagnes pour que la terre reste stable pour ceux qui y vivent.\n\nCe verset fait partie d'une suite de questions. Ces questions rappellent des bienfaits à ceux qui refusent de croire à la résurrection.",
+     "source": "Tafsir Ibn Kathir (78:7) ; Coran (78:6-16)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Créés par couples",
+     "texte": "Le mot « azwâj » veut dire ici « homme et femme ».\n\nIbn Kathir rapproche ce verset d'un autre, dans la sourate 30. Allah a créé les époux pour qu'ils trouvent le calme l'un auprès de l'autre, et Il a mis entre eux de l'affection et de la miséricorde (30:21).",
+     "source": "Tafsir Ibn Kathir (78:8) ; Coran (30:21)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le sommeil, un temps d'arrêt",
+     "texte": "Le mot « subât » veut dire un arrêt. Ibn Kathir explique que le sommeil interrompt les mouvements de la journée, pour que le corps se repose. Le jour, cité au verset 11, sert à gagner sa vie.\n\nLa sourate 6 explique pourquoi le sommeil est appelé « petite mort » (6:60). Une invocation à dire avant de dormir est présentée à la sourate 39 (39:42).",
+     "source": "Tafsir Ibn Kathir (78:9) ; Coran (6:60 ; 39:42 ; 78:11)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le vent ou les nuages ?",
+     "texte": "Le mot « mu'sirât » a deux explications principales : les vents, qui poussent les nuages à donner leur pluie, ou les nuages eux-mêmes. Les deux avis sont rapportés d'Ibn 'Abbas.\n\nAt-Tabari et Ibn Kathir retiennent les nuages. Ibn Kathir s'appuie sur un verset où la pluie sort des nuages (30:48).\n\nLe mot « thajjâj » décrit une eau qui coule fort et sans arrêt.\n\nLa terre qui revit avec la pluie est une image de la résurrection, expliquée à la sourate 50 (50:11).",
+     "source": "Tafsir Ibn Kathir (78:14) ; Coran (30:48 ; 50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un rendez-vous déjà fixé",
+     "texte": "Le mot « mîqât » désigne un moment fixé. Ibn Kathir explique que ce Jour ne viendra ni plus tôt ni plus tard que prévu. Seul Allah en connaît la date.\n\nIbn Kathir cite un verset de la sourate 11 qui dit que ce Jour a un terme fixé (11:104).\n\nLe nom « jour qui sépare » est expliqué à la sourate 44 (44:40).",
+     "source": "Tafsir Ibn Kathir (78:17) ; Coran (11:104 ; 44:40)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Venir par groupes",
+     "texte": "Le mot « afwâj » veut dire « groupes », selon Mujâhid. At-Tabari explique que chaque communauté viendra avec son messager. Il s'appuie sur un verset de la sourate 17 (17:71).\n\nLa Corne est présentée à la sourate 6 (6:73).\n\nCe qui se passe entre les deux souffles est expliqué à la sourate 36 (36:51).",
+     "source": "Tafsir Ibn Kathir (78:18) ; Coran (6:73 ; 17:71 ; 36:51)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une durée limitée ?",
+     "texte": "Le mot « ahqâb » est le pluriel de « huqb », une longue période. On pourrait croire que ces périodes finiront un jour.\n\nQatâda explique que non : quand l'une se termine, une autre commence. Al-Hasan al-Basrî dit que leur nombre n'est pas fixé. Ibn Kathir conclut que cette durée n'a pas de fin.\n\nCe passage parle de ceux qui ont nié le jugement et les versets (78:27-28). Le cas des croyants punis pour leurs péchés est différent : il est expliqué à la sourate 87 (87:13).",
+     "source": "Tafsir Ibn Kathir (78:23) ; Coran (78:27-28 ; 87:13)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rien n'est oublié",
+     "texte": "Ibn Kathir explique qu'Allah connaît les actes de tous et qu'ils sont écrits. Le bien sera récompensé et le mal aura sa conséquence.\n\nLa note de la traduction donne deux sens au mot « livre » : le registre des œuvres ou la Table gardée.\n\nLe registre est présenté à la sourate 18 (18:49), et la Table gardée à la sourate 85 (85:22).",
+     "source": "Tafsir Ibn Kathir (78:29) ; note de la traduction (78:29) ; Coran (18:49 ; 85:22)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un lieu ou une réussite ?",
+     "texte": "Le mot « mafâz » a deux explications. Pour Ibn 'Abbas et Ad-Dahhâk, il désigne un lieu agréable où l'on se promène. Pour Mujâhid et Qatâda, il veut dire réussir et être sauvé du Feu.\n\nIbn Kathir préfère le premier avis, car le verset suivant parle de jardins.\n\nLes compagnes citées au verset 33 sont présentées à la sourate 56 (56:35).",
+     "source": "Tafsir Ibn Kathir (78:31) ; Coran (56:35 ; 78:32-33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une coupe toujours pleine",
+     "texte": "Le mot « dihâq » a plusieurs explications. Pour Al-Hasan al-Basrî, Qatâda et Ibn Zayd, la coupe est pleine jusqu'au bord. Pour Sa'îd ibn Jubayr, les coupes se suivent. Pour 'Ikrima, la boisson est pure.\n\nLes défauts du vin de ce monde sont cités à la sourate 56 (56:19).\n\nAu Paradis, on n'entend aucune parole vide : la sourate 88 l'explique (88:11).",
+     "source": "Tafsir Ibn Kathir (78:34) ; Coran (56:19 ; 88:11)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un don qui suffit",
+     "texte": "Le mot « hisâb » veut souvent dire « compte ». Ibn Kathir explique qu'il a ici un autre sens : un don large, qui suffit. Il cite une expression des Arabes : on a donné à quelqu'un jusqu'à ce qu'il dise « cela me suffit ».\n\nLa récompense des croyants vient de la grâce et de la miséricorde d'Allah.\n\nLa place des œuvres est expliquée à la sourate 35 (35:35).",
+     "source": "Tafsir Ibn Kathir (78:36) ; Coran (35:35)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "ar-rahman"
+   ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est l'Esprit dans ce verset ?",
+     "texte": "Les savants ne sont pas d'accord sur ce mot. Pour Ash-Sha'bî, Sa'îd ibn Jubayr et Ad-Dahhâk, il s'agit de l'ange Jibrîl. La note de la traduction dit que c'est l'avis de la majorité.\n\nPour Al-Hasan al-Basrî et Qatâda, il s'agit des êtres humains. Ibn Kathir trouve cet avis plus probable. Il ajoute qu'Allah sait mieux.\n\nLes « paroles de vérité » désignent, selon Abû Sâlih et 'Ikrima, l'attestation qu'il n'y a de dieu qu'Allah.\n\nLe verset dit que personne ne parlera sans la permission d'Allah. Ce point est expliqué à la sourate 11 (11:105). L'intercession est présentée à la sourate 74 (74:48).",
+     "source": "Tafsir Ibn Kathir (78:38) ; note de la traduction (78:38) ; Coran (11:105 ; 74:48)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi dire que c'est proche ?",
+     "texte": "Le verset parle d'un châtiment « proche ». Ibn Kathir explique ce mot : ce Jour viendra de façon certaine, et tout ce qui doit arriver est proche.\n\nLe verset 39 invite chacun à revenir vers son Seigneur avant ce moment. La sourate 40 explique jusqu'à quand le repentir est accepté (40:85).\n\nLe sort des animaux ce Jour-là est expliqué à la sourate 81 (81:5).",
+     "source": "Tafsir Ibn Kathir (78:40) ; Coran (40:85 ; 78:39 ; 81:5)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
