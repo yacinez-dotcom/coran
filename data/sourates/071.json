@@ -1,0 +1,230 @@
+{
+ "numero": 71,
+ "nom": "Nûh",
+ "sens": "Noé",
+ "ordre": 71,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Nûh occupe la soixante et onzième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate An-Nahl. Elle porte aussi le numéro 71 dans le Mushaf. Al-Qurtubi la classe comme mecquoise et compte vingt-huit versets.\n\nElle porte le nom du prophète Nûh (Noé). Toute la sourate parle de lui et de son peuple.\n\nDans un hadith sur le Jour de la Résurrection, les gens appellent Nûh le premier des messagers envoyés aux habitants de la terre. Le Coran dit qu'il resta parmi son peuple neuf cent cinquante ans (29:14).\n\nLa plus grande partie de la sourate est faite des paroles de Nûh. Il parle à son peuple, puis il parle à son Seigneur.\n\nÀ La Mecque, le Prophète ﷺ appelait lui aussi un peuple attaché à ses idoles. Le verset 23 cite cinq idoles du peuple de Nûh : Wadd, Suwâ', Yaghûth, Ya'ûq et Nasr. Ibn 'Abbas explique que des tribus arabes les ont adorées plus tard. L'origine de ces idoles est expliquée à la sourate 7 (7:59).\n\nAu début de la sourate, Nûh avertit son peuple (1 à 4). Il s'adresse ensuite à son Seigneur et raconte son appel de nuit et de jour (5 à 9). Il a invité son peuple à demander pardon, en rappelant ce qu'Allah promet (10 à 14).\n\nIl lui a aussi rappelé les signes du ciel et de la terre (15 à 20). Mais ce peuple reste attaché à ses idoles (21 à 25). La sourate se termine par les invocations de Nûh (26 à 28). Il y demande à Allah de ne laisser aucun mécréant sur la terre, et il demande pardon pour lui-même, pour ses parents et pour les croyants.",
+  "sources": "Tafsir al-Qurtubi (71:1) ; Sahih al-Bukhari (3340) et Sahih Muslim (194), d'après Abû Hurayra ; Sahih al-Bukhari (4920), d'après Ibn 'Abbas ; Coran (7:59 ; 29:14 ; 71:1-28)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Nûh avertit son peuple"
+  },
+  {
+   "debut": 5,
+   "fin": 9,
+   "titre": "Un appel de nuit et de jour"
+  },
+  {
+   "debut": 10,
+   "fin": 14,
+   "titre": "Demander pardon, et ce qu'Allah promet"
+  },
+  {
+   "debut": 15,
+   "fin": 20,
+   "titre": "Les signes du ciel et de la terre"
+  },
+  {
+   "debut": 21,
+   "fin": 25,
+   "titre": "Un peuple attaché à ses idoles"
+  },
+  {
+   "debut": 26,
+   "fin": 28,
+   "titre": "Les invocations de Nûh"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un délai pour ceux qui écoutent",
+     "texte": "Nûh (Noé) promet deux choses à son peuple s'il croit : le pardon et un délai. Ibn Kathir explique ce délai : Allah prolongera leur vie et éloignera d'eux le châtiment.\n\nDes savants en déduisent que l'obéissance à Allah et les bons liens avec la famille allongent vraiment la vie. Le mot « ajal » veut dire un terme fixé : quand il arrive, rien ne le repousse.\n\nCes deux idées vont ensemble. Ce point est expliqué à la sourate 35 (35:11).",
+     "source": "Tafsir Ibn Kathir (71:4) ; Coran (35:11)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi se couvrir de ses vêtements ?",
+     "texte": "Ces gens se bouchent les oreilles et se couvrent de leurs vêtements. Les anciens savants expliquent ce second geste de deux façons.\n\nPour Ibn 'Abbas, ils se cachaient pour que Nûh (Noé) ne les reconnaisse pas. Pour Sa'îd ibn Jubayr et As-Suddî, ils se couvraient la tête pour ne pas l'entendre.\n\nIbn Kathir rapproche cette attitude de celle de Mecquois, qui se disaient entre eux de ne pas écouter le Coran. Ce point est expliqué à la sourate 41 (41:26).",
+     "source": "Tafsir Ibn Kathir (71:7) ; Coran (41:26)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ghaffar"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "'Umar demande la pluie",
+     "texte": "Le mot « midrâr » décrit des pluies qui se suivent, selon Ibn 'Abbas.\n\nIbn Kathir raconte que 'Umar ibn al-Khattâb monta un jour sur la chaire pour demander la pluie à Allah. Il demanda seulement pardon et récita des versets sur le pardon, dont celui-ci.\n\nIbn Kathir recommande de réciter cette sourate dans la prière pour demander la pluie. Il rappelle aussi que celui qui revient vers Allah est pardonné, quelle que soit sa faute.\n\nLe lien entre le pardon et la pluie se trouve aussi dans l'appel de Hûd, à la sourate 11 (11:52).",
+     "source": "Tafsir Ibn Kathir (71:11) ; Coran (11:52)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot waqâr",
+     "texte": "Dans ce verset, le mot « waqâr » veut dire « grandeur », selon Ibn 'Abbas, Mujâhid et Ad-Dahhâk.\n\nIbn 'Abbas explique le reproche de Nûh (Noé) : ces gens ne reconnaissent pas la grandeur d'Allah comme Il le mérite.\n\nIbn Kathir remarque un changement dans le discours : Nûh a d'abord parlé des bienfaits, puis il avertit.",
+     "source": "Tafsir Ibn Kathir (71:13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Créés par étapes",
+     "texte": "Le mot « atwâr » veut dire « des étapes ». Ibn 'Abbas, 'Ikrima et Qatâda l'expliquent par la formation de l'enfant dans le ventre de sa mère.\n\nNûh (Noé) donne cette création comme une preuve de la grandeur d'Allah, citée au verset d'avant.\n\nCes étapes sont expliquées à la sourate 80 (80:19).",
+     "source": "Tafsir Ibn Kathir (71:14) ; Coran (71:13 ; 80:19)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une lumière et une lampe",
+     "texte": "Le verset appelle la lune « nûr », une lumière, et le soleil « sirâj », une lampe. Ibn Kathir explique que leurs lumières sont différentes, et que chacun a un rôle.\n\nLe soleil fait connaître le jour et la nuit par son lever et son coucher. La lune grandit, devient pleine, puis diminue. Elle aide à compter les mois et les années.\n\nCe point est aussi expliqué à la sourate 10 (10:5).",
+     "source": "Tafsir Ibn Kathir (71:16) ; Coran (10:5)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Poussés de la terre",
+     "texte": "Mot à mot, le verset dit qu'Allah a fait « pousser » les hommes de la terre, comme des plantes. La note de la traduction explique cette image : Allah a créé de la terre leur ancêtre, Âdam (Adam).\n\nLe Résumé de l'Exégèse ajoute que les hommes se nourrissent aussi de ce que la terre fait pousser. Le verset 18 continue : ils y retournent après cette vie, puis ils en ressortiront.\n\nCes trois temps sont expliqués à la sourate 20 (20:55).",
+     "source": "note de la traduction (71:17) ; Résumé de l'Exégèse (71:17) ; Coran (20:55 ; 71:18)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle était leur ruse ?",
+     "texte": "Le mot « kubbâr » veut dire « très grand », selon Mujâhid. Ibn Kathir explique cette ruse : les chefs faisaient croire aux autres qu'ils étaient sur la bonne voie.\n\nLe verset 21 décrit ces chefs : ils avaient des biens et des enfants, et les gens les suivaient.\n\nIbn Kathir rapproche ce verset d'une dispute entre des chefs et ceux qui les suivaient. Cette dispute est expliquée à la sourate 34 (34:33).",
+     "source": "Tafsir Ibn Kathir (71:22) ; Coran (34:33 ; 71:21)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Cinq idoles arrivées chez les Arabes",
+     "texte": "Ibn 'Abbas explique que ces idoles furent ensuite adorées par des tribus arabes. Wadd était l'idole de la tribu de Kalb, à Dûmat al-Jandal, au nord de l'Arabie.\n\nSuwâ' était celle de Hudhayl. Yaghûth était celle de Murâd, puis des Banû Ghutayf, près de Saba'. Ya'ûq était celle de Hamdân, et Nasr celle de Himyar.\n\nLongtemps après Nûh (Noé), ces noms étaient donc encore connus en Arabie. L'origine de ces idoles est expliquée à la sourate 7 (7:59).",
+     "source": "Sahih al-Bukhari (4920), d'après Ibn 'Abbas ; Coran (7:59)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une invocation après neuf cent cinquante ans",
+     "texte": "Nûh (Noé) avait appelé son peuple pendant neuf cent cinquante ans (29:14). Le Résumé de l'Exégèse précise le moment de cette invocation : Allah lui avait révélé que plus personne d'autre ne croirait (11:36).\n\nIbn Kathir explique le verset 27 : Nûh parle ainsi parce qu'il connaît bien ce peuple, après toutes ces années. Son invocation concerne donc son peuple et son époque.\n\nLe mot « dayyâr » veut dire « une seule personne », selon Ad-Dahhâk. L'appel à l'aide de Nûh est aussi expliqué à la sourate 54 (54:10).",
+     "source": "Tafsir Ibn Kathir (71:26-27) ; Résumé de l'Exégèse (71:26) ; Coran (11:36 ; 29:14 ; 54:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une prière pour tous les croyants",
+     "texte": "Nûh (Noé) demande pardon pour lui-même, puis pour ses parents. Il prie aussi pour ceux qui entrent chez lui avec la foi, ainsi que pour tous les croyants et toutes les croyantes.\n\nPour Ad-Dahhâk, « ma maison » désigne sa mosquée. Ibn Kathir accepte aussi le sens simple : sa maison.\n\nIl explique que cette prière concerne les vivants et les morts. Il recommande de faire cette invocation, en suivant l'exemple de Nûh.",
+     "source": "Tafsir Ibn Kathir (71:28)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
