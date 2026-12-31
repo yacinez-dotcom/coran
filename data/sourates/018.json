@@ -1,0 +1,838 @@
+{
+ "numero": 18,
+ "nom": "Al-Kahf",
+ "sens": "La Caverne",
+ "ordre": 69,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Kahf occupe la soixante-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Ghâshiya. Al-Qurtubi indique que tous les exégètes la classent comme mecquoise. L'en-tête du Mushaf égyptien met à part le verset 38 et les versets 83 à 101.\n\nSon nom, « al-kahf », veut dire « la caverne ». C'est là que de jeunes croyants se réfugièrent pour garder leur foi (18:9-26).\n\nIl est rapporté que Quraysh envoya deux hommes, An-Nadr ibn Al-Hârith et 'Uqba ibn Abî Mu'ayt, interroger des savants juifs de Médine. Ces savants proposèrent trois questions à poser au Prophète ﷺ : sur des jeunes gens d'autrefois, sur un grand voyageur et sur l'esprit. Ce récit vient d'Ibn Ishâq. La question sur l'esprit se trouve dans la sourate 17 (17:85).\n\nLa sourate présente quatre récits : les jeunes de la caverne, l'homme aux deux jardins, Mûsâ (Moïse) et le serviteur savant, puis Dhû-l-Qarnayn.\n\nLe Prophète ﷺ a dit que celui qui apprend par cœur dix versets du début de cette sourate est protégé du Dajjâl, le grand trompeur de la fin des temps. Un homme récitait cette sourate quand un nuage le couvrit. Le Prophète ﷺ lui expliqua que c'était la sérénité, descendue pour le Coran.\n\nLa sourate s'ouvre sur un Livre droit et une tristesse consolée (1 à 8). Elle parle ensuite de jeunes réfugiés dans une caverne (9 à 12), qui se lèvent pour leur foi (13 à 16). Viennent le long sommeil et le réveil (17 à 20), le moment où ils sont découverts puis discutés (21 à 22), et l'ordre de dire « si Allah le veut » (23 à 26). Le passage suivant appelle à rester avec les croyants modestes (27 à 31).\n\nL'homme aux deux jardins (32 à 36) reçoit la réponse de son compagnon (37 à 44). La sourate rappelle que la vie est brève et que le registre est complet (45 à 49). Elle parle d'Iblîs, un ennemi pris pour allié (50 à 53), et des exemples donnés aux hommes (54 à 59).\n\nMûsâ part à la recherche du savoir (60 à 65) et accepte la condition du serviteur savant (66 à 70). Il assiste à trois actes difficiles à comprendre (71 à 78), avant d'en entendre l'explication (79 à 82). La sourate présente ensuite Dhû-l-Qarnayn, de l'ouest à l'est (83 à 91), et le barrage contre Gog et Magog (92 à 101). Elle s'achève sur des œuvres perdues et des paroles sans fin (102 à 110).",
+  "sources": "Tafsir al-Qurtubi (18:1) ; Mushaf égyptien (en-tête de la sourate 18) ; Sahih Muslim (809), d'après Abû ad-Dardâ' ; Sahih al-Bukhari (5011) et Sahih Muslim (795), d'après Al-Barâ' ; Coran (17:85 ; 18:1-110)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "Un Livre droit et une tristesse consolée"
+  },
+  {
+   "debut": 9,
+   "fin": 12,
+   "titre": "Des jeunes réfugiés dans une caverne"
+  },
+  {
+   "debut": 13,
+   "fin": 16,
+   "titre": "Ils se lèvent pour leur foi"
+  },
+  {
+   "debut": 17,
+   "fin": 20,
+   "titre": "Le long sommeil et le réveil"
+  },
+  {
+   "debut": 21,
+   "fin": 22,
+   "titre": "Découverts, puis discutés"
+  },
+  {
+   "debut": 23,
+   "fin": 26,
+   "titre": "Dire « si Allah le veut »"
+  },
+  {
+   "debut": 27,
+   "fin": 31,
+   "titre": "Rester avec les croyants modestes"
+  },
+  {
+   "debut": 32,
+   "fin": 36,
+   "titre": "L'homme aux deux jardins"
+  },
+  {
+   "debut": 37,
+   "fin": 44,
+   "titre": "La réponse de son compagnon"
+  },
+  {
+   "debut": 45,
+   "fin": 49,
+   "titre": "Une vie brève et un registre complet"
+  },
+  {
+   "debut": 50,
+   "fin": 53,
+   "titre": "Iblîs, un ennemi pris pour allié"
+  },
+  {
+   "debut": 54,
+   "fin": 59,
+   "titre": "Des exemples pour les hommes"
+  },
+  {
+   "debut": 60,
+   "fin": 65,
+   "titre": "Mûsâ part à la recherche du savoir"
+  },
+  {
+   "debut": 66,
+   "fin": 70,
+   "titre": "La condition du serviteur savant"
+  },
+  {
+   "debut": 71,
+   "fin": 78,
+   "titre": "Trois actes difficiles à comprendre"
+  },
+  {
+   "debut": 79,
+   "fin": 82,
+   "titre": "L'explication des trois actes"
+  },
+  {
+   "debut": 83,
+   "fin": 91,
+   "titre": "Dhû-l-Qarnayn, de l'ouest à l'est"
+  },
+  {
+   "debut": 92,
+   "fin": 101,
+   "titre": "Le barrage contre Gog et Magog"
+  },
+  {
+   "debut": 102,
+   "fin": 110,
+   "titre": "Des œuvres perdues, des paroles sans fin"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 38,
+   "fin": 38,
+   "contexte": "Le Mushaf égyptien le signale comme révélé à Médine. Mais Al-Qurtubi dit que tous les exégètes classent la sourate comme mecquoise, et il ne cite pas ce verset parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 18) ; Tafsir al-Qurtubi (18:1)"
+  },
+  {
+   "debut": 83,
+   "fin": 101,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine. Mais Al-Qurtubi dit que tous les exégètes classent la sourate comme mecquoise, et il ne cite pas ces versets parmi les exceptions.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 18) ; Tafsir al-Qurtubi (18:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une sourate qui commence par la louange",
+     "texte": "Cinq sourates du Coran commencent par la louange à Allah : les sourates 1, 6, 18, 34 et 35. Ibn Kathir explique qu'Allah Se loue ici d'avoir révélé le Livre, car c'est un grand bienfait pour les hommes.\n\nLe verset 1 dit que ce Livre n'a pas de « 'iwaj », c'est-à-dire rien de tordu. Le verset 2 le dit autrement : il est droit.\n\nLe mot « 'iwaj » est expliqué à la sourate 39 (39:28).",
+     "source": "Tafsir Ibn Kathir (18:1) ; Coran (1:2 ; 6:1 ; 18:1-2 ; 34:1 ; 35:1 ; 39:28)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas se laisser détruire par la tristesse",
+     "texte": "Le verset emploie le mot « asaf ». Qatâda l'explique par la colère et la tristesse. Mujâhid l'explique par une grande peine. Ibn Kathir trouve ces sens proches.\n\nLe Prophète ﷺ est attristé de voir des gens refuser la foi. Ibn Kathir explique que son rôle est de transmettre le message.\n\nUn verset presque semblable est expliqué à la sourate 26 (26:3).",
+     "source": "Tafsir Ibn Kathir (18:6) ; Coran (26:3)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parure qui passe",
+     "texte": "Ce qui se trouve sur la terre est appelé une parure. Ibn Kathir explique que cette parure est passagère : ce monde est un lieu d'épreuve, et non un lieu où l'on reste. Le verset 8 le montre, car cette parure disparaîtra.\n\nLe verset 7 parle de la « meilleure » action, et non de la plus nombreuse. Cette expression est expliquée à la sourate 11 (11:7).",
+     "source": "Tafsir Ibn Kathir (18:7) ; Coran (11:7 ; 18:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire Ar-Raqîm ?",
+     "texte": "Le verset cite la caverne et « Ar-Raqîm ». Les anciens savants ne donnent pas tous le même sens à ce mot.\n\nPour Qatâda, il désigne une vallée. Dans un avis d'Ibn 'Abbas, c'est la montagne où se trouve la caverne. Pour Sa'îd ibn Jubayr, il s'agit d'une pierre sur laquelle leur histoire fut écrite. At-Tabarî retient l'idée d'un écrit, car le mot est lié à l'écriture.\n\nIbn Kathir explique la question posée par le verset : cette histoire est étonnante, mais la création des cieux et de la terre l'est encore plus.",
+     "source": "Tafsir Ibn Kathir (18:9)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des jeunes, mais de quelle époque ?",
+     "texte": "Le mot « fitya » veut dire « des jeunes gens ». Ibn Kathir remarque que la plupart de ceux qui répondirent en premier au Prophète ﷺ étaient jeunes aussi.\n\nUn avis dit que les jeunes de la caverne suivaient la religion de 'Îsâ (Jésus). La note de la traduction le rapporte.\n\nIbn Kathir pense plutôt qu'ils ont vécu avant 'Îsâ. Il donne une raison : des savants juifs connaissaient et gardaient leur histoire. Il ajoute qu'Allah sait mieux.",
+     "source": "Tafsir Ibn Kathir (18:13) ; note de la traduction (18:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Une rencontre sous un arbre",
+     "texte": "Il est rapporté que ces jeunes étaient des fils de notables. Un jour de fête, leur peuple sortit de la ville pour honorer des idoles.\n\nChacun d'eux s'éloigna seul, car il refusait ce culte. Ils se retrouvèrent sous un même arbre, sans se connaître. Chacun finit par dire ce qu'il croyait. Ils découvrirent qu'ils avaient la même foi.\n\nLe roi les convoqua, et ils lui répondirent sans se cacher. Le Coran ne donne pas ces détails.",
+     "source": "Tafsir Ibn Kathir (18:14)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une autre grotte, un autre refuge",
+     "texte": "Ces jeunes se réfugient dans une caverne pour garder leur foi. Ibn Kathir rapproche ce récit d'un moment de la vie du Prophète ﷺ.\n\nAu départ pour Médine, il se cacha dans une grotte avec Abû Bakr. Des hommes de Quraysh les cherchaient. Abû Bakr dit que, si l'un d'eux regardait à ses pieds, il les verrait. Le Prophète ﷺ lui répondit : que penses-tu de deux personnes dont Allah est le troisième ?\n\nUn verset de la sourate 9 parle de ce moment (9:40).",
+     "source": "Tafsir Ibn Kathir (18:16) ; Sahih al-Bukhari (3653) et Sahih Muslim (2381), d'après Abû Bakr ; Coran (9:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où se trouve cette caverne ?",
+     "texte": "Le verset décrit la place du soleil, le matin et le soir. Ibn Kathir en déduit que l'entrée de la caverne était tournée vers le nord.\n\nLes anciens savants proposent plusieurs lieux, et ils ne sont pas d'accord. Ibn Kathir explique pourquoi le Coran n'en donne aucun : le connaître n'apporte rien à la religion. Si c'était utile, Allah et Son Messager ﷺ l'auraient indiqué.",
+     "source": "Tafsir Ibn Kathir (18:17)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le chien à l'entrée",
+     "texte": "Le mot « wasîd » désigne le devant de la porte, selon Ibn 'Abbas, Mujâhid et Qatâda. Le chien était couché là, comme s'il gardait l'entrée.\n\nIbn Kathir en tire une leçon : ce chien est cité dans le Coran parce qu'il accompagnait des gens de bien. Il y voit l'utilité d'une bonne compagnie.\n\nDes récits donnent la couleur et le nom du chien. Ibn Kathir dit que ces détails ne servent à rien et ne reposent sur aucune preuve.",
+     "source": "Tafsir Ibn Kathir (18:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle nourriture chercher ?",
+     "texte": "Le mot « azkâ » décrit la nourriture à acheter. Un avis y voit la plus abondante. Ibn Kathir préfère un autre sens : la plus pure, c'est-à-dire bonne et permise.\n\nCes jeunes avaient dormi très longtemps, et ils font encore attention à ce qu'ils mangent.\n\nLe mot « wariq » désigne des pièces d'argent. L'un d'eux doit agir avec discrétion, à l'aller, pendant l'achat et au retour.",
+     "source": "Tafsir Ibn Kathir (18:19)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on bâtir un lieu de prière sur une tombe ?",
+     "texte": "Ibn Kathir explique que des gens de cette époque doutaient de la résurrection des corps. Le réveil des jeunes leur en donna une preuve.\n\nDes gens influents décidèrent ensuite de bâtir un lieu de prière à cet endroit. At-Tabarî rapporte deux avis : il s'agissait de croyants, ou de polythéistes.\n\nLe Coran raconte leur décision, mais ne dit pas qu'elle est bonne. Ibn Kathir cite un hadith où le Prophète ﷺ met en garde contre le fait de prendre les tombes des prophètes comme lieux de prière.",
+     "source": "Tafsir Ibn Kathir (18:21) ; Sahih al-Bukhari (1330), d'après 'Aïcha"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Combien étaient-ils ?",
+     "texte": "Le verset cite trois nombres pour les jeunes de la caverne. Ibn Kathir remarque que les deux premiers sont suivis d'une critique : ce ne sont que des suppositions.\n\nLe troisième nombre, sept, n'est pas critiqué. Ibn Kathir en déduit que c'est sans doute le bon. Ibn 'Abbas disait qu'ils étaient sept, et qu'il faisait partie du petit nombre de gens qui le savent.\n\nLe verset demande de ne pas entrer dans de longues discussions sur ce point. Ibn Kathir explique que connaître ce nombre n'apporte pas grand-chose.",
+     "source": "Tafsir Ibn Kathir (18:22)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Quinze nuits d'attente",
+     "texte": "Il est rapporté que des hommes de Quraysh posèrent trois questions au Prophète ﷺ. Il leur dit qu'il répondrait le lendemain, sans ajouter « si Allah le veut ».\n\nLa révélation ne vint pas pendant quinze nuits. Des Mecquois en parlèrent, et le Prophète ﷺ en fut attristé. Jibrîl (Gabriel) lui apporta ensuite cette sourate.\n\nCe récit vient d'Ibn Ishâq. L'un de ses rapporteurs n'est pas nommé : on ne peut donc pas l'affirmer avec certitude.",
+     "source": "Tafsir Ibn Kathir (18:5)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'on oublie de le dire ?",
+     "texte": "Al-Hasan al-Basrî et Abû al-'Âliya expliquent ce verset : celui qui a oublié de dire « si Allah le veut » le dit quand il s'en souvient.\n\nIbn 'Abbas dit que cela reste possible même un an après. At-Tabarî précise un point : le dire aussi tard suit la règle du verset, mais cela ne dispense pas de réparer un serment que l'on n'a pas tenu.\n\nUn récit sur des hommes qui n'ont pas dit cette parole est expliqué à la sourate 68 (68:18).",
+     "source": "Tafsir Ibn Kathir (18:24) ; Coran (68:18)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi trois cents, puis neuf ?",
+     "texte": "Le verset donne le nombre d'années en deux parties. Ibn Kathir l'explique par deux façons de compter le temps.\n\nL'année solaire suit la course du soleil. L'année lunaire suit celle de la lune, et elle est un peu plus courte. Trois cents années solaires font environ trois cent neuf années lunaires.\n\nLe verset suivant dit qu'Allah sait mieux combien de temps les jeunes sont restés. Ibn Kathir en tire une règle : quand on ne sait pas, on le dit.",
+     "source": "Tafsir Ibn Kathir (18:25-26)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [],
+   "noms": [
+    "al-basir",
+    "as-sami",
+    "al-wali"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des notables qui voulaient une place à part",
+     "texte": "Des notables de Quraysh voulaient que le Prophète ﷺ s'assoie avec eux seuls, sans ses compagnons modestes. Ibn Kathir cite Bilâl, 'Ammâr, Suhayb et Ibn Mas'ûd.\n\nCe verset demande l'inverse : rester avec ces croyants. Un verset de la sourate 6 fut révélé pour une demande semblable, racontée par Sa'd ibn Abî Waqqâs (6:52).\n\nIbn Kathir explique la fin du verset : celui qui oublie Allah gaspille sa vie, et il ne faut pas le suivre.",
+     "source": "Tafsir Ibn Kathir (18:28) ; Coran (6:52)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-wajh"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un choix, ou un avertissement ?",
+     "texte": "Le verset dit que chacun peut croire ou refuser. On pourrait penser que les deux choix se valent.\n\nIbn Kathir explique que non : c'est un avertissement, comme le montre la suite du verset. La vérité vient d'Allah, et chacun répondra de son choix.\n\nLa question de forcer quelqu'un à croire est expliquée à la sourate 10 (10:99).",
+     "source": "Tafsir Ibn Kathir (18:29) ; Coran (10:99)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un exemple pour les notables de Quraysh",
+     "texte": "Cette histoire suit de près le verset sur les croyants modestes (18:28). Ibn Kathir explique le lien : des polythéistes refusaient de s'asseoir avec les pauvres. Ils se vantaient de leurs biens et de leur famille.\n\nL'histoire leur donne un exemple. Le Coran ne nomme pas les deux hommes.\n\nLe jardin est décrit avec soin : des vignes, des palmiers autour, des champs entre les deux, et un cours d'eau. Tout semblait fait pour durer.",
+     "source": "Tafsir Ibn Kathir (18:32) ; Coran (18:28 ; 18:32-33)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire que la richesse prouve quelque chose",
+     "texte": "Cet homme doute de l'Heure. Il fait aussi un autre raisonnement : s'il retourne vers son Seigneur, il aura encore mieux.\n\nIbn Kathir explique son erreur : il pense qu'Allah l'a rendu riche parce qu'Il l'honore. Il rapproche ce verset de deux autres où des hommes parlent de la même façon (19:77 ; 41:50).\n\nL'histoire d'un Mecquois qui parla ainsi est racontée à la sourate 19 (19:77). Cette erreur est aussi expliquée à la sourate 89 (89:15).",
+     "source": "Tafsir Ibn Kathir (18:36) ; Coran (19:77 ; 41:50 ; 89:15)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que dire devant ce que l'on aime ?",
+     "texte": "Le compagnon croyant propose une parole : « mâ shâ' Allah, lâ quwwata illâ billâh ». Elle veut dire : c'est ce qu'Allah a voulu, il n'y a de force que par Allah.\n\nIbn Kathir rapporte que des anciens savants en ont tiré un conseil : dire cette parole quand on admire ses biens, ses enfants ou sa situation.\n\nLe Prophète ﷺ enseigna une parole proche à Abû Mûsâ al-Ash'arî : « lâ hawla wa lâ quwwata illâ billâh ». Elle veut dire qu'il n'y a de changement ni de force que par Allah. Il dit que c'est un trésor du Paradis.",
+     "source": "Tafsir Ibn Kathir (18:39) ; Sahih al-Bukhari (6384) et Sahih Muslim (2704), d'après Abû Mûsâ al-Ash'arî"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot lu de deux façons",
+     "texte": "Un mot de ce verset a deux lectures connues. Lu « walâya », il parle de soutien et d'alliance : à ce moment, chacun se tourne vers Allah. Lu « wilâya », il parle d'autorité : la décision appartient à Allah. Ibn Kathir donne les deux sens.\n\nIl explique aussi la fin du verset : les actions faites pour Allah ont une bonne récompense et une bonne fin. Cet homme avait compté sur ses biens et sur son clan, et ils n'ont pas pu l'aider (18:43).",
+     "source": "Tafsir Ibn Kathir (18:44) ; Coran (18:34 ; 18:43)"
+    }
+   ],
+   "noms": [
+    "al-haqq"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "al-muqtadir"
+   ]
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui reste",
+     "texte": "L'expression arabe est « al-bâqiyât as-sâlihât », les bonnes choses qui restent. Les anciens savants l'expliquent de plusieurs façons.\n\nDans un avis d'Ibn 'Abbas, partagé par Sa'îd ibn Jubayr, ce sont les cinq prières. Pour Mujâhid, ce sont des paroles de rappel : dire qu'Allah est parfait, Le louer, dire qu'Il est le seul Dieu et qu'Il est le plus grand. Ibn Zayd y met toutes les bonnes actions, et At-Tabarî retient cet avis.\n\nUne image proche de celle du verset 45 est expliquée à la sourate 39 (39:21).",
+     "source": "Tafsir Ibn Kathir (18:46) ; Coran (18:45 ; 39:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un livre qui n'oublie rien",
+     "texte": "Le verset parle du livre où sont écrites les actions. Ibn Kathir explique qu'il ne laisse de côté aucune faute, petite ou grande, et aucune action, même très petite.\n\nChacun y trouvera ce qu'il a fait, en bien et en mal. La fin du verset rassure : Allah n'est injuste envers personne.\n\nLes petites fautes sont aussi expliquées à la sourate 54 (54:53).",
+     "source": "Tafsir Ibn Kathir (18:49) ; Coran (54:53)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-adl"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que sait-on vraiment du passé d'Iblîs ?",
+     "texte": "Ce verset dit qu'Iblîs était du nombre des djinns. Al-Hasan al-Basrî affirme qu'il n'a jamais été un ange, même un instant.\n\nD'autres récits lui donnent un nom et une fonction parmi les anges. Ibn Kathir explique que la plupart viennent de traditions anciennes, transmises avec des ajouts et des oublis. Pour lui, le Coran suffit sur ce point.\n\nLa nature d'Iblîs est expliquée à la sourate 38 (38:74).",
+     "source": "Tafsir Ibn Kathir (18:50) ; Coran (38:74)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une séparation",
+     "texte": "Le mot « mawbiq » a plusieurs explications. Pour Ibn 'Abbas et Qatâda, il désigne un lieu de perte. 'Abdullâh ibn 'Amr parle d'une vallée profonde qui sépare les gens au Jour de la Résurrection. Al-Hasan al-Basrî l'explique par l'hostilité.\n\nIbn Kathir retient l'idée principale : ceux qui adoraient de faux dieux ne pourront pas les rejoindre, ni recevoir leur aide.\n\nL'abandon par les idoles est expliqué à la sourate 46 (46:6).",
+     "source": "Tafsir Ibn Kathir (18:52) ; Coran (46:6)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une visite chez 'Ali et Fâtima",
+     "texte": "'Ali raconte que le Prophète ﷺ vint une nuit leur rendre visite, à lui et à Fâtima, la fille du Prophète ﷺ. Il leur demanda s'ils ne priaient pas. Il s'agit de la prière de la nuit, qui n'est pas obligatoire.\n\n'Ali répondit que leurs âmes étaient dans la main d'Allah, et qu'Il les réveillerait s'Il le voulait. Le Prophète ﷺ repartit sans lui répondre.\n\n'Ali l'entendit alors réciter la fin de ce verset, sur l'homme qui discute beaucoup. C'est 'Ali lui-même qui rapporte ce récit.",
+     "source": "Sahih al-Bukhari (1127) et Sahih Muslim (775), d'après 'Ali ; Tafsir Ibn Kathir (18:54)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le pardon avant tout",
+     "texte": "Le verset cite d'abord le pardon et la miséricorde d'Allah. Il parle ensuite du châtiment.\n\nIbn Kathir le rapproche de deux autres versets : l'un dit qu'Allah ne punit pas les hommes tout de suite (35:45), l'autre qu'Il pardonne malgré leurs injustices (13:6). Le mot « maw'il » désigne un refuge : personne ne pourra éviter le moment fixé.\n\nCe délai est expliqué à la sourate 35 (35:45).",
+     "source": "Tafsir Ibn Kathir (18:58) ; Coran (13:6 ; 35:45)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi ce voyage ?",
+     "texte": "On demanda à Mûsâ (Moïse) qui était le plus savant des hommes. Il répondit que c'était lui. Allah lui reprocha de ne pas avoir dit qu'Allah le savait mieux.\n\nIl lui parla alors d'un serviteur qui possédait un savoir que Mûsâ n'avait pas. Mûsâ partit en voyage pour apprendre auprès de lui.\n\nLes anciens savants ne sont pas d'accord sur le lieu où les deux mers se rejoignent. Qatâda pense à une région située à l'est, et Muhammad ibn Ka'b pense à Tanger. Le Coran ne précise pas ce lieu.",
+     "source": "Sahih al-Bukhari (122) et Sahih Muslim (2380), d'après Ubayy ibn Ka'b ; Tafsir Ibn Kathir (18:60)"
+    }
+   ],
+   "noms": []
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Al-Khadir, le verdoyant",
+     "texte": "Le Coran ne donne pas le nom de ce serviteur. Les hadiths l'appellent Al-Khadir.\n\nCe nom vient d'un mot arabe qui veut dire « vert ». Le Prophète ﷺ explique pourquoi : Al-Khadir s'assit un jour sur un sol sec et blanc, et ce sol devint vert derrière lui.\n\nLe verset dit deux choses sur cet homme : il a reçu une miséricorde et un savoir. Les deux viennent d'Allah.",
+     "source": "Sahih al-Bukhari (3402), d'après Abû Hurayra ; Tafsir Ibn Kathir (18:65 et 18:82)"
+    }
+   ],
+   "noms": []
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La politesse de celui qui apprend",
+     "texte": "Mûsâ (Moïse) est un très grand prophète, et il demande la permission de suivre cet homme.\n\nIbn Kathir remarque la forme de sa phrase : c'est une question douce, sans rien imposer. Il en tire une règle : c'est ainsi que l'élève parle à celui qui enseigne.\n\nAu verset 69, Mûsâ promet d'être patient et dit « si Allah le veut ». Cette parole est expliquée plus haut dans la sourate (18:24).",
+     "source": "Tafsir Ibn Kathir (18:66) ; Coran (18:24 ; 18:69)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un oiseau au bord du bateau",
+     "texte": "Le Prophète ﷺ raconte la suite de cette rencontre. Un oiseau se posa sur le bord du bateau. Il prit un peu d'eau de mer avec son bec.\n\nAl-Khadir dit alors à Mûsâ que leur savoir à tous les deux, comparé à celui d'Allah, est comme cette goutte prise à la mer.\n\nAl-Khadir dit aussi que chacun d'eux avait un savoir venu d'Allah, que l'autre n'avait pas.",
+     "source": "Sahih al-Bukhari (122) et Sahih Muslim (2380), d'après Ubayy ibn Ka'b"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Nous aurions aimé connaître la suite",
+     "texte": "Mûsâ (Moïse) réagit trois fois. Il défend les gens du bateau, puis un enfant. Il s'étonne aussi d'un travail fait sans salaire pour des gens qui leur ont refusé à manger.\n\nChaque fois, il parle de ce qu'il voit, car il ne connaît pas encore la raison. Après la troisième fois, les deux hommes se séparent.\n\nLe Prophète ﷺ demanda à Allah de faire miséricorde à Mûsâ. Il dit qu'il aurait aimé que Mûsâ patiente, pour que l'on connaisse la suite de leur histoire.",
+     "source": "Sahih al-Bukhari (122) et Sahih Muslim (2380), d'après Ubayy ibn Ka'b ; Coran (18:71-78)"
+    }
+   ],
+   "noms": []
+  },
+  "80": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des parents qui ne connaissaient pas la raison",
+     "texte": "Qatâda parle des parents de ce garçon. Ils s'étaient réjouis de sa naissance, et ils ont pleuré sa mort. Ils ne savaient pas ce qu'Allah savait.\n\nIbn Kathir cite un verset de la sourate 2 : une chose que l'on n'aime pas peut contenir un bien (2:216).\n\nDans cette histoire, Allah a fait connaître la raison. Dans la vie, les hommes ne la connaissent pas. Personne ne peut dire à une famille pourquoi elle a perdu un enfant. La peine de ces parents était réelle, et le récit ne la leur reproche pas.",
+     "source": "Tafsir Ibn Kathir (18:80) ; Coran (2:216)"
+    }
+   ],
+   "noms": []
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il n'a pas agi de lui-même",
+     "texte": "'Ikrima et Qatâda disent que le trésor caché sous le mur était de l'argent. Pour Ibn 'Abbas et Mujâhid, il contenait du savoir écrit. Ibn Kathir trouve le premier avis plus proche du texte.\n\nIl remarque aussi que ces deux orphelins furent protégés grâce à la piété de leur père.\n\nAl-Khadir termine son explication en disant qu'il n'a pas agi de sa propre décision. Les savants discutent pour savoir s'il était prophète. Son histoire ne permet à personne de faire du mal en disant qu'il connaît une raison cachée.",
+     "source": "Tafsir Ibn Kathir (18:82)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Est-ce Alexandre le Grand ?",
+     "texte": "« Dhû-l-Qarnayn » veut dire « l'homme aux deux cornes ». Une explication de ce surnom dit qu'il atteignit les deux bouts de la terre, à l'est et à l'ouest.\n\nLa note de la traduction rapporte que des commentateurs pensent à Alexandre le Grand, et que d'autres en doutent. Ibn Kathir rejette ce rapprochement : Alexandre, fils de Philippe de Macédoine, a vécu environ trois cents ans avant 'Îsâ (Jésus), et Dhû-l-Qarnayn est beaucoup plus ancien.\n\nLe Coran le décrit comme un croyant. Il donne seulement son surnom, et ne précise pas son époque.",
+     "source": "Tafsir Ibn Kathir (18:83) ; note de la traduction (18:83)"
+    }
+   ],
+   "noms": []
+  },
+  "86": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'il voyait au bord de la mer",
+     "texte": "Le verset parle du soleil et d'une source. Ibn Kathir explique qu'il décrit ce que cet homme voyait de ses yeux.\n\nCelui qui se tient au bord de la mer a l'impression que le soleil entre dans l'eau. Ibn Kathir précise que le soleil ne quitte pas sa route dans le ciel.\n\nLe mot qui décrit la source a deux lectures connues : l'une veut dire « boueuse », l'autre « chaude ». Pour Ibn Kathir, les deux sont justes.",
+     "source": "Tafsir Ibn Kathir (18:86)"
+    }
+   ],
+   "noms": []
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont Gog et Magog ?",
+     "texte": "Leurs noms arabes sont « Ya'jûj » et « Ma'jûj ». Le Résumé de l'Exégèse précise que ce sont des peuples humains. Le Prophète ﷺ les cite dans un hadith où Allah S'adresse à Âdam (Adam) à propos de ses descendants.\n\nLes gens demandent de l'aide à Dhû-l-Qarnayn et lui proposent de le payer. Au verset suivant, il refuse leur argent. Il leur demande seulement de l'aider par leur travail (18:95).",
+     "source": "Résumé de l'Exégèse (18:94) ; Sahih al-Bukhari (3348) et Sahih Muslim (222), d'après Abû Sa'îd al-Khudrî ; Coran (18:95)"
+    }
+   ],
+   "noms": []
+  },
+  "97": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que devient ce barrage ?",
+     "texte": "Le verset dit qu'ils n'ont pas pu passer par-dessus, ni le percer.\n\nZaynab bint Jahsh, une épouse du Prophète ﷺ, raconte qu'il se réveilla un jour inquiet. Il dit qu'une petite ouverture s'était faite dans ce barrage, et il montra sa taille avec ses doigts.\n\nUn autre récit dit que Gog et Magog le creusent chaque jour. Ibn Kathir doute que ces mots viennent du Prophète ﷺ.\n\nLe verset 98 dit que le barrage tombera au moment fixé par Allah. Le Coran ne dit pas où il se trouve.",
+     "source": "Tafsir Ibn Kathir (18:97) ; Sahih al-Bukhari (7135) et Sahih Muslim (2880), d'après Zaynab bint Jahsh ; Coran (18:98)"
+    }
+   ],
+   "noms": []
+  },
+  "103": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire bien faire",
+     "texte": "Des anciens savants ont appliqué ce verset à des groupes précis, et ils ne citent pas tous les mêmes. Ibn Kathir rappelle que la sourate est mecquoise : ce verset est donc plus ancien que ces discussions.\n\nPour lui, le sens de ce verset est général. Il parle de toute personne qui adore Allah d'une façon qu'Il n'a pas voulue, en croyant bien faire. Le verset 105 précise leur situation : ils ont rejeté les signes de leur Seigneur.\n\nLes conditions d'une action acceptée sont expliquées à la sourate 25 (25:23).",
+     "source": "Tafsir Ibn Kathir (18:103) ; Coran (18:105 ; 25:23)"
+    }
+   ],
+   "noms": []
+  },
+  "107": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Firdaws",
+     "texte": "Le mot « firdaws » désigne un jardin, selon Mujâhid. Qatâda dit que c'est la partie la plus haute du Paradis, et la meilleure. Le Prophète ﷺ a dit : quand vous demandez le Paradis à Allah, demandez-Lui le Firdaws.\n\nLe mot « nuzul » se trouve aussi dans ce verset. Ibn Kathir l'explique par l'accueil que l'on offre à un invité.\n\nLa place du Firdaws, sous le Trône, est expliquée à la sourate 85 (85:15).",
+     "source": "Tafsir Ibn Kathir (18:107) ; Sahih al-Bukhari (7423), d'après Abû Hurayra ; Coran (85:15)"
+    }
+   ],
+   "noms": []
+  },
+  "109": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-kalam"
+   ]
+  },
+  "110": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux conditions pour une bonne action",
+     "texte": "Ibn Kathir trouve dans la fin de ce verset les deux conditions d'une action acceptée. La première : elle suit ce que le Prophète ﷺ a enseigné. La seconde : elle est faite pour Allah seul.\n\nDans un hadith, Allah dit qu'Il n'a besoin d'aucun associé : si quelqu'un fait une action pour Lui et pour un autre, Il la laisse à cet autre.\n\nLe fait d'agir pour être vu est expliqué à la sourate 107 (107:6).",
+     "source": "Tafsir Ibn Kathir (18:110) ; Sahih Muslim (2985), d'après Abû Hurayra ; Coran (107:6)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-ilah",
+    "al-wahid"
+   ]
+  },
+  "10": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "38": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "48": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "81": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "87": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "95": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "98": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "105": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
