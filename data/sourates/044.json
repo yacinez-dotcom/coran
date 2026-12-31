@@ -1,0 +1,456 @@
+{
+ "numero": 44,
+ "nom": "Ad-Dukhân",
+ "sens": "La fumée",
+ "ordre": 64,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ad-Dukhân occupe la soixante-quatrième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Az-Zukhruf. Al-Qurtubi dit que les savants la classent comme mecquoise, et il met à part un seul verset (44:15).\n\nLe mot « dukhân » veut dire « fumée ». Il se trouve au verset 10. Les savants ont deux explications. Pour Ibn Mas'ûd, cette fumée est déjà passée : pendant une famine à La Mecque, les gens avaient si faim qu'ils voyaient comme une brume dans le ciel. Pour Ibn 'Abbas, elle est un signe de la fin des temps, encore à venir. Ibn Kathir retient ce second avis.\n\nLa sourate commence par les lettres Hâ-Mîm, comme les autres sourates du groupe 40 à 46. À La Mecque, des gens traitent le Prophète ﷺ d'homme possédé, à qui l'on aurait appris ses paroles (44:14). Ils disent qu'il n'y a rien après la mort et demandent que leurs ancêtres reviennent (44:35-36).\n\nUn verset connu rappelle que le Coran est descendu pendant une nuit bénie (44:3). Ibn Kathir explique que c'est la Nuit du Destin, pendant le mois de Ramadan (97:1 ; 2:185). La sourate cite aussi Mûsâ (Moïse), envoyé à Pharaon et à son peuple (44:17-33).\n\nLe texte s'ouvre sur une nuit bénie (1 à 8), puis évoque la fumée dans le ciel (9 à 16). Vient le récit de Mûsâ, qui demande de laisser partir les fils d'Israël (17 à 24).\n\nPharaon et son peuple laissent des jardins derrière eux (25 à 29), tandis que les fils d'Israël sont délivrés (30 à 33). La sourate répond à ceux qui niaient la résurrection (34 à 39) et annonce le jour où tous seront réunis (40 à 42).\n\nLa fin décrit l'arbre Zaqqoum (43 à 50), puis un lieu sûr pour les gens pieux (51 à 57). Elle se termine sur ce Coran rendu facile (58 à 59).",
+  "sources": "Tafsir al-Qurtubi (44:1) ; Tafsir al-Marâghî (introduction de la sourate 44) ; Tafsir Ibn Kathir (44:3 ; 44:10) ; Coran (2:185 ; 44:1-59 ; 97:1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 8,
+   "titre": "Une nuit bénie"
+  },
+  {
+   "debut": 9,
+   "fin": 16,
+   "titre": "La fumée dans le ciel"
+  },
+  {
+   "debut": 17,
+   "fin": 24,
+   "titre": "Mûsâ demande de laisser partir les fils d'Israël"
+  },
+  {
+   "debut": 25,
+   "fin": 29,
+   "titre": "Les jardins laissés derrière eux"
+  },
+  {
+   "debut": 30,
+   "fin": 33,
+   "titre": "Les fils d'Israël délivrés de Pharaon"
+  },
+  {
+   "debut": 34,
+   "fin": 39,
+   "titre": "Ceux qui niaient la résurrection"
+  },
+  {
+   "debut": 40,
+   "fin": 42,
+   "titre": "Le jour où tous seront réunis"
+  },
+  {
+   "debut": 43,
+   "fin": 50,
+   "titre": "L'arbre Zaqqoum"
+  },
+  {
+   "debut": 51,
+   "fin": 57,
+   "titre": "Un lieu sûr pour les gens pieux"
+  },
+  {
+   "debut": 58,
+   "fin": 59,
+   "titre": "Un Coran rendu facile"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 15,
+   "fin": 15,
+   "contexte": "Il est rapporté que ce verset fait exception : Al-Qurtubi le met à part, alors que les savants classent le reste de la sourate comme mecquois. Al-Marâghî classe toute la sourate comme mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (44:1) ; Tafsir al-Marâghî (introduction de la sourate 44)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette nuit bénie ?",
+     "texte": "Ibn Kathir explique que c'est la Nuit du Destin. Il s'appuie sur deux versets : le Coran est descendu pendant cette nuit (97:1), et pendant le mois de Ramadan (2:185).\n\nUn autre avis, rapporté de 'Ikrima, parle de la nuit du milieu du mois de Cha'bân. Ibn Kathir ne le retient pas, car le Coran parle de Ramadan.\n\nLa descente du Coran pendant cette nuit est expliquée à la sourate 97 (97:1).",
+     "source": "Tafsir Ibn Kathir (44:3) ; Coran (2:185 ; 97:1)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui est décidé pour l'année",
+     "texte": "Le verbe « yufraqu » veut dire ici que chaque chose est fixée et distinguée. Pendant cette nuit, ce qui concerne l'année à venir est transmis depuis la Table gardée : les durées de vie, les subsistances et les autres événements. C'est l'explication d'Ibn 'Umar, de Mujâhid et d'Ad-Dahhâk.\n\nLe mot « hakîm » veut dire ici une décision ferme, qui ne change pas. Les anges qui descendent cette nuit-là sont présentés à la sourate 97 (97:4).",
+     "source": "Tafsir Ibn Kathir (44:4) ; Coran (97:4)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une famine à La Mecque",
+     "texte": "Ibn Mas'ûd raconte que Quraysh refusait l'appel du Prophète ﷺ. Le Prophète ﷺ demanda alors à Allah des années difficiles, comme celles du temps de Yûsuf (Joseph). La famine arriva. Les gens avaient si faim que, en regardant le ciel, ils voyaient comme une fumée.\n\nOn demanda ensuite au Prophète ﷺ de prier pour la pluie. Il le fit, et la pluie tomba. Quand la vie redevint facile, ces gens revinrent à leur refus. Pour Ibn Mas'ûd, la fumée du verset est donc déjà passée.",
+     "source": "Sahih al-Bukhari (4823) et Sahih Muslim (2798), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (44:10)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un signe encore à venir ?",
+     "texte": "D'autres savants pensent que cette fumée n'est pas encore venue. Dans un hadith, le Prophète ﷺ cite dix signes qui viendront avant l'Heure, et la fumée en fait partie. C'est aussi l'avis d'Ibn 'Abbas. Ibn Kathir le retient : le verset parle d'une fumée bien visible, et pas seulement d'une vision causée par la faim.\n\nAt-Tabari, lui, retient l'avis d'Ibn Mas'ûd.",
+     "source": "Tafsir Ibn Kathir (44:10) ; Sahih Muslim (2901), d'après Hudhayfa ibn Asîd"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un châtiment écarté pour un temps",
+     "texte": "Ibn Kathir donne deux explications. La première : si Allah écartait d'eux le châtiment, ils reviendraient à leur refus. La seconde : le châtiment est retardé un peu, alors qu'il était proche.\n\nIbn Kathir précise qu'un châtiment peut être écarté avant d'avoir touché les gens. Il cite l'exemple du peuple de Yûnus (Jonas) (10:98).",
+     "source": "Tafsir Ibn Kathir (44:15) ; Coran (10:98)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Badr ou le Jour de la Résurrection ?",
+     "texte": "Le Résumé de l'Exégèse suit l'avis d'Ibn Mas'ûd : ce verset parle de la bataille de Badr. Pour Ibn 'Abbas, il parle du Jour de la Résurrection. Ibn Kathir juge que cette parole d'Ibn 'Abbas est bien authentique.\n\nAl-Hasan al-Basrî est du même avis. Ibn Kathir trouve ce second sens plus clair, et il juge le premier possible.",
+     "source": "Tafsir Ibn Kathir (44:16) ; Résumé de l'Exégèse (44:16)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La demande de Mûsâ à Pharaon",
+     "texte": "Mûsâ (Moïse) demande à Pharaon de laisser partir les fils d'Israël. Ibn Kathir rapproche ce verset d'un autre, où Mûsâ demande aussi de ne plus les faire souffrir (20:47).\n\nMûsâ se présente comme un messager digne de confiance : il transmet fidèlement ce qu'Allah lui a confié.",
+     "source": "Tafsir Ibn Kathir (44:18) ; Coran (20:47)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des pierres ou des insultes ?",
+     "texte": "Le verbe « tarjumûn » vient d'un mot qui veut dire « lapider », c'est-à-dire jeter des pierres sur quelqu'un. Pour Qatâda, il a ici ce sens. Pour Ibn 'Abbas et Abû Sâlih, il s'agit de paroles : les insultes.\n\nIbn Kathir explique que Mûsâ demande la protection d'Allah contre le mal qu'on peut lui faire, en paroles ou en actes. Une demande semblable de Mûsâ est expliquée à la sourate 40 (40:27).",
+     "source": "Tafsir Ibn Kathir (44:20) ; Coran (40:27)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Laisser la mer ouverte",
+     "texte": "Le mot « rahwan » décrit la mer après le passage de Mûsâ. Pour Ibn 'Abbas, il veut dire : laisse-la comme elle est. Pour Mujâhid, il désigne un chemin sec, qui reste ouvert.\n\nLa note de la traduction raconte pourquoi Mûsâ reçut cet ordre. Le passage de la mer est expliqué à la sourate 26 (26:63).",
+     "source": "Tafsir Ibn Kathir (44:24) ; note de la traduction (44:24) ; Coran (26:63)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a hérité de ces biens ?",
+     "texte": "Le verset parle d'un autre peuple, sans dire son nom. Ibn Kathir explique qu'il s'agit des fils d'Israël. Il s'appuie sur un verset de la sourate 26, qui les nomme (26:59).\n\nLa terre donnée à ce peuple opprimé est expliquée à la sourate 7 (7:137).",
+     "source": "Tafsir Ibn Kathir (44:28) ; Coran (7:137 ; 26:59)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le ciel et la terre peuvent-ils pleurer ?",
+     "texte": "On posa cette question à Ibn 'Abbas. Il répondit que chaque personne a une porte dans le ciel, par laquelle montent ses bonnes actions. Quand un croyant meurt, cette porte le pleure, et l'endroit de la terre où il priait le pleure aussi. C'est une parole d'Ibn 'Abbas, et non du Prophète ﷺ.\n\nIbn Kathir explique que Pharaon et son peuple n'avaient ni bonne action qui montait vers le ciel, ni lieu où ils adoraient Allah.",
+     "source": "Tafsir Ibn Kathir (44:29)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Choisis parmi les gens de leur époque",
+     "texte": "Le mot « 'âlamîn » veut souvent dire « les mondes ». Mujâhid et Qatâda expliquent qu'il désigne ici les gens de leur époque.\n\nIbn Kathir donne deux exemples du même sens : Mûsâ (Moïse), choisi parmi les gens de son temps (7:144), et Maryam (Marie), choisie parmi les femmes de son temps (3:42).",
+     "source": "Tafsir Ibn Kathir (44:32) ; Coran (3:42 ; 7:144)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des signes qui sont aussi une épreuve",
+     "texte": "Le mot « balâ' » veut dire une épreuve, un test. Il peut aussi désigner un bienfait : la traduction du site et le Résumé de l'Exégèse suivent ce sens.\n\nIbn Kathir explique que ces signes étaient des preuves et des miracles. Ils étaient une épreuve claire pour celui qui se laissait guider par eux.",
+     "source": "Tafsir Ibn Kathir (44:33) ; Résumé de l'Exégèse (44:33)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi les ancêtres ne reviennent pas",
+     "texte": "Des Mecquois demandaient que leurs ancêtres reviennent, pour prouver la résurrection. Ibn Kathir répond que leur argument est faux.\n\nLa résurrection n'a pas lieu pendant la vie de ce monde. Elle aura lieu après la fin de ce monde, le Jour de la Résurrection. Allah créera alors les gens de nouveau.",
+     "source": "Tafsir Ibn Kathir (44:36)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui était Tubba' ?",
+     "texte": "« Tubba' » n'est pas un prénom. C'est le titre des rois de Himyar, un royaume du Yémen, comme « Pharaon » est le titre des rois d'Égypte.\n\nLe verset blâme le peuple de Tubba', et non Tubba' lui-même. Le Prophète ﷺ a dit de ne pas l'insulter, car il était devenu croyant. 'Aïcha disait aussi que c'était un homme pieux. Tubba' est aussi cité à la sourate 50 (50:14).",
+     "source": "Tafsir Ibn Kathir (44:37) ; Musnad Ahmad (22880), d'après Sahl ibn Sa'd (jugé établi par Al-Albani grâce à d'autres versions) ; Coran (50:14)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Jour qui sépare",
+     "texte": "Le verset donne au Jour de la Résurrection le nom de « yawm al-fasl ». Le mot « fasl » veut dire séparer, trancher.\n\nIbn Kathir explique qu'Allah jugera ce Jour-là entre les créatures. Le verset parle d'un rendez-vous, car Allah réunira tout le monde, les premiers et les derniers.",
+     "source": "Tafsir Ibn Kathir (44:40)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même un proche ne pourra pas aider",
+     "texte": "Le mot « mawlâ » désigne ici un proche, selon Ibn Kathir. Il cite un verset semblable : un proche ne demandera pas de nouvelles à un autre proche (70:10).\n\nLe verset suivant donne une exception : ceux à qui Allah fait miséricorde. Ibn Kathir explique que personne ne pourra aider quelqu'un sans la permission d'Allah. La sourate 80 explique aussi ce moment entre les proches (80:34).",
+     "source": "Tafsir Ibn Kathir (44:41 et 44:42) ; Coran (70:10 ; 80:34)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est ce grand pécheur ?",
+     "texte": "Le mot « athîm » désigne celui qui fait le mal en paroles et en actes. Ibn Kathir explique qu'il s'agit ici de celui qui refuse de croire.\n\nPlusieurs savants ont dit que le verset parle d'Abû Jahl, un chef de Quraysh. Ibn Kathir précise qu'il est concerné, mais que le verset ne parle pas seulement de lui.\n\nL'arbre Zaqqoum est présenté à la sourate 56 (56:52), et les moqueries des Mecquois sur cet arbre sont racontées à la sourate 37 (37:63).",
+     "source": "Tafsir Ibn Kathir (44:44) ; Coran (37:63 ; 56:52)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme fier de son rang",
+     "texte": "Il est rapporté que le Prophète ﷺ avertit un jour Abû Jahl. Abû Jahl répondit que personne ne pouvait rien contre lui, et qu'il était l'homme puissant et noble de La Mecque. Il mourut à la bataille de Badr. Ce verset reprend les mots qu'il avait utilisés.\n\nCe récit vient de 'Ikrima, un savant venu après les compagnons. Pour Ibn 'Abbas, le verset veut dire que cet homme n'est en réalité ni puissant ni noble. L'avertissement donné à Abû Jahl est expliqué à la sourate 75 (75:34).",
+     "source": "Tafsir Ibn Kathir (44:49) ; Coran (75:34)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "En sécurité, pour toujours",
+     "texte": "Le mot « amîn » veut dire « sûr ». Il décrit ici l'endroit où vivront les gens pieux.\n\nIbn Kathir explique de quoi les gens du Paradis seront protégés : la mort, le départ, la tristesse, la peur, la fatigue et les ruses de Satan.",
+     "source": "Tafsir Ibn Kathir (44:51)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux sortes de tissus",
+     "texte": "Le mot « sundus » désigne une soie fine, comme celle d'une chemise. Le mot « istabraq » désigne un tissu brillant, que l'on porte par-dessus.\n\nLes gens du Paradis seront assis face à face. Personne ne tournera le dos à un autre. Cette image est aussi expliquée à la sourate 15 (15:47).",
+     "source": "Tafsir Ibn Kathir (44:53) ; Coran (15:47)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La mort n'existera plus",
+     "texte": "Le verset parle de la première mort, celle de ce monde. Ibn Kathir explique que les gens du Paradis n'en connaîtront jamais d'autre.\n\nUn hadith sur la fin de la mort est présenté à la sourate 19 (19:39), et les promesses faites aux gens du Paradis sont présentées à la sourate 15 (15:48).",
+     "source": "Tafsir Ibn Kathir (44:56) ; Coran (15:48 ; 19:39)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Facile, pour être compris et suivi",
+     "texte": "Ibn Kathir explique que le Coran est venu dans la langue du Prophète ﷺ, une langue claire. Le but est que les gens le comprennent et le mettent en pratique.\n\nLa facilité du Coran est aussi expliquée à la sourate 54 (54:17).",
+     "source": "Tafsir Ibn Kathir (44:58) ; Coran (54:17)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Attendre avec confiance",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Des gens refusaient le message, alors qu'il était clair. Allah lui promet Son aide.\n\nIbn Kathir cite deux autres passages qui contiennent la même promesse pour les messagers et les croyants (40:51 ; 58:21).",
+     "source": "Tafsir Ibn Kathir (44:59) ; Coran (40:51 ; 58:21)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
