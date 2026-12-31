@@ -1,0 +1,383 @@
+{
+ "numero": 51,
+ "nom": "Adh-Dhâriyât",
+ "sens": "Les vents qui éparpillent",
+ "ordre": 67,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Adh-Dhâriyât occupe la soixante-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Ahqâf. Al-Qurtubi rapporte que tous les savants la classent comme mecquoise. Elle compte soixante versets.\n\nSon nom vient du premier mot de la sourate, « adh-dhâriyât », qui désigne les vents qui dispersent la poussière. Le texte s'ouvre par quatre serments. 'Ali les explique ainsi : les vents, les nuages chargés d'eau, les bateaux et les anges. Ibn Kathir précise ce que ces serments affirment : la résurrection aura bien lieu.\n\nÀ La Mecque, des gens ont des avis opposés sur le message du Prophète ﷺ (51:8). Ils demandent quand viendra le Jour du Jugement (51:12). La sourate rappelle que les messagers précédents ont aussi été traités de magiciens ou de possédés (51:52).\n\nLe texte commence par ces quatre serments qui annoncent une promesse vraie (1 à 6). Il répond ensuite à ceux qui doutent et demandent quand viendra le Jour (7 à 14). Puis il décrit les gens pieux qui prient la nuit et partagent leurs biens (15 à 19). Il invite à observer les signes présents sur la terre et en soi-même (20 à 23).\n\nLa partie centrale rapporte le récit des visiteurs d'Ibrâhîm (Abraham) (24 à 30). Viennent ensuite des rappels plus courts sur des peuples anciens : le peuple de Lût (Loth), où une seule maison est sauvée (31 à 37), puis Pharaon, les 'Âd, les Thamûd et le peuple de Nûh (Noé) (38 à 46).\n\nLa fin de la sourate évoque le ciel, la terre et les couples créés par Allah (47 à 51). Elle ordonne de continuer à rappeler le message malgré les refus (52 à 55). Le dernier passage contient un verset connu : Allah a créé les djinns et les hommes pour qu'ils L'adorent (56 à 60).",
+  "sources": "Tafsir al-Qurtubi (51:1) ; Tafsir Ibn Kathir (51:1) ; Coran (51:1-60)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Quatre serments pour une promesse"
+  },
+  {
+   "debut": 7,
+   "fin": 14,
+   "titre": "Ceux qui demandent quand viendra le Jour"
+  },
+  {
+   "debut": 15,
+   "fin": 19,
+   "titre": "Des nuits de prière et des biens partagés"
+  },
+  {
+   "debut": 20,
+   "fin": 23,
+   "titre": "Des signes sur la terre et en vous-mêmes"
+  },
+  {
+   "debut": 24,
+   "fin": 30,
+   "titre": "Les visiteurs d'Ibrâhîm"
+  },
+  {
+   "debut": 31,
+   "fin": 37,
+   "titre": "Une seule maison sauvée"
+  },
+  {
+   "debut": 38,
+   "fin": 46,
+   "titre": "Pharaon, les 'Âd, les Thamûd et le peuple de Nûh"
+  },
+  {
+   "debut": 47,
+   "fin": 51,
+   "titre": "Le ciel, la terre et les couples"
+  },
+  {
+   "debut": 52,
+   "fin": 55,
+   "titre": "Rappeler, malgré les refus"
+  },
+  {
+   "debut": 56,
+   "fin": 60,
+   "titre": "Pourquoi les hommes et les djinns sont créés"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Par quoi Allah jure-t-Il ?",
+     "texte": "Les quatre premiers versets décrivent des choses sans les nommer. À Koufa, un homme demanda à 'Ali ce qu'elles sont.\n\n'Ali répondit dans l'ordre : les vents, les nuages, les bateaux et les anges. Ibn 'Abbas, Mujâhid et Qatâda donnent la même explication. Pour le verset 3, d'autres savants pensent aux étoiles qui suivent leur route.\n\nAl-Marâghî propose une autre lecture : les quatre versets parlent des vents, qui portent les nuages et répartissent la pluie.\n\nUne divergence semblable est expliquée à la sourate 77 (77:1).",
+     "source": "Tafsir Ibn Kathir (51:1) ; Tafsir al-Marâghî (51:1-4) ; Coran (77:1)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot pour la beauté du ciel",
+     "texte": "Le mot « hubuk » sert à décrire le ciel. Pour Ibn 'Abbas, il exprime la beauté et l'harmonie.\n\nAd-Dahhâk pense aux lignes que le vent trace sur l'eau, sur le sable et sur les champs. Al-Hasan al-Basrî pense aux étoiles qui ornent le ciel.\n\nIbn Kathir explique que ces avis se rejoignent : ils parlent tous de la beauté du ciel.",
+     "source": "Tafsir Ibn Kathir (51:7)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Parler sans savoir",
+     "texte": "Ce verset vise des gens appelés « kharrâsûn ». Mujâhid explique ce mot par « les menteurs » : ils affirment qu'ils ne seront pas ressuscités, sans en être sûrs.\n\nPour Ibn 'Abbas, ce sont ceux qui doutent. Pour Qatâda, ce sont des gens qui se trompent eux-mêmes et suivent des suppositions.\n\nMujâhid rapproche ce verset d'une formule de la sourate 80 (80:17).",
+     "source": "Tafsir Ibn Kathir (51:10) ; Coran (80:17)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Peu de sommeil, ou peu de nuits sans prière ?",
+     "texte": "La phrase arabe se comprend de deux façons. Pour Ibn 'Abbas, ces croyants ne laissaient pas passer une nuit sans en prendre une part pour prier, même petite. Pour Al-Hasan al-Basrî, ils dormaient peu, car ils priaient une grande partie de la nuit. At-Tabarî retient ce second sens.\n\nÀ son arrivée à Médine, le Prophète ﷺ invita les gens à répandre le salut, à donner à manger et à prier la nuit quand les autres dorment.\n\nLa prière de la nuit est recommandée et non obligatoire, comme l'explique la sourate 73 (73:20).",
+     "source": "Tafsir Ibn Kathir (51:17) ; Sunan at-Tirmidhi (2485), d'après 'Abdullâh ibn Salâm (jugé authentique par At-Tirmidhi) ; Coran (73:20)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un moment pour demander pardon",
+     "texte": "Le verset parle de la fin de la nuit, juste avant l'aube. Le Prophète ﷺ dit qu'Allah descend chaque nuit au ciel le plus proche, quand il reste le dernier tiers de la nuit.\n\nIl demande qui L'invoque, pour lui répondre, qui Lui demande quelque chose, pour le lui donner, et qui Lui demande pardon, pour lui pardonner.\n\nNous croyons à cette descente comme le hadith la rapporte, sans la comparer à celle des créatures.\n\nYa'qûb (Jacob) attendait aussi la fin de la nuit, selon une explication donnée à la sourate 12 (12:98).",
+     "source": "Tafsir Ibn Kathir (51:18) ; Sahih al-Bukhari (1145) et Sahih Muslim (758), d'après Abû Hurayra ; Coran (12:98)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui demande et celui qui se tait",
+     "texte": "Le verset cite deux personnes. La première est celle qui demande. La seconde est appelée « al-mahrûm », celui qui est privé. Pour 'Aïcha, c'est celui qui a du mal à gagner sa vie. Pour Qatâda et Az-Zuhrî, c'est celui qui ne demande rien aux gens.\n\nAt-Tabarî retient un sens large : toute personne sans argent, quelle que soit la cause.\n\nLe Prophète ﷺ dit que le vrai pauvre n'est pas celui qui va d'une personne à l'autre pour une ou deux dattes. C'est celui qui n'a pas de quoi vivre, et dont personne ne remarque la situation.",
+     "source": "Tafsir Ibn Kathir (51:19) ; Sahih al-Bukhari (4539) et Sahih Muslim (1039), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Réfléchir à soi-même",
+     "texte": "Qatâda explique que celui qui réfléchit à la façon dont il a été créé comprend pourquoi il existe : pour adorer Allah.\n\nIl donne l'exemple des articulations, qui permettent au corps de se plier dans la prière. Le but de la création est cité plus loin dans la sourate (51:56).\n\nUn verset proche, sur les signes au loin et en soi-même, est expliqué à la sourate 41 (41:53).",
+     "source": "Tafsir Ibn Kathir (51:21) ; Coran (41:53 ; 51:56)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une subsistance dans le ciel",
+     "texte": "Pour Ibn 'Abbas et Mujâhid, la subsistance citée ici est la pluie : c'est elle qui fait pousser ce que l'on mange. Ce qui est promis est le Paradis.\n\nLa pluie est aussi appelée subsistance à la sourate 45 (45:5).\n\nLe verset suivant (51:23) compare la vérité de cette promesse à une chose que chacun connaît : le fait de parler.",
+     "source": "Tafsir Ibn Kathir (51:22) ; Coran (45:5 ; 51:23)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'art de recevoir",
+     "texte": "Ibn Kathir relève la politesse d'Ibrâhîm (Abraham) dans ces versets. Il apporte le repas vite et sans l'annoncer. Il ne demande pas à ses invités s'ils veulent manger, pour ne pas les gêner.\n\nIl choisit ce qu'il a de meilleur. Il pose le plat devant eux, au lieu de leur demander de s'approcher.\n\nIl les invite par une question douce, et non par un ordre. Son salut est expliqué à la sourate 11 (11:69).",
+     "source": "Tafsir Ibn Kathir (51:26-27) ; Coran (11:69)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le cri de Sâra",
+     "texte": "L'épouse d'Ibrâhîm s'appelle Sâra. Le mot « sarra » désigne ici un cri fort, selon Ibn 'Abbas, Mujâhid et d'autres.\n\nMujâhid explique son geste : elle porta la main à son front. Pour Ibn 'Abbas, elle se frappa le visage par étonnement, comme le faisaient les femmes devant une chose surprenante. Elle était âgée et n'avait jamais eu d'enfant.\n\nL'étonnement d'Ibrâhîm est expliqué à la sourate 15 (15:56).",
+     "source": "Tafsir Ibn Kathir (51:29) ; Coran (15:56)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Croyants et musulmans : deux mots pour une famille",
+     "texte": "Le verset 35 parle de « croyants » et le verset 36 de « musulmans ». Il s'agit de la même maison, celle de Lût (Loth).\n\nDes savants en ont conclu que les deux mots ont toujours le même sens. Ibn Kathir n'est pas d'accord : les gens de cette maison étaient les deux à la fois. Pour lui, tout croyant est musulman, mais l'inverse n'est pas toujours vrai.\n\nLes pierres du verset 34 sont expliquées à la sourate 11 (11:83).",
+     "source": "Tafsir Ibn Kathir (51:36) ; Coran (11:83 ; 51:34-35)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sur quoi Pharaon s'appuyait-il ?",
+     "texte": "Le mot arabe « rukn » désigne un appui, ce qui rend solide. Mujâhid explique que Pharaon se sentait fort grâce à ses compagnons. Pour Ibn Zayd, cet appui est son armée.\n\nIbn Kathir préfère un autre sens : Pharaon se détourna de la vérité par orgueil.\n\nLût (Loth) emploie le même mot dans la sourate 11. L'appui qu'il avait est expliqué à ce verset (11:80).",
+     "source": "Tafsir Ibn Kathir (51:39) ; Coran (11:80)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un vent qui n'apporte rien",
+     "texte": "Le vent envoyé aux 'Âd est appelé « 'aqîm ». Ad-Dahhâk et Qatâda expliquent que ce vent ne produit rien de bon.\n\nLe Résumé de l'Exégèse précise qu'il n'apporte pas de pluie et ne féconde pas les arbres. Un verset de la sourate 15 parle au contraire de vents qui fécondent (15:22).\n\nLa durée de ce vent est expliquée à la sourate 54 (54:19).",
+     "source": "Tafsir Ibn Kathir (51:41) ; Résumé de l'Exégèse (51:41) ; Coran (15:22 ; 54:19)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui veut dire la force",
+     "texte": "Le mot « ayd » veut dire ici la force. C'est l'explication d'Ibn 'Abbas, de Mujâhid, de Qatâda et d'Ath-Thawrî. En arabe, il ressemble au pluriel du mot « main », mais c'est un autre mot.\n\nLe Coran l'emploie aussi pour la force de Dâwûd (David). Cette force est expliquée à la sourate 38 (38:17).\n\nIbn Kathir explique la fin du verset : Allah a fait le ciel vaste et l'a élevé sans piliers.",
+     "source": "Tafsir Ibn Kathir (51:47) ; Coran (38:17)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Fuir vers Allah",
+     "texte": "On fuit d'habitude loin de ce que l'on craint. Ici, le verset demande de fuir vers Allah.\n\nIbn Kathir explique cette expression : chercher refuge auprès de Lui et compter sur Lui dans toutes ses affaires.\n\nLe verset vient juste après celui des couples. Ibn Kathir explique que ces couples rappellent une chose : le Créateur est unique et n'a pas d'associé.",
+     "source": "Tafsir Ibn Kathir (51:49-50)"
+    }
+   ],
+   "noms": []
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se sont-ils transmis cette parole ?",
+     "texte": "Des peuples éloignés dans le temps ont dit la même chose à leurs messagers. Le verset demande s'ils se sont passé le mot.\n\nIbn Kathir explique que non : leurs cœurs se ressemblaient, et les derniers ont répété ce que les premiers avaient dit.\n\nLa façon dont ce rappel console le Prophète ﷺ est expliquée à la sourate 41 (41:43).",
+     "source": "Tafsir Ibn Kathir (51:53) ; Coran (41:43)"
+    }
+   ],
+   "noms": []
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une inquiétude, puis une réponse",
+     "texte": "Il est rapporté que le Prophète ﷺ fut triste quand le verset 54 fut révélé, et que ses compagnons furent très touchés.\n\nIls pensèrent que la révélation allait s'arrêter, puisqu'il devait se détourner de ces gens. Le verset 55 fut alors révélé : il demande de continuer à rappeler.\n\nAl-Baghawi attribue ce récit aux exégètes, sans donner de chaîne de rapporteurs. Le rôle du rappel est expliqué à la sourate 87 (87:9).",
+     "source": "Tafsir al-Baghawi (51:54-55) ; Coran (87:9)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire adorer ici ?",
+     "texte": "Les anciens savants expliquent ce verset de plusieurs façons. Pour 'Ali, le sens est : Allah les a créés pour leur ordonner de L'adorer. Pour Mujâhid, c'est : pour qu'ils Me connaissent. Al-Baghawi trouve ce sens bon, car sans la création, personne ne connaîtrait Allah. Pour Ad-Dahhâk, le verset parle des croyants.\n\nIbn Kathir précise qu'Allah n'a pas créé les êtres parce qu'Il aurait besoin d'eux.\n\nLe lien entre l'adoration et la demande d'aide est expliqué à la sourate 1 (1:5).",
+     "source": "Tafsir Ibn Kathir (51:56) ; Tafsir al-Baghawi (51:56) ; Coran (1:5)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui nourrit n'a besoin de rien",
+     "texte": "Le verset 57 dit qu'Allah ne demande aucune nourriture à Ses créatures. Le verset 58 en donne la raison : c'est Lui qui les nourrit.\n\nDans un hadith, Allah demande au fils d'Adam de se consacrer à Son adoration. Il promet de remplir son cœur de richesse et de répondre à son besoin.\n\nUn autre hadith sur ce sujet est expliqué à la sourate 35 (35:15).",
+     "source": "Tafsir Ibn Kathir (51:58) ; Sunan at-Tirmidhi (2466), d'après Abû Hurayra (jugé bon par At-Tirmidhi et authentique par Al-Albani) ; Coran (35:15 ; 51:57)"
+    }
+   ],
+   "noms": [
+    "ar-razzaq",
+    "al-matin"
+   ]
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un seau devenu une part",
+     "texte": "Le mot « dhanûb » désigne au départ un grand seau rempli d'eau. Al-Baghawi explique qu'il a ensuite pris le sens de « part », ce qui revient à chacun.\n\nDans ce verset, il désigne la part de châtiment de ceux qui sont injustes, comme celle des peuples cités plus haut dans la sourate.\n\nIbn Kathir explique la fin du verset : il ne sert à rien de demander que ce moment vienne plus vite.",
+     "source": "Tafsir al-Baghawi (51:59) ; Tafsir Ibn Kathir (51:59)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
