@@ -1,0 +1,488 @@
+{
+ "numero": 14,
+ "nom": "Ibrâhîm",
+ "sens": "Abraham",
+ "ordre": 72,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ibrâhîm est la soixante-douzième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle vient juste après la sourate Nûh. Al-Hasan al-Basrî, 'Ikrima et Jâbir la classent comme entièrement mecquoise, selon Al-Qurtubi. Le Mushaf égyptien met à part les versets 28 et 29.\n\nElle porte le nom du prophète Ibrâhîm (Abraham). Ses invocations se trouvent aux versets 35 à 41. Il y prie pour La Mecque et pour ses descendants.\n\nLa sourate s'ouvre sur trois lettres : « Alif, Lâm, Râ ». Le verset 1 donne un but au Coran : faire sortir les hommes des ténèbres vers la lumière. Le verset 5 donne le même but à la mission de Mûsâ (Moïse).\n\nDes peuples d'autrefois menacèrent de chasser leurs messagers (14:13). Les Mecquois refusaient eux aussi le message du Prophète ﷺ. Ibn 'Abbas dit que le verset 28, sur ceux qui répondent aux bienfaits d'Allah par l'ingratitude, parle des mécréants de Quraysh.\n\nUn passage bien connu se trouve aux versets 24 et 25. Ils comparent une bonne parole à un bon arbre.\n\nLa sourate commence par rappeler la mission du Coran, qui guide vers la lumière (1 à 4). Mûsâ rappelle ensuite à son peuple les bienfaits d'Allah (5 à 8). Les messagers anciens répondent aux objections de leurs peuples (9 à 12). Ceux qui rejettent le message menacent alors de les exiler (13 à 17). Les œuvres des mécréants sont comparées à des cendres dispersées (18 à 20). Le Jour du Jugement, les suiveurs se disputent avec leurs chefs, puis Satan se désavoue d'eux (21 à 23).\n\nLa sourate donne ensuite l'exemple de la bonne parole et du bon arbre (24 à 27). Elle oppose l'ingratitude de certains à la prière des croyants (28 à 31). Elle évoque les bienfaits d'Allah, impossibles à compter (32 à 34). Viennent ensuite les invocations d'Ibrâhîm (35 à 41). Le texte avertit qu'Allah n'oublie pas l'injustice (42 à 46). Il se termine sur le Jour où la terre sera changée (47 à 52).",
+  "sources": "Tafsir al-Qurtubi (14:1) ; Mushaf égyptien (en-tête de la sourate 14) ; Sahih al-Bukhari (3977), d'après Ibn 'Abbas ; Coran (14:1-52)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Des ténèbres vers la lumière"
+  },
+  {
+   "debut": 5,
+   "fin": 8,
+   "titre": "Mûsâ rappelle les bienfaits d'Allah"
+  },
+  {
+   "debut": 9,
+   "fin": 12,
+   "titre": "La réponse des messagers à leurs peuples"
+  },
+  {
+   "debut": 13,
+   "fin": 17,
+   "titre": "Des messagers menacés d'exil"
+  },
+  {
+   "debut": 18,
+   "fin": 20,
+   "titre": "Des œuvres comme des cendres"
+  },
+  {
+   "debut": 21,
+   "fin": 23,
+   "titre": "Les suiveurs, les chefs et Satan"
+  },
+  {
+   "debut": 24,
+   "fin": 27,
+   "titre": "La bonne parole et le bon arbre"
+  },
+  {
+   "debut": 28,
+   "fin": 31,
+   "titre": "L'ingratitude des uns, la prière des autres"
+  },
+  {
+   "debut": 32,
+   "fin": 34,
+   "titre": "Des bienfaits impossibles à compter"
+  },
+  {
+   "debut": 35,
+   "fin": 41,
+   "titre": "Les invocations d'Ibrâhîm"
+  },
+  {
+   "debut": 42,
+   "fin": 46,
+   "titre": "Allah n'oublie pas l'injustice"
+  },
+  {
+   "debut": 47,
+   "fin": 52,
+   "titre": "Le Jour où la terre sera changée"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 28,
+   "fin": 29,
+   "contexte": "Le Mushaf égyptien les signale comme révélés à Médine, et Al-Qurtubi rapporte cet avis d'Ibn 'Abbas et de Qatâda. Mais Al-Hasan al-Basrî, 'Ikrima et Jâbir disent que toute la sourate est mecquoise. Des savants relient le verset 28 aux Mecquois tués à la bataille de Badr.",
+   "fiabilite": "FAIBLE",
+   "source": "Mushaf égyptien (en-tête de la sourate 14) ; Tafsir al-Qurtubi (14:1) ; Tafsir Ibn Kathir (14:28)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-hamid"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chaque messager parle la langue de son peuple",
+     "texte": "Ibn Kathir voit dans ce verset une bonté d'Allah envers les hommes. Chaque messager parle la langue de son peuple, pour que les gens comprennent le message.\n\nLes prophètes d'avant étaient envoyés chacun à son peuple. Le Prophète ﷺ a dit que lui a été envoyé à tous les hommes. Il parlait la langue de son peuple, l'arabe, mais son message s'adresse à tous.\n\nLes trois lettres du verset 1 sont présentées à la sourate 10 (10:1).",
+     "source": "Tafsir Ibn Kathir (14:4) ; Sahih al-Bukhari (335) et Sahih Muslim (521), d'après Jâbir ; Coran (10:1)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim",
+    "al-hidayah",
+    "al-irada"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que sont les jours d'Allah ?",
+     "texte": "Mûsâ (Moïse) doit rappeler à son peuple « les jours d'Allah ». Pour Mujâhid et Qatâda, ce sont les bienfaits qu'Allah leur a donnés.\n\nIbn Kathir en cite plusieurs : ils ont été délivrés de Pharaon, la mer s'est ouverte pour eux, des nuages leur ont donné de l'ombre, et ils ont reçu la manne et les cailles (une nourriture envoyée par Allah).\n\nLe verset parle ensuite de patience et de reconnaissance. Qatâda explique qu'un bon serviteur est patient dans l'épreuve et reconnaissant quand il reçoit un bienfait.",
+     "source": "Tafsir Ibn Kathir (14:5)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot pour deux refus",
+     "texte": "En arabe, le mot « kufr » désigne souvent le refus de croire. Il peut aussi désigner l'ingratitude.\n\nDans ce verset, il est opposé à la reconnaissance. Ibn Kathir explique qu'il s'agit ici de cacher ou de nier les bienfaits d'Allah. Il explique aussi la promesse du verset : Allah augmente Ses bienfaits pour ceux qui Le remercient.\n\nLa note de la traduction signale ce double sens au verset 8.",
+     "source": "Tafsir Ibn Kathir (14:7) ; note de la traduction (14:8)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des peuples que seul Allah connaît",
+     "texte": "Après le peuple de Nûh (Noé), les 'Âd et les Thamûd, le verset parle d'autres peuples que seul Allah connaît.\n\nIbn Mas'ûd s'appuyait sur ce verset pour dire que ceux qui prétendaient connaître toutes les généalogies se trompaient. 'Urwa ibn az-Zubayr disait n'avoir trouvé personne qui connaisse les ancêtres placés avant Ma'add ibn 'Adnân, un ancêtre lointain des Arabes.\n\nLe Coran ne raconte donc pas l'histoire de tous les peuples.",
+     "source": "Tafsir Ibn Kathir (14:9)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les mains à la bouche",
+     "texte": "Les anciens savants expliquent ce geste de plusieurs façons. Pour Ibn Mas'ûd, ces gens se mordaient les mains de colère. Le Résumé de l'Exégèse suit cette explication.\n\nSelon un avis rapporté d'Ibn 'Abbas, ils portaient la main à la bouche par étonnement. Pour Mujâhid et Qatâda, l'expression veut dire qu'ils ont rejeté les messagers par leurs paroles. Ibn Kathir trouve que la suite du verset appuie l'avis de Mujâhid : ces gens disent aussitôt qu'ils ne croient pas au message.",
+     "source": "Tafsir Ibn Kathir (14:9) ; Résumé de l'Exégèse (14:9)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une menace que le Prophète ﷺ a connue",
+     "texte": "Ibn Kathir cite d'autres messagers menacés d'exil par leurs peuples : Shu'ayb (7:88) et Lût (Loth) (27:56). Il ajoute le cas du Prophète ﷺ : la tribu de Quraysh voulait le faire partir de La Mecque (17:76). Un verset révélé plus tard, à Médine, parle aussi de leur projet de l'expulser (8:30).\n\nIbn Kathir montre la suite de cette histoire. Le Prophète ﷺ quitta La Mecque. Allah lui donna des partisans, puis il revint dans la ville d'où il avait été chassé. Le verset 14 promettait cette issue aux messagers.",
+     "source": "Tafsir Ibn Kathir (14:13-14) ; Coran (7:88 ; 8:30 ; 17:76 ; 27:56)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui demande la victoire ?",
+     "texte": "Le verset ne dit pas clairement qui fait cette demande. Les savants donnent deux explications.\n\nPour Ibn 'Abbas, Mujâhid et Qatâda, ce sont les messagers. Ils demandent à Allah de les aider contre ceux qui les rejettent.\n\nPour 'Abd ar-Rahmân ibn Zayd, ce sont les peuples eux-mêmes. Ils défient le messager et réclament le jugement d'Allah. Un verset montre des Mecquois qui parlent ainsi (8:32).\n\nIbn Kathir dit que les deux sens sont possibles. La note de la traduction donne aussi les deux avis.",
+     "source": "Tafsir Ibn Kathir (14:15) ; note de la traduction (14:15) ; Coran (8:32)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi des cendres ?",
+     "texte": "Ibn Kathir explique cette image. Quand un vent fort emporte des cendres, personne ne peut les rassembler. Au Jour du Jugement, ces gens chercheront la récompense de leurs actes et ne la trouveront pas, car ces actes n'avaient pas la bonne base.\n\nIbn Kathir cite d'autres images du Coran sur le même sujet : une poussière dispersée (25:23), une récolte détruite par un vent glacé (3:117), et un rocher dont la pluie enlève la terre, pour celui qui donne afin d'être vu (2:264).\n\nLa question des bonnes actions faites sans la foi est expliquée à la sourate 25 (25:23).",
+     "source": "Tafsir Ibn Kathir (14:18) ; Coran (2:264 ; 3:117 ; 25:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le discours de Satan",
+     "texte": "Pour Ibn Kathir, le verset montre que Satan parlera ainsi après le jugement, quand les gens du Feu y seront entrés. Ses paroles augmenteront leurs regrets.\n\nSatan dit aussi qu'il renie leur ancienne adoration. At-Tabari explique cette phrase : il refuse d'avoir été l'associé d'Allah. Ibn Kathir retient ce sens. Il cite d'autres versets où ceux que l'on adorait renient leurs adorateurs (19:82 ; 46:6).\n\nLe pouvoir limité de Satan est expliqué à la sourate 15 (15:42). La dispute des chefs et des suiveurs est expliquée à la sourate 34 (34:33).",
+     "source": "Tafsir Ibn Kathir (14:22) ; Coran (15:42 ; 19:82 ; 34:33 ; 46:6)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un arbre qui ressemble au musulman",
+     "texte": "Le Prophète ﷺ demanda un jour à ses compagnons quel arbre ressemble au musulman et ne perd pas ses feuilles. Le jeune Ibn 'Umar pensa au palmier. Il vit qu'Abû Bakr et 'Umar ne parlaient pas, et il n'osa pas répondre. Le Prophète ﷺ donna la réponse : c'est le palmier.\n\nIbn 'Abbas explique l'image du verset : la bonne parole est l'attestation qu'il n'y a pas de divinité à part Allah, et l'arbre est le croyant. La racine est cette parole dans son cœur, et les branches sont ses actes, qui montent vers le ciel.",
+     "source": "Sahih al-Bukhari (4698) et Sahih Muslim (2811), d'après Ibn 'Umar ; Tafsir Ibn Kathir (14:24)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est le mauvais arbre ?",
+     "texte": "Le compagnon Anas ibn Mâlik disait que cet arbre est la coloquinte, une plante du désert au fruit très amer.\n\nIbn Kathir explique l'image : cette plante n'a pas de racine solide, et on l'arrache facilement. De même, le refus de croire n'a pas de base stable. Le verset 24 montrait l'inverse : un arbre bien planté.",
+     "source": "Tafsir Ibn Kathir (14:26) ; Coran (14:24)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des mots fermes dans la tombe",
+     "texte": "Le Prophète ﷺ a expliqué ce verset. Quand le musulman est interrogé dans sa tombe, il atteste qu'il n'y a pas de divinité à part Allah et que Muhammad est le Messager d'Allah.\n\nC'est la parole ferme dont parle le verset. Allah aide donc le croyant à répondre.\n\nLe temps entre la mort et la résurrection est expliqué à la sourate 40 (40:46).",
+     "source": "Sahih al-Bukhari (4699) et Sahih Muslim (2871), d'après Al-Barâ' ibn 'Âzib ; Tafsir Ibn Kathir (14:27) ; Coran (40:46)"
+    }
+   ],
+   "noms": [
+    "al-hidayah",
+    "al-irada"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel bienfait parle le verset ?",
+     "texte": "Ibn 'Abbas dit que ce verset parle des mécréants de Quraysh. 'Amr ibn Dînâr, un savant qui rapporte cette parole, précise quel est ce bienfait : c'est le Prophète ﷺ lui-même, envoyé à son peuple.\n\nIbn Kathir retient cette explication. Il ajoute que le sens du verset est général : il concerne tous ceux qui rejettent ce bienfait. Le mot « bawâr » veut dire la perte, la ruine.",
+     "source": "Sahih al-Bukhari (3977), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (14:28)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jour sans achat ni amitié",
+     "texte": "Mot à mot, le verset parle d'un jour sans vente et sans amitié. Dans cette vie, on peut acheter ce qui nous manque ou compter sur un ami.\n\nIbn Kathir explique que ce Jour-là, personne ne pourra payer pour se racheter. L'amitié ne servira pas à celui qui rencontre Allah sans la foi.\n\nQatâda conseille de regarder avec qui l'on se lie : l'amitié pour Allah durera, les autres liens seront coupés. Les amis réunis au Paradis sont cités à la sourate 43 (43:67).",
+     "source": "Tafsir Ibn Kathir (14:31) ; Coran (43:67)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une louange après le repas",
+     "texte": "Ibn Kathir cite ici une invocation du Prophète ﷺ. À la fin du repas, il louait Allah et reconnaissait que l'on ne peut jamais se passer de Ses bienfaits.\n\nIbn Kathir cite aussi Talq ibn Habîb, un savant ancien. Il disait que les bienfaits d'Allah sont trop nombreux pour être comptés, et que personne ne peut remercier Allah autant qu'Il le mérite. Il conseillait donc de se repentir matin et soir.\n\nLe lien entre ces bienfaits et le pardon d'Allah est expliqué à la sourate 16 (16:18).",
+     "source": "Tafsir Ibn Kathir (14:34) ; Sahih al-Bukhari (5458), d'après Abû Umâma ; Coran (16:18)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux invocations pour La Mecque",
+     "texte": "Ibrâhîm (Abraham) demande la sécurité de La Mecque ici et dans la sourate 2 (2:126). Ibn Kathir remarque une différence en arabe. Dans la sourate 2, Ibrâhîm dit « un pays ». Ici, il dit « ce pays ». Ibn Kathir en déduit que cette seconde invocation vient plus tard, après la construction de la Ka'ba.\n\nUn autre indice va dans ce sens : au verset 39, Ibrâhîm remercie Allah pour Ismâ'îl (Ismaël) et pour Ishâq (Isaac), qui est né après son frère.\n\nIbn Kathir ajoute un conseil : chacun devrait invoquer Allah pour lui-même, pour ses parents et pour ses enfants.\n\nLa réponse à cette invocation est expliquée à la sourate 106 (106:4).",
+     "source": "Tafsir Ibn Kathir (14:35) ; Coran (2:126 ; 14:39 ; 106:4)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les cœurs d'une partie des hommes",
+     "texte": "Ibrâhîm (Abraham) demande que « les cœurs d'une partie des hommes » se tournent vers cette vallée. Ibn 'Abbas, Mujâhid et Sa'îd ibn Jubayr s'arrêtent sur ces mots : s'il avait dit « les cœurs des hommes », tous les peuples s'y seraient pressés.\n\nIbn Kathir explique aussi la demande de fruits : la vallée n'a pas de cultures, mais des fruits y arrivent de toute la région. Il y voit une réponse d'Allah à cette invocation.\n\nL'installation d'Ismâ'îl (Ismaël) et de sa mère Hâjar (Agar) dans cette vallée est racontée sur la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (14:37)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "as-sami"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une prière pour ses parents",
+     "texte": "Ibrâhîm (Abraham) demande pardon pour ses parents, alors que son père adorait des idoles. Ibn Kathir explique que cette invocation date d'avant sa rupture avec son père.\n\nQuand Ibrâhîm comprit que son père restait l'ennemi d'Allah, il cessa de demander pardon pour lui (9:114). Le Résumé de l'Exégèse donne la même explication.\n\nSa promesse à son père est expliquée à la sourate 19 (19:47).",
+     "source": "Tafsir Ibn Kathir (14:41) ; Résumé de l'Exégèse (14:41) ; Coran (9:114 ; 19:47)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un délai, pas un oubli",
+     "texte": "Ibn Kathir explique que le délai laissé aux injustes ne veut pas dire qu'Allah les oublie. Leurs actes sont comptés, et ils en répondront.\n\nLe verset 43 décrit les gens ce Jour-là. Ibn Kathir explique que la peur rendra leur regard fixe et leurs cœurs vides.\n\nUn hadith sur ce délai est présenté à la sourate 85 (85:12).",
+     "source": "Tafsir Ibn Kathir (14:42-43) ; Coran (14:43 ; 85:12)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Leur ruse pouvait-elle déplacer les montagnes ?",
+     "texte": "La phrase arabe peut se comprendre de deux façons.\n\nPremier sens : leur ruse ne pouvait pas déplacer les montagnes. C'est l'explication d'Al-Hasan al-Basrî, et elle est aussi rapportée d'Ibn 'Abbas. Leur ruse était faible et ne nuisait qu'à eux-mêmes.\n\nSecond sens : leur ruse était si grave que les montagnes auraient pu s'écrouler. Ad-Dahhâk et Qatâda expliquent que cette ruse est le fait d'adorer autre chose qu'Allah. Ibn Kathir rapproche ce sens d'un passage de la sourate 19 (19:90-91).\n\nLa note de la traduction signale les deux sens.",
+     "source": "Tafsir Ibn Kathir (14:46) ; note de la traduction (14:46) ; Coran (19:90-91)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [],
+   "noms": [
+    "al-aziz"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où seront les gens ce Jour-là ?",
+     "texte": "'Aïcha interrogea le Prophète ﷺ sur ce verset : où seront les gens quand la terre sera changée ? Il répondit : « Sur le Sirât. » Le Sirât est le Pont dressé au-dessus du Feu.\n\nDans un autre hadith, le Prophète ﷺ décrit la terre où les gens seront rassemblés : elle sera blanche, un peu rousse, comme un pain de farine pure, et personne n'y aura de repère.\n\nLe passage sur le Pont est expliqué à la sourate 19 (19:71).",
+     "source": "Sahih Muslim (2791), d'après 'Aïcha ; Sahih al-Bukhari (6521) et Sahih Muslim (2790), d'après Sahl ibn Sa'd ; Coran (19:71)"
+    }
+   ],
+   "noms": [
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "52": {
+   "interet": [],
+   "noms": [
+    "al-ilah",
+    "al-wahid"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "38": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
