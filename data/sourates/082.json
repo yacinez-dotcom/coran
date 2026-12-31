@@ -1,0 +1,162 @@
+{
+ "numero": 82,
+ "nom": "Al-Infitâr",
+ "sens": "La Rupture",
+ "ordre": 82,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Infitâr est la quatre-vingt-deuxième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate An-Nâzi'ât. Elle compte 19 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du verset 1, où le ciel se fend. Ibn Kathir explique que le verbe « infatarat » veut dire « se fendre ».\n\nDans le Mushaf, elle vient après la sourate At-Takwîr (81). Al-Marâghî remarque que les deux commencent par le Jour de la résurrection.\n\nD'après Ibn 'Umar, le Prophète ﷺ a conseillé de lire les sourates 81, 82 et 84 à celui qui veut voir le Jour de la résurrection comme de ses propres yeux. Ce hadith, rapporté par At-Tirmidhi, est jugé authentique par Al-Albani. Il est aussi présenté dans l'introduction de la sourate 81.\n\nLa sourate parle d'abord du Jour où chacun saura ce qu'il a fait (1 à 5). Elle pose ensuite une question à l'homme : qu'est-ce qui l'a trompé au sujet de son Seigneur, qui est généreux et qui l'a créé (6 à 8) ?\n\nElle rappelle que des anges notent les actes de chacun (9 à 12). La fin parle du Jour du jugement, où tout pouvoir appartient à Allah (13 à 19).",
+  "sources": "Tafsir Ibn Kathir (82:1) ; Tafsir al-Marâghî (introduction de la sourate 82) ; Jami' at-Tirmidhi (3333), d'après Ibn 'Umar ; Coran (82:1-19)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Le Jour où chacun saura ce qu'il a fait"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Une question posée à l'homme"
+  },
+  {
+   "debut": 9,
+   "fin": 12,
+   "titre": "Des anges qui écrivent"
+  },
+  {
+   "debut": 13,
+   "fin": 19,
+   "titre": "Le Jour où tout pouvoir appartient à Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que deviendront les mers ?",
+     "texte": "Les savants expliquent le verbe « fujjirat » de façons proches.\n\nPour Ibn 'Abbas, les mers se déverseront les unes dans les autres. Al-Hasan al-Basrî ajoute que leur eau disparaîtra. Pour Qatâda, l'eau douce et l'eau salée se mélangeront.\n\nLa sourate 81 emploie un autre verbe pour les mers. Ses différents sens y sont expliqués (81:6).",
+     "source": "Tafsir Ibn Kathir (82:3) ; Coran (81:6)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'on a avancé et ce que l'on a laissé",
+     "texte": "Mot à mot, le verset parle de ce que l'âme a « avancé » et de ce qu'elle a « retardé ».\n\nLe Résumé de l'Exégèse explique ces deux mots. Il s'agit des œuvres qu'elle a faites, et de celles qu'elle a remises à plus tard sans les accomplir.\n\nLes bonnes actions qui continuent après la mort d'une personne sont expliquées à la sourate 36 (36:12).",
+     "source": "Résumé de l'Exégèse (82:5) ; Coran (36:12)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce qui trompe l'homme ?",
+     "texte": "Les anciens ont proposé des réponses à cette question. Pour 'Umar ibn al-Khattâb, c'est l'ignorance. Pour Qatâda, c'est Satan.\n\nAl-Fudayl ibn 'Iyâd, un ancien savant connu pour sa piété, pensait à ses propres fautes : il aurait répondu que c'est le voile dont Allah les a couvertes.\n\nLe verset emploie le nom « al-Karîm », le Généreux. Ibn Kathir explique ce choix : on ne répond pas à la générosité par de mauvaises actions.\n\nSatan, « le grand trompeur », est présenté à la sourate 31 (31:33). La sourate 40 explique jusqu'à quand on peut se repentir (40:85).",
+     "source": "Tafsir Ibn Kathir (82:6) ; Coran (31:33 ; 40:85)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-karim"
+   ]
+  },
+  "7": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui un enfant ressemble-t-il ?",
+     "texte": "Mujâhid explique que l'enfant peut ressembler à son père, à sa mère, à un oncle maternel ou à un oncle paternel.\n\nIbn Kathir cite un hadith. Un homme dit au Prophète ﷺ que son enfant était né avec une couleur de peau différente de la sienne. Le Prophète ﷺ lui demanda la couleur de ses chameaux, et si certains avaient une autre couleur que le reste du troupeau.\n\nL'homme répondit que oui, et que cela venait sans doute d'un ancêtre. Le Prophète ﷺ lui dit que c'était peut-être aussi le cas de son enfant.\n\nLa belle forme donnée à l'être humain est expliquée à la sourate 95 (95:4).",
+     "source": "Tafsir Ibn Kathir (82:8) ; Sahih al-Bukhari (5305) et Sahih Muslim (1500), d'après Abû Hurayra ; Coran (95:4)"
+    }
+   ],
+   "noms": [
+    "al-musawwir",
+    "al-irada"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot « dîn » dans ce verset",
+     "texte": "Le mot « dîn » veut souvent dire « religion ». Ici, il a un autre sens : la rétribution, c'est-à-dire le jugement des actes.\n\nAl-Marâghî l'explique ainsi, et la traduction suit ce sens. Le verset parle de ceux qui nient ce jugement.\n\nLe même mot est expliqué à la sourate 1, dans « le Jour de la rétribution » (1:4).",
+     "source": "Tafsir al-Marâghî (82:9) ; Coran (1:4)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des témoins nobles",
+     "texte": "Le verset appelle ces anges « nobles ». Ibn Kathir en tire un conseil : leur présence invite à ne pas faire de mauvaises actions devant eux.\n\nCes anges notent aussi le bien. La sourate 6 explique que même une bonne intention est comptée (6:160).\n\nLes savants se demandent si les anges notent toutes les paroles. Leurs réponses sont à la sourate 50 (50:18).\n\nLa sourate 45 explique comment ce que les anges écrivent correspond à la Table gardée (45:29).",
+     "source": "Tafsir Ibn Kathir (82:12) ; Coran (6:160 ; 45:29 ; 50:18)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les « abrâr » ?",
+     "texte": "Le mot « abrâr » est le pluriel de « barr ». Al-Marâghî explique que le « barr » est celui qui fait le bien et qui craint Allah dans tout ce qu'il fait.\n\nLe Résumé de l'Exégèse parle de ceux qui accomplissent beaucoup d'actes d'obéissance.\n\nLe mot « fujjâr », au verset 14, désigne le contraire : ceux qui abandonnent ce qu'Allah a demandé.",
+     "source": "Tafsir al-Marâghî (82:13-14) ; Résumé de l'Exégèse (82:13)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et aujourd'hui, à qui appartient le pouvoir ?",
+     "texte": "Qatâda explique que tout appartient déjà à Allah dans ce monde. La différence est que, ce Jour-là, personne ne Lui disputera ce pouvoir.\n\nIbn Kathir précise que personne ne pourra aider un autre, sauf si Allah le permet. L'intercession reste donc possible avec Sa permission. Elle est présentée à la sourate 74 (74:48).\n\nLa sourate 35 explique pourquoi même un proche ne pourra pas porter la charge d'un autre (35:18).\n\nLa question « à qui appartient la royauté ? » est à la sourate 40 (40:16).",
+     "source": "Tafsir Ibn Kathir (82:19) ; Coran (35:18 ; 40:16 ; 74:48)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}
