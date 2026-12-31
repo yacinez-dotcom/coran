@@ -1,0 +1,319 @@
+{
+ "numero": 67,
+ "nom": "Al-Mulk",
+ "sens": "La Royauté",
+ "ordre": 77,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Mulk est la soixante-dix-septième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate At-Tûr. Elle compte 30 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom veut dire « La Royauté » et vient du premier verset, qui affirme que la royauté appartient à Allah. On l'appelle aussi « Tabâraka », son premier mot.\n\nAbû Hurayra rapporte que le Prophète ﷺ a parlé d'une sourate de trente versets qui intercède pour celui qui la récite, jusqu'à ce qu'il soit pardonné : c'est cette sourate. Intercéder veut dire demander un bien pour quelqu'un.\n\nIbn Mas'ûd rapporte qu'elle protège du châtiment de la tombe. Jâbir raconte que le Prophète ﷺ ne dormait pas avant d'avoir récité la sourate As-Sajda (sourate 32) et cette sourate.\n\nLa sourate invite à regarder la création : le ciel, la terre, les oiseaux et l'eau (67:3-5 ; 67:15 ; 67:19 ; 67:30). Elle rappelle aussi que la vie est une épreuve (67:2).\n\nLe texte s'ouvre sur la royauté d'Allah et la création du ciel (1 à 5). Il parle ensuite de ceux qui ont refusé d'écouter et de ceux qui craignent leur Seigneur (6 à 12). Il rappelle qu'Allah connaît tout et qu'Il a facilité la vie sur la terre (13 à 15).\n\nLa suite adresse un avertissement et donne l'exemple des oiseaux (16 à 22). La sourate répond à la question sur le moment du jugement (23 à 27), puis appelle à la confiance en Allah et pose la question de l'eau (28 à 30).",
+  "sources": "Tafsir Ibn Kathir (67:1) ; Tafsir al-Marâghî (introduction de la sourate 67) ; Sunan at-Tirmidhi (2891), d'après Abû Hurayra, jugé bon par Al-Albani ; Sahîh al-Jâmi' (3643), d'après Ibn Mas'ûd, authentifié par Al-Albani ; Sunan at-Tirmidhi (2892), d'après Jâbir, authentifié par Al-Albani ; Coran (67:1-30)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "La royauté d'Allah et la création du ciel"
+  },
+  {
+   "debut": 6,
+   "fin": 12,
+   "titre": "Ceux qui ont refusé d'écouter"
+  },
+  {
+   "debut": 13,
+   "fin": 15,
+   "titre": "Allah connaît ce que l'on cache"
+  },
+  {
+   "debut": 16,
+   "fin": 22,
+   "titre": "Un avertissement et l'exemple des oiseaux"
+  },
+  {
+   "debut": 23,
+   "fin": 27,
+   "titre": "Quand viendra ce jour ?"
+  },
+  {
+   "debut": 28,
+   "fin": 30,
+   "titre": "La confiance en Allah et la question de l'eau"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [],
+   "noms": [
+    "al-yadayn",
+    "al-qadir"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La meilleure œuvre, pas la plus nombreuse",
+     "texte": "Le verset dit « la meilleure » œuvre. Ibn 'Ajlân remarque qu'il ne dit pas « la plus nombreuse ». Ce qui rend une action bonne est expliqué à la sourate 11 (11:7).\n\nLe verset cite la mort avant la vie. Ibn Kathir le rapproche d'un autre verset, où le mot « morts » désigne l'état des hommes avant leur création (2:28).\n\nIl explique aussi la fin du verset : Allah est puissant, et Il pardonne à celui qui revient vers Lui.",
+     "source": "Tafsir Ibn Kathir (67:2) ; Coran (2:28 ; 11:7)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-ghafur"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chercher un défaut dans le ciel",
+     "texte": "Le mot « futûr » veut dire « fissures », selon Ibn 'Abbas, Mujâhid et d'autres. Le verset invite à regarder le ciel pour y chercher un défaut.\n\nAu verset 4, le mot « hasîr » veut dire « fatigué ». Ibn Kathir explique l'image : on peut regarder autant de fois que l'on veut, le regard se fatigue sans trouver de défaut.",
+     "source": "Tafsir Ibn Kathir (67:3 ; 67:4)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des lampes dans le ciel",
+     "texte": "Le mot « masâbîh » veut dire « lampes » : il désigne ici les étoiles. Ibn Kathir précise que les étoiles elles-mêmes ne sont pas lancées contre les démons. Ce sont des flammes, qui viennent peut-être d'elles. Il ajoute qu'Allah sait mieux.\n\nLes trois rôles des étoiles, selon Qatâda, et l'erreur d'y chercher l'avenir sont expliqués à la sourate 27 (27:65). La garde du ciel est expliquée à la sourate 72 (72:8).",
+     "source": "Tafsir Ibn Kathir (67:5) ; Coran (27:65 ; 72:8)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question qui montre la justice d'Allah",
+     "texte": "Ibn Kathir explique que ce passage montre la justice d'Allah : Il ne châtie personne avant de lui avoir envoyé un messager et donné la preuve. La question des gardiens le rappelle.\n\nCe point, et le cas de ceux qui n'ont jamais reçu le message, sont expliqués à la sourate 17 (17:15). Les gardiens sont présentés à la sourate 74 (74:30).",
+     "source": "Tafsir Ibn Kathir (67:8) ; Coran (17:15 ; 74:30)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Écouter et réfléchir",
+     "texte": "Ces gens reconnaissent leur erreur : ils n'ont ni écouté ni réfléchi. Ibn Kathir explique qu'ils n'ont pas utilisé leur raison pour comprendre ce que les messagers apportaient.\n\nLeur regret arrive trop tard. Le moment jusqu'où le repentir est accepté est expliqué à la sourate 40 (40:85).",
+     "source": "Tafsir Ibn Kathir (67:10) ; Coran (40:85)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand personne ne regarde",
+     "texte": "L'expression « bi-l-ghayb » veut dire ici « loin des regards ». Ibn Kathir explique que ces croyants évitent les péchés et obéissent à Allah même quand personne ne les voit.\n\nIl cite un hadith : le Prophète ﷺ a parlé de sept personnes qu'Allah protégera de Son ombre, le jour où il n'y aura pas d'autre ombre. Parmi elles, il y a un homme qui refuse les avances d'une femme parce qu'il craint Allah, et une personne qui donne une aumône en la cachant.",
+     "source": "Tafsir Ibn Kathir (67:12) ; Sahih al-Bukhari (660) et Sahih Muslim (1031), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "13": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase, deux lectures",
+     "texte": "La question du verset se comprend de deux façons en arabe. Première lecture : Celui qui a créé ne saurait-Il pas ? Deuxième lecture : Allah ne connaît-Il pas ceux qu'Il a créés ?\n\nIbn Kathir préfère la première, à cause des deux noms d'Allah qui terminent le verset. Ces deux noms, « Al-Latîf » et « Al-Khabîr », sont expliqués à la sourate 31 (31:16).",
+     "source": "Tafsir Ibn Kathir (67:14) ; Coran (31:16)"
+    }
+   ],
+   "noms": [
+    "al-latif",
+    "al-khabir"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Travailler et faire confiance à Allah",
+     "texte": "Le mot « manâkib » a plusieurs explications : les régions et les chemins de la terre, ou les montagnes, dans un avis d'Ibn 'Abbas et de Qatâda.\n\nLe verset invite à se déplacer pour chercher sa subsistance, c'est-à-dire ce dont on a besoin pour vivre. Ibn Kathir explique que chercher à gagner sa vie n'est pas contraire à la confiance en Allah.\n\nIl cite un hadith rapporté par 'Umar : si les gens faisaient vraiment confiance à Allah, Il les nourrirait comme Il nourrit les oiseaux. Les oiseaux partent le matin le ventre vide et reviennent le soir rassasiés. Ibn Kathir remarque qu'ils partent chercher leur nourriture.",
+     "source": "Tafsir Ibn Kathir (67:15) ; Sunan at-Tirmidhi (2344), d'après 'Umar ibn al-Khattâb, authentifié par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui est au ciel",
+     "texte": "Le Résumé de l'Exégèse explique que « Celui qui est au ciel » désigne Allah. Un hadith emploie la même expression.\n\nLe Prophète ﷺ demanda à une servante où est Allah. Elle répondit : « Au ciel. » Il lui demanda ensuite qui il était. Elle répondit qu'il était le Messager d'Allah. Il dit alors à son maître de la libérer, car elle était croyante.\n\nOn accepte ces textes comme ils sont venus, sans dire comment et sans comparer Allah à Ses créatures. Ce point est expliqué à la sourate 7 (7:54).",
+     "source": "Résumé de l'Exégèse (67:16) ; Sahih Muslim (537), d'après Mu'âwiya ibn al-Hakam as-Sulamî ; Coran (7:54)"
+    }
+   ],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "17": {
+   "interet": [],
+   "noms": [
+    "al-uluw"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Regarder les oiseaux",
+     "texte": "Ibn Kathir explique que les oiseaux étendent leurs ailes, puis les replient. C'est Allah qui les tient dans l'air, par Sa miséricorde : le verset L'appelle ici « le Tout Miséricordieux ».\n\nLa fin du verset rappelle qu'Il voit ce qui convient à chacune de Ses créatures. Ibn Kathir rapproche ce verset d'un passage de la sourate 16, qui parle aussi des oiseaux (16:79).",
+     "source": "Tafsir Ibn Kathir (67:19) ; Coran (16:79)"
+    }
+   ],
+   "noms": [
+    "ar-rahman",
+    "al-basir"
+   ]
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-razzaq"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux façons de marcher",
+     "texte": "Le mot « mukibb » décrit quelqu'un qui marche le visage penché vers le sol. Ibn Kathir explique l'image.\n\nCelui qui refuse de croire avance ainsi, sans savoir où il va. Le croyant marche droit, sur un chemin clair.\n\nL'image parle de cette vie, et aussi du Jour de la résurrection. Une question posée au Prophète ﷺ sur ce sujet est expliquée à la sourate 25 (25:34).",
+     "source": "Tafsir Ibn Kathir (67:22) ; Coran (25:34)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Dispersés, puis rassemblés",
+     "texte": "Le verbe « dhara'a » veut dire ici « répandre, disperser ». Ibn Kathir explique qu'Allah a répandu les hommes dans toutes les régions de la terre, avec des langues, des couleurs et des visages différents. Il les rassemblera comme Il les a dispersés.\n\nLes bienfaits cités au verset 23, l'ouïe, la vue et la raison, sont expliqués à la sourate 32 (32:9).",
+     "source": "Tafsir Ibn Kathir (67:24) ; Coran (32:9 ; 67:23)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une date que personne ne connaît",
+     "texte": "Des Mecquois demandaient la date du jugement (67:25). Ibn Kathir explique la réponse : seul Allah connaît ce moment. Le Prophète ﷺ devait annoncer que ce jour viendra, et transmettre le message clairement. Il n'avait pas à donner de date.\n\nLa sourate 7 explique qu'aucun ange et aucun prophète ne la connaît (7:187).\n\nAu verset 27, le mot « zulfa » veut dire « proche ». Ibn Kathir explique que ce qui doit arriver est proche, même si l'attente paraît longue.",
+     "source": "Tafsir Ibn Kathir (67:26 ; 67:27) ; Coran (7:187 ; 67:25)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Souhaiter la mort du Prophète ﷺ",
+     "texte": "La note de la traduction explique que ces opposants souhaitaient la mort du Prophète ﷺ et de ses compagnons. Un souhait du même genre est cité à la sourate 52 (52:30).\n\nIbn Kathir explique la réponse : que les croyants meurent ou qu'ils vivent, cela ne protégera pas ceux qui refusent de croire. Seul le retour à Allah peut les sauver.\n\nAu verset 29, les croyants disent qu'ils font confiance à Allah. Ibn Kathir explique qu'ils Lui remettent toutes leurs affaires.",
+     "source": "note de la traduction (67:28) ; Tafsir Ibn Kathir (67:28 ; 67:29) ; Coran (52:30)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'eau disparaissait ?",
+     "texte": "Le mot « ghawr » décrit une eau descendue si loin dans la terre qu'on ne peut plus l'atteindre, même avec des outils. Le mot « ma'în » décrit une eau qui jaillit et coule à la surface.\n\nIbn Kathir explique que seul Allah peut la faire revenir. Il ajoute que l'eau qui coule sur la terre, selon les besoins des hommes, est un bienfait de Sa part.",
+     "source": "Tafsir Ibn Kathir (67:30)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
