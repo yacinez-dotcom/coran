@@ -34,7 +34,7 @@ Site.module('motamot', {
     };
 
     const preparer = async () => {
-      if (app.dataset.rendu !== 'sourate') return;
+      if (!['sourate', 'methodologie'].includes(app.dataset.rendu)) return;
       const premier = app.querySelector('.verset[id^="v-"]');
       if (!premier) return;
       const s = premier.id.split('-')[1];

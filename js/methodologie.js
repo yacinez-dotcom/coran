@@ -15,16 +15,21 @@ Site.module('methodologie', {
       app.querySelectorAll('[data-codes]').forEach(el => {
         el.innerHTML = Site.rendre('liste-codes', el.dataset.codes);
       });
-      app.querySelectorAll('[data-exemple]').forEach(el => {
-        el.innerHTML = Site.rendre('verset', {
-          s: 0, v: 0, libelle: 'Exemple', texte: null,
-          enrichi: {
-            interet: [{ theme: 'SIRA', badges: ['SABAB', 'LIEU'], fiabilite: 'AUTH', titre: 'Exemple de bloc à intérêt', texte: "Ici s'affiche l'explication d'un événement, d'un personnage ou d'une réalité de l'invisible que le verset suppose connue.", source: 'ouvrage de référence' }],
-            noms: ['ar-rabb'],
-          },
-          decale: { contexte: 'Ici s\'affiche le contexte d\'un verset révélé à un autre moment que le début de la sourate.', fiabilite: 'AUTH', source: 'ouvrage de référence' },
+      /* Carte d'exemple : un vrai verset du site (96:6), lu dans les mêmes données que la page sourate. */
+      const exemple = app.querySelector('[data-exemple]');
+      const [textes, contenu] = await Promise.all([
+        Site.donnees('data/textes/096.json'),
+        Site.donnees('data/sourates/096.json'),
+      ]);
+      if (!exemple?.isConnected) return;
+      if (textes?.versets?.[6] && contenu) {
+        exemple.innerHTML = Site.rendre('verset', {
+          s: 96, v: 6,
+          texte: textes.versets[6],
+          enrichi: contenu.versets?.[6] || null,
+          decale: (contenu.decales || []).find(d => d.debut <= 6 && d.fin >= 6) || null,
         });
-      });
+      }
       app.dataset.rendu = 'methodologie';
       document.title = "Méthodologie — Le Coran dans l'ordre de la révélation";
     });
