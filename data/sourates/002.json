@@ -4870,7 +4870,7 @@
      "badges": [],
      "fiabilite": "ISRA",
      "titre": "Qui était ce roi ?",
-     "texte": "Il est rapporté que ce roi s'appelait Namrûd (Nemrod) et régnait à Babel.\n\nQatâda et As-Suddî racontent comment ce roi prétendait donner la vie et la mort : il faisait venir deux condamnés, graciait l'un et faisait tuer l'autre. Le Coran ne donne pas le nom du roi.",
+     "texte": "Il est rapporté que ce roi s'appelait Namrûd (Nemrod) et régnait à Babylone. Le Coran ne donne pas son nom.\n\nComment prétendait-il donner la vie et la mort ? Qatâda et As-Suddî racontent qu'il faisait venir deux condamnés : il graciait l'un et faisait tuer l'autre. Ibn Kathir pense plutôt que le roi s'entêtait. Il voulait faire croire qu'il avait vraiment ce pouvoir.",
      "source": "Tafsir Ibn Kathir (2:258)"
     },
     {
@@ -4878,7 +4878,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "L'argument du soleil",
-     "texte": "Ibrâhîm (Abraham) ne se laissa pas entraîner dans une longue dispute. Il choisit un exemple que tout le monde voit : le soleil, que le roi ne pouvait pas faire changer de côté. Ibn Kathir explique que le premier argument préparait le second.\n\nMûsâ (Moïse) utilisa une idée semblable face à Pharaon, à la sourate 26 (26:28).",
+     "texte": "Ibrâhîm (Abraham) choisit un exemple que tout le monde voit : le soleil, que le roi ne pouvait pas faire lever de l'autre côté. Ibn Kathir explique que le premier argument préparait le second. Celui qui donne vraiment la vie dirige aussi le soleil.\n\nMûsâ (Moïse) utilisa une idée semblable face à Pharaon, à la sourate 26 (26:28).",
      "source": "Tafsir Ibn Kathir (2:258) ; Coran (26:28)"
     }
    ],
@@ -4895,8 +4895,16 @@
      ],
      "fiabilite": "ISRA",
      "titre": "L'homme, la ville et l'âne",
-     "texte": "Il est rapporté que cet homme était 'Uzayr (Esdras). C'est l'avis le plus connu, mais d'autres noms sont cités. La ville serait Jérusalem, détruite par Nabuchodonosor.\n\nL'homme avait avec lui des figues, du raisin et du jus, restés intacts pendant cent ans. Il était mort un matin et revint à la vie en fin de journée : il crut donc être resté moins d'un jour. Ibn Kathir indique qu'une partie de ces détails vient de récits israélites.",
+     "texte": "Il est rapporté que cet homme était 'Uzayr (Esdras). C'est l'avis le plus connu, mais d'autres noms sont cités. La ville serait Jérusalem, détruite par Nabuchodonosor.\n\nL'homme aurait eu avec lui des figues, du raisin et du jus, restés intacts pendant cent ans. Il était mort un matin et revint à la vie en fin de journée : il crut donc être resté moins d'un jour. Le Coran ne donne ni le nom de l'homme, ni celui de la ville.",
      "source": "Tafsir Ibn Kathir (2:259)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse que l'on voit",
+     "texte": "L'homme demande comment Allah redonnera vie à cette ville. Allah ne lui répond pas par un discours : Il lui fait vivre la réponse. Pour la plupart des savants, il voit les os de son âne se relever et se couvrir de chair.\n\nIbn Kathir explique que cet homme devint une preuve du retour à la vie, pour tous les autres. Cette sourate raconte cinq histoires de ce genre : elles sont présentées au verset 73 (2:73).",
+     "source": "Tafsir Ibn Kathir (2:259) ; Coran (2:73)"
     }
    ],
    "noms": [
@@ -4910,16 +4918,24 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ibrâhîm avait-il un doute ?",
-     "texte": "Non. Ibrâhîm croyait déjà, et il le dit dans le verset. Ibn Kathir explique qu'il voulait passer de la certitude du savoir à la certitude de ce que l'on voit.\n\nLe Prophète ﷺ a dit : « Nous avons plus de raisons de douter qu'Ibrâhîm. » Des savants expliquent cette parole : puisque le Prophète ﷺ ne doutait pas, Ibrâhîm doutait encore moins. C'est une façon modeste de défendre Ibrâhîm.",
-     "source": "Sahih al-Bukhari (4537) et Sahih Muslim (151), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:260)"
+     "texte": "Non. Ibrâhîm croyait déjà, et il le dit dans le verset. Ibn Kathir explique qu'il voulait passer de la certitude du savoir à la certitude de ce que l'on voit.\n\nLe Prophète ﷺ a dit : « Nous avons plus de raisons de douter qu'Ibrâhîm. » Al-Khattâbî explique cette parole : si moi, je ne doute pas, alors Ibrâhîm doutait encore moins. Le Prophète ﷺ parlait par modestie, et il défendait Ibrâhîm.",
+     "source": "Sahih al-Bukhari (4537) et Sahih Muslim (151), d'après Abû Hurayra ; Tafsir al-Baghawi (2:260) ; Tafsir Ibn Kathir (2:260)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quels étaient ces oiseaux ?",
+     "texte": "Un paon, un coq, un corbeau, une colombe ? Les savants anciens ont proposé plusieurs listes. Ibn Kathir répond qu'il ne sert à rien de chercher leurs noms : si c'était important, le Coran les aurait donnés.\n\nCe qui compte est le signe. Ibrâhîm appelle, et ces oiseaux séparés en morceaux reviennent à lui vivants. Rien n'est trop difficile pour Allah.",
+     "source": "Tafsir Ibn Kathir (2:260)"
     },
     {
      "theme": null,
      "badges": [],
      "fiabilite": "FAIBLE",
      "titre": "Un verset qui donne de l'espoir",
-     "texte": "Il est rapporté qu'Ibn 'Abbas voyait dans ce verset celui qui donne le plus d'espoir. Allah demanda à Ibrâhîm s'il croyait, Ibrâhîm répondit oui, et Allah accepta sa réponse.\n\nPour Ibn 'Abbas, cela rassure ceux qui ont des pensées qui les troublent. Une question qui cherche l'apaisement n'est donc pas un refus de croire. La chaîne de transmission de ce récit est discutée.",
-     "source": "Tafsir Ibn Kathir (2:260)"
+     "texte": "Il est rapporté qu'Ibn 'Abbas voyait dans ce verset celui qui donne le plus d'espoir. Allah demanda à Ibrâhîm s'il croyait, Ibrâhîm répondit oui, et Allah accepta sa réponse.\n\nCela rassure ceux qui ont des pensées qui les troublent. Une question qui cherche l'apaisement n'est pas un refus de croire. Al-Hâkim juge ce récit authentique, mais Adh-Dhahabî remarque qu'il manque quelqu'un dans la chaîne.",
+     "source": "Tafsir Ibn Kathir (2:260) ; Al-Mustadrak d'Al-Hâkim, avec la remarque d'Adh-Dhahabî"
     }
    ],
    "noms": [
@@ -4935,7 +4951,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Pourquoi l'image d'une graine ?",
-     "texte": "Ibn Kathir explique que cette image touche plus que le nombre sept cents tout seul. Elle montre qu'Allah fait grandir une bonne action, comme une plante dans une bonne terre.\n\nUn homme donna une chamelle équipée pour la cause d'Allah. Le Prophète ﷺ lui annonça qu'il en aurait sept cents le Jour de la Résurrection, toutes équipées.",
+     "texte": "Ibn Kathir explique que cette image touche plus que le nombre sept cents tout seul. Elle montre qu'Allah fait grandir une bonne action, comme une plante dans une bonne terre.\n\nUn homme donna une chamelle avec sa bride, pour la cause d'Allah. Le Prophète ﷺ lui annonça qu'il en aurait sept cents le Jour de la résurrection, toutes avec leur bride.",
      "source": "Tafsir Ibn Kathir (2:261) ; Sahih Muslim (1892), d'après Abû Mas'ûd al-Ansârî"
     }
    ],
@@ -4953,8 +4969,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Le don qui fait honte",
-     "texte": "Le mot « mann » désigne le fait de rappeler à quelqu'un ce que l'on a fait pour lui. Le mot « adhâ » désigne une parole ou un geste qui blesse.\n\nIbn Kathir explique que ces comportements peuvent venir des mots, mais aussi des actes. Celui qui reçoit doit garder sa dignité.",
-     "source": "Tafsir Ibn Kathir (2:262)"
+     "texte": "Le mot « mann » désigne le fait de rappeler à quelqu'un ce que l'on a fait pour lui. Le mot « adhâ » désigne ce qui blesse. Al-Baghawi donne un exemple : « Jusqu'à quand vas-tu me demander ? »\n\nLe Prophète ﷺ a cité trois personnes à qui Allah ne parlera pas le Jour de la résurrection. L'une d'elles est celui qui rappelle sans cesse ses dons. Celui qui reçoit doit donc garder sa dignité.",
+     "source": "Tafsir al-Baghawi (2:262) ; Tafsir Ibn Kathir (2:262) ; Sahih Muslim (106), d'après Abû Dharr"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aider, puis se faire discret",
+     "texte": "Zayd ibn Aslam donnait un conseil à son fils. Tu as donné quelque chose à un homme, et tu sens que ton salut le gêne ? Alors, évite de le saluer.\n\nIl pensait à la gêne de celui qui a reçu. Croiser son bienfaiteur peut lui rappeler sa dette. Parfois, la délicatesse consiste à s'effacer.",
+     "source": "Tafsir al-Baghawi (2:262)"
     }
    ],
    "noms": [
@@ -4962,7 +4986,16 @@
    ]
   },
   "263": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand on n'a rien à donner",
+     "texte": "On peut aider sans argent. Ibn Kathir explique la « parole convenable » : un mot gentil, ou une invocation pour quelqu'un. Al-Baghawi ajoute : refuser avec douceur, et ne pas dévoiler la pauvreté de celui qui demande.\n\nLe verset va loin : un refus poli vaut mieux qu'un don suivi d'une parole blessante.",
+     "source": "Tafsir Ibn Kathir (2:263) ; Tafsir al-Baghawi (2:263)"
+    }
+   ],
    "noms": [
     "al-ghani",
     "al-halim"
@@ -4977,14 +5010,25 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un peu de terre sur un rocher",
-     "texte": "Le mot « safwân » désigne un rocher lisse. Ibn Kathir explique l'image : une averse emporte la terre qui couvre le rocher, et il ne reste que la pierre.\n\nLe don fait pour être vu ressemble à cette terre : il paraît beau aux gens, mais il n'en reste rien auprès d'Allah. L'intention donne donc sa valeur au don.",
-     "source": "Tafsir Ibn Kathir (2:264)"
+     "texte": "Le mot « safwân » désigne un rocher lisse. Ibn Kathir explique l'image : une averse emporte la terre qui couvre le rocher, et il ne reste que la pierre.\n\nLe don fait pour être vu ressemble à cette terre : il paraît beau aux gens, mais il n'en reste rien auprès d'Allah. L'intention donne donc sa valeur au don. Une autre image, celle des cendres, se trouve à la sourate 14 (14:18).",
+     "source": "Tafsir Ibn Kathir (2:264) ; Coran (14:18)"
     }
    ],
    "noms": []
   },
   "265": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même une pluie fine suffit",
+     "texte": "Cette image répond à celle du rocher. Le jardin est sur une hauteur, dans une bonne terre. Une averse double sa récolte. Le mot « tall » désigne une pluie fine, et elle lui suffit aussi.\n\nAl-Baghawi explique : Allah fait grandir le don d'un croyant sincère, qu'il soit petit ou grand. Une petite somme donnée de bon cœur n'est donc jamais perdue.",
+     "source": "Tafsir al-Baghawi (2:265) ; Tafsir Ibn Kathir (2:265)"
+    }
+   ],
    "noms": [
     "al-basir"
    ]
@@ -4996,8 +5040,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un jeune homme prend la parole",
-     "texte": "Le calife 'Umar demanda un jour à des compagnons de quoi parlait ce verset. Ils répondirent qu'Allah le savait mieux. 'Umar voulait une vraie réponse : savoir ou ne pas savoir.\n\nIbn 'Abbas, encore jeune, dit qu'il avait une idée. 'Umar l'encouragea à parler sans se sentir petit. Ibn 'Abbas expliqua que c'était une image des actes.\n\n'Umar compléta : un homme fait le bien, puis il se met à désobéir et perd ce qu'il avait construit.",
-     "source": "Sahih al-Bukhari (4538), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:266)"
+     "texte": "Le calife 'Umar demanda un jour à des compagnons de quoi parlait ce verset. Ils répondirent qu'Allah le savait mieux. 'Umar se fâcha : dites que vous savez, ou que vous ne savez pas !\n\nIbn 'Abbas, plus jeune, dit qu'il avait une idée. 'Umar l'encouragea à parler sans se sentir petit. Ibn 'Abbas expliqua que c'était une image des actes.\n\n'Umar compléta : un homme riche fait le bien, puis il se met à désobéir et perd ce qu'il avait construit.",
+     "source": "Sahih al-Bukhari (4538), d'après 'Ubayd ibn 'Umayr ; Tafsir Ibn Kathir (2:266)"
     }
    ],
    "noms": []
@@ -5012,8 +5056,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Des dattes accrochées dans la mosquée",
-     "texte": "Al-Barâ' ibn 'Âzib raconte qu'à la saison des dattes, des habitants de Médine accrochaient des grappes dans la mosquée du Prophète ﷺ. Les émigrés pauvres venaient en manger.\n\nMais certains accrochaient des dattes abîmées, en pensant que cela ne se verrait pas. Ce verset fut révélé. Il donne une règle simple : ne pas offrir à un pauvre ce que l'on n'accepterait pas soi-même.",
-     "source": "Sunan At-Tirmidhi (2987), d'après Al-Barâ' ibn 'Âzib, jugé bon par At-Tirmidhi ; Tafsir Ibn Kathir (2:267)"
+     "texte": "Al-Barâ' ibn 'Âzib raconte qu'à la saison des dattes, des Ansâr, les musulmans de Médine, accrochaient des grappes dans la mosquée du Prophète ﷺ. Les émigrés pauvres venaient en manger.\n\nMais certains y mettaient des dattes abîmées. Ils pensaient que c'était permis, car il y avait beaucoup de grappes. Ce verset fut révélé. Il donne une règle simple : ne pas offrir à un pauvre ce que l'on n'accepterait pas soi-même. Après cela, chacun apporta de bonnes dattes.",
+     "source": "Sunan At-Tirmidhi (2987) et Sunan Ibn Mâjah (1822), d'après Al-Barâ' ibn 'Âzib (jugé authentique par Al-Albani) ; Tafsir Ibn Kathir (2:267)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'on n'a rien de mieux ?",
+     "texte": "Al-Baghawi précise la règle. Elle concerne celui qui a du bon et du mauvais, et qui choisit le mauvais pour les pauvres. Celui qui n'a que des choses modestes peut donner ce qu'il a.\n\nLe verset parle aussi de biens gagnés honnêtement. Gagner sa vie par le commerce ou un métier est donc permis, rappelle Al-Baghawi.",
+     "source": "Tafsir al-Baghawi (2:267)"
     }
    ],
    "noms": [
@@ -5028,8 +5080,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La peur de manquer",
-     "texte": "Ibn Kathir explique la ruse de Satan : il fait craindre la pauvreté pour que l'on garde tout pour soi. Allah promet le contraire : Son pardon et Sa générosité.\n\nCette peur vient à beaucoup de gens. Le verset aide à la reconnaître, sans interdire d'être prudent avec son argent.",
-     "source": "Tafsir Ibn Kathir (2:268)"
+     "texte": "Ibn Kathir explique la ruse de Satan : il fait craindre la pauvreté pour que l'on garde tout pour soi. Allah promet le contraire : Son pardon et Sa générosité. Le Prophète ﷺ rapporte cette parole d'Allah : dépense, et Je dépenserai pour toi.\n\nCette peur vient à beaucoup de gens. Le verset aide à la reconnaître, sans interdire d'être prudent avec son argent.",
+     "source": "Tafsir Ibn Kathir (2:268) ; Sahih al-Bukhari (4684) et Sahih Muslim (993), d'après Abû Hurayra"
     }
    ],
    "noms": [
@@ -5052,6 +5104,21 @@
    ],
    "noms": []
   },
+  "270": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse qu'Allah connaît",
+     "texte": "Le mot « nadhr » désigne un vœu. Al-Baghawi l'explique : une bonne action que l'on s'impose à soi-même, et que l'on tient.\n\nAllah connaît chaque don et chaque vœu. Ibn Kathir en tire une bonne nouvelle : Il en donnera une belle récompense. Les limites d'un vœu sont expliquées à la sourate 76 (76:7).",
+     "source": "Tafsir al-Baghawi (2:270) ; Tafsir Ibn Kathir (2:270) ; Coran (76:7)"
+    }
+   ],
+   "noms": []
+  },
   "271": {
    "interet": [
     {
@@ -5059,7 +5126,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La main gauche ne sait pas",
-     "texte": "Le Prophète ﷺ a parlé de sept personnes qui seront à l'ombre d'Allah le Jour du Jugement. L'une d'elles donne si discrètement que sa main gauche ne sait pas ce que donne sa main droite.\n\nIbn Kathir explique que le secret protège de l'envie d'être vu. Donner en public peut aussi être bon, par exemple pour encourager les autres.\n\nCe hadith est aussi cité à la sourate 67 (67:12).",
+     "texte": "Le Prophète ﷺ a parlé de sept personnes qu'Allah protégera de Son ombre le Jour de la résurrection. L'une d'elles donne si discrètement que sa main gauche ne sait pas ce que donne sa main droite.\n\nIbn Kathir explique que le secret protège de l'envie d'être vu. Donner en public peut aussi être meilleur, par exemple pour encourager les autres. Selon Ibn 'Abbas, c'est le cas de l'aumône obligatoire.\n\nCe hadith est aussi cité à la sourate 67 (67:12).",
      "source": "Sahih al-Bukhari (1423) et Sahih Muslim (1031), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:271) ; Coran (67:12)"
     }
    ],
@@ -5076,16 +5143,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Aider un proche qui ne partage pas sa foi",
-     "texte": "Ibn 'Abbas raconte que des musulmans hésitaient à aider leurs proches polythéistes. Ils posèrent la question, et ce verset fut révélé : ils reçurent la permission de les aider.\n\n'Atâ' al-Khurâsânî explique que celui qui donne pour Allah est récompensé, quelle que soit la personne qui reçoit. L'aide ne dépend donc pas de la religion de l'autre.",
-     "source": "As-Sunan al-Kubrâ d'An-Nasâ'î (11052), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:272)"
+     "texte": "Ibn 'Abbas raconte que des musulmans hésitaient à aider leurs proches polythéistes. Ils posèrent la question et reçurent la permission. Ce verset fut révélé à ce sujet. On n'aide donc pas quelqu'un pour le pousser à croire.\n\nAl-Baghawi précise que cela concerne les dons libres. L'aumône obligatoire, la zakât, a ses propres règles (9:60). Une histoire semblable, celle d'Asmâ' et de sa mère, est racontée à la sourate 60 (60:8).",
+     "source": "An-Nasâ'î, d'après Ibn 'Abbas, cité dans le Tafsir Ibn Kathir (2:272) ; Tafsir al-Baghawi (2:272) ; Coran (9:60 ; 60:8)"
     },
     {
      "theme": "RECIT",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "L'aumône donnée à la mauvaise personne",
-     "texte": "Le Prophète ﷺ raconta l'histoire d'un homme qui donnait l'aumône la nuit. Sans le savoir, il donna à une femme de mauvaise vie, puis à un riche, puis à un voleur.\n\nLes gens en parlaient chaque matin, mais lui remerciait Allah. On lui annonça que ses aumônes étaient acceptées : la femme et le voleur changeraient peut-être de vie, et le riche apprendrait peut-être à donner. Un don sincère n'est donc pas perdu.",
-     "source": "Sahih al-Bukhari (1421) et Sahih Muslim (1022), d'après Abû Hurayra"
+     "texte": "Le Prophète ﷺ raconta l'histoire d'un homme qui donnait l'aumône la nuit. Sans le savoir, il donna à une femme qui vivait dans l'adultère, puis à un riche, puis à un voleur.\n\nLes gens en parlaient chaque matin, mais lui remerciait Allah. On lui annonça que ses aumônes étaient acceptées : la femme et le voleur changeraient peut-être de vie, et le riche apprendrait peut-être à donner. Un don sincère n'est donc pas perdu.",
+     "source": "Sahih al-Bukhari (1421) et Sahih Muslim (1022), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:272)"
     }
    ],
    "noms": [
@@ -5097,15 +5164,50 @@
    "interet": [
     {
      "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les hommes de la Suffa",
+     "texte": "Ce verset parle d'émigrés venus à Médine sans ressources. Al-Baghawi les décrit : environ quatre cents hommes, sans maison et sans famille sur place. On les appelait « les gens de la Suffa ».\n\nIls vivaient dans la mosquée et y apprenaient le Coran. Le jour, ils cassaient des noyaux de dattes. Le soir, ceux qui avaient de quoi manger leur en apportaient.",
+     "source": "Tafsir al-Baghawi (2:273) ; Tafsir Ibn Kathir (2:273)"
+    },
+    {
+     "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le pauvre que l'on ne voit pas",
-     "texte": "Ibn Kathir explique que ce verset parle d'émigrés venus à Médine sans ressources. Par pudeur, ils ne demandaient rien.\n\nLe Prophète ﷺ a dit que le vrai pauvre n'est pas celui qui repart avec une ou deux bouchées. C'est celui qui n'a pas assez pour vivre, que personne ne remarque et qui ne demande rien. Le verset invite donc à regarder autour de soi.",
-     "source": "Sahih al-Bukhari (4539) et Sahih Muslim (1039), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:273)"
+     "texte": "Le Prophète ﷺ a dit que le vrai pauvre n'est pas celui qui repart avec une ou deux bouchées. C'est celui qui n'a pas assez pour vivre, que personne ne remarque et qui ne demande rien.\n\nLe verset invite donc à regarder autour de soi : un voisin ou un proche peut manquer de tout et le cacher. Demander de l'aide quand on en a vraiment besoin n'est pas une faute.",
+     "source": "Sahih al-Bukhari (4539) et Sahih Muslim (1039), d'après Abû Hurayra ; Tafsir al-Baghawi (2:273)"
     }
    ],
    "noms": [
     "al-alim"
+   ]
+  },
+  "274": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Nourrir sa famille compte aussi",
+     "texte": "Ibn Kathir remarque que l'argent dépensé pour sa famille entre dans ce verset. Le Prophète ﷺ l'a dit : ce qu'un homme dépense pour les siens, en espérant la récompense d'Allah, est une aumône.\n\nIl dit aussi à Sa'd ibn Abî Waqqâs que même la bouchée qu'il met dans la bouche de sa femme sera récompensée.",
+     "source": "Sahih al-Bukhari (55 ; 56), d'après Abû Mas'ûd et Sa'd ibn Abî Waqqâs ; Tafsir Ibn Kathir (2:274)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Les quatre pièces de 'Alî",
+     "texte": "Il est rapporté que 'Alî ne possédait que quatre pièces d'argent. Il en donna une la nuit, une le jour, une en secret et une en public. Ce verset fut alors révélé.\n\nIbn Kathir signale un rapporteur faible dans l'une des chaînes. D'autres savants anciens relient le verset à ceux qui nourrissaient des chevaux pour le combat dans le chemin d'Allah.",
+     "source": "Tafsir Ibn Kathir (2:274) ; Tafsir al-Baghawi (2:274)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
    ]
   },
   "275": {
@@ -5323,12 +5425,6 @@
    ]
   },
   "149": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "274": {
    "interet": [],
    "noms": [
     "ar-rabb"
