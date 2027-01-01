@@ -1,0 +1,324 @@
+{
+ "numero": 83,
+ "nom": "Al-Mutaffifîn",
+ "sens": "Les Fraudeurs",
+ "ordre": 86,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Mutaffifîn est la quatre-vingt-sixième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-'Ankabût. Elle compte 36 versets. Dans cet ordre, c'est la dernière sourate avant celles de Médine.\n\nLes savants ne sont pas d'accord sur son classement. Pour Ibn Mas'ûd et Ad-Dahhâk, elle est mecquoise. Al-Marâghî dit que c'est la dernière sourate révélée à La Mecque. Pour Al-Hasan al-Basrî et 'Ikrima, elle est médinoise, et Ibn Kathir la classe ainsi.\n\nIbn 'Abbas raconte que, quand le Prophète ﷺ arriva à Médine, des habitants trichaient en mesurant les marchandises. Le début de la sourate fut révélé, et ils se mirent à mesurer honnêtement.\n\nSon nom veut dire « Les fraudeurs ». Ibn Kathir explique cette fraude : prendre plus que son dû, ou donner moins que ce que l'on doit, en mesurant ou en pesant.\n\nDans le Mushaf, elle vient après la sourate Al-Infitâr (82). Al-Marâghî explique leur lien : la sourate 82 parle en quelques mots des gens de bien et de ceux qui font le mal, et la sourate 83 donne plus de détails.\n\nLa sourate parle d'abord de ceux qui trichent dans le commerce (1 à 6). Elle présente ensuite le registre de ceux qui font le mal et le voile sur leurs cœurs (7 à 17).\n\nPuis viennent le registre des gens de bien et leur joie au Paradis (18 à 28). Les derniers versets parlent de ceux qui se moquaient des croyants (29 à 36).",
+  "sources": "Tafsir al-Qurtubi (83:1) ; Tafsir al-Marâghî (introduction de la sourate 83) ; Tafsir Ibn Kathir (83:1) ; Sunan Ibn Mâjah (2223), d'après Ibn 'Abbas ; Coran (83:1-36)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Tricher sur la mesure"
+  },
+  {
+   "debut": 7,
+   "fin": 13,
+   "titre": "Le registre de ceux qui font le mal"
+  },
+  {
+   "debut": 14,
+   "fin": 17,
+   "titre": "Un voile sur les cœurs"
+  },
+  {
+   "debut": 18,
+   "fin": 21,
+   "titre": "Le registre des gens de bien"
+  },
+  {
+   "debut": 22,
+   "fin": 28,
+   "titre": "La joie des gens de bien"
+  },
+  {
+   "debut": 29,
+   "fin": 36,
+   "titre": "Ceux qui se moquaient des croyants"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "contexte": "Ibn 'Abbas relie ces versets à l'arrivée du Prophète ﷺ à Médine : des habitants trichaient en mesurant les marchandises, puis ils se corrigèrent. Les savants ne sont pas d'accord sur le classement de toute la sourate.",
+   "fiabilite": "AUTH",
+   "source": "Sunan Ibn Mâjah (2223), d'après Ibn 'Abbas, jugé bon (hasan) par Al-Albani ; Tafsir al-Qurtubi (83:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Voler un tout petit peu",
+     "texte": "Le mot « mutaffif » désigne celui qui triche sur la mesure ou le poids. Az-Zajjâj, un savant de la langue arabe, le relie au mot « tafîf », qui veut dire une petite quantité.\n\nLe fraudeur ne prend presque rien à chaque fois. Le verset le menace pourtant : une petite injustice reste une injustice.\n\nLe mot « wayl », traduit par « malheur », est expliqué à la sourate 77 (77:15).",
+     "source": "Tafsir al-Baghawi (83:1) ; Coran (77:15)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même mesure pour soi et pour les autres",
+     "texte": "Ces gens veulent tout leur dû quand ils reçoivent, mais ils donnent moins quand c'est leur tour.\n\nIbn Kathir rappelle qu'Allah ordonne une mesure et un poids justes dans d'autres sourates (6:152 ; 17:35 ; 55:9). Il rappelle aussi que le peuple de Shu'ayb trichait de cette façon et fut détruit.\n\nL'appel de Shu'ayb à l'honnêteté est expliqué aux sourates 11 (11:86) et 26 (26:182).",
+     "source": "Tafsir Ibn Kathir (83:1-6) ; Coran (6:152 ; 11:86 ; 17:35 ; 26:182 ; 55:9)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Debout devant le Seigneur",
+     "texte": "Ibn 'Umar rapporte que le Prophète ﷺ a parlé de ce verset : ce Jour-là, des gens seront debout dans leur sueur, jusqu'au milieu des oreilles.\n\nDans un autre hadith, Al-Miqdâd rapporte que le soleil sera rapproché des gens. La sueur de chacun dépendra de ses œuvres : aux chevilles pour certains, aux genoux pour d'autres, ou plus haut.\n\nCe passage relie un geste du marché à ce Jour : celui qui mesure devra répondre de sa mesure.",
+     "source": "Sahih al-Bukhari (4938) et Sahih Muslim (2862), d'après Ibn 'Umar ; Sahih Muslim (2864), d'après Al-Miqdâd ; Tafsir Ibn Kathir (83:6)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que le Sijjîn ?",
+     "texte": "Le texte arabe parle du « kitâb », le registre de ceux qui font le mal, et dit qu'il est dans le « Sijjîn ». La traduction du site rend l'idée autrement : elle parle directement de leur prison.\n\nIbn Kathir explique que le mot « Sijjîn » vient de « sijn », la prison, et qu'il exprime l'étroitesse.\n\nDans un long hadith sur la mort, rapporté par Al-Barâ' ibn 'Âzib, le Prophète ﷺ dit que le registre du mécréant est inscrit dans le Sijjîn, dans la terre la plus basse. On y croit sans chercher à en savoir plus.",
+     "source": "Tafsir Ibn Kathir (83:7) ; Musnad Ahmad (18534), d'après Al-Barâ' ibn 'Âzib, jugé authentique par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse qui parle du registre",
+     "texte": "Le verset 8 demande ce qu'est le Sijjîn. On pourrait croire que le verset 9 en donne la définition. Ibn Kathir et Al-Baghawi expliquent que non : il revient au registre du verset 7.\n\nLe mot « marqûm » veut dire « écrit, marqué ». Al-Baghawi le compare à une marque sur un tissu : ce qui est écrit ne s'efface pas.",
+     "source": "Tafsir Ibn Kathir (83:9) ; Tafsir al-Baghawi (83:9)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Dans les actes et dans les paroles",
+     "texte": "Le verset emploie deux mots, « mu'tadî » et « athîm ».\n\nIbn Kathir explique que le premier parle des actes : cette personne fait ce qui est interdit, et dépasse les limites dans ce qui est permis. Le second parle des paroles : elle ment, ne tient pas ses promesses et insulte quand elle se dispute.\n\nL'expression « légendes des anciens », au verset 13, est expliquée à la sourate 68 (68:15).",
+     "source": "Tafsir Ibn Kathir (83:12) ; Coran (68:15)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une main qui se referme",
+     "texte": "Le mot « rân » désigne ce qui recouvre le cœur à force de péchés. Ibn Kathir explique que ce verset répond au verset 13 : le Coran n'est pas une légende, ce sont les péchés qui empêchent ces cœurs de croire.\n\nIl est rapporté que Mujâhid l'expliquait avec sa main ouverte : à chaque péché, il repliait un doigt, jusqu'à ce que la main soit fermée.\n\nLe Prophète ﷺ a cité ce verset dans le hadith de la tache noire sur le cœur, raconté à la sourate 2 (2:7). Ce hadith montre aussi que le repentir nettoie le cœur.",
+     "source": "Tafsir Ibn Kathir (83:14) ; Tafsir al-Qurtubi (83:14) ; Sunan At-Tirmidhi (3334), d'après Abû Hurayra, jugé bon (hasan) par Al-Albani ; Coran (2:7)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'Ash-Shâfi'î a compris",
+     "texte": "Le verset dit que ces gens seront privés de voir leur Seigneur. L'imam Ash-Shâfi'î y voit une preuve pour les croyants : si les uns en sont privés, c'est que les autres Le verront ce Jour-là.\n\nLa vision d'Allah par les croyants est expliquée à la sourate 75 (75:23).",
+     "source": "Tafsir Ibn Kathir (83:15) ; Coran (75:23)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où se trouve 'Illiyyûn ?",
+     "texte": "Le texte arabe parle ici aussi d'un registre, celui des gens de bien. Ibn Kathir explique que le mot « 'Illiyyûn » vient de « 'uluw », la hauteur. C'est le contraire du Sijjîn, présenté au verset 7.\n\nLes savants le situent de plusieurs façons. Ibn 'Abbas l'explique par le Paradis. D'autres parlent du septième ciel, ou du Lotus de la limite. Ibn Kathir retient surtout l'idée d'élévation : plus une chose est haute, plus elle est grande.\n\nLe Lotus de la limite est présenté à la sourate 53 (53:14), et le mot « abrâr », les gens de bien, à la sourate 82 (82:13).",
+     "source": "Tafsir Ibn Kathir (83:18) ; Coran (53:14 ; 82:13 ; 83:7)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux sortes de « rapprochés »",
+     "texte": "Le mot « muqarrabûn », les rapprochés, revient deux fois dans cette sourate. Ici, Qatâda explique que ce sont des anges. Ibn 'Abbas précise que, dans chaque ciel, les rapprochés sont témoins de ce registre.\n\nAu verset 28, le même mot désigne des croyants du Paradis. Ils sont présentés à la sourate 56 (56:10).",
+     "source": "Tafsir Ibn Kathir (83:21 ; 83:28) ; Coran (56:10)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que regardent-ils ?",
+     "texte": "Le verset ne dit pas ce qu'ils regardent. Ibn Kathir cite deux explications. Pour certains, ils regardent ce qu'Allah leur a donné. Pour d'autres, ils regardent Allah.\n\nIbn Kathir remarque que cette seconde explication est l'opposé du verset 15, où d'autres sont privés de voir leur Seigneur. Le Résumé de l'Exégèse réunit les deux sens.",
+     "source": "Tafsir Ibn Kathir (83:23) ; Résumé de l'Exégèse (83:23) ; Coran (83:15)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un sceau ou un parfum ?",
+     "texte": "Le mot « rahîq », au verset 25, est un nom du vin du Paradis.\n\nLe mot « khitâm » a été compris de deux façons. Pour Ibn Mas'ûd, il s'agit de la fin de la boisson : elle laisse un goût de musc, un parfum précieux. Pour Ibn Zayd, il s'agit du sceau qui ferme le récipient : celui du vin de ce monde est en argile, et celui du Paradis est de musc.\n\nCe vin n'a pas les défauts de celui de ce monde. Ils sont cités à la sourate 56 (56:19).",
+     "source": "Tafsir al-Baghawi (83:25-26) ; Tafsir Ibn Kathir (83:25) ; Coran (56:19)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une belle compétition",
+     "texte": "Le verbe arabe de la fin du verset parle de rivaliser. Al-Baghawi le relie au mot « nafîs », une chose précieuse que chacun voudrait avoir. Il explique qu'il s'agit ici de se hâter d'obéir à Allah.\n\nIbn Kathir rapproche ce verset d'un autre, à la sourate 37 (37:61).",
+     "source": "Tafsir al-Baghawi (83:26) ; Tafsir Ibn Kathir (83:26) ; Coran (37:61)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La source Tasnîm",
+     "texte": "Tasnîm est le nom d'une source du Paradis. Al-Baghawi relie ce mot à l'idée de hauteur, comme « sanâm », la bosse du chameau. Ad-Dahhâk dit que c'est la plus noble des boissons.\n\nIbn Mas'ûd et Ibn 'Abbas expliquent le verset 28 : les rapprochés boivent cette eau pure, et elle est mélangée à la boisson des autres habitants du Paradis.",
+     "source": "Tafsir al-Baghawi (83:27-28) ; Tafsir Ibn Kathir (83:27-28)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Des riches qui riaient des pauvres",
+     "texte": "Il est rapporté que ces versets parlent de chefs riches de Quraysh, comme Abû Jahl, Al-Walîd ibn al-Mughîra et Al-'Âs ibn Wâ'il. Ils se moquaient de croyants pauvres, comme 'Ammâr, Khabbâb, Suhayb et Bilâl.\n\nLe Coran ne cite aucun nom.",
+     "source": "Tafsir al-Baghawi (83:29) ; Tafsir al-Qurtubi (83:29)"
+    }
+   ],
+   "noms": []
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Contents d'eux-mêmes",
+     "texte": "Le mot « fakihîn » décrit ces hommes quand ils rentrent chez eux. Ibn Kathir explique qu'ils trouvaient tout ce qu'ils voulaient. Au lieu de remercier Allah, ils passaient leur temps à mépriser les croyants et à les envier.\n\nAl-Baghawi ajoute qu'ils s'amusaient à parler d'eux.",
+     "source": "Tafsir Ibn Kathir (83:31) ; Tafsir al-Baghawi (83:31)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Personne ne leur avait demandé de surveiller",
+     "texte": "Ibn Kathir explique que ces hommes n'étaient pas chargés de surveiller les actes et les paroles des croyants. Il pose la question : pourquoi donc s'occupaient-ils tant d'eux ?\n\nCe verset peut consoler une personne que l'on juge ou dont on se moque à cause de sa foi.",
+     "source": "Tafsir Ibn Kathir (83:33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le rire change de côté",
+     "texte": "« Ce Jour » désigne le Jour de la résurrection. Ibn Kathir explique que ce rire répond aux moqueries subies dans ce monde, où l'on disait les croyants égarés. Au verset 35, pour Ibn Kathir, ils regardent leur Seigneur, et c'est leur récompense.\n\nLe verset 34 parle de l'au-delà. Il ne permet pas de se moquer des gens dans ce monde, car le Coran interdit la moquerie (49:11).\n\nUn passage proche est expliqué à la sourate 23 (23:110).",
+     "source": "Tafsir Ibn Kathir (83:34-35) ; Coran (23:110 ; 49:11)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot pour le bien et pour le mal",
+     "texte": "Le verbe « thuwwiba » vient de la même racine que « thawâb », souvent traduit par « récompense ». Al-Qurtubi explique que cette racine parle de ce qui revient : le « thawâb » est ce qui revient à une personne pour ce qu'elle a fait, en bien ou en mal.\n\nIbn Kathir dit que la question du verset a une réponse claire : oui, ils ont reçu la rétribution complète de leurs moqueries.",
+     "source": "Tafsir al-Qurtubi (83:36) ; Tafsir Ibn Kathir (83:36)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}
