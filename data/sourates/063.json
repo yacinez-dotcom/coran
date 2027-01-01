@@ -1,0 +1,258 @@
+{
+ "numero": 63,
+ "nom": "Al-Munâfiqûn",
+ "sens": "Les Hypocrites",
+ "ordre": 104,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Munâfiqûn est la cent quatrième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Hajj. Elle compte 11 versets. Al-Qurtubi dit que tous les savants la classent comme médinoise.\n\nSon nom vient du premier verset. Les hypocrites (al-munâfiqûn) étaient des habitants de Médine qui se disaient musulmans, mais qui ne croyaient pas. Leur chef était 'Abd Allâh ibn Ubayy.\n\nElle répond à un événement précis. Pendant une expédition, celle des Banû al-Mustaliq selon la plupart des historiens, le jeune Zayd ibn Arqam entendit ce chef parler contre le Prophète ﷺ et les émigrés. Il le rapporta, mais on ne le crut pas. Cette sourate confirma ses paroles.\n\nLe Prophète ﷺ la récitait parfois dans la prière du vendredi, après la sourate Al-Jumu'a.\n\nLa sourate décrit les hypocrites et leur façon de mentir (1 à 4). Elle raconte leur refus de demander pardon et leurs paroles contre les émigrés (5 à 8). Elle finit par un conseil aux croyants : se souvenir d'Allah et donner avant que la mort arrive (9 à 11).",
+  "sources": "Tafsir al-Qurtubi (63:1) ; Sahih al-Bukhari (4900), d'après Zayd ibn Arqam ; Sahih Muslim (877), d'après Abû Hurayra ; Tafsir Ibn Kathir (63:1-11) ; Coran (63:1-11)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Des paroles vraies, des cœurs qui mentent"
+  },
+  {
+   "debut": 5,
+   "fin": 8,
+   "titre": "Zayd avait dit la vérité"
+  },
+  {
+   "debut": 9,
+   "fin": 11,
+   "titre": "Donner avant qu'il soit trop tard"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Mentir en disant une chose vraie",
+     "texte": "Les hypocrites disent : « Tu es le Messager d'Allah. » C'est vrai. Pourquoi alors les appeler menteurs ? Ibn Kathir répond : leur phrase est juste, mais ils n'y croient pas. Le mensonge est dans ce qu'ils prétendent penser.\n\nLe verset prend soin de le préciser au milieu : Allah sait bien que tu es Son Messager.",
+     "source": "Tafsir Ibn Kathir (63:1)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois signes à surveiller chez soi",
+     "texte": "Le Prophète ﷺ a cité trois signes de l'hypocrite : il ment quand il parle, il ne tient pas ses promesses et il trahit la confiance.\n\nUn croyant peut avoir un de ces défauts. Le Prophète ﷺ dit qu'il garde alors une part d'hypocrisie, jusqu'à ce qu'il arrête. Ces signes servent donc à se corriger soi-même. Personne ne peut voir la foi dans le cœur d'un autre et l'appeler hypocrite.",
+     "source": "Sahih al-Bukhari (33), d'après Abû Hurayra ; Sahih al-Bukhari (34), d'après 'Abd Allâh ibn 'Amr"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "ash-shahid"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Jurer pour se cacher",
+     "texte": "Le mot « junna » désigne ce qui protège, comme un bouclier. Leurs serments les protégeaient : on les prenait pour des musulmans.\n\nIbn Kathir explique le danger. Des gens qui ne les connaissaient pas les croyaient, et parfois les imitaient. Leur mensonge faisait donc du mal à d'autres.",
+     "source": "Tafsir Ibn Kathir (63:2) ; Tafsir al-Baghawi (63:2)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi leur cœur est-il fermé ?",
+     "texte": "Al-Baghawi explique leur double vie : devant les croyants, ils disaient croire. Entre eux, ils disaient le contraire.\n\nLeur cœur s'est fermé à cause de ce choix. Ibn Kathir le dit ainsi : ils ont quitté la foi pour le refus, et échangé la guidance contre l'égarement. Comment un cœur se ferme est expliqué à la sourate 2 (2:7).",
+     "source": "Tafsir al-Baghawi (63:3) ; Tafsir Ibn Kathir (63:3) ; Coran (2:7)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Beaux, mais appuyés contre un mur",
+     "texte": "Zayd ibn Arqam, qui les a connus, dit que c'étaient de très beaux hommes. Ibn 'Abbas décrit leur chef : imposant, à l'aise pour parler, et le Prophète ﷺ l'écoutait.\n\nLe verset les compare à des morceaux de bois appuyés contre un mur. Al-Baghawi explique l'image : ce ne sont plus des arbres, ils ne donnent aucun fruit. La beauté et les belles phrases ne disent donc rien du cœur.",
+     "source": "Sahih al-Bukhari (4903), d'après Zayd ibn Arqam ; Tafsir al-Baghawi (63:4)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sursauter au moindre bruit",
+     "texte": "Al-Baghawi donne des exemples : quelqu'un crie dans le camp, une bête s'échappe, et ils pensent aussitôt que c'est pour eux. Certains exégètes ajoutent qu'ils avaient peur qu'un verset dévoile leur secret.\n\nCette peur vient de leur mensonge. Le verset ne parle pas des personnes anxieuses, qui n'ont rien à se reprocher.",
+     "source": "Tafsir al-Baghawi (63:4) ; Tafsir Ibn Kathir (63:4)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« L'ennemi », mais pas une cible",
+     "texte": "Le verset les appelle « l'ennemi » et demande de se méfier d'eux. Al-Baghawi l'explique : ne leur fais pas confiance.\n\nComment le Prophète ﷺ a-t-il appliqué cet ordre ? 'Umar lui proposa de tuer leur chef. Il refusa : « Laisse-le, que les gens ne disent pas que Muhammad tue ses compagnons. » Être prudent ne veut donc pas dire faire justice soi-même.",
+     "source": "Sahih al-Bukhari (4905), d'après Jâbir ibn 'Abd Allâh ; Tafsir al-Baghawi (63:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ils tournèrent la tête",
+     "texte": "Leur mensonge venait d'être dévoilé. Zayd ibn Arqam raconte que le Prophète ﷺ les appela pour demander à Allah de leur pardonner. Ils tournèrent la tête.\n\nIl leur offrait donc une porte de sortie, même après leurs insultes. C'est eux qui la refusèrent.",
+     "source": "Sahih al-Bukhari (4903), d'après Zayd ibn Arqam"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un pardon impossible ?",
+     "texte": "Ce verset parle de gens qui refusent le pardon par orgueil et qui restent dans leur refus de croire. Il ne ferme pas la porte à celui qui regrette : Allah accepte le repentir, comme le dit la sourate 4, même pour les hypocrites (4:146).\n\nPlus tard, le Prophète ﷺ donna sa propre chemise pour envelopper le corps de leur chef. Cette histoire est expliquée à la sourate 9 (9:84).",
+     "source": "Tafsir Ibn Kathir (63:5-6) ; Coran (4:146 ; 9:84)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le garçon que l'on ne crut pas",
+     "texte": "Pendant une expédition où les vivres manquaient, Zayd ibn Arqam entendit 'Abd Allâh ibn Ubayy dire : ne donnez plus rien à ceux qui sont avec le Messager d'Allah, ils finiront par le quitter. Le Prophète ﷺ l'apprit. Ibn Ubayy jura qu'il n'avait rien dit, et on le crut.\n\nZayd resta chez lui, plus triste qu'il ne l'avait jamais été. Puis cette sourate fut révélée. Le Prophète ﷺ le fit venir, la lui récita et lui dit : « Allah a confirmé tes paroles, Zayd. »",
+     "source": "Sahih al-Bukhari (4900 ; 4903), d'après Zayd ibn Arqam"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Couper les vivres",
+     "texte": "Ils pensaient tenir les musulmans par l'argent et la nourriture. Le verset répond que les trésors des cieux et de la terre sont à Allah. Al-Baghawi explique que personne ne peut donner ni priver sans Sa permission.\n\nFaire pression sur des pauvres pour qu'ils changent de camp est donc décrit ici comme un acte d'hypocrites.",
+     "source": "Tafsir al-Baghawi (63:7)"
+    }
+   ],
+   "noms": [
+    "al-malik",
+    "ar-razzaq"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Laissez cela, c'est une chose puante »",
+     "texte": "Tout commença par une dispute. Un émigré frappa un homme de Médine. L'un appela les émigrés à l'aide, et l'autre les Ansâr, les habitants de Médine. Le Prophète ﷺ entendit ces cris. Il dit que c'était un appel d'avant l'islam : « Laissez cela, c'est une chose puante. »\n\nIbn Ubayy en profita. Il jura que, de retour à Médine, le plus puissant en chasserait le plus faible. Il voulait dire : lui, et le Prophète ﷺ.",
+     "source": "Sahih al-Bukhari (4905), d'après Jâbir ibn 'Abd Allâh ; Tafsir al-Baghawi (63:8)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un fils arrête son père",
+     "texte": "Il est rapporté que le fils d'Ibn Ubayy, un croyant sincère, attendit son père à l'entrée de Médine. Il lui dit : tu n'entreras pas sans la permission du Messager d'Allah, c'est lui le puissant. Le Prophète ﷺ donna la permission, et le père entra.\n\nOn rapporte aussi que le Prophète ﷺ dit à ce fils : nous serons doux avec lui, et nous le traiterons bien tant qu'il sera avec nous.",
+     "source": "Tafsir Ibn Kathir (63:8), d'après Ibn Ishâq, 'Ikrima et Ibn Zayd ; Tafsir al-Baghawi (63:8)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où est la vraie puissance ?",
+     "texte": "Ibn Ubayy se croyait « al-a'azz », le plus puissant, à cause de son rang dans sa tribu. Le verset reprend son mot et le corrige : la puissance, « al-'izza », est à Allah, à Son Messager et aux croyants.\n\nElle ne vient donc ni de l'argent ni de la famille. Et elle ne donne pas le droit d'humilier les autres : c'est justement ce que le verset reproche à Ibn Ubayy.",
+     "source": "Tafsir al-Baghawi (63:8) ; Coran (63:8)"
+    }
+   ],
+   "noms": [
+    "al-aziz"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aimer ses enfants sans oublier Allah",
+     "texte": "Le verset ne dit pas que l'argent et les enfants sont mauvais. Il demande qu'ils ne fassent pas oublier Allah. Al-Baghawi rapporte que, pour les exégètes, ce souvenir désigne les cinq prières.\n\nS'occuper de ses enfants est un devoir. Une mère ou un père fatigué n'est pas visé. Le verset parle de celui qui laisse tout le reste prendre la place d'Allah.",
+     "source": "Tafsir al-Baghawi (63:9) ; Tafsir Ibn Kathir (63:9)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un tout petit délai",
+     "texte": "Au moment de mourir, la personne ne demande pas de longues années. Elle demande un court délai, pour donner. Ibn Kathir explique que tous ceux qui ont négligé leurs devoirs auront ce regret, et qu'ils voudraient rattraper ce qui leur a échappé.\n\nCe qu'ils voudront alors, nous pouvons encore le faire aujourd'hui.",
+     "source": "Tafsir Ibn Kathir (63:10)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle aumône vaut le plus ?",
+     "texte": "Un homme posa cette question au Prophète ﷺ. Il répondit : celle que tu donnes quand tu es en bonne santé, que tu tiens à ton argent, que tu crains la pauvreté et que tu espères être riche.\n\nN'attends pas, ajouta-t-il, que l'âme arrive à la gorge pour dire : ceci est pour untel, cela est pour untel. À ce moment-là, le bien appartient déjà à d'autres.",
+     "source": "Sahih al-Bukhari (1419), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aucun délai, même court",
+     "texte": "Le verset 10 demandait un peu de temps. Celui-ci répond : quand l'heure d'une personne est arrivée, elle n'est pas repoussée.\n\nIbn Kathir explique aussi la fin du verset. Allah sait qui dit vrai dans cette demande, et qui recommencerait comme avant s'il revenait.",
+     "source": "Tafsir Ibn Kathir (63:11) ; Coran (63:10)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  }
+ }
+}
