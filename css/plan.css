@@ -77,6 +77,11 @@
 .plan-carte .souffle { fill: none; stroke: var(--GHAYB); stroke-width: 3; stroke-linecap: round; }
 .plan-carte .vallee { fill: none; stroke: color-mix(in srgb, var(--MEC) 30%, var(--bg)); stroke-width: 26; }
 .plan-carte .kaaba { fill: #1b1b1b; stroke: var(--bg); stroke-width: 1.5; } .plan-carte .kaaba-bande { stroke: #d9b04a; stroke-width: 3; }
+.plan-carte .chemin { fill: none; stroke: color-mix(in srgb, var(--MEC) 34%, var(--bg)); stroke-width: 10; }
+.plan-carte .arbre { stroke: var(--CROY); stroke-width: 5; } .plan-carte .arbre-feuilles { fill: var(--MED); }
+.plan-carte .traite { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.5; } .plan-carte .traite-ligne { stroke: var(--ink-2); stroke-width: 2; fill: none; }
+.plan-carte .fort { fill: color-mix(in srgb, var(--c) 75%, var(--bg)); stroke: var(--c); stroke-width: 1.5; }
+.plan-carte .source-eau { fill: none; stroke: var(--PROPH); stroke-width: 5; stroke-dasharray: 5 7; stroke-linecap: round; }
 .plan-carte .repere { font-style: italic; }
 
 .plan-legende { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }

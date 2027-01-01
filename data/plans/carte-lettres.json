@@ -1,0 +1,166 @@
+{
+ "id": "carte-lettres",
+ "titre": "Voir le voyage des lettres",
+ "intro": "Cinq étapes. Gardez une image en tête : une petite ville au centre, qui écrit aux plus grands rois de son temps.",
+ "description": "Carte du Proche-Orient. Médine est au centre. Jérusalem est au nord, la Perse au nord-est, l'Égypte au nord-ouest, l'Abyssinie au sud.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 422,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"422\"/><path class=\"terre\" d=\"M183.9 358.3L186.3 360.4L179.6 359.8L179.2 358.4L181.1 358.7L179.1 357.6L180 356.1L179.3 355.1L181.5 355.9L182.9 359.3L183.9 358.3ZM363 147.8L358.1 143.1L354.7 132.8L351.6 130.3L351.7 127L348.6 125.6L348.2 120.8L340.6 112.2L339 107.4L330.9 110.3L322.1 104.3L325.1 104.3L325.7 102.6L322.1 102L322.7 103L320.4 105.1L320.8 108.7L319.5 110.2L313.5 111.9L308.6 110.1L306 110.6L308.6 118.2L305.8 117.4L301.9 121.3L307.1 121.9L309.2 128.5L319.1 147.2L318.9 150.2L325.9 154.2L324.9 155.1L328.5 159.6L330.6 160.1L340.3 168.6L338 168.3L338.3 170.9L341.3 174.7L340.3 178.3L338.4 178.1L341.7 186.6L345.1 190L346.7 195.8L350.6 201L349.9 189.6L353.7 180.4L357.8 177.4L362.3 181.7L361.3 188.3L363.3 196.4L360.4 203.1L357.9 204.1L360.3 205.5L358.6 208.8L362.1 209.7L363.2 208.8L364.2 210.3L365.8 210.2L366.2 213.4L368 214.9L375.8 213.6L375.8 347L373.2 350.2L372.2 353.9L372.9 359.1L358.8 366.5L327.6 376.7L322.9 379.9L316.9 386.9L310.7 387.8L306.2 386.9L297 393.6L287.2 397L269.3 399.2L265.2 403.9L261.5 405.1L259.6 408.3L255.1 409.2L252.9 408.2L248.8 410.8L243.3 411.9L237.4 409.5L235.1 410.3L231 400.4L231.8 393.1L228.8 387.6L226.4 371.5L225.1 368.1L222 366.4L222.6 364.8L224 365.8L224.2 364.8L222.9 359.1L224.8 352.6L224.1 345.3L222.6 340.4L217.6 333.7L216.2 328.3L206.2 318.4L199.4 306.8L197.6 299.8L192 288.1L181.3 279.3L175.7 277.1L168.6 267L165.7 261.2L166.5 257.6L164 251.3L165.7 242.5L165.2 239L155.7 219.6L147.2 211.4L141.2 209.6L135.5 200.5L136.8 198L135 192.3L131.4 186.2L128.9 184.3L127.5 179.4L125 178.2L120.8 169.7L103.9 144.8L96.7 143.1L95.1 144.3L97.6 136.6L100.6 118.5L96.9 123.4L91.6 145.1L88.7 149.5L81.5 144.6L73.4 135.6L71.5 128.5L65.1 119.1L62.6 111.2L61.2 112.1L59.4 117.2L63.1 122.5L64.1 129.4L72.7 141.8L78.1 147.2L78.2 152.2L82.9 159.5L84.6 168.8L94.2 185.4L104.1 206.4L113.4 215.7L109.6 216L109 218.5L109.3 224.3L112.1 232.9L115.5 236.5L120.5 238.4L130.6 249L131.5 256.4L136.7 264.7L136.7 265.9L135 264.8L134.9 266.9L136.2 274.3L135.7 281.8L136.6 291.1L140.1 304.3L147.2 308.9L151.6 314.2L152.9 313.6L157.5 317.3L164.8 334.3L168.9 354.5L176.6 368.3L177.8 362.3L180.6 364.7L183.2 370.2L188.6 371.6L192.6 374.9L198.6 377L206.2 388.1L215.4 394.9L217.9 401.4L219.8 401.2L224.2 407.4L226.9 408.4L227.4 406.8L228.7 408.1L233 416L233.4 420.8L228.1 425.3L224.2 426.9L221.7 430L219.8 429.8L220.1 431L229.9 429.9L234.3 433.7L237.8 439.7L-15.8 439.7L-15.8 90.1L-1.3 92.6L7.5 96.4L13.1 94.7L21 89.5L25.6 89L28.3 85.6L36.7 83.7L31 86.3L37.9 85.5L39.2 83L46.2 85.5L51.9 84.1L55.8 87.6L52 85.1L50.1 88.4L53.8 89.7L55.3 91.9L58.1 90L57.1 88.4L63.2 92.3L71.5 90.6L72.5 92L80 91.2L88 88.2L96 78L102.8 57.4L110.7 41L111.3 37.2L116.5 32.1L115.1 25.1L115.3 17L113.1 14.3L116.2 7L113.9 1.6L119.8 -4.5L119.7 -7L117.6 -8.8L107.3 -3L96.4 -7.2L80.4 3.8L66.2 6.3L59.6 3.7L54 -2.3L43.5 -6.9L32.3 -8.1L29.1 2.3L25.8 1.6L17.2 4.2L9.8 1.3L5.8 -5.5L3.4 -4.8L-4.7 -7.1L-7.7 -4.3L-9.2 -4.1L-8.1 -6.1L-15.8 -4.8L-15.8 -6.5L-9.4 -7.5L-5.6 -10.9L-15.8 -10.6L-15.8 -17.3L340.1 -17.3L346.3 -10.6L355.6 -5.9L365.7 -3.7L375.8 -4.6L375.8 151.6L370 148.4L363 147.8ZM83.8 20.7L86.1 24.4L80.5 24.8L76 28.5L70.5 29.9L69.6 31.7L60.8 28.9L58.4 22.8L67.6 21.1L68.6 17.5L79.1 18.1L94 12.8L84.3 19.2L83.8 20.7ZM-13.9 4.5L-10.8 0.9L-5.8 -0.6L-8.1 5.8L-13.5 8.5L-13.9 4.5ZM306.6 437.3L315.4 434.1L323.1 435L339.6 430.5L345.3 427.1L347.9 423.4L350.4 422.7L357.7 425.3L355 433.9L355.7 439.7L291.8 439.7L296.9 436.7L306.6 437.3ZM214.3 340.9L214.1 343.3L212.7 341.5L210 341.3L208 338.5L209.3 337.7L209.4 335.8L210.8 336.9L210.7 340.2L212.6 340.8L212.5 339.2L214.3 340.9ZM308.1 113.4L309.2 111.2L311.8 114.6L310.7 117.3L309.2 117.5L308.1 113.4Z\"/><path class=\"trace c-PROPH\" data-etapes=\"3 4 5\" d=\"M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80\"/><path class=\"trace c-RECIT\" data-etapes=\"4 5\" d=\"M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3\"/><path class=\"trace c-MED\" data-etapes=\"5\" d=\"M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90\"/><path class=\"trace c-AKHIRA\" data-etapes=\"5\" d=\"M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5\"/><g><circle class=\"ville \" cx=\"173.8\" cy=\"206.5\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"182.8\" y=\"220.5\" text-anchor=\"start\">Médine</text></g><g><circle class=\"ville \" cx=\"104.7\" cy=\"80.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"113.7\" y=\"77.0\" text-anchor=\"start\">Jérusalem</text></g><g><circle class=\"ville \" cx=\"252.3\" cy=\"57.3\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"254.3\" y=\"46.3\" text-anchor=\"middle\">Perse</text></g><g><circle class=\"ville \" cx=\"20.5\" cy=\"90.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"26.5\" y=\"110.0\" text-anchor=\"middle\">Égypte</text></g><g><circle class=\"ville \" cx=\"159.8\" cy=\"385.5\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"153.8\" y=\"405.5\" text-anchor=\"middle\">Abyssinie</text></g><g data-etapes=\"3\"><circle class=\"ville petite\" cx=\"336.3\" cy=\"178.3\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"350.3\" y=\"200.3\" text-anchor=\"end\">Al-Bahrayn</text></g>",
+ "legende": [
+  {
+   "camp": "PROPH",
+   "forme": "zone",
+   "texte": "Héraclius"
+  },
+  {
+   "camp": "RECIT",
+   "forme": "zone",
+   "texte": "Kisrâ"
+  },
+  {
+   "camp": "MED",
+   "forme": "zone",
+   "texte": "Al-Muqawqis"
+  },
+  {
+   "camp": "AKHIRA",
+   "forme": "zone",
+   "texte": "le Négus"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "Les lettres",
+   "titre": "Quatre directions, un seul message",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80"
+    },
+    {
+     "camp": "RECIT",
+     "d": "M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3"
+    },
+    {
+     "camp": "MED",
+     "d": "M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90"
+    },
+    {
+     "camp": "AKHIRA",
+     "d": "M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le Prophète ﷺ écrit à Kisrâ, à César, au Négus et aux autres puissants, et les appelle à Allah. Comme les Byzantins ne lisent que les lettres scellées, il fait faire un sceau.",
+     "source": "Sahih Muslim (1774) et Sahih al-Bukhari (2938), d'après Anas"
+    },
+    {
+     "fiabilite": "",
+     "texte": "La trêve d'Al-Hudaybiya vient d'apporter la paix avec Quraysh. Le Prophète ﷺ peut se tourner vers les souverains.",
+     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 3,
+     "debut": 64,
+     "fin": 64,
+     "texte": "L'invitation citée dans la lettre à Héraclius."
+    }
+   ]
+  },
+  {
+   "court": "Héraclius",
+   "titre": "Il reconnaît, mais ne suit pas",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "À Jérusalem, Héraclius interroge Abû Sufyân, encore ennemi du Prophète ﷺ. Il reconnaît dans ses réponses les signes d'un prophète. Mais les grands de son empire refusent, et il garde sa religion.",
+     "source": "Sahih al-Bukhari (7) et Sahih Muslim (1773), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Kisrâ",
+   "titre": "Il déchire la lettre",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "RECIT",
+     "d": "M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La lettre passe par le gouverneur d'Al-Bahrayn, qui la remet à Kisrâ. Le roi de Perse la déchire. Le Prophète ﷺ demande à Allah de les mettre en pièces à leur tour.",
+     "source": "Sahih al-Bukhari (4424), d'après Ibn 'Abbas et Ibn Al-Musayyab"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Égypte et Abyssinie",
+   "titre": "Un accueil respectueux",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "MED",
+     "d": "M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90"
+    },
+    {
+     "camp": "AKHIRA",
+     "d": "M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Al-Muqawqis, le chef de l'Égypte, reçoit la lettre avec respect et envoie des cadeaux, sans devenir musulman.",
+     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Une lettre part aussi vers le Négus. Anas précise qu'il ne s'agit pas de celui pour lequel le Prophète ﷺ a fait la prière funéraire.",
+     "source": "Sahih Muslim (1774), d'après Anas"
+    }
+   ],
+   "versets": [],
+   "question": "Ils ont reçu le même appel. Qu'est-ce qui fait la différence entre eux ?"
+  },
+  {
+   "court": "Le bilan",
+   "titre": "Le même appel, des réponses différentes",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "L'un reconnaît sans suivre, un autre déchire, un autre répond avec politesse. Le message quitte l'Arabie, et chacun est responsable de sa réponse.",
+     "source": "Synthèse des étapes précédentes"
+    }
+   ],
+   "versets": [],
+   "idee": "Paix avec Quraysh → lettres scellées → quatre directions → quatre réponses. Six ans plus tôt, le Prophète ﷺ quittait La Mecque sous la menace ; il écrit maintenant aux rois."
+  }
+ ]
+}

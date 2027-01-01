@@ -917,6 +917,7 @@
      "date": "an 10 de la prophétie (vers 619)",
      "lieu": "Tâ'if, au sud-est de La Mecque",
      "titre": "Le voyage à Tâ'if",
+     "plan": "carte-taif",
      "resume": "Rejeté par les chefs de Tâ'if, le Prophète ﷺ refuse pourtant que son peuple soit détruit.",
      "recits": [
       {
@@ -1743,6 +1744,7 @@
      "date": "Dhû al-Qa'da de l'an 6 de l'Hégire (628)",
      "lieu": "Al-Hudaybiya, près de La Mecque",
      "titre": "Le traité d'Al-Hudaybiya",
+     "plan": "plan-hudaybiya",
      "resume": "Venus pour la 'umra, les musulmans sont arrêtés aux portes de La Mecque. Une trêve difficile devient une victoire.",
      "recits": [
       {
@@ -1822,6 +1824,7 @@
      "date": "fin de l'an 6 et début de l'an 7 de l'Hégire (628)",
      "lieu": "Médine, Byzance, Perse, Égypte et Abyssinie",
      "titre": "Les lettres aux souverains",
+     "plan": "carte-lettres",
      "resume": "La trêve avec Quraysh permet au Prophète ﷺ d'écrire aux rois de son époque pour les appeler à l'islam.",
      "recits": [
       {
@@ -1876,6 +1879,7 @@
      "date": "Muharram de l'an 7 de l'Hégire (628)",
      "lieu": "L'oasis de Khaybar, au nord de Médine",
      "titre": "La campagne de Khaybar",
+     "plan": "bataille-khaybar",
      "resume": "L'oasis fortifiée de Khaybar est prise. Ses habitants y restent et partagent leurs récoltes avec les musulmans.",
      "recits": [
       {
@@ -1970,6 +1974,7 @@
      "date": "Jumâdâ al-Ûlâ de l'an 8 de l'Hégire (629)",
      "lieu": "Mu'ta, dans l'actuelle Jordanie",
      "titre": "La bataille de Mu'ta",
+     "plan": "bataille-muta",
      "resume": "Trois mille musulmans rencontrent une immense armée byzantine. Leurs trois chefs meurent, et Khâlid sauve l'armée.",
      "recits": [
       {
@@ -2420,6 +2425,7 @@
      "date": "Dhû al-Hijja de l'an 10 de l'Hégire (mars 632)",
      "lieu": "La Mecque, 'Arafa et Minâ",
      "titre": "Le pèlerinage d'adieu",
+     "plan": "carte-pelerinage",
      "resume": "Le Prophète ﷺ accomplit son seul pèlerinage depuis l'Hégire et laisse à une foule immense ses grandes recommandations.",
      "recits": [
       {

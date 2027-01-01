@@ -1,0 +1,215 @@
+{
+ "id": "plan-hudaybiya",
+ "titre": "Comprendre le traité pas à pas",
+ "intro": "Cinq étapes. Gardez une image en tête : un pas en arrière qui permet d'aller beaucoup plus loin.",
+ "description": "Plan simplifié des environs de La Mecque. Médine est vers le nord, Al-Hudaybiya à l'ouest de La Mecque.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 396,
+ "fond": "<path class=\"mont\" d=\"M360 60L324 82L300 130L316 176L296 214L312 262L330 290H360Z\"/><path class=\"mont\" data-etapes=\"1 2 3 4\" d=\"M112 96L134 84L158 102L176 134L168 176L142 190L120 170L104 132Z\"/><path class=\"chemin\" d=\"M222 0C232 60 236 120 240 180S252 280 262 318\"/><text class=\"lieu-nom\" x=\"206\" y=\"20\" text-anchor=\"end\">Vers Médine ↑</text><rect class=\"kaaba\" x=\"258\" y=\"326\" width=\"24\" height=\"24\"/><path class=\"kaaba-bande\" d=\"M258 334h24\"/><text class=\"lieu-nom\" x=\"270\" y=\"368\" text-anchor=\"middle\">La Mecque</text><circle class=\"puits\" cx=\"92\" cy=\"346\" r=\"5\"/><text class=\"lieu-nom\" x=\"92\" y=\"366\" text-anchor=\"middle\">Al-Hudaybiya</text><g data-etapes=\"3 4\"><path class=\"arbre\" d=\"M44 322v-22\"/><circle class=\"arbre-feuilles\" cx=\"44\" cy=\"290\" r=\"15\"/><text class=\"lieu-nom doux\" x=\"44\" y=\"268\" text-anchor=\"middle\">L'arbre</text></g><g data-etapes=\"4\"><path class=\"traite\" d=\"M178 318h52v44h-52z\"/><path class=\"traite-ligne\" d=\"M187 330h34M187 340h34M187 350h22\"/><text class=\"lieu-nom accent\" x=\"204\" y=\"308\" text-anchor=\"middle\">Traité</text></g><g data-etapes=\"5\"><text class=\"lieu-nom accent\" x=\"124\" y=\"60\" text-anchor=\"middle\">Deux ans plus tard</text></g>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "carre",
+   "texte": "environ 100 musulmans"
+  },
+  {
+   "camp": "OPP",
+   "forme": "triangle",
+   "texte": "cavaliers de Quraysh"
+  }
+ ],
+ "unites": [
+  {
+   "id": "musulmans",
+   "camp": "SIRA",
+   "forme": "carre",
+   "nombre": 14,
+   "colonnes": 7,
+   "nom": "Pèlerins",
+   "nomY": -20
+  },
+  {
+   "id": "khalid",
+   "camp": "OPP",
+   "forme": "triangle",
+   "nombre": 2,
+   "colonnes": 2,
+   "nom": "Khâlid",
+   "nomY": 24
+  },
+  {
+   "id": "croissance",
+   "camp": "SIRA",
+   "forme": "carre",
+   "nombre": 100,
+   "colonnes": 10,
+   "nom": "",
+   "nomY": 0
+  }
+ ],
+ "etapes": [
+  {
+   "court": "Le départ",
+   "titre": "Des pèlerins, pas une armée",
+   "places": {
+    "musulmans": [
+     222,
+     62
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le Prophète ﷺ part pour la 'umra, le petit pèlerinage, avec environ mille quatre cents compagnons. Ils emmènent des bêtes à sacrifier et ne viennent pas pour combattre.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân ; Sahih Muslim (1856), d'après Jâbir"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Le détour",
+   "titre": "Éviter le combat",
+   "places": {
+    "musulmans": [
+     92,
+     308
+    ],
+    "khalid": [
+     242,
+     176
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M190 70C60 62 36 180 78 276"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Les cavaliers de Khâlid attendent sur la route. Le Prophète ﷺ fait prendre le chemin de droite. Khâlid ne voit que la poussière et court prévenir Quraysh.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Sa chamelle s'agenouille ensuite et n'avance plus. Il dit que Celui qui a retenu l'éléphant l'a retenue, et qu'il acceptera tout accord qui respecte ce qu'Allah a rendu sacré.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân"
+    }
+   ],
+   "versets": [],
+   "via": {
+    "musulmans": [
+     66,
+     130
+    ]
+   }
+  },
+  {
+   "court": "Le serment",
+   "titre": "Sous l'arbre",
+   "places": {
+    "musulmans": [
+     112,
+     318
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Il est rapporté que 'Uthmân, envoyé à La Mecque, tarda à revenir, et qu'on le crut mort.",
+     "source": "Le Nectar cacheté, « La 'Oumra d'Al-Houdaybiyya »"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Les compagnons prêtent serment au Prophète ﷺ sous l'arbre : ils ne fuiront pas. Allah dit qu'Il est satisfait d'eux.",
+     "source": "Coran (48:18) ; Sahih Muslim (1856), d'après Jâbir"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 48,
+     "debut": 18,
+     "fin": 18,
+     "texte": "Allah est satisfait des croyants."
+    }
+   ]
+  },
+  {
+   "court": "Le traité",
+   "titre": "Un recul, en apparence",
+   "places": {
+    "musulmans": [
+     112,
+     318
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La guerre s'arrête pour dix ans. Les musulmans rentrent sans 'umra et reviendront l'année suivante. Un homme de La Mecque qui rejoint le Prophète ﷺ devra être rendu, même musulman. 'Umar ne comprend pas ces conditions.",
+     "source": "Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sunan Abî Dâwûd (2766), pour les dix ans"
+    }
+   ],
+   "versets": [],
+   "question": "Les conditions semblent injustes. Comment Allah peut-Il appeler cela une victoire ?"
+  },
+  {
+   "court": "La victoire",
+   "titre": "Ce que la paix rend possible",
+   "places": {
+    "musulmans": [
+     92,
+     308
+    ],
+    "croissance": [
+     124,
+     150
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M140 276V244"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Au retour, Allah révèle que c'est une victoire éclatante.",
+     "source": "Coran (48:1) ; Sahih al-Bukhari (4172), d'après Anas"
+    },
+    {
+     "fiabilite": "",
+     "texte": "La paix permet aux gens de se rencontrer et de se parler sans crainte. Ils étaient mille quatre cents à Al-Hudaybiya. Deux ans plus tard, ils sont dix mille à entrer à La Mecque.",
+     "source": "Le Nectar cacheté, « Conséquences du pacte de réconciliation »"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 48,
+     "debut": 1,
+     "fin": 1,
+     "texte": "Une victoire éclatante."
+    },
+    {
+     "sourate": 48,
+     "debut": 27,
+     "fin": 27,
+     "texte": "L'entrée promise à la Mosquée sacrée."
+    }
+   ],
+   "idee": "Route barrée → combat évité → traité difficile → paix → dix mille croyants. Ce qui ressemblait à un recul a ouvert la ville sans grande bataille."
+  }
+ ]
+}
