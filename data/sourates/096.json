@@ -5,38 +5,38 @@
  "ordre": 1,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate Al-'Alaq marque le point de départ de la prophétie et de l'époque mecquoise. Ses cinq premiers versets sont descendus alors que le Prophète ﷺ, âgé de quarante ans, se retirait seul pour méditer dans la grotte de Hira, au mois de Ramadan. L'ange Jibril lui apparut et lui transmit l'ordre de réciter, marquant le début d'une mission qui allait transformer l'histoire. Bouleversé, le Messager d'Allah ﷺ rentra auprès de son épouse Khadija, qui le rassura avant de l'emmener voir son cousin Waraqa ibn Nawfal ; celui-ci confirma qu'il s'agissait de la révélation déjà descendue sur Moussa et l'avertit que son peuple le chasserait. À ce moment précis, il n'y avait encore ni communauté musulmane constituée ni compagnons convertis, hormis la confiance immédiate de son foyer. Quelque temps plus tard, alors que la prédication avait débuté et que l'hostilité des Quraysh s'installait, la suite de la sourate (versets 6 à 19) fut révélée. Ses thèmes principaux s'articulent autour de la création de l'homme à partir d'une adhérence, de la générosité d'Allah qui enseigne la science à l'humanité, de la dénonciation de l'arrogance humaine liée à la richesse, et de la ferme mise en garde contre quiconque empêche le serviteur de prier.",
-  "sources": "Sahih al-Bukhari (3), hadith de 'Aïcha sur le début de la révélation ; Tafsir Ibn Kathir (sourate 96)"
+  "texte": "Al-'Alaq est la première sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle compte 19 versets. Al-Qurtubi rapporte un accord des savants : elle est mecquoise.\n\nSes cinq premiers versets sont les tout premiers du Coran. Le Prophète ﷺ les reçut dans la grotte de Hirâ, près de La Mecque. Il avait quarante ans. Jâbir pensait plutôt au début de la sourate 74, mais Al-Qurtubi juge que l'avis le plus juste est celui de 'Aïcha : la sourate 96 est venue d'abord.\n\nLes versets 6 à 19 sont descendus plus tard, à propos d'Abû Jahl. Ce chef de Quraysh voulait empêcher le Prophète ﷺ de prier près de la Ka'ba. Les deux parties furent ensuite réunies dans la même sourate.\n\nSon nom vient du verset 2, qui rappelle l'origine de l'être humain. Elle commence par un ordre, lire, et se termine par un autre, se prosterner. Entre les deux, elle parle du savoir donné par Allah et de l'homme qui se croit assez riche pour se passer de Lui.",
+  "sources": "Sahih al-Bukhari (3, 3851 et 4953) ; Sahih Muslim (2797) ; Tafsir al-Qurtubi (96:1 et 96:6) ; Tafsir Ibn Kathir (96:1 et 96:6)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 5,
-   "titre": "La première révélation et le don de la science"
+   "titre": "Lis, au nom de ton Seigneur"
   },
   {
    "debut": 6,
    "fin": 8,
-   "titre": "L'ingratitude et l'orgueil de l'homme"
+   "titre": "L'homme qui se croit riche"
   },
   {
    "debut": 9,
    "fin": 14,
-   "titre": "L'opposant qui empêche la prière"
+   "titre": "Celui qui interdit de prier"
   },
   {
    "debut": 15,
    "fin": 19,
-   "titre": "La menace divine et l'ordre de se prosterner"
+   "titre": "La menace, puis la prosternation"
   }
  ],
  "decales": [
   {
    "debut": 6,
    "fin": 19,
-   "contexte": "Ces versets ont été révélés plus tard à La Mecque, lorsque Abu Jahl a cherché à empêcher le Prophète ﷺ de prier près de la Kaaba et l'a menacé.",
+   "contexte": "Ces versets sont descendus plus tard, à La Mecque. Abû Jahl avait menacé le Prophète ﷺ parce qu'il priait près de la Ka'ba.",
    "fiabilite": "AUTH",
-   "source": "Sahih Muslim (2797), rapporté par Abu Hurayra ; Tafsir Ibn Kathir (sourate 96)"
+   "source": "Sahih Muslim (2797), d'après Abû Hurayra ; Sunan at-Tirmidhi (3349), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Tafsir al-Qurtubi (96:6)"
   }
  ],
  "versets": {
@@ -49,9 +49,25 @@
       "LIEU"
      ],
      "fiabilite": "AUTH",
-     "titre": "La grotte de Hira et l'ordre de réciter",
-     "texte": "Avant le début de la prophétie, le Prophète ﷺ aimait s'isoler loin de l'agitation de La Mecque et de l'idolâtrie de son peuple. Il se retirait durant des nuits entières dans la grotte de Hira, située sur le mont An-Nur, emportant avec lui des provisions. Un jour du mois de Ramadan, alors qu'il avait quarante ans, l'ange Jibril lui apparut pour la première fois. L'ange le saisit et le serra fortement en lui ordonnant de lire. Le Prophète ﷺ répondit qu'il ne savait pas lire. Après trois étreintes successives, Jibril lui transmit les cinq premiers versets de cette sourate. Cet événement marque le point de départ officiel de sa mission prophétique. Le Prophète ﷺ rentra ensuite chez lui très effrayé, où son épouse Khadija le rassura avant de l'emmener consulter son cousin Waraqa ibn Nawfal, un vieil homme connaissant les Écritures antérieures, qui confirma qu'il s'agissait bien du même ange envoyé autrefois à Moussa.",
-     "source": "Sahih al-Bukhari (3), hadith de 'Aïcha sur le début de la révélation ; Le Nectar cacheté, chapitre sur la grotte de Hira et les débuts de la révélation ; Tafsir Ibn Kathir."
+     "titre": "La rencontre dans la grotte de Hirâ",
+     "texte": "'Aïcha raconte que le Prophète ﷺ aimait s'isoler. Il passait plusieurs nuits dans la grotte de Hirâ pour adorer Allah. Puis il revenait chez Khadîja chercher des provisions.\n\nUn jour, l'ange vint et lui dit : « Lis ! » Il répondit : « Je ne sais pas lire. » L'ange le serra très fort, puis le relâcha. Cela se répéta trois fois. Alors l'ange récita le début de cette sourate.",
+     "source": "Sahih al-Bukhari (3 et 4953) et Sahih Muslim (160), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mots de Khadîja",
+     "texte": "Le Prophète ﷺ rentra chez lui en tremblant. Il demanda qu'on le couvre, et il dit à Khadîja qu'il avait eu peur pour lui-même.\n\nElle le rassura : jamais Allah ne t'humiliera. Elle donna ses raisons : tu gardes de bons liens avec ta famille, tu aides les pauvres, tu accueilles bien tes invités, tu secours ceux qui sont dans le malheur.",
+     "source": "Sahih al-Bukhari (3 et 4953), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Waraqa reconnaît l'ange",
+     "texte": "Khadîja emmena le Prophète ﷺ chez son cousin Waraqa. C'était un vieil homme devenu aveugle. Il était chrétien et connaissait l'Évangile.\n\nWaraqa écouta, puis il dit : c'est celui qu'Allah a envoyé à Mûsâ. Il ajouta que son peuple le chasserait, car tout homme venu avec un tel message a été combattu. Il promit de l'aider s'il vivait encore ce jour-là, mais il mourut peu après.",
+     "source": "Sahih al-Bukhari (3 et 4953), d'après 'Aïcha"
     }
    ],
    "noms": [
@@ -66,9 +82,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de l'adhérence",
-     "texte": "Ce verset rappelle l'origine modeste de l'être humain, créé à partir de « 'alaq », un terme arabe qui désigne un caillot de sang ou une chose qui s'accroche. Dans les étapes du développement embryonnaire décrites par le Coran et la Sunna, cette phase succède à la goutte de sperme et précède la masse de chair. L'objectif pour le débutant est de comprendre le contraste voulu par Allah : l'homme commence son existence sous une forme minuscule et fragile, accrochée dans le ventre de sa mère, mais son Créateur l'honore ensuite en faisant de lui un être doué d'intelligence et capable d'apprendre. Ce rappel prépare également l'esprit du lecteur à ne pas tomber dans l'orgueil qui sera dénoncé dès le verset 6 de la même sourate.",
-     "source": "Sahih al-Bukhari et Sahih Muslim (hadith d'Ibn Mas'ud sur les étapes de la création) ; Tafsir Ibn Kathir ; Tafsir As-Sa'di."
+     "titre": "Que veut dire « 'alaq » ?",
+     "texte": "Al-Qurtubi explique que la « 'alaqa » est un morceau de sang humide. Elle porte ce nom parce qu'elle s'accroche à ce qu'elle touche. C'est pourquoi la traduction parle d'un « corps accroché ».\n\nC'est une étape de la formation de l'enfant, après la goutte du début. Une autre explication citée par Al-Qurtubi y voit un bienfait : Allah part de cette chose toute petite, et en fait un être humain complet, capable de réfléchir.",
+     "source": "Tafsir al-Qurtubi (96:2) ; Sahih al-Bukhari (3208), d'après Ibn Mas'ûd"
     }
    ],
    "noms": []
@@ -88,9 +104,22 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le calame, instrument de la science",
-     "texte": "Le terme « qalam » (souvent traduit par plume ou calame) désigne l'instrument utilisé pour écrire, qui était à l'époque un roseau taillé trempé dans l'encre. Mentionner cet outil dès la toute première révélation revêt une importance majeure. Dans l'Arabie du VIIe siècle, la société reposait essentiellement sur la tradition orale et très peu de personnes savaient lire ou écrire. En rappelant qu'Il enseigne par la plume, Allah met en avant la préservation du savoir et l'honneur accordé à la science écrite. Pour les savants de l'exégèse, cette écriture est le moyen qui permet de transmettre les connaissances et la révélation à travers les générations sans qu'elles ne se perdent.",
-     "source": "Tafsir At-Tabari ; Tafsir Ibn Kathir ; Tafsir As-Sa'di."
+     "titre": "Le calame, pour garder le savoir",
+     "texte": "Le calame est un instrument pour écrire. Son nom arabe, « qalam », vient d'un verbe qui veut dire couper, car on le taille.\n\nQatâda disait que c'est un grand bienfait d'Allah : sans lui, ni la religion ni la vie ne tiendraient debout. Al-Qurtubi explique que les sciences, l'histoire des anciens et les Livres révélés ont été conservés grâce à l'écriture.",
+     "source": "Tafsir al-Qurtubi (96:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un honneur donné par le savoir",
+     "texte": "Ibn Kathir voit dans ces cinq versets la première miséricorde d'Allah pour Ses serviteurs. Ils rappellent deux choses : l'homme vient de presque rien, et Allah l'a honoré en lui apprenant ce qu'il ne savait pas.\n\nC'est aussi par le savoir qu'Âdam fut distingué des anges. Ce récit se trouve dans la sourate 2 (2:31).",
+     "source": "Tafsir Ibn Kathir (96:1-5) ; Coran (2:31)"
     }
    ],
    "noms": []
@@ -104,9 +133,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'orgueil lié à la richesse et au pouvoir",
-     "texte": "Le début de ce verset marque une rupture nette avec les cinq premiers, qui évoquaient la première révélation dans la grotte de Hira. Ici, le Coran s'adresse à la réalité de La Mecque où les chefs polythéistes, à l'image d'Abu Jahl, rejetaient la vérité par orgueil. Ils se sentaient puissants grâce à leurs biens, leur statut social et leurs nombreux partisans, ce qui les poussait à dépasser les limites (le mot arabe « yatgha » désigne une transgression et une rébellion orgueilleuse). Pour un débutant, ce passage montre le lien direct entre le sentiment d'autosuffisance matérielle et le rejet de Dieu : lorsque l'être humain oublie sa faiblesse originelle, il se croit indépendant de son Créateur et devient injuste envers les autres.",
-     "source": "Sahih Muslim (2797), rapporté par Abu Hurayra ; Tafsir Ibn Kathir (sourate 96) ; Tafsir As-Sa'di."
+     "titre": "De qui parle ce verset ?",
+     "texte": "Al-Qurtubi explique que « l'homme » désigne ici Abû Jahl, un chef de Quraysh. Le verbe traduit par « se montre hautain » veut dire dépasser les limites.\n\nIbn Kathir y voit une leçon plus large : l'être humain peut devenir orgueilleux dès qu'il se sent riche. Le verset 8 lui répond : il retournera vers Allah, qui lui demandera d'où venait son argent et comment il l'a dépensé.",
+     "source": "Tafsir al-Qurtubi (96:6) ; Tafsir Ibn Kathir (96:6-8)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux personnes jamais rassasiées",
+     "texte": "Ibn Mas'ûd parlait de deux personnes qui en veulent toujours plus : celle qui cherche le savoir et celle qui cherche les biens de ce monde. Mais elles ne se valent pas.\n\nLa première plaît de plus en plus à Allah. La seconde s'enfonce dans l'excès. Il récitait alors ce verset. La richesse n'est donc pas une faute : le danger est de croire que l'on n'a plus besoin d'Allah.",
+     "source": "Tafsir Ibn Kathir (96:6-7), d'après Ibn Mas'ûd"
     }
    ],
    "noms": []
@@ -126,9 +163,24 @@
       "LIEU"
      ],
      "fiabilite": "AUTH",
-     "titre": "Abu Jahl empêche le Prophète ﷺ de prier",
-     "texte": "Ce passage vise précisément Abu Jahl ('Amr ibn Hisham), l'un des chefs les plus hostiles des Quraysh à La Mecque. Alors que le Prophète ﷺ accomplissait sa prière dans l'enceinte sacrée près de la Kaaba, Abu Jahl voulut l'en empêcher par orgueil et par provocation. D'après le récit authentique rapporté par Abu Hurayra, Abu Jahl menaça publiquement de piétiner la nuque du Prophète ﷺ s'il le voyait encore se prosterner. Lorsqu'il s'approcha pour exécuter sa menace, il recula brusquement en se protégeant le visage de ses mains, comme pris de panique. Il raconta ensuite qu'un fossé de feu, une terreur et des ailes s'étaient dressés entre lui et le Messager d'Allah ﷺ. Le Prophète ﷺ expliqua alors aux siens que s'il s'était approché davantage, les anges l'auraient démembré. Ce récit montre que le « serviteur » évoqué dans le verset 10 est le Prophète ﷺ lui-même, protégé directement par Allah face aux agressions.",
-     "source": "Sahih Muslim (2797), rapporté par Abu Hurayra ; Tafsir Ibn Kathir (sourate 96) ; Tafsir At-Tabari."
+     "titre": "Abû Jahl recule, les mains devant lui",
+     "texte": "Abû Jahl jura de marcher sur le cou du Prophète ﷺ s'il le voyait prosterné. Il s'approcha de lui pendant sa prière. Soudain, il recula en se protégeant avec ses mains.\n\nOn lui demanda ce qu'il avait. Il répondit qu'il y avait entre eux un fossé de feu, une chose effrayante et des ailes. Le Prophète ﷺ dit que s'il s'était approché, les anges l'auraient mis en pièces.",
+     "source": "Sahih Muslim (2797), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est ce « serviteur » ?",
+     "texte": "C'est le Prophète ﷺ, disent Al-Baghawi et Al-Qurtubi. Le verset ne donne pas son nom. Il ne nomme pas non plus Abû Jahl.\n\nPour As-Sa'di, ces versets sont descendus à propos d'Abû Jahl, mais ils concernent toute personne qui empêche les autres de faire le bien.",
+     "source": "Tafsir al-Baghawi (96:11) ; Tafsir al-Qurtubi (96:9) ; Tafsir As-Sa'di (96:19)"
     }
    ],
    "noms": []
@@ -147,9 +199,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de la saisie par le toupet",
-     "texte": "Le mot arabe « nasiya » désigne le toupet, c'est-à-dire la mèche de cheveux située sur le devant du crâne. Dans le langage arabe de l'époque, saisir quelqu'un par le toupet et le traîner au sol était le comble de l'humiliation publique. Ce verset répond directement à l'arrogance d'Abu Jahl qui se vantait de sa puissance et de sa noblesse à La Mecque. La menace divine est précise : s'il ne cesse pas ses agressions contre le Prophète ﷺ, il sera traîné avec force et déshonoré au Jour du Jugement jusqu'en Enfer. Le verset suivant (96:16) précise que ce toupet est mensonger et pécheur, soulignant que la punition s'abattra exactement sur l'endroit même qui symbolisait son orgueil.",
-     "source": "Tafsir Ibn Kathir (sourate 96) ; Tafsir At-Tabari ; Tafsir As-Sa'di."
+     "titre": "Saisi par le toupet",
+     "texte": "Le toupet, « nâsiya » en arabe, désigne les cheveux du devant de la tête. Al-Qurtubi rapporte que les Arabes saisissaient quelqu'un par là quand ils voulaient l'humilier.\n\nAl-Baghawi comprend : il sera tiré ainsi jusqu'au Feu. Ibn Kathir explique le verbe autrement : cette partie du visage sera noircie le Jour de la résurrection. La menace commence par « s'il ne cesse pas » : Abû Jahl pouvait encore s'arrêter.",
+     "source": "Tafsir al-Qurtubi (96:15) ; Tafsir al-Baghawi (96:15) ; Tafsir Ibn Kathir (96:15)"
     }
    ],
    "noms": []
@@ -163,9 +215,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le défi lancé à l'assemblée de Quraysh",
-     "texte": "Ce verset fait référence à une provocation précise d'Abu Jahl. Lorsqu'il menaçait le Prophète ﷺ, il se vantait d'avoir autour de lui de nombreux partisans et alliés prêts à le soutenir, car il appartenait à un clan influent de La Mecque (les Banu Makhzum). Le terme « nadi » désigne précisément le lieu de réunion où les notables de Quraysh se rassemblaient autour de la Kaaba pour discuter des affaires de la cité. Allah lui lance ici un défi cinglant : qu'il appelle donc son clan et son assemblée à son secours s'il s'en croit capable. C'est une manière de rappeler à tout débutant que les appuis humains, même les plus puissants dans ce monde, n'ont aucune valeur ni aucun pouvoir face à la décision d'Allah.",
-     "source": "Jami' at-Tirmidhi (3349), rapporté par Ibn 'Abbas, authentifié par Al-Albani ; Sahih al-Bukhari (4958) ; Tafsir Ibn Kathir (sourate 96)."
+     "titre": "« Personne n'a plus de partisans que moi »",
+     "texte": "Ibn 'Abbas raconte qu'Abû Jahl vint voir le Prophète ﷺ pendant qu'il priait. Il lui dit : ne t'ai-je pas interdit cela ? Le Prophète ﷺ lui répondit durement. Abû Jahl se vanta alors d'avoir plus de partisans que tout le monde. Ce verset et le suivant descendirent.\n\nLe mot arabe « nâdî » désigne le lieu où les gens se réunissent. Ici, il s'agit des gens eux-mêmes : ses proches et son clan.",
+     "source": "Sunan at-Tirmidhi (3349), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Tafsir al-Qurtubi (96:17)"
     }
    ],
    "noms": []
@@ -178,9 +230,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les gardiens de l'Enfer (Az-Zabaniyya)",
-     "texte": "Face à l'appel imaginaire d'Abu Jahl vers son clan, Allah annonce qu'Il appellera « Az-Zabaniyya ». Ce terme arabe désigne les anges redoutables chargés de l'Enfer et du châtiment des damnés. À l'origine, dans la langue arabe, ce mot s'applique à des gardes violents et inflexibles qui repoussent les gens avec force. Ici, il souligne la disproportion totale entre les hommes faibles dont se vante l'opposant et la puissance invincible des anges obéissants à Allah. Ibn 'Abbas a juré que si Abu Jahl avait réellement appelé son assemblée, les gardiens de l'Enfer l'auraient saisi. Et selon Al-Bukhari, le Prophète ﷺ a dit que s'il avait mis sa menace à exécution, les anges l'auraient saisi sous les yeux de tous.",
-     "source": "Jami' at-Tirmidhi (3349), parole d'Ibn 'Abbas, authentifié par Al-Albani ; Sahih al-Bukhari (4958) ; Tafsir Ibn Kathir (sourate 96) ; Tafsir Al-Baghawi."
+     "titre": "Les anges appelés « Zabâniya »",
+     "texte": "Ce mot vient d'un verbe qui veut dire pousser. Ibn 'Abbas explique que ce sont les anges de l'Enfer : ils y poussent ceux qui doivent y entrer. Az-Zajjâj les décrit comme des anges durs et forts.\n\nIbn 'Abbas jura que si Abû Jahl avait appelé ses partisans, ces anges l'auraient saisi. Le Prophète ﷺ avait dit une chose semblable : si Abû Jahl exécutait sa menace, les anges le saisiraient devant tout le monde.",
+     "source": "Tafsir al-Baghawi (96:18) ; Sunan at-Tirmidhi (3348 et 3349), d'après Ibn 'Abbas, jugés authentiques par Al-Albani ; Sahih al-Bukhari (4958)"
     }
    ],
    "noms": []
@@ -191,9 +243,17 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "La prosternation de récitation et le rapprochement",
-     "texte": "Ce dernier verset clôt la sourate par un ordre clair adressé au Prophète ﷺ : ne pas céder aux menaces d'Abu Jahl, continuer à se prosterner et à se rapprocher d'Allah. C'est un verset de prosternation de récitation (sujud at-tilawa), le premier dans l'ordre de la révélation. Lorsque le lecteur récite ce verset ou l'entend, il est recommandé de se prosterner une fois, à l'image du Prophète ﷺ qui s'est prosterné en récitant cette sourate. Cette conclusion enseigne aussi au débutant une règle spirituelle fondamentale : le moment où le serviteur est le plus proche de son Seigneur est lorsqu'il est prosterné, le front posé contre la terre en toute humilité.",
-     "source": "Sahih Muslim (578), rapporté par Abu Hurayra ; Sahih Muslim (482) sur la proximité durant la prosternation ; Tafsir As-Sa'di."
+     "titre": "Une prosternation quand on lit ce verset",
+     "texte": "Abû Hurayra se prosterna avec le Prophète ﷺ à la lecture de cette sourate, et aussi à celle de la sourate 84. C'est pourquoi le mushaf porte ici le signe de la prosternation (۩).\n\nAl-Qurtubi ajoute que Mâlik la faisait pour lui-même à la fin de cette sourate.",
+     "source": "Sahih Muslim (578), d'après Abû Hurayra ; Tafsir al-Qurtubi (96:19)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le moment où l'on est le plus proche",
+     "texte": "Abû Jahl voulait empêcher la prosternation. Le verset répond : prosterne-toi et rapproche-toi.\n\nLe Prophète ﷺ a dit que le serviteur est le plus proche de son Seigneur quand il est prosterné, et qu'il faut alors beaucoup invoquer. On peut donc profiter de ce moment pour demander à Allah ce dont on a besoin.",
+     "source": "Sahih Muslim (482), d'après Abû Hurayra ; Tafsir Ibn Kathir (96:19)"
     }
    ],
    "noms": []
