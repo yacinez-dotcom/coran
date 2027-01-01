@@ -1,0 +1,325 @@
+{
+ "numero": 60,
+ "nom": "Al-Mumtahana",
+ "sens": "L'Éprouvée",
+ "ordre": 91,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Mumtahana est la quatre-vingt-onzième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Ahzâb. Elle compte 13 versets. Al-Qurtubi dit que tous les savants la classent comme médinoise.\n\nSon nom vient du verset 10. Il demande de vérifier la foi des femmes qui quittent La Mecque pour rejoindre Médine. « Al-Mumtahana » désigne une femme éprouvée. Al-Qurtubi cite son nom : Umm Kulthûm bint 'Uqba. On peut aussi lire « Al-Mumtahina », celle qui éprouve : c'est alors la sourate elle-même.\n\nSes versets parlent de deux moments. Le verset 10 est lié au traité d'Al-Hudaybiya, en l'an 6 de l'Hégire. Le début de la sourate est lié à une lettre envoyée à La Mecque avant sa conquête, en l'an 8. Ces deux événements sont racontés dans la page Sîra du site.\n\nDans le Mushaf, elle vient après la sourate Al-Hashr (59). Al-Âlûsî rapporte un lien entre elles : la sourate 59 parle des hypocrites qui s'alliaient aux ennemis des musulmans, et la sourate 60 demande aux croyants de ne pas leur ressembler.\n\nLa sourate parle d'abord de l'alliance avec un ennemi en guerre, puis de l'exemple d'Ibrâhîm (Abraham) (1 à 6). Elle annonce que des ennemis peuvent devenir des amis, et elle permet d'être bon et juste avec ceux qui ne combattent pas les musulmans (7 à 9).\n\nElle donne ensuite des règles pour les croyantes qui émigrent, et pour leur engagement devant le Prophète ﷺ (10 à 12). Le dernier verset revient au sujet du début (13).",
+  "sources": "Tafsir al-Qurtubi (60:1) ; Tafsir al-Âlûsî (introduction de la sourate 60) ; Tafsir Ibn Kathir (60:1-13) ; Coran (60:1-13)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Une lettre envoyée en secret"
+  },
+  {
+   "debut": 4,
+   "fin": 6,
+   "titre": "L'exemple d'Ibrâhîm"
+  },
+  {
+   "debut": 7,
+   "fin": 9,
+   "titre": "Être bon avec ceux qui ne combattent pas"
+  },
+  {
+   "debut": 10,
+   "fin": 11,
+   "titre": "Les croyantes qui émigrent"
+  },
+  {
+   "debut": 12,
+   "fin": 12,
+   "titre": "L'engagement des croyantes"
+  },
+  {
+   "debut": 13,
+   "fin": 13,
+   "titre": "Le même sujet qu'au début"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une lettre cachée dans des cheveux",
+     "texte": "'Ali raconte que le Prophète ﷺ l'envoya avec d'autres cavaliers à la poursuite d'une voyageuse. Elle cachait une lettre dans ses tresses. Hâtib, un Compagnon, y prévenait des Mecquois d'un projet du Prophète ﷺ.\n\nHâtib s'expliqua : il n'avait pas quitté l'islam. Il voulait que des Mecquois protègent sa famille, restée là-bas. Le Prophète ﷺ dit qu'il avait dit la vérité.\n\n'Umar demanda à le punir de mort. Le Prophète ﷺ refusa et rappela que Hâtib était à Badr. 'Umar se mit alors à pleurer. Ce verset fut révélé au sujet de Hâtib.",
+     "source": "Sahih al-Bukhari (3983, 4274 et 4890) et Sahih Muslim (2494), d'après 'Ali"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quels ennemis parle-t-on ?",
+     "texte": "Le mot « awliyâ' » désigne des alliés que l'on soutient. Ibn Kathir explique que le verset vise ceux qui combattent les croyants. Le verset le dit aussi : ces gens les avaient chassés de chez eux à cause de leur foi.\n\nLa note de la traduction donne un exemple de cette amitié interdite : livrer à l'ennemi des secrets qui mettent les musulmans en danger.\n\nCe verset ne parle donc pas de toute personne d'une autre religion. Le verset 8 le montre. La différence entre l'alliance et la bonté est expliquée à la sourate 3 (3:28).",
+     "source": "Tafsir Ibn Kathir (60:1) ; note de la traduction (60:1) ; Coran (3:28 ; 60:8)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-alim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et sa famille ?",
+     "texte": "Hâtib avait voulu protéger les siens. Ce verset rappelle que la famille ne pourra rien pour nous au Jour de la résurrection. Ibn Kathir explique qu'il ne sert à rien de lui faire plaisir par une chose qui déplaît à Allah.\n\nAimer ses proches n'est pas un reproche. La limite est de faire le mal pour eux.\n\nLes paroles du Prophète ﷺ à sa propre fille, sur ce sujet, se trouvent à la sourate 72 (72:21).",
+     "source": "Tafsir Ibn Kathir (60:3) ; Coran (72:21)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire cette rupture ?",
+     "texte": "Ibrâhîm (Abraham) et les croyants avec lui rejettent les idoles de leur peuple, et ils le disent clairement. Leurs mots sont forts : inimitié et haine. Ibn Kathir explique qu'ils fixent une limite : tant que ce peuple adore d'autres divinités qu'Allah.\n\nCe peuple n'était pas resté en paix avec eux : il avait voulu brûler Ibrâhîm (21:68).\n\nCe verset ne demande pas d'être injuste. Ibrâhîm répondit par la paix à son père qui le menaçait, et cela est expliqué à la sourate 19 (19:47). Le verset 8 demande aussi la justice.",
+     "source": "Tafsir Ibn Kathir (60:4) ; Coran (19:47 ; 21:68 ; 60:8)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un exemple, sauf sur un point",
+     "texte": "Ibrâhîm avait promis à son père de demander pardon pour lui. Le verset dit de ne pas le suivre sur ce point. Ibn Kathir rapporte que des croyants priaient pour le pardon de parents morts en adorant des idoles, et qu'ils citaient Ibrâhîm.\n\nIl explique qu'Ibrâhîm tenait une promesse. Il cessa quand il comprit que son père restait l'ennemi d'Allah. Cela est expliqué à la sourate 14 (14:41).",
+     "source": "Tafsir Ibn Kathir (60:4) ; note de la traduction (60:4) ; Coran (14:41)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une « fitna » pour les autres",
+     "texte": "Le mot « fitna » veut dire ici une épreuve. Pour Ibn 'Abbas, les croyants demandent à Allah de ne pas donner à leurs ennemis un pouvoir sur eux, car leur foi serait mise à l'épreuve.\n\nQatâda ajoute une raison : en gagnant, ces ennemis croiraient qu'ils ont raison. At-Tabari préfère cette explication.\n\nGagner ne prouve donc pas que l'on est dans le vrai.",
+     "source": "Tafsir Ibn Kathir (60:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Hind change d'avis",
+     "texte": "Hind bint 'Utba était l'épouse d'Abû Sufyân, un chef de Quraysh. Devenue musulmane, elle dit au Prophète ﷺ qu'avant, aucune famille ne lui donnait autant envie de la voir humiliée que la sienne. Maintenant, il n'y en avait aucune qu'elle voulait autant voir honorée.\n\nAl-Baghawi explique que ce verset s'est réalisé ainsi : beaucoup de Mecquois devinrent musulmans, et d'anciens ennemis devinrent des frères.",
+     "source": "Sahih al-Bukhari (3825), d'après 'Aïcha ; Tafsir al-Baghawi (60:7)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aimer et détester avec mesure",
+     "texte": "Ibn Kathir cite ici un hadith. Il conseille d'aimer avec mesure, car la personne aimée peut devenir un jour quelqu'un que l'on déteste. Il conseille aussi de détester avec mesure, car cette personne peut devenir un jour quelqu'un que l'on aime.\n\nLe verset garde la même porte ouverte : Allah peut changer les cœurs.",
+     "source": "Sunan At-Tirmidhi (1997), d'après Abû Hurayra, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (60:7)"
+    }
+   ],
+   "noms": [
+    "al-qadir",
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La visite d'une mère",
+     "texte": "Pendant la trêve avec Quraysh, Asmâ', la fille d'Abû Bakr, reçut la visite de sa mère. Celle-ci était polythéiste et espérait un geste de sa fille. Asmâ' ne savait pas si elle pouvait être bonne avec elle. Le Prophète ﷺ lui répondit de garder de bons liens avec sa mère.\n\nSufyân ibn 'Uyayna, qui transmet ce récit, dit que ce verset fut révélé à ce sujet.",
+     "source": "Sahih al-Bukhari (3183 et 5978) et Sahih Muslim (1003), d'après Asmâ' bint Abî Bakr"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pour qui vaut cette règle ?",
+     "texte": "At-Tabari explique que ce verset concerne les gens de toutes les religions, s'ils ne combattent pas les musulmans. Le verset ne fait aucune différence entre eux.\n\nDes savants anciens, comme Qatâda et Ibn Zayd, pensaient que cette règle avait été remplacée par l'ordre de combattre. At-Tabari refuse cet avis, et il s'appuie sur l'histoire d'Asmâ' et de sa mère.\n\nIbn Kathir explique les deux mots du verset : leur faire du bien, et être juste avec eux. La récompense des gens justes est présentée à la sourate 54 (54:55).",
+     "source": "Tafsir at-Tabari (60:8) ; Tafsir Ibn Kathir (60:8) ; Coran (54:55)"
+    }
+   ],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois actes précis",
+     "texte": "Le verset dit « seulement », puis il cite des actes : combattre les croyants à cause de leur religion, les chasser de chez eux, ou aider à les chasser. C'est avec les auteurs de ces actes que l'alliance est interdite.\n\nL'interdiction vient donc de ce qu'ils ont fait, et non de leur origine ou de leur famille.",
+     "source": "Coran (60:9) ; Tafsir Ibn Kathir (60:9)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Umm Kulthûm n'est pas renvoyée",
+     "texte": "Après le traité d'Al-Hudaybiya, le Prophète ﷺ devait rendre à Quraysh ceux qui venaient à lui, même musulmans. Umm Kulthûm bint 'Uqba, une jeune femme, rejoignit le Prophète ﷺ. Sa famille vint la réclamer.\n\nIl ne la rendit pas, car ce verset avait été révélé au sujet des femmes.\n\nLe traité est raconté dans la page Sîra du site.",
+     "source": "Sahih al-Bukhari (2711), d'après Al-Miswar ibn Makhrama et Marwân"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment vérifier la foi d'une personne ?",
+     "texte": "'Aïcha raconte que le Prophète ﷺ récitait à ces femmes les engagements du verset 12. Celle qui les acceptait était reconnue comme croyante.\n\nMujâhid ajoute qu'on leur demandait pourquoi elles étaient venues. Une femme pouvait être partie à cause d'une dispute avec son mari.\n\nPersonne n'était chargé de fouiller les cœurs : le verset dit qu'Allah seul connaît leur foi.",
+     "source": "Sahih al-Bukhari (4891 et 5288), d'après 'Aïcha ; Tafsir Ibn Kathir (60:10)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rendre l'argent, même à l'autre camp",
+     "texte": "Le mari polythéiste avait donné une dot à son épouse. Si elle émigrait, les musulmans devaient lui rendre ce qu'il avait payé. Ibn 'Abbas, Mujâhid, Qatâda et Az-Zuhri l'expliquent ainsi.\n\nLa règle valait dans les deux sens : un musulman pouvait aussi réclamer la dot donnée à une épouse partie chez les Mecquois. Être en conflit avec quelqu'un ne permet pas de garder son argent.",
+     "source": "Tafsir Ibn Kathir (60:10)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des mariages qui prennent fin",
+     "texte": "Au début de l'islam, une croyante pouvait être mariée à un polythéiste. C'était le cas de Zaynab, la fille du Prophète ﷺ, et d'Abû al-'Âs. Ibn Kathir explique que ce verset interdit désormais ces mariages, pour les femmes comme pour les hommes.\n\nL'histoire du collier de Zaynab est racontée à la sourate 8 (8:70). L'exception pour un musulman qui épouse une femme juive ou chrétienne est expliquée à la sourate 5 (5:5).",
+     "source": "Tafsir Ibn Kathir (60:10) ; Coran (5:5 ; 8:70)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'autre camp ne rend rien ?",
+     "texte": "Az-Zuhri raconte que les musulmans rendirent les dots, et que les Mecquois refusèrent de rendre les leurs. Ce verset demande alors aux musulmans de payer eux-mêmes le mari qui avait tout perdu.\n\nL'argent venait des dots qu'ils devaient aux Mecquois, ou du butin, selon les explications.\n\nLe groupe aidait donc celui qui subissait une injustice.",
+     "source": "Tafsir Ibn Kathir (60:11) ; note de la traduction (60:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dans la mesure du possible",
+     "texte": "Umayma bint Ruqayqa vint s'engager avec d'autres femmes. Le Prophète ﷺ ajouta : dans la mesure de ce que vous pouvez. Elles dirent qu'Allah et Son Messager étaient plus tendres avec elles qu'elles-mêmes.\n\n'Aïcha précise que cet engagement se faisait par la parole. La main du Prophète ﷺ ne toucha jamais celle d'une femme à cette occasion.",
+     "source": "Sunan At-Tirmidhi (1597), d'après Umayma bint Ruqayqa, jugé authentique par Al-Albani ; Sahih al-Bukhari (4891), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les hommes aussi",
+     "texte": "Ces engagements ne visent pas un défaut des femmes. 'Ubâda ibn as-Sâmit raconte que le Prophète ﷺ demanda la même chose à des hommes : ne rien associer à Allah, ne pas voler, ne pas avoir de relations interdites, ne pas tuer ses enfants.\n\nIl ajouta que, si Allah cache la faute d'une personne, son sort dépend de Lui : Il pardonne s'Il le veut, ou Il punit.",
+     "source": "Sahih al-Bukhari (18 et 4894), d'après 'Ubâda ibn as-Sâmit"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Entre leurs mains et leurs pieds »",
+     "texte": "Mot à mot, le verset parle d'un mensonge inventé « entre leurs mains et leurs pieds ». Ibn 'Abbas explique cette expression : faire croire à un mari qu'un enfant est de lui, alors que ce n'est pas vrai. La traduction retient ce sens.\n\nL'interdiction de tuer ses enfants répond à une coutume d'avant l'islam, expliquée à la sourate 17 (17:31).",
+     "source": "Tafsir Ibn Kathir (60:12) ; Coran (17:31)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Obéir dans ce qui est bien",
+     "texte": "Le mot « ma'rûf » désigne ce qui est reconnu comme bien. Maymûn ibn Mihrân remarque qu'Allah emploie cette condition même pour obéir à Son Prophète ﷺ. On n'obéit donc à personne pour faire le mal. Ce point est expliqué à la sourate 4 (4:59).\n\nUne femme qui prit cet engagement donne un exemple : ne pas se griffer le visage ni déchirer ses vêtements lors d'un deuil. Pleurer reste permis. Le Prophète ﷺ pleura quand son fils Ibrâhîm mourut.",
+     "source": "Tafsir Ibn Kathir (60:12) ; Sunan Abû Dâwûd (3131), jugé authentique par Al-Albani ; Sahih al-Bukhari (1303), d'après Anas ; Coran (4:59)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces gens ?",
+     "texte": "Ibn Kathir remarque que la sourate finit comme elle a commencé : en interdisant une alliance. At-Tabari pense ici à des juifs qui savaient que Muhammad était prophète et refusaient de le suivre. Ibn Kathir parle de tous ceux qui refusent la foi et qui ont attiré la colère d'Allah.\n\nLe reproche porte sur ce refus, et non sur une origine. Ce verset n'annule pas le verset 8, qui permet la bonté et la justice. La colère citée ici est aussi expliquée à la sourate 1 (1:7).",
+     "source": "Tafsir Ibn Kathir (60:13) ; Tafsir at-Tabari (60:13) ; Coran (1:7 ; 60:8)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase, deux lectures",
+     "texte": "La fin du verset se comprend de deux façons. Pour Al-Hasan et Qatâda, ceux qui refusent la foi n'espèrent plus revoir leurs morts, car ils ne croient pas à la résurrection. C'est le choix de la traduction.\n\nPour Mujâhid et Ibn Zayd, il s'agit des morts eux-mêmes. Dans leur tombe, ceux qui avaient refusé la foi n'espèrent plus aucun bien. At-Tabari préfère ce sens, et la note de la traduction le cite aussi.",
+     "source": "Tafsir Ibn Kathir (60:13) ; Tafsir at-Tabari (60:13) ; note de la traduction (60:13)"
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  }
+ }
+}
