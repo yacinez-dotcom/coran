@@ -37,6 +37,7 @@ Site.module('verset', {
           ${ar}
           ${fr}
           ${noms ? `<div class="noms">${noms}</div>` : ''}
+          ${ctx.schema ? `<details class="schema-v"><summary><span>${e(ctx.schema.titre)}</span></summary>${Site.rendre('plan', ctx.schema.id)}</details>` : ''}
           ${Site.rendre('tafsir', ctx)}
         </article>`;
     });

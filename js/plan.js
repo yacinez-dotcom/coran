@@ -1,5 +1,5 @@
 /* Plans de bataille et cartes : un schéma SVG en plusieurs étapes, affiché dans une fiche des pages Sîra et Prophètes.
-   Données : data/plans/sira.json et data/plans/prophetes.json, { id: schéma } (fond compris), fabriquées par outils/faire_plans.py.
+   Données : data/plans/sira.json, prophetes.json et sourate.json, { id: schéma } (fond compris), fabriquées par outils/faire_plans.py.
    Une fiche demande son plan avec la ligne « plan: <id> ». Les couleurs viennent de variables.css. */
 Site.module('plan', {
   init() {

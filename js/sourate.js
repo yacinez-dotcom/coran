@@ -1,6 +1,7 @@
 /* Page d'une sourate : en-tête, introduction historique, passages et versets.
    Données : data/sourates.json (liste), data/sourates/NNN.json (contenu explicatif),
-   data/textes/NNN.json (texte arabe, traduction, tafsir court ; facultatif). */
+   data/textes/NNN.json (texte arabe, traduction, tafsir court ; facultatif),
+   data/plans/sourate.json (schémas animés placés sous un verset ; facultatif). */
 Site.module('sourate', {
   init() {
     const e = Site.esc;
@@ -12,10 +13,11 @@ Site.module('sourate', {
       app.innerHTML = '<div class="chargement">Chargement de la sourate…</div>';
 
       const dispo = (await Site.donnees('data/disponibles.json')) || {};
-      let [liste, contenu, textes] = await Promise.all([
+      let [liste, contenu, textes, schemas] = await Promise.all([
         Site.donnees('data/sourates.json'),
         (dispo.sourates || []).includes(r.numero) ? Site.donnees(`data/sourates/${nnn(r.numero)}.json`) : null,
         (dispo.textes || []).includes(r.numero) ? Site.donnees(`data/textes/${nnn(r.numero)}.json`) : null,
+        Site.donnees('data/plans/sourate.json'),
       ]);
       const meta = liste?.sourates.find(s => s.numero === r.numero);
       if (!meta) {
@@ -57,6 +59,7 @@ Site.module('sourate', {
         texte: textes?.versets?.[v] || null,
         enrichi: contenu.versets?.[v] || null,
         decale: decalePour(v),
+        schema: Object.values(schemas || {}).find(x => x.verset === `${meta.numero}:${v}`) || null,
       });
 
       const passages = contenu.passages?.length
