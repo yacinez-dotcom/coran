@@ -1,0 +1,524 @@
+{
+ "numero": 30,
+ "nom": "Ar-Rûm",
+ "sens": "Les Romains",
+ "ordre": 84,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Ar-Rûm est la quatre-vingt-quatrième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Inshiqâq. Elle compte 60 versets. Ibn Kathir la classe comme mecquoise. Al-Marâghî aussi, mais il met à part le verset 18.\n\nSon nom veut dire « Les Romains ». Il désigne ici les Byzantins, c'est-à-dire l'empire romain d'Orient, cité au verset 2. La sourate commence par trois lettres : « Alif, Lâm, Mîm ». Elles sont présentées à la sourate 31 (31:1).\n\nÀ cette époque, les Perses venaient de battre les Byzantins et de prendre la Syrie. Ibn 'Abbas raconte que les polythéistes de La Mecque préféraient les Perses, qui n'avaient pas de Livre, comme eux. Les musulmans préféraient les Byzantins, qui étaient chrétiens et avaient un Livre. Ce hadith est rapporté par At-Tirmidhi.\n\nLa sourate annonce que les Byzantins gagneront à leur tour, quelques années plus tard (30:3-4). Cela arriva.\n\nDans le Mushaf, elle vient après la sourate Al-'Ankabût (29). Al-Marâghî explique un de leurs liens : la sourate 29 invite à regarder comment la création a commencé, et la sourate 30 en donne des exemples détaillés.\n\nLa sourate parle d'abord de la défaite des Byzantins et de leur victoire à venir (1 à 7). Elle rappelle le sort des peuples d'avant et le retour à Allah (8 à 19). Elle montre des signes dans la création, comme le couple, les langues et le sommeil (20 à 27).\n\nElle appelle à croire en un seul Dieu et parle de la « fitra », la nature saine de l'homme (28 à 32). Elle montre ensuite l'homme dans la joie et dans la difficulté, et invite à donner aux proches et aux pauvres (33 à 40).\n\nLa suite parle des conséquences des actes, des vents et de la pluie (41 à 51). La fin rappelle les étapes de la vie et la résurrection, et appelle à la patience (52 à 60).",
+  "sources": "Tafsir Ibn Kathir (30:1-4) ; Tafsir al-Marâghî (introduction de la sourate 30) ; Jami' at-Tirmidhi (3193), d'après Ibn 'Abbas ; Coran (30:1-60 ; 31:1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "Les Byzantins vaincus, puis vainqueurs"
+  },
+  {
+   "debut": 8,
+   "fin": 10,
+   "titre": "Regarder le sort des peuples d'avant"
+  },
+  {
+   "debut": 11,
+   "fin": 16,
+   "titre": "Le Jour où les gens seront séparés"
+  },
+  {
+   "debut": 17,
+   "fin": 19,
+   "titre": "Glorifier Allah matin et soir"
+  },
+  {
+   "debut": 20,
+   "fin": 27,
+   "titre": "Des signes autour de nous et en nous"
+  },
+  {
+   "debut": 28,
+   "fin": 32,
+   "titre": "La nature saine de l'homme"
+  },
+  {
+   "debut": 33,
+   "fin": 37,
+   "titre": "Dans la joie et dans la difficulté"
+  },
+  {
+   "debut": 38,
+   "fin": 40,
+   "titre": "Donner sans rien attendre"
+  },
+  {
+   "debut": 41,
+   "fin": 45,
+   "titre": "Les conséquences des actes"
+  },
+  {
+   "debut": 46,
+   "fin": 51,
+   "titre": "Les vents et la pluie"
+  },
+  {
+   "debut": 52,
+   "fin": 57,
+   "titre": "De la faiblesse à la force, puis à la vieillesse"
+  },
+  {
+   "debut": 58,
+   "fin": 60,
+   "titre": "Un appel à la patience"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 17,
+   "fin": 18,
+   "contexte": "Il est rapporté qu'un verset de ce passage fut révélé à Médine : Al-Marâghî met à part le verset 18, et un autre avis parle du verset 17. Mais Al-Qurtubi dit que toute la sourate est mecquoise, sans désaccord.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 30) ; Tafsir al-Qurtubi (30:1)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le pari d'Abû Bakr",
+     "texte": "Ibn 'Abbas raconte que les polythéistes de La Mecque espéraient la victoire des Perses. Les musulmans espéraient celle des Byzantins. Abû Bakr en parla au Prophète ﷺ, qui lui dit que les Byzantins gagneraient.\n\nLes polythéistes proposèrent alors à Abû Bakr de fixer un délai, avec un gain pour celui qui aurait raison. Il fixa cinq ans, mais rien n'arriva dans ce délai. Le Prophète ﷺ lui dit qu'il aurait dû choisir une durée proche de dix ans. Les Byzantins gagnèrent ensuite.\n\nAl-Marâghî précise que ce pari eut lieu avant l'interdiction des jeux d'argent.",
+     "source": "Jami' at-Tirmidhi (3193), d'après Ibn 'Abbas ; Tafsir al-Marâghî (30:1-7)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Combien d'années, et quel jour ?",
+     "texte": "Le mot « bid' » désigne un petit nombre, entre trois et dix selon la note de la traduction.\n\nLes savants ne donnent pas tous la même date pour la victoire byzantine. Pour Ibn 'Abbas, As-Suddî et d'autres, elle eut lieu au moment de la bataille de Badr. Pour 'Ikrima, Az-Zuhrî et Qatâda, c'était l'année d'Al-Hudaybiya.\n\nIbn Kathir trouve ce désaccord secondaire. L'important est la joie des croyants : les Byzantins étaient des gens du Livre, et donc plus proches d'eux.",
+     "source": "Tafsir Ibn Kathir (30:4) ; note de la traduction (30:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "ar-rahim"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Savants dans une chose, distraits dans une autre",
+     "texte": "Ibn 'Abbas explique que ce verset parle de ceux qui refusent de croire. Ils savent bâtir et faire prospérer ce monde, mais ils ignorent la religion.\n\nAl-Hasan al-Basrî donne un exemple : un homme peut deviner le poids d'une pièce d'argent en la posant sur son ongle, sans savoir bien prier.\n\nLe verset ne critique pas le savoir lui-même. Il parle de l'oubli de l'au-delà.",
+     "source": "Tafsir Ibn Kathir (30:7) ; Coran (30:7)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une puissance qui n'a pas protégé",
+     "texte": "Le Résumé de l'Exégèse explique que ces peuples connaissaient bien l'agriculture et la construction. Ils avaient bâti plus que les Mecquois.\n\nLes traces qu'ils ont laissées sont présentées à la sourate 40 (40:21). La sourate 34 dit que les Mecquois n'avaient même pas le dixième de ce que ces peuples avaient reçu (34:45).",
+     "source": "Résumé de l'Exégèse (30:9) ; Coran (34:45 ; 40:21)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux façons de lire la phrase",
+     "texte": "Le mot « as-sû'â » veut dire « le pire ». Ibn Kathir donne deux lectures de ce verset.\n\nSelon la première, la fin de ces gens fut la pire, parce qu'ils avaient refusé les signes d'Allah. C'est l'avis d'Ibn 'Abbas et de Qatâda, et Ibn Kathir le trouve plus clair.\n\nSelon la seconde, ces gens ont fait le pire, et cela les a menés à refuser les signes d'Allah.",
+     "source": "Tafsir Ibn Kathir (30:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le verbe « yublis »",
+     "texte": "Ce verbe a deux explications. Pour Ibn 'Abbas, il veut dire « perdre espoir ». Pour Mujâhid, ces gens seront démasqués ; dans une autre version de son explication, ils seront tristes.\n\nLe verset parle de ceux qui ont refusé de croire jusqu'à la fin. La sourate 40 explique jusqu'à quand le repentir est accepté (40:85).",
+     "source": "Tafsir Ibn Kathir (30:12) ; Coran (40:85)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette joie ?",
+     "texte": "Le verbe « yuhbarûn » parle d'une grande joie.\n\nPour Mujâhid et Qatâda, ces croyants vivront dans le bonheur. Pour Yahyâ ibn Abî Kathîr, ils entendront de beaux chants au Paradis. Ibn Kathir explique que le mot est large et qu'il réunit tous ces sens.",
+     "source": "Tafsir Ibn Kathir (30:15)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les cinq prières en deux versets",
+     "texte": "La note de la traduction rapporte que beaucoup d'exégètes voient les cinq prières dans les versets 17 et 18.\n\nLe soir désigne les prières du coucher du soleil et de la nuit. Le matin désigne celle de l'aube. La fin de la journée désigne celle de l'après-midi, et le milieu du jour celle de midi.\n\nD'autres versets citent les moments de la prière. Ils sont expliqués aux sourates 11 (11:114) et 17 (17:78).",
+     "source": "note de la traduction (30:18) ; Résumé de l'Exégèse (30:17-18) ; Coran (11:114 ; 17:78)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La graine, l'œuf et la terre",
+     "texte": "Ibn Kathir donne des exemples : la plante sort de la graine, et la graine sort de la plante. Le poussin sort de l'œuf, et l'œuf sort de la poule.\n\nIl explique que la terre qui revit avec la pluie montre comment les morts revivront.\n\nL'image de la graine est aussi expliquée à la sourate 6 (6:95).",
+     "source": "Tafsir Ibn Kathir (30:19) ; Coran (6:95)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'affection et la miséricorde",
+     "texte": "Le verset emploie deux mots. « Mawadda » veut dire l'affection. « Rahma » veut dire la miséricorde, la tendresse.\n\nIbn Kathir explique ce qui unit un couple : l'amour, la compassion, l'attention envers les enfants et la bonne entente. Il remarque aussi que les époux sont de la même espèce. C'est ce qui rend ce calme et cette entente possibles.\n\nLe mot « azwâj » est expliqué à la sourate 78 (78:8).",
+     "source": "Tafsir Ibn Kathir (30:21) ; Coran (78:8)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des langues et des visages",
+     "texte": "Ibn Kathir cite des langues de son époque : celles des Arabes, des Turcs, des Berbères, des Éthiopiens, des Indiens, des Persans, des Arméniens et des Kurdes.\n\nIl remarque que personne ne ressemble exactement à une autre personne, depuis Âdam (Adam). Il y a toujours une différence dans l'allure, les traits ou la façon de parler.\n\nLe verset présente cette diversité comme un signe d'Allah.",
+     "source": "Tafsir Ibn Kathir (30:22) ; Coran (30:22)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un éclair, deux sentiments",
+     "texte": "Le Résumé de l'Exégèse explique les deux sentiments cités par le verset. On craint la foudre, et on espère la pluie. Cette pluie fait revivre une terre sèche.\n\nL'image de la terre qui semble morte est expliquée à la sourate 41 (41:39). Le sommeil, cité au verset 23, est présenté à la sourate 78 (78:9).",
+     "source": "Résumé de l'Exégèse (30:24) ; Coran (41:39 ; 78:9)"
+    }
+   ],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Plus facile pour Allah ?",
+     "texte": "Le mot « ahwan » veut dire « plus facile ». Pour Mujâhid et 'Ikrima, recommencer est plus facile que commencer. D'autres, comme Ar-Rabî' ibn Khuthaym, expliquent que les deux sont aussi faciles pour Allah. At-Tabari préfère cet avis.\n\nLe Résumé de l'Exégèse va dans ce sens : Allah dit « Sois », et la chose est. Le verset parle donc selon la logique des hommes, pour qui refaire est plus simple.\n\nUn hadith où Allah parle de ceux qui nient la résurrection est présenté à la sourate 112 (112:3).",
+     "source": "Tafsir Ibn Kathir (30:27) ; Résumé de l'Exégèse (30:27) ; Coran (112:3)"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un exemple tiré de leur propre vie",
+     "texte": "L'esclavage existait dans la société de La Mecque. Ibn Kathir explique le raisonnement du verset : les polythéistes n'acceptaient pas que leurs esclaves soient leurs associés, à égalité, dans leurs biens.\n\nPourquoi donnaient-ils alors à Allah des associés, pris parmi Ses créatures ? Ils attribuaient à Allah ce qu'ils refusaient pour eux-mêmes.\n\nUne question semblable est expliquée à la sourate 16 (16:71).",
+     "source": "Tafsir Ibn Kathir (30:28) ; Coran (16:71)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que la « fitra » ?",
+     "texte": "La « fitra » est la nature avec laquelle Allah a créé les êtres humains. Ibn Kathir explique qu'elle porte l'homme à reconnaître Allah comme seul Dieu. Le Prophète ﷺ a dit que tout enfant naît selon la fitra.\n\nLa suite du verset, « pas de changement à la création d'Allah », a plusieurs explications. Pour Ibn 'Abbas, Mujâhid et Qatâda, le mot « création » désigne ici la religion d'Allah. D'autres y voient un ordre : n'éloignez pas les gens de leur nature saine.\n\nLe mot « hanîf », employé dans ce verset, est expliqué à la sourate 6 (6:161). L'engagement pris par les fils d'Âdam (Adam) est présenté à la sourate 7 (7:172).",
+     "source": "Tafsir Ibn Kathir (30:30) ; Sahih al-Bukhari (4775) et Sahih Muslim (2658), d'après Abû Hurayra ; Coran (6:161 ; 7:172)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Seuls avec Allah dans le malheur",
+     "texte": "Le Résumé de l'Exégèse explique que ces polythéistes invoquaient Allah seul quand ils étaient malades, pauvres ou touchés par la famine. Une fois le malheur passé, certains revenaient à leurs idoles.\n\nLa même attitude est décrite à la sourate 31, après une tempête en mer (31:32), et à la sourate 41 (41:51).",
+     "source": "Résumé de l'Exégèse (30:33) ; Coran (31:32 ; 41:51)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas perdre espoir",
+     "texte": "Ibn Kathir explique que le verset décrit une tendance des hommes : se vanter quand tout va bien, et croire que le bien ne reviendra plus quand tout va mal. Il précise que tous ne sont pas ainsi : ceux qui sont patients et font le bien sont mis à part (11:11).\n\nIl cite un hadith où le Prophète ﷺ s'émerveille de la situation du croyant. S'il vit un bonheur, il remercie. S'il vit un malheur, il est patient. Les deux sont un bien pour lui.\n\nUne épreuve n'est pas toujours une punition : la sourate 11 présente un hadith qui console (11:11).",
+     "source": "Tafsir Ibn Kathir (30:36) ; Sahih Muslim (2999), d'après Suhayb ; Coran (11:11)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [],
+   "noms": [
+    "ar-razzaq",
+    "al-basit",
+    "al-qabid"
+   ]
+  },
+  "38": {
+   "interet": [],
+   "noms": [
+    "al-wajh"
+   ]
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un cadeau pour recevoir plus",
+     "texte": "Le mot « ribâ » veut dire « augmentation ». Il désigne souvent l'usure, c'est-à-dire un prêt que l'on doit rendre avec un surplus. Ici, beaucoup de savants, dont Ibn 'Abbas, Mujâhid et Qatâda, l'expliquent autrement : un cadeau fait pour recevoir plus en retour.\n\nAd-Dahhâk précise que ce cadeau est permis, mais qu'il n'apporte pas de récompense auprès d'Allah. La traduction choisit le sens de l'usure, et sa note donne l'autre sens.\n\nLe Prophète ﷺ a dit qu'Allah accepte l'aumône qui vient d'un gain honnête, même de la valeur d'une datte, et qu'Il la fait grandir.\n\nNe pas donner pour recevoir plus est aussi expliqué à la sourate 74 (74:6).",
+     "source": "Tafsir Ibn Kathir (30:39) ; note de la traduction (30:39) ; Sahih al-Bukhari (1410), d'après Abû Hurayra ; Coran (74:6)"
+    }
+   ],
+   "noms": [
+    "al-wajh"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "al-khaliq",
+    "ar-razzaq",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sur la terre et dans la mer ?",
+     "texte": "Le verset cite « al-barr » et « al-bahr ». Pour des savants, ces mots gardent leur sens habituel : la terre et la mer. Pour Ibn 'Abbas, 'Ikrima et Ad-Dahhâk, le premier désigne les déserts, et le second les villes et les villages. Ibn Kathir préfère cet avis.\n\nLe mot « fasâd » veut dire le désordre ou la perte. Ibn Kathir parle des récoltes et des fruits qui diminuent. La fin du verset donne le but : que les gens reviennent vers Allah.\n\nLe verset dit aussi qu'ils ne goûtent qu'une partie des conséquences. La sourate 42 explique qu'Allah pardonne beaucoup (42:30). On ne peut donc pas dire d'une personne éprouvée qu'elle est punie.",
+     "source": "Tafsir Ibn Kathir (30:41) ; Coran (30:41 ; 42:30)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un vent qui annonce une bonne nouvelle",
+     "texte": "Ibn Kathir explique que ces vents annoncent la pluie, qui fait vivre les hommes et la terre.\n\nLe vent pousse aussi les bateaux. Grâce à eux, les gens voyagent et font du commerce. Le verset se termine par la reconnaissance envers Allah.\n\nDes vents qui fécondent les arbres sont présentés à la sourate 15 (15:22).",
+     "source": "Tafsir Ibn Kathir (30:46) ; Coran (15:22)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une parole qui console",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Beaucoup de gens le rejetaient, mais les messagers d'avant avaient connu la même épreuve.\n\nLe verset dit qu'aider les croyants est un devoir qu'Allah S'est donné. Ibn Kathir précise qu'Il l'a fait par générosité : personne ne le Lui impose.\n\nDes prophètes ont pourtant été tués : cette question est expliquée à la sourate 40 (40:51).",
+     "source": "Tafsir Ibn Kathir (30:47) ; Coran (40:51)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des nuages en morceaux",
+     "texte": "Le mot « kisaf » décrit les nuages. Pour Mujâhid et Qatâda, il veut dire « des morceaux ». Pour Ad-Dahhâk, les nuages sont entassés les uns sur les autres. Le mot « wadq » désigne la pluie, que l'on voit sortir des nuages.\n\nAu verset 50, la terre qui revit annonce la résurrection des morts. Cette image est expliquée à la sourate 50 (50:11).",
+     "source": "Tafsir Ibn Kathir (30:48 ; 30:50) ; Coran (50:11)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata",
+    "al-qadir"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les morts entendent-ils ?",
+     "texte": "Dans ce verset, les morts sont une image : ils représentent ceux qui refusent d'écouter. Cette image est expliquée à la sourate 35 (35:22).\n\nLes compagnons ont aussi parlé des morts eux-mêmes. Après la bataille de Badr, le Prophète ﷺ s'adressa à des chefs de Quraysh tués au combat. Ibn 'Umar raconte qu'ils l'entendaient. 'Aïcha cita ce verset et comprit autrement : ces hommes savaient maintenant que le Prophète ﷺ avait dit vrai.\n\nIbn Kathir trouve le récit d'Ibn 'Umar plus solide. Qatâda explique qu'Allah leur rendit la vie pour qu'ils entendent.\n\nCe récit est présenté à la sourate 7 (7:44).",
+     "source": "Tafsir Ibn Kathir (30:52-53) ; Coran (7:44 ; 35:22)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux faiblesses, une force au milieu",
+     "texte": "Ibn Kathir décrit ces étapes : l'enfant naît faible, il grandit, puis il devient fort. Ensuite, les forces diminuent et les cheveux blanchissent.\n\nLa force n'est donc qu'un moment de la vie, entre deux périodes où l'on a besoin des autres.\n\nLa grande vieillesse est présentée à la sourate 16 (16:70). La récompense du croyant âgé est expliquée à la sourate 95 (95:6).",
+     "source": "Tafsir Ibn Kathir (30:54) ; Coran (16:70 ; 95:6)"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "al-alim",
+    "al-qadir"
+   ]
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi jurent-ils ?",
+     "texte": "Ibn Kathir explique le but de ce serment : ils veulent faire croire qu'ils ont manqué de temps, pour s'excuser.\n\nLe Résumé de l'Exégèse pense au temps passé dans la tombe, et la traduction au temps passé sur terre. Au verset 56, ceux qui ont reçu la science et la foi leur répondent.\n\nUne vie qui paraîtra courte est aussi expliquée à la sourate 10 (10:45).",
+     "source": "Tafsir Ibn Kathir (30:55-56) ; Résumé de l'Exégèse (30:55) ; Coran (10:45)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse au début, une promesse à la fin",
+     "texte": "Au verset 6, la sourate parle d'une promesse d'Allah : la victoire des Byzantins. Au dernier verset, elle rappelle que la promesse d'Allah est vraie.\n\nLe Résumé de l'Exégèse explique qu'il s'agit de la promesse d'aider le Prophète ﷺ. En attendant, il doit rester patient face à ceux qui le rejettent.\n\nIbn Kathir cite un hadith sur cette sourate, dont il juge la chaîne bonne. Le Prophète ﷺ la récita pendant la prière de l'aube et il eut une hésitation. Il demanda ensuite aux fidèles de bien faire leurs ablutions avant de venir prier.",
+     "source": "Résumé de l'Exégèse (30:60) ; Musnad Ahmad, cité par Ibn Kathir (30:60) ; Coran (30:6 ; 30:60)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
