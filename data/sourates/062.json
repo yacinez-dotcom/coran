@@ -1,0 +1,299 @@
+{
+ "numero": 62,
+ "nom": "Al-Jumu'a",
+ "sens": "Le Vendredi",
+ "ordre": 110,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Jumu'a est la cent dixième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate As-Saff. Elle compte 11 versets. Al-Qurtubi la dit médinoise selon tous. Al-Âlûsî cite un avis différent, celui d'Ibn Yasâr, et juge le premier correct.\n\nSon nom vient du verset 9, qui appelle à la prière du vendredi. Ce mot vient d'une racine qui veut dire réunir.\n\nLe Prophète ﷺ récitait cette sourate pendant la prière du vendredi, avec la sourate Al-Munâfiqûn.\n\nElle commence par un bienfait : l'envoi d'un messager à un peuple sans Livre, puis à tous les autres (1 à 4). Elle avertit ensuite ceux qui reçoivent un Livre sans l'appliquer (5 à 8). Elle finit par le vendredi : s'arrêter pour prier, puis reprendre son travail (9 à 11).",
+  "sources": "Tafsir al-Qurtubi (62:1) ; Tafsir al-Âlûsî (62:1) ; Tafsir Ibn Kathir (62:1-11) ; Sahih Muslim (877) ; Coran (62:1-11)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Un messager pour tous"
+  },
+  {
+   "debut": 5,
+   "fin": 8,
+   "titre": "Porter un Livre sans l'appliquer"
+  },
+  {
+   "debut": 9,
+   "fin": 11,
+   "titre": "S'arrêter le vendredi"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une sourate récitée le vendredi",
+     "texte": "Abû Hurayra dirigea un jour la prière du vendredi à Médine. Il récita cette sourate, puis Al-Munâfiqûn. On lui dit que 'Ali récitait les mêmes. Il répondit qu'il avait entendu le Prophète ﷺ les réciter le vendredi.",
+     "source": "Sahih Muslim (877), d'après Abû Hurayra"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire Al-Quddûs ?",
+     "texte": "Ibn Kathir l'explique : Celui qui n'a aucun défaut, et dont les qualités sont parfaites. La traduction dit « le Saint ».\n\nLa glorification de toutes les créatures est expliquée à la sourate 17 (17:44).",
+     "source": "Tafsir Ibn Kathir (62:1) ; Coran (17:44)"
+    }
+   ],
+   "noms": [
+    "al-malik",
+    "al-quddus",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Seulement pour les Arabes ?",
+     "texte": "Le mot « ummiyyûn » désigne ici les Arabes. Ibn 'Abbas précise : tous, même ceux qui savaient écrire, car ils n'avaient pas reçu de Livre. Le sens de ce mot est expliqué à la sourate 2 (2:78).\n\nIbn Kathir ajoute que ce verset n'exclut personne. Le Coran dit ailleurs que le Prophète ﷺ est envoyé à tous les hommes (7:158).",
+     "source": "Tafsir al-Qurtubi (62:2) ; Tafsir Ibn Kathir (62:2) ; Coran (2:78 ; 7:158)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une vieille prière d'Ibrâhîm",
+     "texte": "Ibn Kathir voit dans ce verset la réponse à une demande d'Ibrâhîm (Abraham). Il avait prié pour les gens de La Mecque : qu'Allah leur envoie un messager venu d'eux, qui récite, enseigne et purifie.\n\nCette demande est expliquée à la sourate 2 (2:129).",
+     "source": "Tafsir Ibn Kathir (62:2) ; Coran (2:129)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont « les autres » ?",
+     "texte": "Abû Hurayra était assis avec le Prophète ﷺ quand cette sourate fut révélée. On demanda qui étaient ces autres hommes. Il ne répondit qu'après la troisième question. Il posa la main sur Salmân, un Compagnon venu de Perse, et dit : « Si la foi était près des Pléiades, des hommes parmi ceux-ci l'atteindraient. »\n\nLes Pléiades sont un groupe d'étoiles. L'islam n'est donc pas la religion d'un seul peuple.",
+     "source": "Sahih al-Bukhari (4897), d'après Abû Hurayra"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset parle-t-il aussi de nous ?",
+     "texte": "Oui, d'après plusieurs savants. Mujâhid y voit tous les non-Arabes qui ont cru au Prophète ﷺ. Ibn Zayd va plus loin : toute personne entrée dans l'islam après lui, jusqu'au Jour de la résurrection.\n\nAl-Baghawi remarque que le verset dit « d'autres parmi eux ». Ceux qui deviennent musulmans font donc partie de la même communauté, sans être des invités.",
+     "source": "Tafsir Ibn Kathir (62:3) ; Tafsir al-Baghawi (62:3)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette faveur ?",
+     "texte": "Pour Ibn Kathir, c'est la mission donnée au Prophète ﷺ, et sa venue pour cette communauté. Pour Al-Baghawi, c'est l'islam et le fait d'être guidé.\n\nLa foi est donc un cadeau. Elle ne donne pas le droit de mépriser celui qui ne l'a pas.",
+     "source": "Tafsir Ibn Kathir (62:4) ; Tafsir al-Baghawi (62:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une image sur la science, pas sur un peuple",
+     "texte": "Un âne peut porter de gros livres : il n'en tire rien. L'image décrit des hommes qui avaient reçu la Torah et la connaissaient, mais qui ne l'appliquaient pas. Le reproche porte sur ce choix, et non sur leur origine.\n\nCe verset ne doit donc jamais servir à insulter des juifs. La Torah n'est pas critiquée non plus : elle est le Livre que l'on aurait dû suivre.",
+     "source": "Tafsir Ibn Kathir (62:5) ; Tafsir al-Baghawi (62:5) ; Coran (62:5)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et nous, avec le Coran ?",
+     "texte": "Al-Qurtubi prend cet avertissement pour les musulmans : celui qui porte le Livre doit apprendre son sens, pour ne pas mériter le même reproche.\n\nConnaître beaucoup de versets ne suffit donc pas. Comprendre un seul verset et l'appliquer est déjà un bon début.",
+     "source": "Tafsir al-Qurtubi (62:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse à une affirmation",
+     "texte": "Des juifs de cette époque disaient être les seuls amis d'Allah. Le verset leur répond : si c'est vrai, demandez la mort, qui vous mènera à Lui. Ibn Kathir comprend ce défi ainsi : demander à Allah de faire mourir celui des deux groupes qui se trompe.\n\nUn défi semblable est expliqué à la sourate 2 (2:94).",
+     "source": "Tafsir Ibn Kathir (62:6) ; Tafsir al-Baghawi (62:6) ; Coran (2:94)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on souhaiter la mort ?",
+     "texte": "Ce défi ne s'adresse pas à nous. Le Prophète ﷺ a demandé de ne pas souhaiter la mort à cause d'un malheur. Il a appris à confier plutôt ce choix à Allah, qui sait ce qui est le meilleur pour nous.\n\nUne personne qui souffre au point de vouloir mourir mérite d'être écoutée et aidée. Il faut en parler tout de suite à un proche, à un médecin ou à un service d'urgence.",
+     "source": "Sahih al-Bukhari (5671), d'après Anas ibn Mâlik"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi refusent-ils ?",
+     "texte": "Le verset donne la raison : ce que leurs mains ont fait. Ils connaissaient leurs propres actes.\n\nAimer la vie n'est pas un reproche, comme l'explique la sourate 2 (2:96).",
+     "source": "Tafsir Ibn Kathir (62:7) ; Coran (2:96 ; 62:7)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Elle vient à notre rencontre",
+     "texte": "Le texte arabe ne dit pas que la mort nous poursuit. Il dit qu'elle nous « rencontrera ». Celui qui court pour lui échapper la trouve donc devant lui.\n\nIbn Kathir rapproche ce verset d'un autre : la mort atteint les hommes même dans des tours solides (4:78). Cela n'empêche pas de se soigner ni d'être prudent.",
+     "source": "Tafsir Ibn Kathir (62:8) ; Coran (4:78 ; 62:8)"
+    }
+   ],
+   "noms": [
+    "al-aalim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Faut-il courir à la mosquée ?",
+     "texte": "Non. Le verbe arabe peut vouloir dire courir, mais Al-Hasan jure qu'il ne s'agit pas ici des pieds : on y va avec le cœur, l'intention et le calme.\n\nLe Prophète ﷺ a dit de ne pas courir vers la prière. On marche tranquillement, on prie ce que l'on trouve, et l'on complète ce que l'on a manqué.",
+     "source": "Tafsir Ibn Kathir (62:9) ; Sahih al-Bukhari (908), d'après Abû Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La première réunion à Médine",
+     "texte": "Ibn Sîrîn raconte que des habitants de Médine se réunirent avant même l'arrivée du Prophète ﷺ. Ils voulaient un jour dans la semaine pour se souvenir d'Allah. Ils se réunirent autour d'As'ad ibn Zurâra, qui dirigea la prière.\n\nCe jour s'appelait « 'Arûba ». Ils l'appelèrent Jumu'a, le jour de la réunion. D'autres savants donnent une origine plus ancienne à ce nom.",
+     "source": "Tafsir al-Baghawi (62:9) ; Tafsir al-Qurtubi (62:9)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le meilleur jour de la semaine",
+     "texte": "Le Prophète ﷺ a dit que le vendredi est le meilleur jour où le soleil se lève. Âdam (Adam) fut créé ce jour-là. Il entra au Paradis un vendredi, et il en sortit un vendredi.\n\nIl a aussi parlé d'un moment, le vendredi, où Allah accorde au musulman ce qu'il Lui demande. De la main, il montra que ce moment est court.",
+     "source": "Sahih Muslim (854), d'après Abû Hurayra ; Sahih al-Bukhari (935), d'après Abû Hurayra"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment se préparer ?",
+     "texte": "Le Prophète ﷺ a cité quelques gestes : se laver, se parfumer, ne pas séparer deux personnes assises, prier, puis se taire pendant le sermon. Celui qui le fait est pardonné pour ce qu'il a commis depuis l'autre vendredi.\n\nMême dire « tais-toi » à son voisin pendant le sermon est une parole de trop.",
+     "source": "Sahih al-Bukhari (883), d'après Salmân ; Sahih al-Bukhari (934), d'après Abû Hurayra"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui doit y aller ?",
+     "texte": "Cette prière est un devoir pour l'homme adulte qui n'est pas en voyage. Ibn Kathir cite, entre autres, ceux qui en sont dispensés : les femmes, les enfants, les voyageurs, les malades et celui qui s'occupe d'un malade. Un jour de pluie, Ibn 'Abbas fit annoncer : « Priez chez vous. » Il dit que le Prophète ﷺ l'avait fait.\n\nUne femme peut y aller. Le Prophète ﷺ a dit de ne pas empêcher les femmes d'aller aux mosquées. Celui que son travail empêche peut en parler à un savant.",
+     "source": "Tafsir Ibn Kathir (62:9) ; Sahih al-Bukhari (901), d'après Ibn 'Abbas ; Sahih al-Bukhari (900), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le vendredi est-il un jour de repos ?",
+     "texte": "Le verset ne l'impose pas. Après la prière, chacun peut reprendre ses affaires. Al-Baghawi précise que c'est une permission, et non une obligation. Ibn 'Abbas disait : sors si tu veux, reste assis si tu veux.\n\nLa « faveur d'Allah » désigne ici le gain. D'autres y voient la recherche du savoir, ou la visite d'un malade.",
+     "source": "Tafsir al-Baghawi (62:10)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le travail des mains",
+     "texte": "Le Prophète ﷺ a dit que personne n'a mangé de meilleure nourriture que celle qu'il gagne par le travail de ses mains. Il donna l'exemple du prophète Dâwûd (David), qui vivait de son propre travail.\n\nPrier et travailler vont donc ensemble dans ce passage.",
+     "source": "Sahih al-Bukhari (2072), d'après Al-Miqdâm"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se souvenir d'Allah au marché",
+     "texte": "Ibn Kathir explique la fin du verset : souvenez-vous d'Allah pendant que vous achetez et vendez. Mujâhid dit que l'on fait partie de ceux qui s'en souviennent beaucoup quand on le fait debout, assis et couché.\n\nUne phrase courte suffit. Être honnête dans une vente est aussi une façon de ne pas L'oublier.",
+     "source": "Tafsir Ibn Kathir (62:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une caravane arriva un vendredi",
+     "texte": "Jâbir raconte qu'une caravane chargée de nourriture arriva à Médine, alors qu'ils étaient avec le Prophète ﷺ pour la prière du vendredi. Les gens partirent vers elle. Il ne resta que douze hommes. Ce verset fut alors révélé.\n\nLes Compagnons étaient les meilleurs des croyants, et Allah les a éduqués peu à peu. Une erreur ne résume donc pas une personne.",
+     "source": "Sahih al-Bukhari (936), d'après Jâbir ibn 'Abd Allâh"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Pourquoi sont-ils partis si vite ?",
+     "texte": "Il est rapporté que la ville souffrait de la faim, et que les prix étaient hauts. Les gens craignaient d'arriver trop tard. Un tambour annonçait la caravane : ce serait le « divertissement » du verset.\n\nUn autre récit dit qu'à cette époque, le sermon venait après la prière. Ils auraient donc cru pouvoir partir. Ibn Kathir le cite sans l'affirmer.",
+     "source": "Tafsir al-Baghawi (62:11) ; Tafsir Ibn Kathir (62:11) ; Tafsir al-Qurtubi (62:11)"
+    }
+   ],
+   "noms": [
+    "ar-razzaq"
+   ]
+  }
+ }
+}
