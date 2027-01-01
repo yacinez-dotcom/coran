@@ -1,0 +1,121 @@
+{
+ "numero": 110,
+ "nom": "An-Nasr",
+ "sens": "Le Secours",
+ "ordre": 114,
+ "type": "MED",
+ "intro": {
+  "texte": "An-Nasr est la cent quatorzième et dernière sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate At-Tawba. Elle compte 3 versets.\n\nIbn 'Abbas disait aussi que c'est la dernière sourate révélée en entier. Al-Barâ' pensait plutôt à la sourate At-Tawba. Al-Qurtubi rapporte un accord des savants : An-Nasr est médinoise. Un récit place pourtant sa révélation à Minâ, près de La Mecque, pendant le pèlerinage d'adieu. Pour Al-Âlûsî, cela ne change rien : une sourate révélée après l'Hégire est appelée médinoise, même si elle est venue ailleurs.\n\nSon nom vient du premier verset, qui parle du secours d'Allah. On l'appelle aussi « la sourate de l'Adieu ».\n\nElle annonce une victoire et des foules qui entrent dans l'islam. Puis elle ne demande ni fête ni fierté : elle demande de louer Allah et de Lui demander pardon. Le Prophète ﷺ comprit que sa mission touchait à sa fin.",
+  "sources": "Sahih Muslim (3024) ; Sahih al-Bukhari (4605 et 4970) ; Tafsir al-Qurtubi (110:1) ; Tafsir al-Âlûsî (110:1) ; Coran (110:1-3)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "La victoire et l'adieu"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quelle victoire parle-t-on ?",
+     "texte": "Ibn Kathir répond : la conquête de La Mecque. Le Prophète ﷺ avait été chassé de cette ville. Il y revint en l'an 8 de l'Hégire.\n\nIl y avait trois cent soixante idoles autour de la Ka'ba. Il les frappait avec un bâton en disant : « La vérité est venue, et le faux a disparu. » Cette journée est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (110:1) ; Sahih al-Bukhari (4287), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "« Allez, vous êtes libres »",
+     "texte": "Il est rapporté que le Prophète ﷺ demanda aux Mecquois : que pensez-vous que je vais faire de vous ? Ils répondirent : du bien, tu es un frère généreux. Il leur dit : « Allez, vous êtes libres. »\n\nLe même récit dit qu'il avait ordonné de ne combattre que ceux qui combattraient. Il avait exclu quelques personnes de ce pardon, et plusieurs d'entre elles furent finalement épargnées.",
+     "source": "Tafsir al-Baghawi (110:1), d'après Ibn Ishâq"
+    }
+   ],
+   "noms": [
+    "an-nasir"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Par groupes entiers",
+     "texte": "Le mot « afwâj » veut dire groupes. Al-Hasan explique le changement : avant, les gens devenaient musulmans un par un, ou deux par deux. Après la conquête de La Mecque, des tribus entières arrivèrent. Al-Baghawi précise : sans combat.\n\nAu début, le Prophète ﷺ était presque seul. Un petit nombre ne prouve donc pas que l'on a tort.",
+     "source": "Tafsir al-Baghawi (110:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un imam de six ou sept ans",
+     "texte": "'Amr ibn Salama était un enfant. Il vivait près d'un point d'eau, et il apprenait le Coran en écoutant les voyageurs. Les Arabes attendaient de voir : s'il l'emporte sur son peuple, disaient-ils, c'est un vrai prophète.\n\nAprès la conquête, chaque tribu se dépêcha de devenir musulmane. Le Prophète ﷺ demanda que celui qui connaît le plus le Coran dirige la prière. C'était cet enfant.",
+     "source": "Sahih al-Bukhari (4302), d'après 'Amr ibn Salama"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que le jeune Ibn 'Abbas avait compris",
+     "texte": "'Umar invitait le jeune Ibn 'Abbas avec les anciens de Badr. Certains s'en étonnaient. Un jour, 'Umar leur demanda le sens de cette sourate. Ils répondirent : louer Allah et demander pardon après une victoire.\n\nIbn 'Abbas répondit autrement : elle annonce au Prophète ﷺ la fin de sa vie. 'Umar dit qu'il n'en savait pas plus. Ibn Kathir trouve les deux sens justes : ils se complètent.",
+     "source": "Sahih al-Bukhari (4970), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (110:3)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mots qu'il répétait",
+     "texte": "'Aïcha raconte qu'après cette sourate, le Prophète ﷺ disait dans chaque prière : « Gloire et louange à Toi, notre Seigneur. Ô Allah, pardonne-moi. » Il le disait en s'inclinant et en se prosternant.\n\nIl mettait donc ce verset en pratique. Chacun peut dire ces mots dans sa prière.",
+     "source": "Sahih al-Bukhari (4967 et 817), d'après 'Aïcha"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi demander pardon après avoir réussi ?",
+     "texte": "Al-Qurtubi donne plusieurs réponses. Le Prophète ﷺ voyait tout ce qu'Allah lui avait donné, et il trouvait ses remerciements trop petits. C'est aussi un exemple pour nous : si lui demande pardon, alors nous aussi.\n\nCette demande de pardon est expliquée à la sourate 47 (47:19). Après un succès, on peut donc remercier Allah au lieu de se croire le meilleur.",
+     "source": "Tafsir al-Qurtubi (110:3) ; Coran (47:19)"
+    },
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Fâtima pleure, puis rit",
+     "texte": "Pendant sa dernière maladie, le Prophète ﷺ parla tout bas à sa fille Fâtima. Elle pleura. Il lui parla encore, et elle rit. Elle expliqua plus tard : il lui avait dit qu'il allait mourir, puis qu'elle serait la première de sa famille à le rejoindre.\n\nPleurer ceux que l'on aime est donc naturel. L'espoir de les retrouver console aussi.",
+     "source": "Sahih al-Bukhari (4433), d'après 'Aïcha"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le dernier mot",
+     "texte": "Le dernier mot de cette dernière sourate est « tawwâb » : Celui qui accueille sans cesse le repentir. Le premier mot de la première sourate était « lis » (96:1).\n\nEntre les deux, environ vingt-trois années ont passé. Après tant de règles, de récits et d'avertissements, la porte reste donc ouverte.",
+     "source": "Coran (96:1 ; 110:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "at-tawwab"
+   ]
+  }
+ }
+}

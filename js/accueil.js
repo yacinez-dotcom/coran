@@ -16,7 +16,7 @@ Site.module('accueil', {
       const lisible = new Set([...(dispo?.textes || []), ...explique]);
 
       const case_ = s => {
-        const t = `${s.ordre}. ${e(s.nom)} (n° ${s.numero})${explique.has(s.numero) ? ' — explications disponibles' : ''}`;
+        const t = `${s.ordre}. ${e(s.nom)} (n° ${s.numero})`;
         return lisible.has(s.numero)
           ? `<a class="${s.type}${explique.has(s.numero) ? ' explique' : ''}" href="#sourate-${s.numero}" title="${t}">${s.ordre}</a>`
           : `<span class="${s.type}" title="${t} — à venir">${s.ordre}</span>`;
@@ -26,7 +26,7 @@ Site.module('accueil', {
         const ok = lisible.has(s.numero);
         const tag = ok ? 'a' : 'div';
         const lien = ok ? ` href="#sourate-${s.numero}"` : '';
-        const etat = explique.has(s.numero) ? ' · explications disponibles' : ok ? '' : ' · à venir';
+        const etat = ok ? '' : ' · à venir';
         return `<${tag} class="carte-s${ok ? '' : ' vide'}${explique.has(s.numero) ? ' explique' : ''}"${lien} data-type="${s.type}"
             data-cherche="${e((s.nom + ' ' + s.sens + ' ' + s.numero).toLowerCase())}">
           <span class="ord">${s.ordre}</span>
@@ -43,7 +43,6 @@ Site.module('accueil', {
           <div class="legende">
             <span><i style="background:var(--MEC)"></i>🕋 Mecquoise</span>
             <span><i style="background:var(--MED)"></i>🌴 Médinoise</span>
-            <span><i class="cadre"></i>Explications disponibles</span>
           </div>
         </div></section>
         <section class="liste"><div class="wrap">
