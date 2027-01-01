@@ -1,0 +1,300 @@
+{
+ "numero": 61,
+ "nom": "As-Saff",
+ "sens": "Le Rang",
+ "ordre": 109,
+ "type": "MED",
+ "intro": {
+  "texte": "As-Saff est la cent neuvième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate At-Taghâbun. Elle compte 14 versets. La plupart des savants la disent médinoise. Un autre avis, rapporté d'Ibn 'Abbas, la dit mecquoise, mais Al-Âlûsî retient le premier.\n\nSon nom vient du verset 4, qui parle de croyants debout en rang. Al-Âlûsî cite deux autres noms : la sourate des Apôtres, et la sourate de 'Îsâ (Jésus).\n\nDes Compagnons voulaient connaître l'action qu'Allah aime le plus. Le Prophète ﷺ leur récita cette sourate.\n\nElle demande d'abord que les actes suivent les paroles (1 à 4). Elle rappelle ensuite Mûsâ (Moïse) et 'Îsâ, et une lumière que personne ne peut éteindre (5 à 9). Elle finit par un marché avec Allah, et par l'exemple des apôtres (10 à 14).",
+  "sources": "Tafsir al-Qurtubi (61:1) ; Tafsir al-Âlûsî (61:1) ; Sunan At-Tirmidhi (3309), jugé authentique par Al-Albani ; Coran (61:1-14)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Faire ce que l'on dit"
+  },
+  {
+   "debut": 5,
+   "fin": 9,
+   "titre": "Une lumière que personne n'éteint"
+  },
+  {
+   "debut": 10,
+   "fin": 14,
+   "titre": "Un marché avec Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une question entre amis",
+     "texte": "'Abd Allâh ibn Salâm était assis avec d'autres Compagnons. Ils se disaient : si nous savions quelle action Allah aime le plus, nous la ferions. Cette sourate fut alors révélée, et le Prophète ﷺ la leur récita.\n\n'Abd Allâh la récita à son tour à un élève, qui la récita au sien. Le Coran s'est transmis ainsi, d'une personne à une autre.",
+     "source": "Sunan At-Tirmidhi (3309), d'après 'Abd Allâh ibn Salâm, chaîne jugée authentique par Al-Albani"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Les savants donnent plusieurs réponses. Pour Ibn 'Abbas, des croyants disaient vouloir faire l'action qu'Allah aime le plus. Quand le combat fut demandé, il leur parut difficile. Pour Qatâda, des hommes se vantaient d'exploits qu'ils n'avaient pas faits.\n\nLe reproche est le même : la parole et l'acte ne vont pas ensemble.",
+     "source": "Tafsir Ibn Kathir (61:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse faite à un enfant",
+     "texte": "'Abd Allâh ibn 'Âmir était petit. Sa mère l'appela : viens, je vais te donner quelque chose. Le Prophète ﷺ était chez eux. Il demanda à la mère ce qu'elle voulait donner. Elle répondit : des dattes.\n\nIl lui dit que, si elle n'avait rien donné, un mensonge aurait été écrit contre elle. Une promesse à un enfant compte donc aussi.",
+     "source": "Sunan Abû Dâwûd (4991), d'après 'Abd Allâh ibn 'Âmir, jugé bon (hasan) par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si je n'arrive pas à tenir parole ?",
+     "texte": "Le Prophète ﷺ a cité trois signes de l'hypocrite : mentir, manquer à ses promesses et trahir la confiance.\n\nCela vise celui qui trompe. Une personne qui voulait vraiment tenir sa promesse, et qu'un problème en a empêchée, n'est pas dans ce cas. Elle peut le dire simplement et s'excuser.\n\nPeut-on conseiller un bien que l'on fait mal soi-même ? Ce point est expliqué à la sourate 2 (2:44).",
+     "source": "Sahih al-Bukhari (33), d'après Abû Hurayra ; Coran (2:44)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mur bien serré",
+     "texte": "Le mot « marsûs » décrit des pierres collées, sans vide entre elles. Qatâda compare : celui qui construit une maison n'aime pas que ses murs soient de travers. Il rappelle qu'Allah a mis les croyants en rang au combat, et aussi dans la prière.\n\nUn mur tient parce que chaque pierre soutient les autres.",
+     "source": "Tafsir Ibn Kathir (61:4) ; Tafsir al-Baghawi (61:4)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset s'adresse-t-il à n'importe qui ?",
+     "texte": "Non. Il parle d'une armée rangée, conduite par le Prophète ﷺ, face à une armée ennemie. Sa'îd ibn Jubayr y voit une leçon de discipline pour ces croyants.\n\nCe verset ne permet donc à personne de prendre les armes seul ou en petit groupe, ni de s'en prendre à des passants. Le Coran interdit de tuer une personne innocente, comme l'explique la sourate 5 (5:32).",
+     "source": "Tafsir Ibn Kathir (61:4) ; Coran (5:32)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle action Allah aime-t-Il le plus ?",
+     "texte": "Ibn Mas'ûd posa cette question au Prophète ﷺ. Il répondit : la prière à son heure. Et ensuite ? La bonté envers les parents. Et ensuite ? La lutte dans la voie d'Allah.\n\nChacun peut donc commencer aujourd'hui, chez lui, par deux actions qu'Allah aime.",
+     "source": "Sahih al-Bukhari (527), d'après Ibn Mas'ûd"
+    }
+   ],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Blessé par les siens",
+     "texte": "Ibn Kathir explique que ce rappel consolait le Prophète ﷺ : Mûsâ (Moïse) avait lui aussi été blessé par des gens qui savaient qu'il disait vrai.\n\nUn jour, un homme accusa le Prophète ﷺ d'avoir mal partagé des biens. Cela le mit en colère. Puis il dit : « Qu'Allah fasse miséricorde à Mûsâ : il a été offensé plus que cela, et il a patienté. »",
+     "source": "Tafsir Ibn Kathir (61:5) ; Sahih al-Bukhari (3405), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui s'est détourné en premier ?",
+     "texte": "Le verset emploie deux fois le même verbe. Ils se sont d'abord détournés, puis Allah a détourné leurs cœurs. Ibn Kathir précise qu'ils connaissaient la vérité quand ils l'ont laissée.\n\nAllah ne les a donc pas traités injustement. Celui qui craint pour son cœur et demande à être guidé n'est pas dans leur situation.",
+     "source": "Tafsir Ibn Kathir (61:5) ; Coran (61:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « Ahmad » ?",
+     "texte": "Le Prophète ﷺ a dit qu'il portait plusieurs noms, dont Muhammad et Ahmad. Les deux viennent d'un mot arabe qui veut dire louer.\n\nAl-Baghawi donne deux sens au nom Ahmad : celui qui loue Allah plus que les autres, ou celui qui mérite le plus d'être loué.",
+     "source": "Sahih al-Bukhari (3532), d'après Jubayr ibn Mut'im ; Tafsir al-Baghawi (61:6)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des prophètes comme des frères",
+     "texte": "'Îsâ (Jésus) confirme la Torah, venue avant lui. Il annonce aussi un messager après lui. Le Prophète ﷺ a dit qu'il était le plus proche de 'Îsâ, et que les prophètes sont des frères : leurs mères sont différentes, leur religion est une.\n\nLes musulmans aiment donc 'Îsâ. Parler de lui avec un ami chrétien peut se faire avec respect, sans se moquer de sa foi.",
+     "source": "Sahih al-Bukhari (3443), d'après Abû Hurayra ; Coran (61:6)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a-t-on traité de magicien ?",
+     "texte": "Le verset dit « quand il leur apporta les preuves », sans nommer personne. Ibn Jurayj et At-Tabari comprennent qu'il s'agit du Prophète ﷺ, annoncé par 'Îsâ. La note de la traduction indique un autre sens possible : 'Îsâ lui-même.\n\nLes deux ont reçu la même accusation de magie.",
+     "source": "Tafsir Ibn Kathir (61:6) ; Coran (5:110 ; 61:6)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Inventer au nom d'Allah",
+     "texte": "Ibn Kathir explique que ce verset vise celui qui donne des associés à Allah, alors qu'on l'appelle à L'adorer seul.\n\nCe verset invite aussi à la prudence : ne jamais dire « Allah a dit » ou « c'est interdit » sans savoir. Répondre « je ne sais pas » est une bonne réponse.",
+     "source": "Tafsir Ibn Kathir (61:7) ; Coran (61:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette lumière ?",
+     "texte": "Al-Qurtubi rapporte plusieurs avis. Pour Ibn 'Abbas, c'est le Coran. Pour As-Suddî, c'est l'islam. Pour Ad-Dahhâk, c'est le Prophète ﷺ. Ces sens vont ensemble.\n\nL'image de ceux qui soufflent pour l'éteindre est expliquée à la sourate 9 (9:32).",
+     "source": "Tafsir al-Qurtubi (61:8) ; Coran (9:32)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les autres religions vont-elles disparaître ?",
+     "texte": "Al-Qurtubi répond que ce n'est pas le sens du verset. Il cite d'abord une victoire par les arguments. Il parle aussi d'une victoire au combat. D'autres savants pensent au retour de 'Îsâ, à la fin des temps.\n\nLe verset annonce ce qu'Allah fera. Il ne demande pas d'obliger quelqu'un à croire. Il est aussi expliqué à la sourate 9 (9:33).",
+     "source": "Tafsir al-Qurtubi (61:9) ; Coran (9:33)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un commerce sans perte",
+     "texte": "Le verset parle de « commerce » à des gens qui connaissaient bien ce métier. Al-Baghawi explique l'image : ce qu'ils gagnent, c'est la satisfaction d'Allah, Son Paradis et le salut du Feu.\n\nIbn Kathir fait le lien avec le début de la sourate : voilà la réponse à ceux qui cherchaient la meilleure action.",
+     "source": "Tafsir al-Baghawi (61:10) ; Tafsir Ibn Kathir (61:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Avec ses biens et avec soi-même",
+     "texte": "La foi vient en premier. L'effort vient après, d'abord avec les biens. Dans ce contexte, il comprend le combat aux côtés du Prophète ﷺ. Aujourd'hui, donner, apprendre ou aider demande aussi un effort.\n\nOn demanda au Prophète ﷺ ce qu'est combattre dans la voie d'Allah. Certains voulaient le butin, la célébrité ou l'admiration. Il répondit que c'est combattre pour que la parole d'Allah soit la plus haute. Il ne s'agit pas non plus de chercher la mort, comme l'explique la sourate 9 (9:111).",
+     "source": "Sahih al-Bukhari (2810), d'après Abû Mûsâ al-Ash'arî ; Coran (9:111 ; 61:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "D'abord le pardon",
+     "texte": "Le verset donne la récompense dans un ordre précis : le pardon, puis les jardins, puis de belles demeures.\n\nLe pardon vient en premier. Ce marché est donc ouvert à des gens qui ont des péchés, et non à des gens parfaits.",
+     "source": "Coran (61:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle victoire proche ?",
+     "texte": "Al-Kalbî pense à la victoire sur Quraysh et à la conquête de La Mecque. 'Atâ' pense aux victoires sur la Perse et sur Byzance.\n\nLe verset dit que les croyants aiment cette aide. Il la cite pourtant après le pardon et le Paradis, qui durent toujours.",
+     "source": "Tafsir al-Baghawi (61:13) ; Coran (61:12-13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah a-t-Il besoin d'aide ?",
+     "texte": "Non. Al-Baghawi l'explique : aidez la religion d'Allah, comme les apôtres de 'Îsâ l'ont fait. Ibn Kathir précise que l'on peut aider par ses paroles, ses actes et ses biens.\n\nLes apôtres sont présentés à la sourate 3 (3:52).",
+     "source": "Tafsir al-Baghawi (61:14) ; Tafsir Ibn Kathir (61:14) ; Coran (3:52)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux que l'on appela « Ansâr »",
+     "texte": "Ibn Kathir fait un rapprochement. À La Mecque, pendant le pèlerinage, le Prophète ﷺ cherchait quelqu'un pour l'accueillir, afin de transmettre son message. Des habitants de Médine, les Aws et les Khazraj, acceptèrent et tinrent parole.\n\nOn les appela « Ansâr », ceux qui aident. C'est le mot employé dans ce verset.",
+     "source": "Tafsir Ibn Kathir (61:14)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux groupes parmi les fils d'Israël",
+     "texte": "Le verset dit qu'un groupe crut en 'Îsâ et qu'un autre refusa. Il ne condamne donc pas un peuple entier : les apôtres étaient eux aussi des fils d'Israël.\n\nComment les croyants ont-ils pris le dessus ? Ibrâhîm an-Nakha'î parle d'une victoire de la preuve : le Prophète ﷺ confirma que 'Îsâ est la parole d'Allah et un esprit venant de Lui. Cette expression est expliquée à la sourate 4 (4:171).",
+     "source": "Tafsir al-Baghawi (61:14) ; Coran (4:171 ; 61:14)"
+    }
+   ],
+   "noms": [
+    "an-nasir"
+   ]
+  }
+ }
+}
