@@ -1,0 +1,453 @@
+{
+ "numero": 58,
+ "nom": "Al-Mujâdila",
+ "sens": "La Discussion",
+ "ordre": 105,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Mujâdila est la cent cinquième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Munâfiqûn. Elle compte 22 versets.\n\nAl-Qurtubi dit que les savants la classent comme médinoise. Il signale deux avis différents : pour 'Atâ', seuls les dix premiers versets viennent de Médine, et pour Al-Kalbî, le verset 7 vient de La Mecque.\n\nSon nom vient du premier verset : « celle qui discute ». Cette femme s'appelait Khawla bint Tha'laba. Son mari avait prononcé contre elle une formule d'avant l'islam, le « zihâr ». Elle alla se plaindre au Prophète ﷺ et à Allah, et la réponse descendit.\n\nLa sourate répond d'abord à Khawla et met fin à cette injustice (1 à 4). Elle rappelle qu'Allah entend tout, même ce que l'on dit en secret (5 à 7). Elle parle ensuite des messes basses, de la politesse dans les réunions et des entretiens avec le Prophète ﷺ (8 à 13). La fin compare les hypocrites et les croyants sincères (14 à 22).",
+  "sources": "Tafsir al-Qurtubi (58:1) ; Sunan An-Nasâ'î (3460), d'après 'Aïcha, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (58:1-22) ; Coran (58:1-22)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "La plainte de Khawla"
+  },
+  {
+   "debut": 5,
+   "fin": 7,
+   "titre": "Rien n'est secret pour Allah"
+  },
+  {
+   "debut": 8,
+   "fin": 10,
+   "titre": "Les messes basses"
+  },
+  {
+   "debut": 11,
+   "fin": 13,
+   "titre": "Faire de la place"
+  },
+  {
+   "debut": 14,
+   "fin": 19,
+   "titre": "De faux serments"
+  },
+  {
+   "debut": 20,
+   "fin": 22,
+   "titre": "Deux camps"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Entendue de plus haut",
+     "texte": "Khawla bint Tha'laba vint se plaindre de son mari au Prophète ﷺ. Elle disait : il a pris ma jeunesse, je lui ai donné des enfants, et maintenant que je suis âgée, il me rejette. Ô Allah, c'est à Toi que je me plains.\n\n'Aïcha était dans un coin de la maison. Certaines paroles lui échappaient. Elle dit : « Béni soit Celui dont l'ouïe entend toute chose. » Ce qu'elle n'entendait pas de tout près, Allah l'avait entendu, et la révélation descendit.",
+     "source": "Sunan Ibn Mâjah (2063), d'après 'Aïcha, jugé authentique par Al-Albani ; Sunan Ibn Mâjah (188), d'après 'Aïcha, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se plaindre à Allah est-il permis ?",
+     "texte": "Le verset cite la plainte de cette femme sans la lui reprocher. Elle discute avec le Prophète ﷺ, elle insiste, et Allah lui répond.\n\nDire sa peine à Allah ne va donc pas contre la patience. Une femme traitée injustement peut aussi parler et demander de l'aide à ceux qui peuvent agir, comme Khawla l'a fait.\n\nLe croyant affirme qu'Allah entend, comme Il l'a dit. Il ne compare pas cela à l'ouïe des créatures.",
+     "source": "Coran (58:1) ; Tafsir al-Baghawi (58:1) ; Tafsir Ibn Kathir (58:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Umar s'arrête pour l'écouter",
+     "texte": "Il est rapporté qu'une vieille femme arrêta le calife 'Umar en pleine rue. Il se pencha vers elle et l'écouta longtemps. Un homme s'étonna qu'il fasse attendre des notables pour elle.\n\n'Umar répondit : c'est Khawla, la femme dont Allah a entendu la plainte au-dessus des sept cieux. Si elle m'avait retenu jusqu'à la nuit, je serais resté. Ibn Kathir précise que la chaîne de ce récit est interrompue.",
+     "source": "Tafsir Ibn Kathir (58:1)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une formule qui brisait une vie",
+     "texte": "Avant l'islam, un homme pouvait dire à sa femme : « Tu es pour moi comme le dos de ma mère. » Le mot « zihâr » vient de « zahr », le dos. Ibn Kathir explique que cette phrase valait un divorce.\n\nLe verset appelle cela une parole odieuse et un mensonge : une épouse ne devient pas une mère parce qu'on le dit. Le zihâr est aussi cité à la sourate 33 (33:4).",
+     "source": "Tafsir Ibn Kathir (58:2) ; Coran (33:4)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si on le dit avec affection ?",
+     "texte": "Un mari peut dire à sa femme qu'elle est comme une mère pour lui, parce qu'il l'admire. Al-Baghawi répond : s'il veut l'honorer, ce n'est pas un zihâr. L'intention compte.\n\nUne parole dite dans la colère peut pourtant faire très mal. Le verset finit par deux noms d'Allah qui parlent de pardon, pour celui qui regrette.",
+     "source": "Tafsir al-Baghawi (58:2) ; Coran (58:2)"
+    }
+   ],
+   "noms": [
+    "al-afuww",
+    "al-ghafur"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Réparer avant de reprendre",
+     "texte": "Le mari qui regrette peut reprendre la vie de couple, mais il doit d'abord réparer sa faute. La première réparation citée est de libérer un esclave.\n\nL'esclavage existait partout à cette époque. Le Coran se sert ici d'une faute pour rendre la liberté à quelqu'un. Ce sujet est expliqué à la sourate 90 (90:13).",
+     "source": "Tafsir Ibn Kathir (58:3) ; Coran (90:13)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Il n'a pas de quoi »",
+     "texte": "Le Prophète ﷺ dit à Khawla que son mari, Aws, devait libérer un esclave. Elle répondit : il n'en a pas. Qu'il jeûne deux mois. Il est trop vieux. Qu'il nourrisse soixante pauvres. Il n'a rien à donner.\n\nOn apporta alors un grand panier de dattes pour l'aider. Khawla proposa d'en ajouter un autre. Le Prophète ﷺ lui dit : « Tu as bien fait. » La règle tient donc compte de l'âge et de la pauvreté, et la communauté aide celui qui ne peut pas.",
+     "source": "Sunan Abû Dâwûd (2214), d'après Khawla bint Tha'laba, jugé bon (hasan) par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Khawla devait-elle rester ?",
+     "texte": "Khawla demandait elle-même à rester avec son mari : Al-Baghawi rapporte qu'elle parlait de ses enfants et de son affection pour lui. La réponse lui a donné ce qu'elle cherchait.\n\nCe récit n'oblige pas une femme à rester avec un mari qui lui fait du mal. L'islam permet la séparation, comme le dit la sourate 2 (2:229).",
+     "source": "Tafsir al-Baghawi (58:1) ; Coran (2:229)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se mettre de l'autre côté",
+     "texte": "Le verbe « yuhâddûn » est proche du mot « hadd », la limite. Ibn Kathir l'explique au verset 20 : ces gens se tiennent d'un côté, et la loi d'Allah est de l'autre.\n\nIl parle ici de ceux qui combattent le message en connaissance de cause. Ils seront humiliés comme d'autres avant eux.",
+     "source": "Tafsir Ibn Kathir (58:5 ; 58:20)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Oublié par eux, pas par Lui",
+     "texte": "Les hommes oublient ce qu'ils ont fait. Allah a tout compté. Ibn Kathir explique qu'Il leur rappellera le bien comme le mal.\n\nUn service rendu que tout le monde a oublié n'est donc pas perdu. Un tort caché non plus.",
+     "source": "Tafsir Ibn Kathir (58:6)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le quatrième de trois personnes",
+     "texte": "Trois personnes parlent tout bas, et Allah sait ce qu'elles disent. Ibn Kathir rapporte l'accord des savants : « avec eux » veut dire ici par Sa science. Il ajoute qu'Allah les entend et les voit aussi.\n\nL'imam Ahmad remarquait que le verset commence par la science d'Allah et finit par elle. Cela ne veut pas dire qu'Allah Se trouve dans la pièce. Il est au-dessus de Son Trône, et rien ne Lui échappe. Ce point est expliqué à la sourate 57 (57:4).",
+     "source": "Tafsir Ibn Kathir (58:7) ; Coran (57:4)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-maiyya"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un salut qui n'en était pas un",
+     "texte": "Des hommes juifs de Médine entrèrent chez le Prophète ﷺ. Au lieu de « as-salâm », la paix, ils dirent « as-sâm », la mort. 'Aïcha comprit et les maudit. Le Prophète ﷺ lui dit : « Doucement, 'Aïcha. Sois douce, et évite la dureté et les mots grossiers. »\n\nElle demanda s'il avait entendu. Il répondit : n'as-tu pas entendu ma réponse ? Il avait seulement dit : « Et sur vous. »\n\nLe verset parle de ces hommes-là, et non de tous les juifs. Ibn 'Abbas dit que des hypocrites faisaient la même chose.",
+     "source": "Sahih al-Bukhari (6030), d'après 'Aïcha ; Tafsir Ibn Kathir (58:8)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Parler bas pour faire peur",
+     "texte": "Al-Baghawi décrit la scène. Des gens se parlaient à l'oreille, regardaient les musulmans et se faisaient des signes des yeux. Ceux-ci pensaient : ils ont sûrement appris la mort d'un de nos proches, parti en expédition.\n\nLe Prophète ﷺ leur demanda d'arrêter. Ils recommencèrent.",
+     "source": "Tafsir al-Baghawi (58:8)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Pourquoi ne sommes-nous pas punis ? »",
+     "texte": "Ils se disaient : s'il était vraiment prophète, Allah nous punirait tout de suite pour nos paroles. Ibn Kathir explique leur erreur : ils prenaient l'attente pour une preuve.\n\nNe pas être puni aujourd'hui ne veut donc pas dire que l'on a raison.",
+     "source": "Tafsir Ibn Kathir (58:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les secrets ne sont pas mauvais",
+     "texte": "Le verset n'interdit pas de parler en privé. Il dit de quoi ne pas parler : le péché, l'injustice et la désobéissance au Prophète ﷺ. Ibn Kathir distingue les deux premiers : le péché touche celui qui le fait, et l'injustice touche les autres.\n\nIl reste beaucoup de bons secrets : préparer une aide, réconcilier deux personnes, donner un conseil sans faire honte. La sourate 4 en parle aussi (4:114).",
+     "source": "Tafsir Ibn Kathir (58:9) ; Coran (4:114)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une conversation secrète avec Allah",
+     "texte": "Un homme demanda à Ibn 'Umar ce que le Prophète ﷺ avait dit de la conversation secrète du Jour de la résurrection. Il répondit : Allah rapprochera le croyant et le cachera aux autres. Il lui demandera : reconnais-tu ce péché ? Et celui-là ? Le croyant avouera et se croira perdu.\n\nAllah lui dira alors : « Je les ai cachés dans le bas monde, et Je te les pardonne aujourd'hui. »",
+     "source": "Sahih al-Bukhari (2441), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas laisser le troisième à l'écart",
+     "texte": "Le Prophète ﷺ a dit : « Quand vous êtes trois, que deux d'entre vous ne se parlent pas en secret sans l'autre, jusqu'à ce que vous soyez avec d'autres gens. » Il en donna la raison : cela l'attristerait.\n\nParler une langue qu'il ne comprend pas, ou s'écrire des messages en riant devant lui, peut faire le même mal.",
+     "source": "Sahih al-Bukhari (6290), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand on imagine le pire",
+     "texte": "Satan pousse à ces messes basses pour attrister les croyants. Le verset rassure : elles ne leur nuiront en rien, sauf si Allah le permet.\n\nIbn Kathir donne un conseil à celui que cela inquiète : demander la protection d'Allah et Lui faire confiance. Une personne qui se sent souvent exclue ou menacée peut aussi en parler à quelqu'un de confiance.",
+     "source": "Tafsir Ibn Kathir (58:10)"
+    }
+   ],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun gardait sa place",
+     "texte": "Qatâda raconte que les Compagnons aimaient être assis près du Prophète ﷺ. Quand quelqu'un arrivait, ils ne se poussaient pas. Le verset leur demande de se serrer un peu, et promet qu'Allah leur fera de la place à eux aussi.\n\nIbn Kathir explique cette promesse : la récompense ressemble à l'acte. Al-Baghawi pense à la place qu'ils auront au Paradis.",
+     "source": "Tafsir Ibn Kathir (58:11) ; Tafsir al-Baghawi (58:11)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se pousser, mais pas chasser",
+     "texte": "Le Prophète ﷺ a interdit de faire lever quelqu'un pour prendre sa place. Il a demandé de s'écarter et de faire de la place.\n\nIbn 'Umar allait plus loin. Si une personne se levait pour lui laisser sa place, il n'aimait pas s'y asseoir.",
+     "source": "Sahih al-Bukhari (6270), d'après Ibn 'Umar ; Tafsir Ibn Kathir (58:11)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un ancien esclave à la tête de La Mecque",
+     "texte": "Le calife 'Umar demanda au gouverneur de La Mecque qui le remplaçait pendant son voyage. C'était Ibn Abzâ, un ancien esclave. 'Umar s'étonna. Le gouverneur répondit : il connaît le Livre d'Allah et les règles de l'héritage.\n\n'Umar se souvint alors d'une parole du Prophète ﷺ : Allah élève des gens par ce Livre, et Il en abaisse d'autres. La science donne donc un rang que la naissance ne donne pas.",
+     "source": "Sahih Muslim (817), d'après 'Umar ibn al-Khattâb ; Tafsir Ibn Kathir (58:11)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trop de questions",
+     "texte": "Ibn 'Abbas explique que les gens posaient tant de questions au Prophète ﷺ que cela devenait lourd pour lui. Allah voulut alléger sa charge. Il demanda de faire une aumône avant de lui parler en privé.\n\nMuqâtil ibn Hayyân ajoute que des riches prenaient beaucoup de son temps, et que les pauvres avaient moins de place. Le verset dispense ceux qui n'ont rien à donner.",
+     "source": "Tafsir Ibn Kathir (58:12) ; Tafsir al-Baghawi (58:12)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Ali, le seul à l'avoir fait ?",
+     "texte": "Il est rapporté que 'Ali avait un dinar. Il l'échangea contre dix dirhams, et il en donnait un chaque fois qu'il voulait parler au Prophète ﷺ. Puis la règle fut levée. Il disait que personne d'autre que lui ne l'avait appliquée.\n\nMujâhid rapporte ce récit. Ibn Kathir le cite sans le confirmer.",
+     "source": "Tafsir Ibn Kathir (58:12)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une règle vite allégée",
+     "texte": "Ce verset lève l'obligation du verset 12. Combien de temps a-t-elle duré ? Muqâtil ibn Hayyân dit dix nuits, et Qatâda parle d'une partie d'une journée.\n\nÀ la place, le verset rappelle ce que chacun peut faire : prier, donner l'aumône obligatoire et obéir à Allah et à Son Messager.",
+     "source": "Tafsir al-Baghawi (58:13) ; Tafsir Ibn Kathir (58:13)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni d'un côté ni de l'autre",
+     "texte": "Des hypocrites de Médine aidaient en secret des juifs qui s'opposaient au Prophète ﷺ. Al-Baghawi dit qu'ils leur livraient les secrets des musulmans. Devant les croyants, ils juraient être des leurs.\n\nLe verset les décrit ainsi : ils ne sont ni avec vous ni avec eux. Ce passage parle d'une trahison précise, et non des relations avec les juifs en général. Être juste et bon avec ceux qui vivent en paix est expliqué à la sourate 60 (60:8).",
+     "source": "Tafsir Ibn Kathir (58:14) ; Tafsir al-Baghawi (58:14) ; Coran (60:8)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le serment comme bouclier",
+     "texte": "Ibn Kathir explique leur méthode : ils juraient, et les gens les croyaient. Ils pouvaient ainsi détourner d'autres personnes de la foi.\n\nLa même phrase se trouve à la sourate 63, où ce bouclier est expliqué (63:2).",
+     "source": "Tafsir Ibn Kathir (58:16) ; Coran (63:2)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui protège ici ne protège plus là-bas",
+     "texte": "Dans cette vie, l'argent ouvre des portes et les enfants défendent leurs parents. Ibn Kathir explique que rien de cela n'écartera le châtiment de ces hypocrites le Jour venu.\n\nLe verset ne critique ni les biens ni la famille. Il dit qu'ils ne remplacent pas la foi.",
+     "source": "Tafsir Ibn Kathir (58:17)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Jurer encore, devant Allah",
+     "texte": "Ils ont tant menti qu'ils mentiront même devant Allah. Ibn Kathir explique pourquoi : on meurt comme on a vécu, et l'on est ressuscité comme on est mort.\n\nIls croiront que leurs serments marchent encore, comme avec les hommes. Dire la vérité est donc une habitude à prendre maintenant.",
+     "source": "Tafsir Ibn Kathir (58:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Comment Satan prend le dessus",
+     "texte": "Le verbe « istahwadha » veut dire dominer, prendre le contrôle. Le premier effet cité n'est pas un grand crime : c'est l'oubli d'Allah.\n\nIbn Kathir explique que Satan fait ainsi avec celui qu'il domine. Se souvenir d'Allah, même un peu chaque jour, est donc une protection.",
+     "source": "Tafsir al-Baghawi (58:19) ; Tafsir Ibn Kathir (58:19)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Gagner avec des preuves",
+     "texte": "Allah a écrit que Ses messagers l'emporteront. Pourtant, beaucoup n'ont jamais combattu. Az-Zajjâj explique qu'il y a deux victoires : celle des messagers qui ont dû combattre, et celle des autres, par la force de leurs arguments.\n\nCette promesse est aussi expliquée à la sourate 37 (37:171).",
+     "source": "Tafsir al-Baghawi (58:21) ; Coran (37:171)"
+    }
+   ],
+   "noms": [
+    "al-qawi",
+    "al-aziz"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faut-il couper les liens avec sa famille ?",
+     "texte": "Non. Le verset parle de ceux qui combattent Allah et Son Messager. On ne peut pas aimer le message et soutenir ceux qui veulent le détruire, même s'ils sont de la famille.\n\nIl ne parle pas d'un parent qui a une autre religion et qui vit en paix. Le Prophète ﷺ dit à Asmâ' de garder de bons liens avec sa mère polythéiste. Son histoire est expliquée à la sourate 60 (60:8).",
+     "source": "Tafsir Ibn Kathir (58:22) ; Coran (60:8)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Des familles séparées à Badr",
+     "texte": "Il est rapporté que ce verset parle de Compagnons qui, à la bataille de Badr, se trouvèrent face à des proches venus les combattre, et en tuèrent certains. On cite Abû 'Ubayda, Abû Bakr, Mus'ab, 'Umar et Hamza.\n\nIbn Kathir rapporte ces noms avec la formule « on a dit ». C'était une bataille, où ces proches étaient dans l'armée adverse. Le verset ne donne à personne le droit de faire du mal à sa famille.",
+     "source": "Tafsir Ibn Kathir (58:22)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'ils ont perdu, ce qu'ils reçoivent",
+     "texte": "Le verset finit par : « Allah est satisfait d'eux, et ils sont satisfaits de Lui. » Ibn Kathir y voit un lien. Pour Allah, ils avaient accepté de déplaire à leurs proches. En échange, Allah leur donne Sa satisfaction, et Il les comble à leur tour.",
+     "source": "Tafsir Ibn Kathir (58:22)"
+    }
+   ],
+   "noms": [
+    "ar-rida"
+   ]
+  }
+ }
+}
