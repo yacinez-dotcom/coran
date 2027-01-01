@@ -1,0 +1,167 @@
+{
+ "numero": 99,
+ "nom": "Az-Zalzala",
+ "sens": "Le Séisme",
+ "ordre": 93,
+ "type": "MED",
+ "intro": {
+  "texte": "Az-Zalzala est la quatre-vingt-treizième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate An-Nisâ'. Elle compte 8 versets.\n\nLes savants ne sont pas d'accord sur le lieu de sa révélation. Al-Qurtubi rapporte qu'elle est médinoise pour Ibn 'Abbas et Qatâda, et mecquoise pour Ibn Mas'ûd, 'Atâ' et Jâbir. Ibn Kathir la classe comme mecquoise. Le site suit le Mushaf égyptien, qui la classe comme médinoise.\n\nSon nom vient du verset 1, où la terre est secouée. On l'appelle aussi « Idhâ zulzilat », ses premiers mots en arabe.\n\nDans le Mushaf, elle vient après la sourate Al-Bayyina (98). Al-Âlûsî explique un lien entre elles : la sourate 98 parle de la récompense des croyants et de la punition de ceux qui refusent la foi. On peut alors se demander quand cela arrivera. La sourate 99 répond en décrivant ce Jour.\n\nLa sourate montre d'abord la terre : elle tremble, rejette ce qu'elle contient et parle (1 à 5). Les hommes découvrent ensuite leurs actes, même les plus petits (6 à 8).",
+  "sources": "Tafsir al-Qurtubi (99:1) ; Tafsir Ibn Kathir (99:1) ; Tafsir al-Âlûsî (introduction de la sourate 99) ; Coran (99:1-8)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "La terre tremble et parle"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Le plus petit des actes"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel tremblement s'agit-il ?",
+     "texte": "Mot à mot, le verset dit que la terre tremblera de « son » tremblement. Al-Âlûsî explique qu'il s'agit d'une secousse si forte qu'à côté d'elle, les autres ne semblent plus en être.\n\nIbn 'Abbas la situe au premier souffle dans la Corne. Une autre secousse fait ensuite sortir les morts. Ces deux souffles sont expliqués à la sourate 79 (79:6).\n\nCe verset parle de la fin du monde. Il ne dit pas que les victimes d'un tremblement de terre, aujourd'hui, sont punies.",
+     "source": "Tafsir al-Âlûsî (99:1) ; Tafsir al-Qurtubi (99:1) ; Coran (79:6)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La moitié du Coran ?",
+     "texte": "Il est rapporté que réciter cette sourate vaut la moitié du Coran. Une autre version dit le quart. Al-Albani authentifie une partie de ce hadith, qui parle aussi d'autres sourates, mais pas ce qu'il dit de celle-ci.\n\nOn ne peut donc pas s'appuyer sur ce récit pour compter une récompense. La sourate garde toute sa valeur : en huit versets, elle rappelle la résurrection et le jugement.",
+     "source": "Sunan At-Tirmidhi (2893, 2894 et 2895) ; Tafsir Ibn Kathir (99:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux fois la même sourate",
+     "texte": "Un homme de la tribu de Juhayna entendit le Prophète ﷺ réciter cette sourate dans la prière de l'aube. Il la récita dans les deux unités de prière. L'homme ne savait pas s'il l'avait fait par oubli ou exprès.\n\nLe récit ne tranche pas. Il montre la prudence de celui qui raconte : il dit ce qu'il a vu, et il reconnaît ce qu'il ignore.",
+     "source": "Sunan Abû Dâwûd (816), d'après un homme de Juhayna, jugé bon (hasan) par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'or que personne ne ramasse",
+     "texte": "Les « fardeaux » de la terre sont les morts, selon plusieurs savants anciens cités par Ibn Kathir. Al-Baghawi ajoute les trésors enfouis.\n\nLe Prophète ﷺ a dit que la terre rejettera de l'or et de l'argent, en morceaux grands comme des colonnes. Un meurtrier dira qu'il a tué pour cela. Un autre dira qu'il a rompu avec sa famille pour cela. Un voleur dira qu'on lui a coupé la main pour cela. Puis ils le laisseront, sans rien prendre.",
+     "source": "Sahih Muslim (1013), d'après Abû Hurayra ; Tafsir Ibn Kathir (99:2) ; Tafsir al-Baghawi (99:2)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Ce que la terre racontera",
+     "texte": "Il est rapporté que le Prophète ﷺ récita ce verset et demanda à ses Compagnons ce que la terre allait raconter. Il leur expliqua qu'elle témoignera de ce que chacun a fait sur elle : il a fait telle chose, tel jour.\n\nAt-Tirmidhi accepte ce hadith, mais Al-Albani juge sa chaîne faible. Le sens est pourtant retenu par Ibn Kathir et par le Résumé de l'Exégèse.",
+     "source": "Sunan At-Tirmidhi (3353), d'après Abû Hurayra ; Tafsir Ibn Kathir (99:4) ; Résumé de l'Exégèse (99:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La terre peut-elle parler ?",
+     "texte": "Ibn 'Abbas explique que son Seigneur lui dira de parler, et qu'elle parlera. Mujâhid dit aussi qu'Allah lui en donnera l'ordre.\n\nCelui qui fait parler les hommes peut aussi faire parler la terre. On croit à ce que dit le verset, sans chercher comment cela se passera.\n\nCe Jour-là, le corps de l'homme parlera lui aussi. Cela est expliqué à la sourate 36 (36:65).",
+     "source": "Tafsir Ibn Kathir (99:4-5) ; Coran (36:65)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun de son côté",
+     "texte": "Le mot « ashtât » veut dire séparés, dispersés. Ibn Kathir explique qu'après le jugement, les gens partiront en groupes différents : les uns vers le Paradis, les autres vers le Feu.\n\nIls verront leurs actes. Pour Ibn 'Abbas, cela veut dire qu'ils verront ce que ces actes leur ont apporté.",
+     "source": "Tafsir Ibn Kathir (99:6) ; Tafsir al-Baghawi (99:6)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et pour les ânes ?",
+     "texte": "Le Prophète ﷺ avait parlé des chevaux : selon l'intention de leur maître, ils apportent une récompense ou un péché. On l'interrogea ensuite sur les ânes.\n\nIl répondit qu'il n'avait rien reçu de particulier à leur sujet, sauf ce verset, qui réunit tout. Ces deux phrases courtes valent donc pour des situations que le Coran ne nomme pas.",
+     "source": "Sahih al-Bukhari (4962 et 4963), d'après Abû Hurayra"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Trop peu pour être donné ?",
+     "texte": "Il est rapporté, d'après Sa'îd ibn Jubayr, que des musulmans n'osaient pas donner une datte ou un morceau de pain à un pauvre. Ils pensaient qu'un don si petit ne comptait pas. D'autres croyaient qu'un petit mensonge n'était pas grave. Ces versets répondirent aux deux.\n\nLe mot « dharra », traduit par « une once », est expliqué à la sourate 4 (4:40).",
+     "source": "Tafsir Ibn Kathir (99:7-8) ; Coran (4:40)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un cadeau entre voisines",
+     "texte": "Le Prophète ﷺ a dit aux musulmanes de ne mépriser aucun cadeau entre voisines, même un pied de mouton, où il y a très peu de viande.\n\nIbn Kathir cite ce hadith ici. Un petit geste compte pour celle qui le fait, et celle qui le reçoit ne doit pas s'en moquer.",
+     "source": "Sahih al-Bukhari (2566), d'après Abû Hurayra ; Tafsir Ibn Kathir (99:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Voir ses fautes, et être pardonné",
+     "texte": "Ibn 'Abbas explique que chacun verra le bien et le mal qu'il a faits. Pour le croyant, Allah pardonne ses fautes et le récompense pour ses bonnes actions.\n\nVoir une faute ne veut donc pas toujours dire être puni pour elle. Les petites fautes restent sérieuses, et cela est expliqué à la sourate 54 (54:53).",
+     "source": "Tafsir al-Baghawi (99:8) ; Coran (54:53)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et le bien fait par un non-croyant ?",
+     "texte": "Le Prophète ﷺ a dit qu'Allah n'est injuste envers aucun croyant : Il le récompense ici-bas et dans l'au-delà. Celui qui refuse la foi reçoit dans cette vie la récompense du bien qu'il a fait. Dans l'au-delà, il ne lui en reste plus.\n\nMuhammad ibn Ka'b explique ce passage de la même façon. Le bien n'est donc pas ignoré. Le jugement de chaque personne appartient à Allah.",
+     "source": "Sahih Muslim (2808), d'après Anas ; Tafsir al-Baghawi (99:7-8)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}
