@@ -663,8 +663,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Une question, pas un reproche",
-     "texte": "Ibn Kathir explique que les anges ne contestaient pas la décision d'Allah. Ils n'étaient pas non plus jaloux des hommes. Ils cherchaient à comprendre la sagesse de cette création.\n\nComment savaient-ils que des hommes feraient le mal ? Les savants donnent plusieurs explications : Allah le leur avait appris, ou ils l'avaient compris d'après la nature de l'homme, ou ils pensaient aux djinns.\n\nIbn Kathir explique la réponse d'Allah ainsi : parmi les hommes, il y aurait des prophètes, des savants et des gens de bien.",
-     "source": "Tafsir Ibn Kathir (2:30)"
+     "texte": "Les anges ne critiquaient pas Allah, et ils n'étaient pas jaloux des hommes. Ibn Kathir explique qu'ils voulaient comprendre : pourquoi créer des êtres dont certains feront couler le sang ?\n\nComment le savaient-ils ? Pour Qatâda, Allah le leur avait appris. Pour d'autres, ils pensaient aux djinns, qui avaient fait le mal sur terre avant les hommes.",
+     "source": "Tafsir Ibn Kathir (2:30) ; Tafsir al-Baghawi (2:30)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que les anges ne savaient pas",
+     "texte": "« Je sais des choses que vous ignorez. » Qatâda explique cette réponse : Allah savait qu'il y aurait parmi les hommes des prophètes, des messagers et des gens de bien, qui iront au Paradis.\n\nLes anges voyaient le mal que des hommes feraient. Allah savait aussi tout le bien qui viendrait d'eux.",
+     "source": "Tafsir Ibn Kathir (2:30) ; Tafsir al-Baghawi (2:30)"
     },
     {
      "theme": "PROPH",
@@ -673,8 +681,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Que veut dire « khalîfa » ?",
-     "texte": "Ce mot vient d'une racine qui veut dire « venir après ». Pour Ibn Kathir, il désigne les hommes, dont les générations se succèdent sur la terre.\n\nIl remarque que la question des anges ne peut pas viser Âdam (Adam) lui-même, car il ne répand pas le mal. D'autres savants comprennent qu'il s'agit d'Âdam. At-Tabarî y ajoute ceux qui, après lui, obéissent à Allah et jugent avec justice.",
-     "source": "Tafsir Ibn Kathir (2:30)"
+     "texte": "Le mot vient d'une racine qui veut dire « venir après ». Pour Ibn Kathir, il désigne les hommes : chaque génération prend la place de la précédente.\n\nD'autres savants y voient Âdam lui-même. Al-Baghawi dit qu'il fut chargé d'appliquer les lois d'Allah sur la terre. At-Tabari ajoute ceux qui, après lui, obéissent à Allah et jugent avec justice.",
+     "source": "Tafsir Ibn Kathir (2:30) ; Tafsir al-Baghawi (2:30)"
     }
    ],
    "noms": [
@@ -688,14 +696,23 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Quels noms Âdam a-t-il appris ?",
-     "texte": "Ibn 'Abbas parle des noms que les gens utilisent : homme, animal, terre, mer. D'autres savants parlent des noms des anges ou de ceux des descendants d'Âdam.\n\nIbn Kathir retient que ce sont les noms de toutes les choses. Il s'appuie sur un hadith : au Jour de la résurrection, les croyants iront voir Âdam et lui diront qu'Allah lui a appris le nom de toute chose.\n\nCe savoir est un honneur donné à Âdam.",
-     "source": "Tafsir Ibn Kathir (2:31) ; Sahih al-Bukhari (4476) et Sahih Muslim (193), d'après Anas"
+     "texte": "Les noms de toutes les choses, disent Ibn 'Abbas, Mujâhid et Qatâda : l'homme, l'animal, la terre, la mer. D'autres parlent des noms des anges, ou de ceux de ses enfants.\n\nIbn Kathir choisit le premier avis. Le Prophète ﷺ a dit qu'au Jour de la résurrection, les croyants iront voir Âdam et lui diront : Allah t'a appris le nom de toutes les choses. Âdam reçut donc cet honneur par la science.",
+     "source": "Tafsir Ibn Kathir (2:31) ; Tafsir al-Baghawi (2:31) ; Sahih al-Bukhari (4476), d'après Anas ibn Mâlik"
     }
    ],
    "noms": []
   },
   "32": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les anges disent : nous ne savons pas",
+     "texte": "Ils ne cherchent pas à deviner. Ibn Kathir explique leur réponse : personne ne connaît rien de la science d'Allah, sauf ce qu'Il veut bien apprendre.\n\nIls terminent par deux noms d'Allah. Il sait tout, et Il est sage quand Il donne un savoir à l'un et pas à l'autre.",
+     "source": "Tafsir Ibn Kathir (2:32)"
+    }
+   ],
    "noms": [
     "al-alim",
     "al-hakim"
@@ -707,9 +724,17 @@
      "theme": "GHAYB",
      "badges": [],
      "fiabilite": "AUTH",
+     "titre": "Se prosterner devant un homme ?",
+     "texte": "Cette prosternation n'était pas une adoration. Qatâda explique que les anges obéissaient à Allah, et que cela honorait Âdam. C'était une façon de saluer, comme celle des frères de Yûsuf devant lui (12:100).\n\nIbn Kathir précise que ce salut a été permis à des peuples d'avant, puis annulé dans l'islam. Un musulman se prosterne seulement devant Allah.",
+     "source": "Tafsir Ibn Kathir (2:34) ; Tafsir al-Baghawi (2:34) ; Coran (12:100)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
      "titre": "Le premier péché fut l'orgueil",
-     "texte": "Qatâda explique qu'Iblîs envia l'honneur donné à Âdam (Adam), et que l'orgueil fut le début des péchés. Les anges se prosternèrent pour saluer Âdam et l'honorer, par obéissance à Allah.\n\nLe Prophète ﷺ a défini l'orgueil : refuser la vérité et mépriser les gens. Il a précisé qu'aimer avoir de beaux vêtements n'est pas de l'orgueil.\n\nLa nature d'Iblîs est expliquée à la sourate 38 (38:74), et l'honneur fait à Âdam aussi (38:75).",
-     "source": "Tafsir Ibn Kathir (2:34) ; Sahih Muslim (91), d'après Ibn Mas'ûd ; Coran (38:74-75)"
+     "texte": "Qatâda raconte qu'Iblîs fut jaloux de l'honneur donné à Âdam. Il se disait : je suis de feu, et lui d'argile. L'orgueil fut ainsi le début des péchés.\n\nLe Prophète ﷺ a expliqué ce qu'est l'orgueil : refuser la vérité et mépriser les gens. Aimer les beaux vêtements n'en fait pas partie. La nature d'Iblîs est expliquée à la sourate 38 (38:74).",
+     "source": "Tafsir Ibn Kathir (2:34) ; Sahih Muslim (91), d'après Ibn Mas'ûd ; Coran (38:74)"
     }
    ],
    "noms": []
@@ -720,9 +745,22 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Où se trouvait ce jardin ?",
-     "texte": "Ibn Kathir indique que la majorité des savants placent ce jardin au ciel. D'autres ont pensé à un jardin sur la terre.\n\nPour l'arbre, At-Tabarî dit que ni le Coran ni un hadith authentique ne donnent son nom, et que ne pas le savoir ne nuit à personne.\n\nCet arbre est présenté à la sourate 7 (7:19).",
-     "source": "Tafsir Ibn Kathir (2:35) ; Coran (7:19)"
+     "titre": "Quel jardin, et quel arbre ?",
+     "texte": "La plupart des savants placent ce jardin au ciel. D'autres ont pensé à un jardin sur la terre.\n\nPour l'arbre, on a parlé de blé, de vigne ou de figuier. At-Tabari répond que ni le Coran ni un hadith sûr ne donnent son nom. Ne pas le savoir ne fait de mal à personne. L'important est expliqué à la sourate 7 : un seul arbre était interdit, et tout le reste était permis (7:19).",
+     "source": "Tafsir Ibn Kathir (2:35) ; Tafsir al-Baghawi (2:35) ; Coran (7:19)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Satan les trompa tous les deux",
+     "texte": "Le Coran accuse Satan, et non l'épouse d'Âdam. Des récits disent qu'elle poussa son mari, ou parlent d'un serpent. Ibn Kathir dit que l'histoire du serpent vient des récits des Enfants d'Israël. La sourate 7 revient sur ce point (7:22).\n\nAs-Sa'di retient un conseil : un ennemi cherche toujours à nuire. Savoir que Satan en est un aide à se méfier de lui.",
+     "source": "Tafsir Ibn Kathir (2:36) ; Tafsir As-Sa'di (2:36) ; Coran (7:22)"
     }
    ],
    "noms": []
@@ -733,9 +771,9 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Un péché pardonné",
-     "texte": "Allah apprit Lui-même à Âdam les paroles pour demander pardon, puis Il accepta son repentir. Les paroles d'Âdam et de son épouse se trouvent à la sourate 7 (7:23).\n\nCe péché leur a été pardonné, et personne d'autre ne le porte : le Coran dit que nul ne porte le péché d'un autre (6:164).\n\nUn échange entre Mûsâ (Moïse) et Âdam sur ce sujet est raconté à la sourate 20 (20:122).",
-     "source": "Coran (2:37 ; 6:164 ; 7:23 ; 20:122)"
+     "titre": "Les mots qui demandent pardon",
+     "texte": "Quelles furent ces paroles ? Mujâhid, Al-Hasan, Qatâda et d'autres répondent : celles de la sourate 7, où Âdam et son épouse disent qu'ils ont été injustes envers eux-mêmes (7:23).\n\nAllah leur apprit donc comment demander pardon, puis Il accepta. Ce péché est effacé, et leurs enfants ne le portent pas : personne ne porte le péché d'un autre (6:164).",
+     "source": "Tafsir Ibn Kathir (2:37) ; Tafsir al-Baghawi (2:37) ; Coran (6:164 ; 7:23)"
     }
    ],
    "noms": [
@@ -743,6 +781,19 @@
     "at-tawwab",
     "ar-rahim"
    ]
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni peur, ni tristesse",
+     "texte": "Âdam quitte le jardin avec une promesse : Allah enverra un guide. Abû al-'Âliya explique que ce sont les prophètes, les messagers et leurs enseignements.\n\nIbn Kathir distingue les deux mots de la fin. Ceux qui suivent ce guide n'auront pas peur de ce qui les attend dans l'au-delà. Et ils ne seront pas tristes pour ce qu'ils ont laissé dans ce monde.",
+     "source": "Tafsir Ibn Kathir (2:38)"
+    }
+   ],
+   "noms": []
   },
   "40": {
    "interet": [
@@ -753,16 +804,57 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Qui est Israël ?",
-     "texte": "Israël est un autre nom du prophète Ya'qûb (Jacob), fils d'Ishâq (Isaac) et petit-fils d'Ibrâhîm (Abraham). Les Enfants d'Israël sont donc ses descendants.\n\nIbn 'Abbas dit que ce nom ressemble, par son sens, à 'Abd Allâh, « serviteur d'Allah ». Ibn Kathir explique que cet appel leur rappelle leur ancêtre, un prophète qui obéissait à Allah, pour les inviter à suivre son exemple.",
-     "source": "Tafsir Ibn Kathir (2:40)"
+     "texte": "C'est un autre nom du prophète Ya'qûb (Jacob), fils d'Ishâq et petit-fils d'Ibrâhîm. Ibn 'Abbas dit que ce nom ressemble, par son sens, à « serviteur d'Allah ».\n\nIbn Kathir explique pourquoi Allah les appelle ainsi. C'est comme dire à quelqu'un : fils d'un homme généreux, sois généreux. Enfants d'un prophète qui obéissait à Allah, suivez son exemple.",
+     "source": "Tafsir Ibn Kathir (2:40) ; Tafsir al-Baghawi (2:40)"
     },
     {
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Quels bienfaits ?",
-     "texte": "Mujâhid cite l'eau sortie du rocher, la manne et les cailles, et la délivrance de Pharaon. Abû al-'Âliya cite les prophètes et les rois venus parmi eux, ainsi que les Livres qu'ils ont reçus.\n\nLa suite de la sourate raconte plusieurs de ces bienfaits (2:49-60).",
-     "source": "Tafsir Ibn Kathir (2:40) ; Coran (2:49-60)"
+     "texte": "Mujâhid cite l'eau sortie du rocher, la manne, les cailles et la délivrance de Pharaon. Abû al-'Âliya ajoute les prophètes venus parmi eux et les Livres qu'ils ont reçus.\n\nAl-Hasan disait : parler d'un bienfait, c'est déjà remercier. La suite de la sourate raconte plusieurs de ces bienfaits (2:49-60).",
+     "source": "Tafsir Ibn Kathir (2:40) ; Tafsir al-Baghawi (2:40) ; Coran (2:49-60)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un petit prix, même si c'est le monde entier",
+     "texte": "On demanda à Al-Hasan ce qu'est ce « vil prix ». Il répondit : ce monde, avec tout ce qu'il contient.\n\nAl-Baghawi explique que des chefs religieux recevaient chaque année des biens de leur peuple. Ils cachaient ce qu'ils savaient du Prophète ﷺ, pour ne pas les perdre. Le verset n'interdit pas de payer un professeur : la plupart des savants le permettent.",
+     "source": "Tafsir Ibn Kathir (2:41) ; Tafsir al-Baghawi (2:41)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux façons de tromper",
+     "texte": "La première : mélanger le vrai et le faux, pour que le faux passe mieux. La seconde : se taire sur une vérité que l'on connaît. Ibn 'Abbas explique qu'il s'agit ici de ce que leurs Livres disaient du Prophète ﷺ.\n\nAs-Sa'di rappelle le rôle de ceux qui savent. Les gens comptent sur eux pour voir clair dans leur religion.",
+     "source": "Tafsir Ibn Kathir (2:42) ; Tafsir As-Sa'di (2:42)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prier ensemble",
+     "texte": "Le verset demande deux fois de prier. Pourquoi ? Al-Baghawi cite une explication : la seconde fois, il demande de prier avec les autres, en groupe.\n\nIl rapporte aussi que la prière de ces juifs n'avait pas d'inclinaison. « Inclinez-vous avec ceux qui s'inclinent » veut donc dire : priez avec le Prophète ﷺ et ses compagnons.",
+     "source": "Tafsir al-Baghawi (2:43) ; Tafsir Ibn Kathir (2:43)"
     }
    ],
    "noms": []
@@ -774,8 +866,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Faut-il être parfait pour conseiller ?",
-     "texte": "Non. Ibn Kathir explique que le verset ne reproche pas de conseiller le bien. Il reproche de ne pas le faire soi-même. Ce sont deux devoirs différents : celui qui manque à l'un doit quand même respecter l'autre.\n\nSa'îd ibn Jubayr disait que, s'il fallait être sans défaut pour conseiller le bien, personne ne le ferait. Ibn Kathir ajoute que le mieux est de commencer par soi-même.\n\nL'exemple du prophète Shu'ayb est donné à la sourate 11 (11:88).",
+     "texte": "Non. Le verset ne reproche pas de conseiller le bien, explique Ibn Kathir. Il reproche de ne pas le faire soi-même. Ce sont deux devoirs, et manquer à l'un n'annule pas l'autre.\n\nSa'îd ibn Jubayr disait que, s'il fallait être sans défaut pour conseiller, personne ne le ferait. Mais le mieux est de commencer par soi, comme le prophète Shu'ayb (11:88).",
      "source": "Tafsir Ibn Kathir (2:44) ; Coran (11:88)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Tu nous disais de faire le bien »",
+     "texte": "Le Prophète ﷺ a parlé d'un homme jeté au Feu. Les autres s'étonneront : ne nous demandais-tu pas de faire le bien et de laisser le mal ?\n\nIl répondra : je vous demandais le bien et je ne le faisais pas, je vous interdisais le mal et je le faisais. Ibn Kathir cite ce hadith ici : celui qui sait est plus responsable que celui qui ne sait pas.",
+     "source": "Sahih al-Bukhari (3267) et Sahih Muslim (2989), d'après Usâma ibn Zayd ; Tafsir Ibn Kathir (2:44)"
     }
    ],
    "noms": []
@@ -787,8 +887,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Prier quand un souci arrive",
-     "texte": "Hudhayfa raconte que, quand une chose préoccupait le Prophète ﷺ, il priait.\n\nIbn 'Abbas suivit cet exemple. Pendant un voyage, il apprit la mort de son frère Qutham. Il s'écarta de la route, pria deux unités de prière, puis récita ce verset.\n\nIbn Kathir précise que ce verset s'adresse d'abord aux Enfants d'Israël, mais que son conseil vaut pour tous.",
-     "source": "Sunan Abû Dâwûd (1319), d'après Hudhayfa, jugé bon (hasan) par Al-Albani ; Tafsir Ibn Kathir (2:45)"
+     "texte": "Hudhayfa raconte que le Prophète ﷺ priait quand une chose l'inquiétait.\n\nIbn 'Abbas fit de même. En voyage, il apprit la mort de son frère Qutham. Il s'écarta de la route, pria deux unités et resta longtemps assis. Puis il repartit en récitant ce verset. Ibn Kathir précise que ce conseil vaut pour tous, et pas seulement pour les Enfants d'Israël.",
+     "source": "Sunan Abî Dâwûd (1319), d'après Hudhayfa, jugé bon (hasan) par Al-Albani ; Tafsir Ibn Kathir (2:45)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle patience ?",
+     "texte": "Mujâhid pense au jeûne. D'autres pensent à tout effort pour rester loin des péchés et faire ce qu'Allah demande.\n\nIbn Kathir rapporte une parole de 'Umar : il y a deux patiences. Celle que l'on garde dans le malheur est belle. Celle qui nous retient de faire ce qu'Allah interdit est encore plus belle.",
+     "source": "Tafsir Ibn Kathir (2:45) ; Tafsir al-Baghawi (2:45)"
     }
    ],
    "noms": []
@@ -802,8 +910,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Penser ou être sûr ?",
-     "texte": "Le verbe arabe de ce verset, « zanna », veut souvent dire « penser ». Ici, il veut dire « être sûr ».\n\nCe verbe est expliqué à la sourate 69 (69:20).",
-     "source": "Tafsir Ibn Kathir (69:20) ; Coran (69:20)"
+     "texte": "Le verbe arabe « zanna » veut souvent dire « penser ». Ici, il veut dire « être sûr », comme l'explique aussi la sourate 69 (69:20).\n\nIbn Kathir fait le lien avec le verset 45. La prière est lourde pour beaucoup de gens. Elle devient plus facile pour ceux qui sont sûrs de rencontrer leur Seigneur.",
+     "source": "Tafsir Ibn Kathir (2:46) ; Tafsir al-Baghawi (2:46) ; Coran (69:20)"
     }
    ],
    "noms": [
@@ -819,8 +927,21 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Préférés à qui ?",
-     "texte": "Le verset dit mot à mot qu'ils furent préférés « aux mondes ». Abû al-'Âliya explique que chaque époque a son monde : ils furent donc préférés aux peuples de leur temps.\n\nCette préférence concerne les prophètes, les rois et les Livres qu'ils reçurent. Mujâhid et Qatâda disent la même chose, et Ibn Kathir retient cette explication.",
-     "source": "Tafsir Ibn Kathir (2:47)"
+     "texte": "L'arabe dit : préférés « aux mondes ». Abû al-'Âliya explique que chaque époque a son monde. Ils furent donc préférés aux peuples de leur temps, car ils reçurent des prophètes, des rois et des Livres.\n\nMujâhid et Qatâda disent la même chose. Ibn Kathir rappelle qu'Ibrâhîm, avant eux, et le Prophète ﷺ, après eux, ont un rang plus élevé.",
+     "source": "Tafsir Ibn Kathir (2:47) ; Tafsir al-Baghawi (2:47)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce Jour-là, rien ne s'achète",
+     "texte": "Dans ce monde, on peut être aidé par un proche, par quelqu'un d'important ou par son argent. Le verset ferme ces portes une par une.\n\nIbn Kathir précise que l'intercession refusée ici concerne ceux qui meurent sans croire. Pour les croyants, elle existe, avec la permission d'Allah. Elle est expliquée à la sourate 74 (74:48).",
+     "source": "Tafsir Ibn Kathir (2:48) ; Tafsir al-Baghawi (2:48) ; Coran (74:48)"
     }
    ],
    "noms": []
@@ -834,8 +955,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Pharaon est un titre",
-     "texte": "Ibn Kathir explique que « Fir'awn » (Pharaon) est le titre des rois d'Égypte, comme César chez les Romains et le Négus en Abyssinie. Le Coran ne donne pas le nom du Pharaon de Mûsâ (Moïse).\n\nLa raison pour laquelle il tuait les garçons est expliquée à la sourate 28 (28:4).",
-     "source": "Tafsir Ibn Kathir (2:49) ; Coran (28:4)"
+     "texte": "Ibn Kathir explique qu'on appelait ainsi les rois d'Égypte, comme « César » chez les Romains et « Négus » en Abyssinie. Le Coran ne donne pas le nom du Pharaon de Mûsâ.\n\nLes Enfants d'Israël étaient ses serviteurs et faisaient les travaux les plus durs. La raison pour laquelle il tuait les garçons est expliquée à la sourate 28 (28:4).",
+     "source": "Tafsir Ibn Kathir (2:49) ; Tafsir al-Baghawi (2:49) ; Coran (28:4)"
     },
     {
      "theme": null,
@@ -844,8 +965,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Une épreuve ou un bienfait ?",
-     "texte": "Le mot arabe « balâ' » désigne une épreuve, et on peut être éprouvé par le bien comme par le mal (21:35).\n\nPour Ibn 'Abbas, Mujâhid et At-Tabarî, il désigne ici un bienfait : avoir été sauvés de Pharaon. Al-Qurtubî rapporte que la majorité des savants y voient plutôt le malheur qu'ils vivaient, quand leurs fils étaient tués.",
-     "source": "Tafsir Ibn Kathir (2:49) ; Coran (21:35)"
+     "texte": "Le mot « balâ' » peut dire les deux, car Allah éprouve par le bien comme par le mal. Pour Ibn 'Abbas et Mujâhid, c'est ici un bienfait : avoir été sauvés.\n\nAl-Qurtubi rapporte que la plupart des savants y voient le malheur de ces familles, dont on tuait les fils. La traduction suit cet avis. Al-Baghawi ajoute : dans le bienfait, on remercie, et dans le malheur, on patiente.",
+     "source": "Tafsir Ibn Kathir (2:49) ; Tafsir al-Baghawi (2:49)"
     }
    ],
    "noms": [
@@ -859,8 +980,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un jour de jeûne pour remercier",
-     "texte": "À Médine, le Prophète ﷺ vit des Juifs jeûner le jour de 'Âshûrâ', le dixième jour du mois de muharram. Ils remerciaient Allah d'avoir sauvé Mûsâ et son peuple ce jour-là. Le Prophète ﷺ jeûna lui aussi ce jour.\n\nCe récit se trouve à la sourate 20 (20:77), et le passage de la mer est raconté à la sourate 26 (26:63).",
-     "source": "Sahih al-Bukhari (2004) et Sahih Muslim (1130), d'après Ibn 'Abbas ; Coran (20:77 ; 26:63)"
+     "texte": "À Médine, des juifs jeûnaient le jour de 'Âshûrâ'. Ils expliquèrent au Prophète ﷺ qu'Allah avait sauvé les Enfants d'Israël ce jour-là, et que Mûsâ l'avait jeûné.\n\nLe Prophète ﷺ dit qu'il était plus proche de Mûsâ qu'eux, et il jeûna aussi. La sourate 20 en parle (20:77), et la sourate 26 raconte la mer qui s'ouvre (26:63).",
+     "source": "Sahih al-Bukhari (2004) et Sahih Muslim (1130), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:50) ; Coran (20:77 ; 26:63)"
     }
    ],
    "noms": []
@@ -871,9 +992,9 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Quarante nuits et un veau",
-     "texte": "Deux autres sourates racontent cet événement en détail.\n\nLes quarante nuits et le veau sont expliqués à la sourate 7 (7:142 ; 7:148). La discussion entre Mûsâ et son frère Hârûn (Aaron) se trouve à la sourate 20 (20:94).",
-     "source": "Coran (2:51 ; 7:142 ; 7:148 ; 20:94)"
+     "titre": "Quarante nuits, et un veau",
+     "texte": "Après la mer, Mûsâ partit quarante nuits recevoir la Torah. Pendant son absence, des gens de son peuple adorèrent un veau fait avec des bijoux.\n\nLe verset 52 dit pourtant qu'Allah leur pardonna. Ces événements sont expliqués à la sourate 7 (7:142 ; 7:148), et la discussion entre Mûsâ et son frère Hârûn se trouve à la sourate 20 (20:94).",
+     "source": "Tafsir Ibn Kathir (2:51-52) ; Tafsir al-Baghawi (2:51) ; Coran (7:142 ; 7:148 ; 20:94)"
     }
    ],
    "noms": []
@@ -887,8 +1008,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Que veut dire « Furqân » ?",
-     "texte": "Ce mot désigne ce qui sépare le vrai du faux. Ibn Kathir explique qu'il parle ici de la Torah, qui guidait les gens. Il précise que Mûsâ la reçut après la sortie de la mer.\n\nLe Coran porte lui aussi ce nom à la sourate 25 (25:1).",
-     "source": "Tafsir Ibn Kathir (2:53) ; Coran (25:1)"
+     "texte": "C'est ce qui sépare le vrai du faux. Pour Mujâhid, ce mot est ici un deuxième nom de la Torah. Une autre explication y voit la mer qui se sépara devant eux.\n\nLe Coran porte aussi ce nom, à la sourate 25 (25:1).",
+     "source": "Tafsir Ibn Kathir (2:53) ; Tafsir al-Baghawi (2:53) ; Coran (25:1)"
     }
    ],
    "noms": []
@@ -901,9 +1022,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Un repentir propre à ce peuple",
-     "texte": "Le nom « Bâri' » veut dire « Créateur ». Ibn Kathir remarque que ce nom montre la gravité de leur faute : ils avaient adoré un veau à la place de Celui qui les avait créés. Ibn 'Abbas explique que ceux qui moururent et ceux qui survécurent furent tous pardonnés.\n\nCet ordre concernait les adorateurs du veau, à cette époque. Le Coran interdit de se tuer et rappelle qu'Allah est miséricordieux (4:29).",
-     "source": "Tafsir Ibn Kathir (2:54) ; Coran (4:29)"
+     "titre": "Un repentir pour ce peuple seulement",
+     "texte": "Mûsâ nomme Allah « Bâri' », « Celui qui crée ». Ibn Kathir explique ce choix : ils avaient adoré un veau à côté de Celui qui les avait créés.\n\nCeux qui avaient adoré le veau devaient être tués. Ibn 'Abbas dit que les morts et les survivants furent tous pardonnés. Cet ordre était pour eux, à cette époque. Dans le Coran, se tuer est interdit, et Allah est miséricordieux (4:29).",
+     "source": "Tafsir Ibn Kathir (2:54) ; Tafsir al-Baghawi (2:54) ; Coran (4:29)"
     }
    ],
    "noms": [
@@ -918,9 +1039,9 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Qui a fait cette demande ?",
-     "texte": "Pour Ar-Rabî' ibn Anas, ce sont les soixante-dix hommes que Mûsâ (Moïse) avait choisis pour l'accompagner. As-Suddî raconte que Mûsâ pleura et invoqua Allah pour eux. Allah leur rendit alors la vie.\n\nCes hommes sont présentés à la sourate 7 (7:155). La question de voir Allah y est expliquée aussi (7:143).",
-     "source": "Tafsir Ibn Kathir (2:55) ; Coran (7:143 ; 7:155)"
+     "titre": "Ils moururent, puis revinrent à la vie",
+     "texte": "Ar-Rabî' ibn Anas dit que cette demande vient des soixante-dix hommes choisis par Mûsâ. Quand ils furent foudroyés, Mûsâ pleura et pria pour eux. Allah leur rendit la vie, et le verset 56 le rappelle comme un bienfait.\n\nCes hommes sont présentés à la sourate 7 (7:155). Elle explique aussi pourquoi personne ne voit Allah dans ce monde (7:143).",
+     "source": "Tafsir Ibn Kathir (2:55-56) ; Tafsir al-Baghawi (2:55) ; Coran (7:143 ; 7:155)"
     }
    ],
    "noms": []
@@ -934,8 +1055,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "La manne, un don sans effort",
-     "texte": "Les savants décrivent la manne de plusieurs façons : une sève sucrée, une boisson ou un pain fin. Ibn Kathir pense que le mot désigne tout ce qu'Allah leur donnait à manger ou à boire sans effort.\n\nIl cite un hadith où le Prophète ﷺ dit que la truffe fait partie de la manne. La truffe pousse en effet sans que personne ne la plante.\n\nLa manne et les cailles sont présentées à la sourate 20 (20:80).",
-     "source": "Tafsir Ibn Kathir (2:57) ; Sahih al-Bukhari (4478), d'après Sa'îd ibn Zayd ; Coran (20:80)"
+     "texte": "Les anciens la décrivent de plusieurs façons : une sève sucrée, une boisson comme le miel, un pain fin. Ibn Kathir pense que le mot désigne tout ce qu'Allah leur donnait sans travail.\n\nLe Prophète ﷺ a dit que la truffe fait partie de la manne : elle pousse sans que personne la plante. La manne et les cailles sont aussi à la sourate 20 (20:80).",
+     "source": "Tafsir Ibn Kathir (2:57) ; Tafsir al-Baghawi (2:57) ; Sahih al-Bukhari (4478) et Sahih Muslim (2049), d'après Sa'îd ibn Zayd ; Coran (20:80)"
     }
    ],
    "noms": []
@@ -946,9 +1067,22 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Entrer avec humilité",
-     "texte": "Pour Ibn Kathir, l'avis le plus juste est que cette cité est Bayt al-Maqdis (Jérusalem). D'autres ont cité Jéricho. L'entrée eut lieu après les quarante ans dans le désert, avec Yûsha' ibn Nûn (Josué).\n\nIbn Kathir compare cet ordre à l'attitude du Prophète ﷺ : le jour où il entra victorieux à La Mecque, il entra avec humilité.\n\nLa parole qu'ils changèrent est expliquée à la sourate 7 (7:162).",
-     "source": "Tafsir Ibn Kathir (2:58) ; Coran (7:162)"
+     "titre": "Entrer vainqueur, la tête basse",
+     "texte": "Pour Ibn Kathir, cette cité est Jérusalem. D'autres citent Jéricho. Ils y entrèrent après quarante ans dans le désert, avec Yûsha' ibn Nûn (Josué).\n\nIls devaient entrer avec humilité et demander pardon. Ibn Kathir rappelle que le Prophète ﷺ fit ainsi le jour où il entra victorieux à La Mecque : il baissait la tête. Ce que ces gens firent à la place est raconté à la sourate 7 (7:162).",
+     "source": "Tafsir Ibn Kathir (2:58-59) ; Tafsir al-Baghawi (2:58) ; Coran (7:162)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Douze sources pour douze tribus",
+     "texte": "Dans le désert, le peuple avait soif. Mûsâ demanda de l'eau à Allah et frappa le rocher. Chaque tribu eut sa propre source, explique Al-Baghawi, et aucune ne prenait la place d'une autre.\n\nDes récits décrivent ce rocher : sa taille, sa forme, son origine. Ils ne sont pas d'accord entre eux, et le Coran n'en dit rien.",
+     "source": "Tafsir al-Baghawi (2:60) ; Tafsir Ibn Kathir (2:60)"
     }
    ],
    "noms": []
@@ -962,8 +1096,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Aimer les oignons est-il un péché ?",
-     "texte": "Non. Ibn Kathir explique que le reproche ne porte pas sur ces aliments. Ces gens avaient une bonne nourriture, donnée sans effort, et ils la rejetèrent par ingratitude, sans vrai besoin.\n\nLe mot « fûm » a deux sens chez les savants : l'ail pour Ibn Mas'ûd, le blé pour Ibn 'Abbas.\n\nLe mot « misr » peut désigner l'Égypte, mais Ibn Kathir retient ici « une ville, n'importe laquelle », car on trouve ces aliments partout.",
-     "source": "Tafsir Ibn Kathir (2:61)"
+     "texte": "Non, le reproche est ailleurs. Ibn Kathir explique qu'ils avaient une très bonne nourriture, sans travailler. Ils la rejetèrent par ingratitude, sans en avoir besoin. Mûsâ leur répond que ces légumes se trouvent dans n'importe quelle ville.\n\nLe mot « fûm » a deux sens chez les anciens : l'ail, ou le blé. La traduction choisit l'ail.",
+     "source": "Tafsir Ibn Kathir (2:61) ; Tafsir al-Baghawi (2:61)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle la fin du verset ?",
+     "texte": "Le verset donne lui-même la raison de ce châtiment : ils refusaient les signes d'Allah et tuaient des prophètes. Ibn Kathir y voit le pire orgueil, celui qui refuse la vérité et méprise les gens.\n\nLe reproche vise donc des actes, pas une origine. Le verset 62 dit aussitôt que ceux d'entre eux qui ont cru et fait le bien auront leur récompense (2:62).",
+     "source": "Tafsir Ibn Kathir (2:61-62) ; Coran (2:62)"
     }
    ],
    "noms": [
