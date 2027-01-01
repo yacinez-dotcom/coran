@@ -1,0 +1,370 @@
+{
+ "numero": 64,
+ "nom": "At-Taghâbun",
+ "sens": "La Grande Perte",
+ "ordre": 108,
+ "type": "MED",
+ "intro": {
+  "texte": "At-Taghâbun est la cent huitième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate At-Tahrîm. Elle compte 18 versets.\n\nSelon Al-Qurtubi, la plupart des savants la disent médinoise. Ad-Dahhâk la dit mecquoise. Un avis rapporté d'Ibn 'Abbas et de 'Atâ' ibn Yasâr fait une différence : le début viendrait de La Mecque, et la fin, à partir du verset 14, de Médine.\n\nSon nom vient du verset 9. Le « taghâbun » est le fait d'être perdant dans un échange. C'est un des noms du Jour de la résurrection.\n\nElle rappelle d'abord qu'Allah crée, voit et sait tout (1 à 4). Puis elle parle de ceux qui refusèrent les messagers et nièrent la résurrection (5 à 10). Elle aide ensuite à traverser les épreuves (11 à 13). Elle finit par la famille, l'argent, le pardon et le don (14 à 18).",
+  "sources": "Tafsir al-Qurtubi (64:1) ; Tafsir al-Âlûsî (64:1) ; Tafsir Ibn Kathir (64:1-18) ; Coran (64:1-18)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Il vous a créés, et Il voit tout"
+  },
+  {
+   "debut": 5,
+   "fin": 10,
+   "titre": "Le Jour de la grande perte"
+  },
+  {
+   "debut": 11,
+   "fin": 13,
+   "titre": "Un cœur guidé dans l'épreuve"
+  },
+  {
+   "debut": 14,
+   "fin": 18,
+   "titre": "La famille, l'argent et le pardon"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une famille de sourates",
+     "texte": "Plusieurs sourates commencent par la glorification d'Allah. On les appelle « al-Musabbihât », celles qui glorifient. Ibn Kathir dit que celle-ci est la dernière du groupe.\n\nLa glorification de toutes les créatures est expliquée à la sourate 17 (17:44).",
+     "source": "Tafsir Ibn Kathir (64:1) ; Coran (17:44)"
+    }
+   ],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ai-je vraiment le choix ?",
+     "texte": "Pour Ibn Kathir, Allah a voulu qu'il y ait des croyants et des non-croyants. D'autres savants comprennent : Allah a créé les hommes, puis certains ont cru et d'autres non.\n\nAl-Baghawi résume la voie des gens de la Sunna : chacun choisit et agit, et ce choix se fait par la volonté et la science d'Allah. On n'est donc pas forcé, et rien n'échappe à Allah.\n\nPersonne ne connaît son destin à l'avance. Se croire perdu d'avance n'est donc pas une leçon de ce verset. Ce point est aussi expliqué à la sourate 54 (54:49).",
+     "source": "Tafsir Ibn Kathir (64:2) ; Tafsir al-Baghawi (64:2) ; Coran (54:49)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment naît un enfant ?",
+     "texte": "Al-Qurtubi rapporte que des savants citent ici un hadith. Le Prophète ﷺ a dit : « Tout enfant naît selon la fitra. » La fitra est la nature saine qu'Allah a mise en chacun. L'enfant suit ensuite la religion de ses parents.\n\nAucun enfant ne naît donc coupable.",
+     "source": "Tafsir al-Qurtubi (64:2) ; Sahih al-Bukhari (1385), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "al-basir"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une belle forme",
+     "texte": "Le verbe « sawwara » veut dire donner une forme. Ibn Kathir explique qu'Allah a donné aux hommes la plus belle apparence. Il dit aussi que les cieux et la terre furent créés avec justice et sagesse.\n\nCe verset parle de tous les êtres humains. Un visage, un handicap ou une cicatrice n'enlève rien à cette dignité.",
+     "source": "Tafsir Ibn Kathir (64:3)"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "al-musawwir"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois fois « Il sait »",
+     "texte": "Allah sait ce qui est dans l'univers, puis ce que l'on cache ou que l'on montre, puis ce qu'il y a dans les cœurs. Le verset va du plus grand au plus secret.\n\nCela avertit celui qui fait du mal en cachette. Cela rassure aussi celui que personne ne comprend ou ne croit : Allah connaît la vérité.",
+     "source": "Coran (64:4)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question aux Mecquois",
+     "texte": "Al-Baghawi explique que cette question s'adresse aux Mecquois qui refusaient de croire. Le Résumé de l'Exégèse donne des exemples de ces peuples anciens : celui de Nûh (Noé), les 'Âd et les Thamûd.\n\nIbn Kathir distingue deux moments : ce qu'ils ont goûté dans ce monde, et ce qui les attend dans l'au-delà.",
+     "source": "Tafsir al-Baghawi (64:5) ; Résumé de l'Exégèse (64:5) ; Tafsir Ibn Kathir (64:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Un homme comme nous ? »",
+     "texte": "Ces peuples avaient reçu des preuves claires. Ibn Kathir explique leur refus : ils ne pouvaient pas accepter d'être guidés par un être humain comme eux.\n\nUn messager humain est pourtant un bienfait : il vit, mange et souffre comme nous, et l'on peut donc l'imiter. Allah n'avait pas besoin de leur foi. C'est eux qui avaient besoin d'être guidés.",
+     "source": "Tafsir Ibn Kathir (64:6) ; Coran (64:6)"
+    }
+   ],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un serment demandé au Prophète ﷺ",
+     "texte": "Des gens affirmaient qu'il n'y aurait pas de résurrection. Allah demande au Prophète ﷺ de jurer par son Seigneur qu'elle aura lieu. Ibn Kathir précise que chacun sera informé de tous ses actes, petits ou grands.\n\nCe serment ne se trouve que dans trois versets, comme l'explique la sourate 10 (10:53).",
+     "source": "Tafsir Ibn Kathir (64:7) ; Coran (10:53)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette lumière ?",
+     "texte": "Ibn Kathir et Al-Baghawi donnent la même réponse : c'est le Coran. Une lumière ne sert pas à être seulement admirée. Elle sert à voir le chemin.\n\nLe Coran est aussi appelé lumière à la sourate 4, où cette image est expliquée (4:174).",
+     "source": "Tafsir Ibn Kathir (64:8) ; Tafsir al-Baghawi (64:8) ; Coran (4:174)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui perd dans l'échange ?",
+     "texte": "Le mot « taghâbun » vient de « ghabn » : recevoir moins que ce que l'on donne, dans une vente. Ibn 'Abbas dit que c'est un nom du Jour de la résurrection.\n\nAl-Baghawi explique qui sera perdant : celui qui n'a pas cru, car il a laissé la foi. Même le croyant regrettera de ne pas avoir fait plus de bien.",
+     "source": "Tafsir al-Baghawi (64:9) ; Tafsir Ibn Kathir (64:9)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une place que l'on aurait pu avoir",
+     "texte": "Le Prophète ﷺ a dit que celui qui entre au Paradis verra la place qu'il aurait eue en Enfer s'il avait mal agi. Il sera alors encore plus reconnaissant. Celui qui entre en Enfer verra la place qu'il aurait eue au Paradis s'il avait bien agi.\n\nLe verset annonce cette perte à l'avance, pour que l'on puisse encore l'éviter.",
+     "source": "Sahih al-Bukhari (6569), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'épreuve peut donner",
+     "texte": "On interrogea 'Alqama sur ce verset. Il répondit : c'est l'homme qu'un malheur touche. Il sait que cela vient d'Allah, alors il l'accepte.\n\nIbn 'Abbas parle de la certitude que reçoit ce cœur : ce qui l'a touché ne pouvait pas le manquer. Cette certitude libère des « si seulement » qui tournent dans la tête.",
+     "source": "Tafsir Ibn Kathir (64:11)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pleurer, est-ce manquer de foi ?",
+     "texte": "Non. Le Prophète ﷺ perdit son petit garçon Ibrâhîm. Ses yeux se remplirent de larmes devant l'enfant mourant. Un compagnon s'étonna. Il répondit que c'était une miséricorde, puis il dit : « L'œil pleure, le cœur est triste, et nous ne disons que ce qui plaît à notre Seigneur. »\n\nAccepter ne veut donc pas dire ne rien ressentir.",
+     "source": "Sahih al-Bukhari (1303), d'après Anas ibn Mâlik"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Est-ce une punition ?",
+     "texte": "On ne peut pas le dire d'une personne qui souffre. Le Prophète ﷺ a dit que toute fatigue, maladie, tristesse ou douleur d'un musulman efface une partie de ses péchés, même une simple épine.\n\n« Avec la permission d'Allah » ne veut pas dire que celui qui fait du mal est excusé. Une victime n'est pas coupable. Elle peut demander justice, se soigner et se faire aider. Ce point est aussi expliqué à la sourate 57 (57:22).",
+     "source": "Sahih al-Bukhari (5641), d'après Abû Sa'îd al-Khudrî et Abû Hurayra ; Coran (57:22)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Gagnant dans les deux cas",
+     "texte": "Le Prophète ﷺ s'est émerveillé de la situation du croyant : tout peut devenir un bien pour lui. S'il est heureux, il remercie. S'il est éprouvé, il patiente.",
+     "source": "Sahih Muslim (2999), d'après Suhayb"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hidayah"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À chacun son rôle",
+     "texte": "Az-Zuhrî résume : le message vient d'Allah, le Messager doit le transmettre, et nous devons l'accepter.\n\nLe Prophète ﷺ n'avait donc pas à forcer les cœurs. Celui qui conseille un proche peut s'en souvenir : il parle avec douceur, et le résultat ne dépend pas de lui.",
+     "source": "Tafsir Ibn Kathir (64:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase qui informe et qui demande",
+     "texte": "Ibn Kathir explique que le début du verset annonce une vérité : personne d'autre qu'Allah n'est digne d'être adoré. Il contient aussi une demande : adorez-Le seul, sincèrement, et comptez sur Lui.\n\nAprès l'épreuve du verset 11, le croyant sait donc vers qui se tourner.",
+     "source": "Tafsir Ibn Kathir (64:13) ; Coran (64:11)"
+    }
+   ],
+   "noms": [
+    "allah",
+    "al-ilah",
+    "al-wakil"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Retenus à La Mecque",
+     "texte": "Ibn 'Abbas raconte que des hommes de La Mecque étaient devenus musulmans. Ils voulaient rejoindre le Prophète ﷺ, mais leurs épouses et leurs enfants refusèrent de les laisser partir.\n\nQuand ils arrivèrent enfin, ils virent que les autres avaient beaucoup appris. Ils voulurent alors punir leurs familles. Ce verset fut révélé, et il finit par un appel au pardon.",
+     "source": "Sunan At-Tirmidhi (3317), d'après Ibn 'Abbas, jugé bon (hasan) par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Ennemis », vraiment ?",
+     "texte": "Le texte dit « parmi vos épouses et vos enfants ». Al-Baghawi le remarque : ils ne sont donc pas tous concernés. Ibn al-'Arabî explique que l'on n'est pas un ennemi par nature, mais par un acte : empêcher quelqu'un d'obéir à Allah.\n\nAl-Qurtubi ajoute que cela vaut aussi dans l'autre sens : un mari peut être cet obstacle pour sa femme.",
+     "source": "Tafsir al-Baghawi (64:15) ; Tafsir al-Qurtubi (64:14)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se méfier sans se venger",
+     "texte": "Le verset n'autorise ni les cris, ni les coups, ni la surveillance. Après « méfiez-vous », il emploie trois verbes de pardon. Al-Baghawi explique que ces hommes voulaient priver leurs familles d'argent et de tout bien, et qu'Allah leur demanda de pardonner.\n\nPardonner n'oblige pas à rester en danger. Une personne qui subit des violences peut se protéger et demander de l'aide.",
+     "source": "Tafsir al-Baghawi (64:14) ; Coran (64:14)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux petits garçons en rouge",
+     "texte": "Le Prophète ﷺ parlait aux gens du haut de sa chaire. Ses petits-fils, Al-Hasan et Al-Husayn, arrivèrent en chemises rouges. Ils marchaient et trébuchaient. Il descendit, les porta et les posa devant lui.\n\nIl dit alors : Allah a dit vrai, « vos biens et vos enfants ne sont qu'une épreuve ». J'ai vu ces deux petits trébucher, et je n'ai pas pu attendre. L'épreuve du verset n'empêche donc pas la tendresse.",
+     "source": "Sunan At-Tirmidhi (3774), d'après Burayda, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle protection demander ?",
+     "texte": "Ibn Mas'ûd conseillait de ne pas dire : « Protège-moi de l'épreuve. » Tous ceux qui ont une famille ou des biens vivent avec une épreuve. Il fallait plutôt demander à être protégé des épreuves qui égarent.\n\nLe mot « fitna » est expliqué à la sourate 8 (8:28). Avoir des enfants n'est pas un mal.",
+     "source": "Tafsir al-Baghawi (64:15) ; Coran (8:28)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Autant que vous le pouvez »",
+     "texte": "Le Prophète ﷺ a dit : « Quand je vous ordonne une chose, faites-en ce que vous pouvez. » Une personne malade, âgée ou épuisée fait donc ce qui est possible pour elle, et Allah le sait.\n\nCe verset a-t-il remplacé celui de la sourate 3 ? Les avis des savants sont expliqués à cet endroit (3:102).",
+     "source": "Sahih al-Bukhari (7288), d'après Abû Hurayra ; Coran (3:102)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un don pour soi-même",
+     "texte": "Le verset dit que donner est un bien « pour vous-mêmes ». Ibn Kathir cite ceux à qui l'on donne : les proches, les pauvres et ceux qui sont dans le besoin.\n\nIl parle ensuite de l'avarice qui se trouve dans l'âme. Celui qui en est protégé réussit. La générosité se demande donc à Allah, et elle s'apprend en donnant.",
+     "source": "Tafsir Ibn Kathir (64:16) ; Coran (64:16)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Il remercie pour peu",
+     "texte": "Allah Se nomme ici « Shakûr ». Ibn Kathir l'explique : Il donne beaucoup en échange de peu. Il explique aussi « Halîm » : Il pardonne, Il couvre les fautes et Il passe dessus.\n\nCe « prêt » fait à Allah est expliqué à la sourate 57 (57:11).",
+     "source": "Tafsir Ibn Kathir (64:17) ; Coran (57:11)"
+    }
+   ],
+   "noms": [
+    "ash-shakur",
+    "al-halim"
+   ]
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "al-aalim",
+    "al-aziz",
+    "al-hakim"
+   ]
+  }
+ }
+}
