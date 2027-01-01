@@ -1,0 +1,984 @@
+{
+ "numero": 33,
+ "nom": "Al-Ahzâb",
+ "sens": "Les Coalisés",
+ "ordre": 90,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Ahzâb est la quatre-vingt-dixième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Âl 'Imrân. Elle compte 73 versets. Al-Qurtubi dit que tous les savants la classent comme médinoise.\n\nSon nom veut dire « Les coalisés ». Ce sont des tribus qui s'allièrent pour attaquer Médine, en l'an 5 de l'Hégire. Les musulmans creusèrent une tranchée pour protéger la ville. Cette bataille est racontée dans la page Sîra du site.\n\nLa sourate parle aussi de la maison du Prophète ﷺ. Ses épouses y reçoivent un rang et des règles qui leur sont propres. Elle change aussi une coutume des Arabes : un enfant adopté ne portera plus le nom de celui qui l'a adopté.\n\nDans le Mushaf, elle vient après la sourate As-Sajda (32). Al-Âlûsî rapporte un lien entre elles : la sourate 32 se termine en demandant au Prophète ﷺ de se détourner de ceux qui refusent de croire, et la sourate 33 commence en lui demandant de ne pas leur obéir.\n\nLa sourate parle d'abord de la confiance en Allah et des liens de famille (1 à 8). Elle raconte ensuite le siège de Médine (9 à 27). Puis elle s'adresse aux épouses du Prophète ﷺ, et elle promet la même récompense aux hommes et aux femmes (28 à 36).\n\nLa suite parle de Zayd et de Zaynab, du dernier des prophètes et du souvenir d'Allah (37 à 48). Elle donne des règles sur le mariage, les visites et la pudeur (49 à 62). Les derniers versets parlent de l'Heure, de la parole juste et de la responsabilité de l'homme (63 à 73).",
+  "sources": "Tafsir al-Qurtubi (33:1) ; Tafsir al-Âlûsî (introduction de la sourate 33) ; Tafsir Ibn Kathir (33:9) ; Coran (33:1-73)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "N'obéir qu'à Allah"
+  },
+  {
+   "debut": 4,
+   "fin": 6,
+   "titre": "Les vrais liens de famille"
+  },
+  {
+   "debut": 7,
+   "fin": 8,
+   "titre": "L'engagement des prophètes"
+  },
+  {
+   "debut": 9,
+   "fin": 15,
+   "titre": "Médine assiégée"
+  },
+  {
+   "debut": 16,
+   "fin": 20,
+   "titre": "Ceux qui cherchent une excuse"
+  },
+  {
+   "debut": 21,
+   "fin": 24,
+   "titre": "Un modèle et des promesses tenues"
+  },
+  {
+   "debut": 25,
+   "fin": 27,
+   "titre": "Après le siège"
+  },
+  {
+   "debut": 28,
+   "fin": 31,
+   "titre": "Le choix donné aux épouses du Prophète ﷺ"
+  },
+  {
+   "debut": 32,
+   "fin": 34,
+   "titre": "Dans la maison du Prophète ﷺ"
+  },
+  {
+   "debut": 35,
+   "fin": 36,
+   "titre": "Hommes et femmes, la même récompense"
+  },
+  {
+   "debut": 37,
+   "fin": 40,
+   "titre": "Zayd, Zaynab et le dernier des prophètes"
+  },
+  {
+   "debut": 41,
+   "fin": 44,
+   "titre": "Se souvenir souvent d'Allah"
+  },
+  {
+   "debut": 45,
+   "fin": 48,
+   "titre": "Une lampe qui éclaire"
+  },
+  {
+   "debut": 49,
+   "fin": 52,
+   "titre": "Des règles sur le mariage"
+  },
+  {
+   "debut": 53,
+   "fin": 55,
+   "titre": "Chez le Prophète ﷺ"
+  },
+  {
+   "debut": 56,
+   "fin": 58,
+   "titre": "La prière sur le Prophète ﷺ"
+  },
+  {
+   "debut": 59,
+   "fin": 62,
+   "titre": "Ne plus être offensées"
+  },
+  {
+   "debut": 63,
+   "fin": 68,
+   "titre": "La date de l'Heure et les regrets"
+  },
+  {
+   "debut": 69,
+   "fin": 73,
+   "titre": "La parole juste et la responsabilité"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le lui demander, à lui ?",
+     "texte": "Le Prophète ﷺ craignait déjà Allah. Ibn Kathir explique que cet ordre s'adresse aussi à tous les croyants : si on le demande au meilleur d'entre eux, les autres en ont encore plus besoin.\n\nIl cite une explication de Talq ibn Habîb. Craindre Allah, c'est Lui obéir en suivant Sa lumière et en espérant Sa récompense. C'est aussi laisser ce qu'Il interdit, par crainte de Son châtiment.",
+     "source": "Tafsir Ibn Kathir (33:1)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "2": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-khabir"
+   ]
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Dire ne suffit pas pour que ce soit vrai",
+     "texte": "Avant l'islam, un mari pouvait dire à sa femme qu'elle était pour lui comme le dos de sa mère. Cela s'appelait le « zihâr », et la femme lui devenait interdite.\n\nIbn Kathir explique la comparaison du verset : un homme n'a pas deux cœurs, une épouse ne devient pas une mère par une parole, et un enfant adopté n'a pas deux pères.",
+     "source": "Tafsir Ibn Kathir (33:4) ; Résumé de l'Exégèse (33:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Zayd retrouve son nom",
+     "texte": "Le Prophète ﷺ avait adopté Zayd ibn Hâritha avant l'islam. Ibn 'Umar raconte qu'on l'appelait Zayd, fils de Muhammad, jusqu'à la révélation de ce verset. On l'appela ensuite Zayd, fils de Hâritha.\n\nL'enfant garde donc le nom de son père. Élever un enfant qui n'a plus de parents reste une très bonne action. Ibn Kathir précise aussi qu'on peut dire « mon fils » à quelqu'un par affection.",
+     "source": "Sahih al-Bukhari (4782) et Sahih Muslim (2425), d'après Ibn 'Umar ; Tafsir Ibn Kathir (33:5)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il payait les dettes des autres",
+     "texte": "Le Prophète ﷺ a cité ce verset. Il a dit que les biens d'un croyant mort reviennent à ses proches. S'il laisse une dette ou des enfants sans soutien, qu'ils viennent le voir : il s'en occupe.\n\nÊtre plus proche des croyants qu'eux-mêmes veut donc dire aussi prendre soin d'eux.",
+     "source": "Sahih al-Bukhari (4781), d'après Abû Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Maintenant, 'Umar »",
+     "texte": "'Umar dit un jour au Prophète ﷺ qu'il l'aimait plus que tout, sauf lui-même. Le Prophète ﷺ répondit que cela ne suffisait pas. 'Umar dit alors qu'il l'aimait maintenant plus que lui-même. Le Prophète ﷺ répondit : « Maintenant, 'Umar. »",
+     "source": "Sahih al-Bukhari (6632), d'après 'Abd Allâh ibn Hishâm ; Tafsir Ibn Kathir (33:6)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mères des croyants",
+     "texte": "Les épouses du Prophète ﷺ sont appelées les mères des croyants. Ibn Kathir explique que cela concerne le respect et le mariage : personne ne peut les épouser après lui. Leurs filles et leurs sœurs ne sont pas concernées par cette interdiction.\n\nLe verset parle aussi de l'héritage, qui revient aux proches parents. Ce changement est expliqué à la sourate 8 (8:75).",
+     "source": "Tafsir Ibn Kathir (33:6) ; Coran (8:75)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Cinq noms parmi tous les prophètes",
+     "texte": "Le verset parle de tous les prophètes, puis il en nomme cinq. Ibn Kathir explique que ce sont les messagers pleins de résolution. Le Prophète ﷺ est cité en premier pour l'honorer. Les autres suivent dans l'ordre : Nûh (Noé), Ibrâhîm (Abraham), Mûsâ (Moïse) et 'Îsâ (Jésus).\n\nIls se sont engagés à transmettre le message et à se soutenir.\n\nCes messagers sont présentés à la sourate 46 (46:35), et un verset semblable est expliqué à la sourate 42 (42:13).",
+     "source": "Tafsir Ibn Kathir (33:7) ; Coran (42:13 ; 46:35)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une nuit de vent et de froid",
+     "texte": "Hudhayfa raconte une nuit très froide du siège, avec un vent violent. Le Prophète ﷺ demanda trois fois qui pouvait aller voir ce que faisait l'ennemi. Personne ne répondit. Il appela alors Hudhayfa par son nom.\n\nHudhayfa partit, et il ne sentit plus le froid. Il vit Abû Sufyân, le chef de l'armée, qui se réchauffait près d'un feu. Il revint sans se faire remarquer. Le froid le reprit, et le Prophète ﷺ le couvrit de son manteau.\n\nLe siège est raconté dans la page Sîra du site.",
+     "source": "Sahih Muslim (1788), d'après Hudhayfa"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le cœur dans la gorge",
+     "texte": "'Aïcha dit que ce verset parle du jour de la Tranchée. L'expression « les cœurs atteignirent les gorges » décrit une très grande peur.\n\nLe Coran ne cache pas cette peur, et il ne la reproche pas aux croyants. Al-Hasan explique les différentes pensées dont parle le verset : les hypocrites croyaient que les musulmans allaient disparaître, et les croyants restaient sûrs de la promesse d'Allah.",
+     "source": "Sahih al-Bukhari (4103), d'après 'Aïcha ; Tafsir Ibn Kathir (33:10)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Des trésors promis, et la peur de sortir",
+     "texte": "Il est rapporté qu'un homme se moqua pendant le siège. Le Prophète ﷺ, dit-il, leur promettait les trésors des rois de Perse et de Byzance, et aucun d'eux ne pouvait sortir tranquillement de chez lui.\n\nLes maladies du cœur sont expliquées à la sourate 2 (2:10).",
+     "source": "Tafsir Ibn Kathir (33:10), d'après Ibn Ishâq ; Coran (2:10)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Yathrib ou Médine ?",
+     "texte": "Yathrib est l'ancien nom de Médine. Le Prophète ﷺ a dit que des gens l'appelaient Yathrib, mais que c'était Médine. Ce nom veut dire « la ville ».\n\nIbn 'Abbas explique que le groupe qui demandait à partir était des Banû Hâritha, une famille de Médine. Ils disaient craindre des voleurs dans leurs maisons. Le verset répond que ces maisons n'étaient pas en danger.",
+     "source": "Sahih al-Bukhari (1871), d'après Abû Hurayra ; Tafsir Ibn Kathir (33:13)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Fuir ne change pas la date",
+     "texte": "Ibn Kathir explique que fuir le combat ne retarde pas la mort, et qu'elle peut même arriver plus tôt, sans prévenir.\n\nLe verset parle à des hommes qui avaient promis de défendre leur ville. Il ne demande pas de s'exposer au danger sans raison. Une histoire sur ce sujet, celle de Khâlid, est racontée à la sourate 4 (4:78).",
+     "source": "Tafsir Ibn Kathir (33:16) ; Coran (4:78)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des langues aiguisées",
+     "texte": "Le texte arabe parle de langues tranchantes, comme des lames. Ibn Kathir explique l'image : pendant le danger, ces hommes tremblaient. Une fois la peur passée, ils parlaient fort et racontaient leur courage.\n\nQatâda ajoute qu'au moment de partager le butin, ils réclamaient leur part plus que les autres.",
+     "source": "Tafsir Ibn Kathir (33:19)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un modèle au milieu du danger",
+     "texte": "Ce verset très connu fut révélé à propos du siège. Ibn Kathir explique que les croyants devaient suivre le Prophète ﷺ dans sa patience et son attente de l'aide d'Allah. Il ajoute que ce verset demande de le suivre en toute chose.\n\nJâbir raconte qu'il creusait la tranchée avec les autres. Une pierre était attachée sur son ventre, car ils n'avaient rien mangé depuis trois jours.",
+     "source": "Tafsir Ibn Kathir (33:21) ; Sahih al-Bukhari (4101), d'après Jâbir"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle promesse ?",
+     "texte": "Ibn 'Abbas et Qatâda expliquent que les croyants pensaient à un verset de la sourate 2 : les épreuves viennent d'abord, puis l'aide d'Allah. En voyant l'ennemi arriver, ils reconnurent cette promesse.\n\nLeur foi augmenta au lieu de diminuer. Ce verset de la sourate 2 est expliqué au même endroit (2:214).",
+     "source": "Tafsir Ibn Kathir (33:22) ; Coran (2:214)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Reconnu au bout de ses doigts",
+     "texte": "Anas ibn an-Nadr avait manqué la bataille de Badr. Il promit de faire ses preuves si Allah lui en donnait l'occasion. À Uhud, il avança alors que d'autres reculaient, et il fut tué. Il avait plus de quatre-vingts blessures. Sa sœur ne le reconnut qu'au bout de ses doigts.\n\nSon neveu, Anas ibn Mâlik, dit que l'on pensait que ce verset parlait de lui et de ceux qui lui ressemblent.",
+     "source": "Sahih al-Bukhari (2805), d'après Anas ibn Mâlik"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset que gardait Khuzayma",
+     "texte": "Zayd ibn Thâbit copiait le Coran avec d'autres Compagnons. Il connaissait ce verset pour l'avoir entendu du Prophète ﷺ, mais il ne le trouvait écrit que chez Khuzayma al-Ansârî.\n\nZayd ne se fiait donc pas seulement à sa mémoire : il cherchait aussi le verset écrit.",
+     "source": "Sahih al-Bukhari (4784), d'après Zayd ibn Thâbit"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils ne reviendront plus",
+     "texte": "Après le départ des Coalisés, le Prophète ﷺ dit que Quraysh ne viendrait plus attaquer les musulmans. Ibn Kathir remarque que cela arriva : La Mecque n'attaqua plus Médine.\n\nLe verset dit qu'Allah épargna le combat aux croyants. L'armée repartit à cause du vent, et sans grande bataille.",
+     "source": "Sahih al-Bukhari (4110), d'après Sulaymân ibn Surad ; Tafsir Ibn Kathir (33:25)"
+    }
+   ],
+   "noms": [
+    "al-qawi",
+    "al-aziz"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un accord rompu pendant le siège",
+     "texte": "Ce verset parle des Banû Qurayza, une tribu juive de Médine. Ils avaient un accord avec le Prophète ﷺ. Ibn Kathir explique qu'ils le rompirent pendant le siège et soutinrent les Coalisés.\n\nIls acceptèrent d'être jugés par Sa'd ibn Mu'âdh, le chef d'une tribu qui était leur alliée. Il décida que les combattants seraient exécutés, et que les femmes et les enfants seraient captifs.\n\nCe jugement visait une tribu précise, pour un acte commis en pleine guerre. Il ne vise pas les juifs en général. Cet épisode est raconté dans la page Sîra du site.",
+     "source": "Sahih al-Bukhari (4121), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (33:26)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Consulte tes parents »",
+     "texte": "Les épouses du Prophète ﷺ lui demandaient plus d'argent pour vivre, et il n'en avait pas. Ce verset lui demanda de leur laisser le choix : rester avec lui dans une vie simple, ou partir avec un cadeau.\n\nIl commença par 'Aïcha. Il lui dit de ne pas se presser et de consulter ses parents. Elle répondit qu'elle n'avait pas besoin de les consulter : elle choisissait Allah, Son Messager et la Demeure dernière. Les autres épouses firent le même choix.",
+     "source": "Sahih al-Bukhari (4785 et 4786), d'après 'Aïcha ; Sahih Muslim (1478), d'après Jâbir"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase avec « si »",
+     "texte": "Ibn Kathir explique que ce verset pose une condition. Il ne dit pas que cela est arrivé, ni que cela arrivera.\n\nLeur rang est très élevé. Une faute serait donc plus grave pour elles, et une bonne action est aussi récompensée deux fois. Le verset 31 le dit juste après.",
+     "source": "Tafsir Ibn Kathir (33:30-31) ; Coran (33:31)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Parler, mais comment ?",
+     "texte": "Ce verset ne demande pas aux épouses du Prophète ﷺ de se taire. Il leur demande d'éviter un ton séducteur et de dire des paroles convenables. Ibn Zayd l'explique ainsi : des paroles belles et bonnes.\n\nElles ont aussi enseigné. Abû Mûsâ raconte que, lorsque des Compagnons avaient une question difficile sur un hadith, ils interrogeaient 'Aïcha, et qu'elle savait leur répondre.\n\nIbn Kathir explique que les autres croyantes suivent leur exemple.",
+     "source": "Tafsir Ibn Kathir (33:32) ; Sunan At-Tirmidhi (3883), d'après Abû Mûsâ, jugé authentique par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Rester chez soi, sans être enfermée",
+     "texte": "Ibn Kathir explique que ce verset demande de ne pas sortir sans besoin. Il cite un hadith : le Prophète ﷺ a dit de ne pas interdire les mosquées aux femmes. Il dit aussi à ses épouses qu'elles avaient la permission de sortir pour leurs besoins.\n\nLe mot « tabarruj » désigne le fait de montrer sa beauté pour se faire remarquer. Mujâhid et Qatâda disent que c'était une habitude d'avant l'islam.",
+     "source": "Tafsir Ibn Kathir (33:33) ; Sahih al-Bukhari (900), d'après Ibn 'Umar ; Sahih al-Bukhari (4795), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les gens de la maison ?",
+     "texte": "Ibn 'Abbas dit que la fin de ce verset parle des épouses du Prophète ﷺ. Le passage s'adresse à elles, avant et après.\n\n'Aïcha raconte aussi qu'un matin, le Prophète ﷺ portait un manteau. Il y fit entrer Al-Hasan, Al-Husayn, Fâtima et 'Ali, puis il récita cette partie du verset.\n\nIbn Kathir réunit les deux : les épouses font partie de sa famille, et ses proches aussi.",
+     "source": "Sahih Muslim (2424), d'après 'Aïcha ; Tafsir Ibn Kathir (33:33)"
+    }
+   ],
+   "noms": []
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui était récité chez elles",
+     "texte": "Qatâda explique que « les versets » désignent le Coran, et « la sagesse » la Sunna, l'enseignement du Prophète ﷺ. La révélation descendait dans leurs maisons : Ibn Kathir y voit un honneur particulier.\n\nCes deux mots, le Livre et la Sagesse, sont aussi expliqués à la sourate 4 (4:113).",
+     "source": "Tafsir Ibn Kathir (33:34) ; Coran (4:113)"
+    }
+   ],
+   "noms": [
+    "al-latif",
+    "al-khabir"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une femme pose la question",
+     "texte": "Umm 'Umâra, une femme de Médine, dit au Prophète ﷺ que tout semblait être pour les hommes, et que les femmes n'étaient pas citées. Ce verset fut alors révélé. Il nomme les hommes et les femmes dix fois de suite, avec la même récompense.\n\nUmm Salama, une épouse du Prophète ﷺ, avait fait une remarque proche. Elle est racontée à la sourate 4 (4:32).",
+     "source": "Sunan At-Tirmidhi (3211), d'après Umm 'Umâra, jugé authentique par Al-Albani ; Coran (4:32)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui sont partis devant",
+     "texte": "Le Prophète ﷺ dit un jour que les « mufarridûn » avaient pris de l'avance. On lui demanda qui ils étaient. Il répondit avec les mots de ce verset : ceux et celles qui se souviennent beaucoup d'Allah.",
+     "source": "Sahih Muslim (2676), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Zaynab accepte",
+     "texte": "Il est rapporté que le Prophète ﷺ demanda Zaynab bint Jahsh en mariage pour Zayd. Zayd était un ancien esclave, et elle venait d'une grande famille. Elle refusa d'abord. Ce verset fut révélé, et elle accepta.\n\nCe verset parle d'une décision d'Allah et de Son Messager, et non de la volonté d'un parent.",
+     "source": "Tafsir Ibn Kathir (33:36), d'après Ibn 'Abbas, Mujâhid et Qatâda"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il manque Julaybîb",
+     "texte": "Après une bataille, le Prophète ﷺ demanda s'il manquait quelqu'un. On lui donna des noms. Il demanda encore, puis il dit : il me manque Julaybîb. Personne n'avait pensé à lui.\n\nOn le trouva mort. Le Prophète ﷺ dit que cet homme était des siens. Il le porta lui-même dans ses bras jusqu'à sa tombe.\n\nIbn Kathir cite son histoire ici : une jeune femme de Médine avait accepté de l'épouser parce que le Prophète ﷺ le lui demandait. Dans un mariage, il faut l'accord de la femme : le Prophète ﷺ l'a dit dans un autre hadith.",
+     "source": "Sahih Muslim (2472), d'après Abû Barza ; Sahih al-Bukhari (5136), d'après Abû Hurayra ; Tafsir Ibn Kathir (33:36)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que le Prophète ﷺ gardait pour lui ?",
+     "texte": "Zayd se plaignait de son épouse Zaynab. Le Prophète ﷺ lui répétait de craindre Allah et de la garder. Ils se séparèrent pourtant, et Allah donna Zaynab en mariage au Prophète ﷺ.\n\nLa note de la traduction explique ce qu'il gardait pour lui : Allah l'avait informé de ce futur mariage. Il craignait les reproches des gens, car Zayd avait été son fils adoptif.\n\nDes récits disent autre chose. Ibn Kathir refuse de les citer, car ils ne sont pas authentiques.\n\n'Aïcha dit que, si le Prophète ﷺ avait dû cacher un verset, il aurait caché celui-ci. Il l'a pourtant transmis.",
+     "source": "Sahih al-Bukhari (4787 et 7420), d'après Anas ; Sahih Muslim (177), d'après 'Aïcha ; note de la traduction (33:37) ; Tafsir Ibn Kathir (33:37)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une coutume qui prend fin",
+     "texte": "Le verset donne lui-même la raison de ce mariage. Les Arabes traitaient l'enfant adopté comme un vrai fils, et son ancienne épouse était interdite au père adoptif. L'exemple du Prophète ﷺ montra que cette interdiction n'existait plus.\n\nZaynab disait avec fierté aux autres épouses que leurs familles les avaient mariées, et qu'Allah l'avait mariée, elle, d'au-dessus des sept cieux.",
+     "source": "Tafsir Ibn Kathir (33:37) ; Sahih al-Bukhari (7420), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "al-hasib"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La dernière brique",
+     "texte": "Le Prophète ﷺ se compara aux prophètes d'avant lui. Un homme construit une belle maison, et il ne manque qu'une brique dans un coin. Les gens l'admirent et se demandent pourquoi cette brique n'est pas posée. Il dit : je suis cette brique, et je suis le dernier des prophètes.\n\nLe mot « khâtam » désigne un sceau, ce qui ferme une lettre. Ibn Kathir explique qu'il n'y a donc plus de prophète après lui.",
+     "source": "Sahih al-Bukhari (3535) et Sahih Muslim (2286), d'après Abû Hurayra ; Tafsir Ibn Kathir (33:40)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "N'avait-il pas de fils ?",
+     "texte": "Le verset dit que Muhammad n'est le père d'aucun de ces hommes. Ibn Kathir explique que ses fils moururent enfants : Al-Qâsim, At-Tayyib, At-Tâhir, puis Ibrâhîm. Aucun ne devint adulte.\n\nIl eut aussi quatre filles : Zaynab, Ruqayya, Umm Kulthûm et Fâtima. Seule Fâtima vivait encore à sa mort.",
+     "source": "Tafsir Ibn Kathir (33:40)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une seule chose à retenir",
+     "texte": "Un homme trouvait que les règles de l'islam étaient nombreuses. Il demanda au Prophète ﷺ une chose à laquelle s'attacher. Il répondit : que ta langue reste toujours humide du souvenir d'Allah.\n\nIbn 'Abbas remarque que les autres devoirs ont une limite fixée. Pour le souvenir d'Allah, il n'y en a pas : on peut le faire debout, assis ou couché, malade ou en bonne santé.",
+     "source": "Sunan At-Tirmidhi (3375), d'après 'Abd Allâh ibn Busr, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (33:41)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « Allah prie sur vous » ?",
+     "texte": "Le texte arabe emploie un verbe de la même famille que « salât », la prière. Abû al-'Âliya explique que, de la part d'Allah, il s'agit d'un éloge de Son serviteur devant les anges. D'autres parlent de miséricorde. Ibn Kathir accepte les deux sens.\n\nDe la part des anges, c'est une demande de pardon pour les croyants. Elle est expliquée à la sourate 40 (40:7).",
+     "source": "Tafsir Ibn Kathir (33:43) ; Coran (40:7)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus tendre qu'une mère",
+     "texte": "Une femme, parmi des prisonniers, cherchait son enfant. Elle le trouva, le serra contre elle et l'allaita. Le Prophète ﷺ demanda à ses Compagnons si cette femme jetterait son enfant dans le feu. Ils répondirent que non.\n\nIl leur dit alors qu'Allah est plus miséricordieux envers Ses serviteurs que cette femme envers son enfant.",
+     "source": "Sahih al-Bukhari (5999), d'après 'Umar ibn al-Khattâb ; Tafsir Ibn Kathir (33:43)"
+    }
+   ],
+   "noms": [
+    "ar-rahim"
+   ]
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui dit « paix » ?",
+     "texte": "Pour Ibn Kathir, ce salut vient d'Allah Lui-même, le Jour où les croyants Le rencontreront. Qatâda pense que les croyants se saluent entre eux.\n\nLe salut d'Allah aux gens du Paradis est expliqué à la sourate 36 (36:58).",
+     "source": "Tafsir Ibn Kathir (33:44) ; Coran (36:58)"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Témoin de quoi ?",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ témoigne de l'unicité d'Allah. Il sera aussi témoin des actes des hommes au Jour de la résurrection.\n\nUne description très proche de ce verset se trouvait dans la Torah, selon 'Abd Allâh ibn 'Amr. Elle est expliquée à la sourate 7 (7:157).",
+     "source": "Tafsir Ibn Kathir (33:45) ; Coran (7:157)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une lampe qui donne de la lumière",
+     "texte": "Mot à mot, le verset appelle le Prophète ﷺ « une lampe éclairante ». Ibn Kathir explique cette comparaison : le message qu'il apporte est aussi clair que le soleil qui brille.\n\nLa traduction rend cette idée en disant qu'il éclaire le chemin des hommes.",
+     "source": "Tafsir Ibn Kathir (33:46)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Laisser passer les offenses",
+     "texte": "L'expression arabe veut dire « laisse leur offense ». Ibn Kathir la comprend ainsi : pardonne, ne t'en occupe pas, et confie leur affaire à Allah.\n\nNe pas obéir à quelqu'un ne veut donc pas dire lui rendre le mal.",
+     "source": "Tafsir Ibn Kathir (33:48)"
+    }
+   ],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un divorce avant la vie commune",
+     "texte": "Après un divorce, une femme attend un certain temps avant de se remarier : c'est la « 'idda ». Ce verset donne une exception. Si les époux n'ont pas encore vécu ensemble, elle peut se remarier tout de suite. Ibn Kathir dit que les savants sont d'accord là-dessus.\n\nIl précise que cette exception ne concerne pas une veuve : elle observe un délai dans tous les cas.\n\nLe cadeau à donner à cette femme est expliqué à la sourate 2 (2:236).",
+     "source": "Tafsir Ibn Kathir (33:49) ; Coran (2:236)"
+    }
+   ],
+   "noms": []
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une femme se présente",
+     "texte": "Sahl ibn Sa'd raconte qu'une femme vint se proposer en mariage au Prophète ﷺ. Il ne l'épousa pas. Un homme demanda à l'épouser, mais il n'avait rien à offrir, pas même un anneau de fer. Le Prophète ﷺ les maria, avec pour dot ce que l'homme savait du Coran.\n\nIbn 'Abbas dit que le Prophète ﷺ n'eut aucune épouse qui s'était proposée ainsi.",
+     "source": "Sahih al-Bukhari (5029), d'après Sahl ibn Sa'd ; Tafsir Ibn Kathir (33:50)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une règle pour lui seul",
+     "texte": "Le verset dit lui-même que cette permission est réservée au Prophète ﷺ. Un autre croyant doit toujours donner une dot, même si la femme se propose. Il ne peut pas avoir plus de quatre épouses. Cette limite est expliquée à la sourate 4 (4:3).\n\nLe verset parle aussi d'esclaves. Il fut révélé à une époque où l'esclavage existait partout. Libérer un esclave est une grande bonne action, et cela est expliqué à la sourate 90 (90:13).",
+     "source": "Tafsir Ibn Kathir (33:50) ; Coran (4:3 ; 90:13)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il demandait quand même la permission",
+     "texte": "Ce verset laissait au Prophète ﷺ le choix d'organiser son temps entre ses épouses. 'Aïcha raconte que, même après sa révélation, il demandait la permission à celle dont c'était le jour avant d'aller chez une autre.\n\nIbn Kathir explique qu'il continua à partager son temps de façon égale, sans y être obligé. Ses épouses savaient ainsi que cela venait de lui.",
+     "source": "Sahih al-Bukhari (4789), d'après 'Aïcha ; Tafsir Ibn Kathir (33:51)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-halim"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse à leur choix",
+     "texte": "Ibn 'Abbas, Mujâhid et d'autres expliquent que ce verset récompense les épouses du Prophète ﷺ. Elles l'avaient choisi malgré une vie simple (33:29). Il ne devait donc plus en prendre d'autres.\n\n'Aïcha rapporte que cette règle fut levée avant sa mort. Ibn Kathir précise qu'il n'épousa pourtant personne d'autre.",
+     "source": "Tafsir Ibn Kathir (33:52) ; Sunan At-Tirmidhi (3216), d'après 'Aïcha, jugé authentique par Al-Albani ; Coran (33:29)"
+    }
+   ],
+   "noms": [
+    "ar-raqib"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois invités qui ne partaient pas",
+     "texte": "Anas raconte le repas de mariage du Prophète ﷺ avec Zaynab. Les invités mangèrent, puis restèrent à parler. Le Prophète ﷺ fit semblant de se lever, mais ils ne comprirent pas. Il se leva, et la plupart partirent. Trois personnes restèrent encore.\n\nIl était gêné et n'osa rien leur dire. Ce verset fut révélé après leur départ. Il apprend à arriver à l'heure, et à ne pas fatiguer celui qui nous reçoit.",
+     "source": "Sahih al-Bukhari (4791), d'après Anas"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le verset du « hijâb »",
+     "texte": "Dans ce verset, le mot « hijâb » désigne un rideau, une séparation dans la maison, et non un vêtement. 'Umar avait dit au Prophète ﷺ que toutes sortes de gens entraient chez lui, et qu'il fallait protéger ses épouses. Ce verset fut ensuite révélé.\n\nAnas raconte que le Prophète ﷺ tira alors un rideau entre Anas et lui.\n\nLe vêtement des croyantes est cité au verset 59.",
+     "source": "Sahih al-Bukhari (4790 et 4791), d'après Anas ; Coran (33:59)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "55": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les proches ne sont pas concernés",
+     "texte": "Le rideau du verset 53 ne concerne pas les proches parents. Le verset cite le père, les fils, les frères et les neveux. Les oncles ne sont pas nommés.\n\nIbn Kathir indique qu'une liste plus complète se trouve à la sourate 24 (24:31).",
+     "source": "Tafsir Ibn Kathir (33:55) ; Coran (24:31 ; 33:53)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que faut-il dire ?",
+     "texte": "Des Compagnons demandèrent au Prophète ﷺ comment prier sur lui. Il leur apprit une invocation : demander à Allah d'honorer Muhammad et sa famille, comme Il a honoré la famille d'Ibrâhîm (Abraham), et de les bénir. Les musulmans la disent à la fin de leurs prières.\n\nCette invocation s'adresse à Allah. On ne prie pas le Prophète ﷺ lui-même : on demande à Allah de l'honorer.\n\nLe signe ﷺ, écrit après son nom, est une forme courte de cette demande.",
+     "source": "Sahih al-Bukhari (4797), d'après Ka'b ibn 'Ujra ; Tafsir Ibn Kathir (33:56)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une fois pour dix",
+     "texte": "Le Prophète ﷺ a dit que, lorsqu'une personne prie sur lui une fois, Allah prie sur elle dix fois. Le sens de ce mot, quand il vient d'Allah, est expliqué au verset 43 de cette sourate (33:43).",
+     "source": "Sahih Muslim (408), d'après Abû Hurayra ; Coran (33:43)"
+    }
+   ],
+   "noms": []
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Insulter le temps",
+     "texte": "Le Prophète ﷺ rapporte une parole d'Allah : l'homme L'offense quand il insulte le temps, car c'est Lui qui fait alterner la nuit et le jour.\n\nIbn Kathir explique qu'avant l'islam, des Arabes accusaient le temps de leurs malheurs. Or le temps ne décide de rien. Personne ne peut nuire à Allah : le verset parle de paroles et d'actes qui Lui déplaisent.",
+     "source": "Sahih al-Bukhari (4826), d'après Abû Hurayra ; Sahih Muslim (2577), d'après Abû Dharr ; Tafsir Ibn Kathir (33:57)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si c'est vrai ?",
+     "texte": "On demanda au Prophète ﷺ ce qu'est la médisance. Il répondit : dire de ton frère ce qu'il n'aimerait pas entendre. Et si c'est vrai ? Alors tu as médit de lui. Et si c'est faux ? Alors tu l'as calomnié.\n\nCe verset parle du second cas : accuser une personne de ce qu'elle n'a pas fait. Accuser un innocent à sa place est aussi expliqué à la sourate 4 (4:112).",
+     "source": "Sunan Abû Dâwûd (4874), d'après Abû Hurayra, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (33:58) ; Coran (4:112)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que le « jilbâb » ?",
+     "texte": "Le « jilbâb » est un grand vêtement porté par-dessus les autres. Umm Salama raconte qu'après ce verset, des femmes de Médine sortirent couvertes de vêtements noirs.\n\nLes savants n'expliquent pas tous ce geste de la même façon. Ibn 'Abbas parle aussi du visage. La note de la traduction précise que c'est l'avis de certains exégètes.\n\nLe verset donne sa raison : que ces femmes soient reconnues et laissées en paix. Ibn Kathir explique qu'on distinguait ainsi les femmes libres des esclaves, à cette époque.",
+     "source": "Sunan Abû Dâwûd (4101), d'après Umm Salama, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (33:59) ; note de la traduction (33:59)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À qui revient la faute ?",
+     "texte": "Le verset 59 parlait aux femmes. Celui-ci menace aussitôt ceux qui les dérangent : pour 'Ikrima, « ceux dont les cœurs sont malades » sont ici les hommes qui cherchent des relations interdites. La faute revient donc à celui qui offense.\n\nLes « murjifûn » répandent de fausses nouvelles pour faire peur, par exemple l'arrivée d'un ennemi. Vérifier une rumeur est expliqué à la sourate 4 (4:83).",
+     "source": "Tafsir Ibn Kathir (33:60) ; Coran (4:83 ; 33:59)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une menace avec une condition",
+     "texte": "Cette menace commence au verset 60 par une condition : s'ils ne s'arrêtent pas. Elle vise des hypocrites de Médine, à l'époque du Prophète ﷺ.\n\nCe n'est pas un ordre donné au lecteur. La sourate 2 explique pourquoi le Prophète ﷺ n'a pas puni les hypocrites (2:10).",
+     "source": "Tafsir Ibn Kathir (33:60-61) ; Coran (2:10 ; 33:60)"
+    }
+   ],
+   "noms": []
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même question, à La Mecque et à Médine",
+     "texte": "Ibn Kathir remarque que cette question avait déjà reçu la même réponse à La Mecque, dans la sourate 7. Des années plus tard, à Médine, le Prophète ﷺ ne connaissait toujours pas la date de l'Heure. Seul Allah la connaît.\n\nCeux qui posaient cette question sont présentés à la sourate 7 (7:187).",
+     "source": "Tafsir Ibn Kathir (33:63) ; Coran (7:187)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Suivre sans réfléchir",
+     "texte": "Tâwus explique que les « chefs » sont ici les notables, et les « grands » les savants. Ces gens les ont suivis dans l'erreur.\n\nLeur excuse ne suffit pas : chacun doit chercher la vérité, même quand une personne importante dit le contraire. Le verset 66 montre ce qu'ils regrettent : ne pas avoir obéi à Allah et au Messager.",
+     "source": "Tafsir Ibn Kathir (33:67) ; Coran (33:66)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "68": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une rumeur sur Mûsâ",
+     "texte": "Le Prophète ﷺ raconte que Mûsâ (Moïse) était très pudique et se couvrait toujours. Des gens de son peuple en profitèrent pour dire qu'il cachait une maladie. Allah montra à tous que c'était faux.\n\nUn jour, un homme critiqua un partage fait par le Prophète ﷺ. Il fut blessé, puis il demanda à Allah de faire miséricorde à Mûsâ : il avait été offensé plus que cela, et il avait patienté.",
+     "source": "Sahih al-Bukhari (3404), d'après Abû Hurayra ; Sahih al-Bukhari (3405), d'après Ibn Mas'ûd"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une parole droite",
+     "texte": "Le mot « sadîd » veut dire droit, juste. Ibn Kathir l'explique ainsi : une parole sans détour et sans déformation.\n\nLe verset 71 cite deux effets : Allah améliore les actes de ces personnes et pardonne leurs péchés. Après les rumeurs et les fausses accusations de cette sourate, c'est le remède proposé.",
+     "source": "Tafsir Ibn Kathir (33:70-71) ; Coran (33:71)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette responsabilité ?",
+     "texte": "Le mot arabe est « amâna », ce que l'on confie à quelqu'un. Ibn 'Abbas l'explique par les devoirs donnés par Allah : celui qui les accomplit est récompensé, et celui qui les néglige en répond. Ibn Kathir réunit les autres avis, comme la prière ou la pudeur, sous ce même sens.\n\nIbn 'Abbas précise que les cieux, la terre et les montagnes n'ont pas désobéi. Ils eurent peur de ne pas y arriver, par respect pour Allah.\n\nCe mot est aussi expliqué à la sourate 8 (8:27).",
+     "source": "Tafsir Ibn Kathir (33:72) ; Coran (8:27)"
+    }
+   ],
+   "noms": []
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une fin ouverte sur le pardon",
+     "texte": "Le verset 72 dit que l'homme a accepté une charge plus lourde que lui. Ce dernier verset parle de ceux qui la trahissent, puis des croyants et des croyantes. Ibn Kathir explique qu'Allah leur fera miséricorde.\n\nLa sourate se termine donc par deux noms d'Allah liés au pardon.",
+     "source": "Tafsir Ibn Kathir (33:73) ; Coran (33:72)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  }
+ }
+}
