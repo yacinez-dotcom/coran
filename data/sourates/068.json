@@ -5,50 +5,50 @@
  "ordre": 2,
  "type": "MEC",
  "intro": {
-  "texte": "Révélée tout au début de la période mecquoise, juste après la sourate Al-'Alaq (96), la sourate Al-Qalam occupe la deuxième place dans l'ordre de révélation du Mushaf égyptien. Elle descend à un moment où le Prophète ﷺ vient tout juste d'entamer sa mission et commence à essuyer les premières réactions hostiles des notables de Quraysh. Incapables de contester la vérité de son message ou son honnêteté reconnue de tous, ses opposants tentent de le discréditer en le traitant de fou et de possédé.\n\nDans ce contexte de tension naissante, la sourate apporte un soutien ferme au Messager d'Allah ﷺ et aux tout premiers croyants encore vulnérables. Elle s'ouvre sur un serment par la plume et ce que les anges inscrivent pour innocenter le Prophète ﷺ, affirmer la grandeur de son caractère moral et lui assurer que la récompense finale lui appartient. Le texte dresse ensuite un portrait cinglant des chefs polythéistes orgueilleux et menteurs qui s'opposent à la vérité malgré leurs richesses et leur influence.\n\nPour illustrer les conséquences de l'ingratitude et de l'arrogance, la sourate raconte la parabole des propriétaires d'un verger qui ont voulu priver les pauvres de leur part avant de voir leur récolte anéantie par Allah. Enfin, elle rappelle la réalité terrifiante du Jour du Jugement, où les négateurs seront démasqués, et exhorte le Prophète ﷺ à faire preuve d'une patience exemplaire, sans faire comme le prophète Jonas (Yûnus), qui avait quitté son peuple avant d'en avoir reçu l'ordre, tout en restant ferme face aux regards pleins de haine de ses détracteurs.",
-  "sources": "Tafsir Ibn Kathir (sourate 68) ; Tafsir As-Sa'di (sourate 68)"
+  "texte": "Al-Qalam est la deuxième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate 96. Elle compte 52 versets.\n\nAl-Hasan, 'Ikrima et d'autres disent qu'elle est entièrement mecquoise. Un avis rapporté d'Ibn 'Abbas et de Qatâda place deux parties à Médine : les versets 17 à 33 et 48 à 50. Le Mushaf égyptien suit cet avis.\n\nÀ La Mecque, des gens disaient que le Prophète ﷺ était fou. La sourate commence par lui répondre : non, et son caractère est parmi les plus nobles. Elle lui demande aussi de ne pas céder à ceux qui voudraient un arrangement sur la foi.\n\nVient ensuite l'histoire de propriétaires d'un verger qui ne voulaient plus rien donner aux pauvres. Puis la sourate parle du Jour du Jugement, et elle se termine par un appel à la patience, avec l'exemple du prophète Yûnus (Jonas). Son nom vient du calame, l'instrument pour écrire, cité au premier verset.",
+  "sources": "Tafsir al-Qurtubi (68:1) ; Tafsir Ibn Kathir (68:1-7 et 68:17-33) ; Tafsir al-Baghawi (68:2)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 7,
-   "titre": "Défense du Prophète ﷺ et éloge de son caractère"
+   "titre": "Non, tu n'es pas fou"
   },
   {
    "debut": 8,
    "fin": 16,
-   "titre": "Mise en garde contre l'obéissance aux opposants orgueilleux"
+   "titre": "Ne cède pas à ces gens"
   },
   {
    "debut": 17,
    "fin": 33,
-   "titre": "La parabole des propriétaires du verger"
+   "titre": "Le verger perdu en une nuit"
   },
   {
    "debut": 34,
    "fin": 47,
-   "titre": "Le sort opposé des pieux et des criminels au Jugement"
+   "titre": "Le jour où certains ne pourront pas se prosterner"
   },
   {
    "debut": 48,
    "fin": 52,
-   "titre": "Exhortation à la patience et mention de Jonas"
+   "titre": "Patiente, et pense à Yûnus"
   }
  ],
  "decales": [
   {
    "debut": 17,
    "fin": 33,
-   "contexte": "Le Mushaf égyptien indique ces versets comme révélés à Médine, mais la grande majorité des exégètes considère toute la sourate comme mecquoise ; certains ont même rapporté un consensus sur ce point.",
+   "contexte": "Ibn 'Abbas et Qatâda auraient dit que ces versets sont descendus à Médine, et le Mushaf égyptien suit cet avis. Pour Al-Hasan, 'Ikrima et d'autres, toute la sourate est mecquoise.",
    "fiabilite": "FAIBLE",
-   "source": "en-tête du Mushaf égyptien ; Tafsir At-Tabari ; Tafsir Ibn Kathir ; Tafsir Ibn 'Atiyya et Ibn al-Jawzi (consensus rapporté)"
+   "source": "en-tête du Mushaf égyptien ; Tafsir al-Qurtubi (68:1), d'après Al-Mâwardî"
   },
   {
    "debut": 48,
    "fin": 50,
-   "contexte": "Le Mushaf égyptien indique aussi ces versets comme révélés à Médine, mais l'avis prédominant des spécialistes les rattache à la période mecquoise, comme le reste de la sourate.",
+   "contexte": "Ibn 'Abbas et Qatâda auraient dit que ces versets sont descendus à Médine, et le Mushaf égyptien suit cet avis. Pour Al-Hasan, 'Ikrima et d'autres, toute la sourate est mecquoise.",
    "fiabilite": "FAIBLE",
-   "source": "en-tête du Mushaf égyptien ; Tafsir Ibn Kathir (sourate 68)"
+   "source": "en-tête du Mushaf égyptien ; Tafsir al-Qurtubi (68:1), d'après Al-Mâwardî"
   }
  ],
  "versets": {
@@ -60,9 +60,19 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "La lettre Nûn et le serment par la plume",
-     "texte": "La sourate s'ouvre par une lettre isolée de l'alphabet arabe, Nûn, dont le sens exact est connu d'Allah seul. Ces lettres, placées au début de vingt-neuf sourates, attirent l'attention sur le caractère miraculeux du Coran, composé des mêmes lettres que les Arabes utilisaient au quotidien. Allah jure ensuite par la plume (al-qalam) et par ce que les anges ou les scribes inscrivent. Chez les salaf, Allah jure par ce qu'Il veut parmi Ses créatures pour en montrer l'importance, tandis que l'homme ne doit jurer que par Allah seul. Ce serment rappelle le rôle central de l'écriture et de la science, déjà mis en avant dans la première révélation (96:4).",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Une lettre seule : Nûn",
+     "texte": "« Nûn » est une lettre de l'alphabet arabe. Vingt-neuf sourates commencent ainsi, par une ou plusieurs lettres séparées. Beaucoup de savants disent qu'Allah seul connaît leur sens exact.\n\nD'autres y voient un rappel : le Coran est fait des mêmes lettres que celles des Arabes, et pourtant personne ne peut en produire un semblable. Ibn Kathir défend cette explication.",
+     "source": "Tafsir Ibn Kathir (68:1 et 2:1)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel calame s'agit-il ?",
+     "texte": "Ibn Kathir pense à tous les calames qui servent à écrire. Par ce serment, Allah rappelle le bienfait de l'écriture, qui permet d'apprendre.\n\nD'autres savants pensent au Calame qui a écrit le destin. Le Prophète ﷺ a dit : « La première chose qu'Allah a créée est le Calame. » Allah lui ordonna d'écrire, et il écrivit tout ce qui devait arriver.",
+     "source": "Tafsir Ibn Kathir (68:1) ; Sunan at-Tirmidhi (3319), d'après 'Ubâda ibn as-Sâmit, jugé authentique par Al-Albani"
     }
    ],
    "noms": []
@@ -75,9 +85,9 @@
       "SABAB"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'accusation de folie lancée par Quraysh",
-     "texte": "Ce verset répond directement aux chefs de Quraysh qui, pour détourner les gens du message, accusaient le Prophète ﷺ d'être fou ou possédé par un djinn (majnûn). Pourtant, avant sa mission, toute la tribu le connaissait pour sa droiture, sa sagesse et son honnêteté, et on le surnommait « le Probe » (al-Amîn). Les notables eux-mêmes venaient lui demander son arbitrage dans leurs litiges. Incapables de trouver un défaut moral ou intellectuel à lui reprocher, ses opposants ont eu recours à l'insulte et à la calomnie pour discréditer la révélation qu'il apportait.",
-     "source": "Al-Mubarakfuri, Le Nectar cacheté, chapitre sur la véracité du Prophète ﷺ et l'opposition de Quraysh ; Ibn Kathir, Tafsir de la sourate 68."
+     "titre": "Une réponse à une insulte",
+     "texte": "Des habitants de La Mecque disaient au Prophète ﷺ qu'il était fou, ou possédé par un djinn. Leur phrase est citée dans la sourate 15 (15:6).\n\nAl-Baghawi explique la réponse d'Allah : comment serais-tu fou, alors qu'Il t'a donné la prophétie et la sagesse ? Le verset 3 ajoute qu'il sera récompensé pour sa patience.",
+     "source": "Tafsir al-Baghawi (68:2-3) ; Tafsir Ibn Kathir (68:2-3) ; Coran (15:6)"
     }
    ],
    "noms": [
@@ -90,9 +100,17 @@
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le témoignage de 'Â'isha sur le caractère du Prophète ﷺ",
-     "texte": "Le Prophète ﷺ possédait les plus nobles qualités morales avant même de recevoir la révélation, mais ce verset atteste de la perfection de son comportement en tant que messager. Lorsqu'on interrogea son épouse 'Â'isha (qu'Allah l'agrée) sur son caractère, elle répondit simplement que son caractère était le Coran. Cela signifie qu'il appliquait concrètement chaque ordre, évitait chaque interdit et incarnait parfaitement la sagesse, la douceur, la générosité et la patience enseignées par la révélation. Il est ainsi le modèle absolu que tout croyant doit chercher à imiter dans sa vie quotidienne.",
-     "source": "Sahih Muslim (746), d'après Sa'd ibn Hisham ; Ibn Kathir, Tafsir de la sourate 68."
+     "titre": "« Son caractère, c'était le Coran »",
+     "texte": "Sa'd ibn Hishâm demanda à 'Aïcha comment était le caractère du Prophète ﷺ. Elle lui demanda : ne lis-tu pas le Coran ? Puis elle dit : « Son caractère, c'était le Coran. »\n\nIbn Kathir explique : ce que le Coran ordonne, il le faisait, et ce qu'il interdit, il le laissait. Il était aussi pudique, généreux, courageux et patient.",
+     "source": "Sahih Muslim (746), d'après Sa'd ibn Hishâm ; Tafsir Ibn Kathir (68:4)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À la maison et dans la rue",
+     "texte": "Anas servit le Prophète ﷺ pendant dix ans. Il ne l'entendit jamais lui dire « ouf », ni lui reprocher ce qu'il avait fait ou pas fait.\n\nUn jour, un bédouin tira si fort sur son manteau que l'étoffe marqua son épaule. L'homme réclamait une part des biens. Le Prophète ﷺ se tourna vers lui, sourit, et lui fit donner quelque chose.",
+     "source": "Sahih al-Bukhari (6038 et 3149) et Sahih Muslim (2309), d'après Anas ibn Mâlik"
     }
    ],
    "noms": []
@@ -104,15 +122,113 @@
     "al-alim"
    ]
   },
+  "9": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel arrangement voulaient-ils ?",
+     "texte": "Le verbe arabe veut dire adoucir, arrondir les angles. Al-Hasan explique : ils auraient aimé que le Prophète ﷺ leur cède sur sa religion, pour céder à leur tour sur la leur.\n\nIbn Qutayba donne un exemple : adorer leurs idoles un temps, puis adorer Allah un temps. La sourate 109 répond à une demande de ce genre (109:1). On peut être doux avec les gens sans changer sa foi.",
+     "source": "Tafsir al-Baghawi (68:9) ; Tafsir al-Qurtubi (68:9) ; Coran (109:1)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme précis ?",
+     "texte": "Il est rapporté que ces versets parlent d'un chef de La Mecque. Mais les savants anciens ne donnent pas le même nom : Al-Walîd ibn al-Mughîra, Al-Akhnas ibn Sharîq, Al-Aswad ibn 'Abd Yaghûth ou Abû Jahl.\n\nMuqâtil raconte qu'Al-Walîd avait promis de l'argent au Prophète ﷺ s'il abandonnait sa religion. Le Coran, lui, ne nomme personne : il décrit surtout des défauts à éviter.",
+     "source": "Tafsir al-Qurtubi (68:10) ; Tafsir al-Baghawi (68:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des paroles qui séparent les gens",
+     "texte": "La « namîma », c'est rapporter les paroles des uns aux autres pour les fâcher.\n\nLe Prophète ﷺ passa près de deux tombes et dit que leurs occupants étaient punis. L'un d'eux répandait ce genre de paroles. Il a aussi dit que celui qui le fait n'entrera pas au Paradis : c'est un avertissement très fort.",
+     "source": "Sahih al-Bukhari (216), d'après Ibn 'Abbas ; Sahih al-Bukhari (6056) et Sahih Muslim (105), d'après Hudhayfa ; Tafsir Ibn Kathir (68:11)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« 'Utull » : dur avec les autres",
+     "texte": "Ce mot désigne une personne rude et brutale. Le Prophète ﷺ l'a employé pour décrire des gens du Feu : tout homme dur, avare et orgueilleux.\n\nDans le même hadith, il décrit des gens du Paradis : des personnes faibles, que les autres méprisent. Mais si l'une d'elles jurait par Allah, Il réaliserait son serment.",
+     "source": "Sahih al-Bukhari (4918) et Sahih Muslim (2853), d'après Hâritha ibn Wahb ; Tafsir Ibn Kathir (68:13)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « zanîm » ?",
+     "texte": "Dans la langue arabe, ce mot désigne un homme rattaché à une famille qui n'est pas la sienne. C'est pourquoi la traduction dit « bâtard ».\n\nIbn 'Abbas parle d'un homme de Quraysh qui avait une marque, comme celle qui pend au cou de certaines brebis. Ibn Kathir comprend : il était connu de tous pour le mal qu'il faisait. Le reproche vise ses actes. Personne n'est coupable de sa naissance, car nul ne porte la faute d'un autre (6:164).",
+     "source": "Sahih al-Bukhari (4917), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (68:13) ; Coran (6:164)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les « légendes des anciens »",
+     "texte": "Cette expression revient plusieurs fois dans le Coran. Les adversaires du Prophète ﷺ disaient que ses récits étaient de vieilles histoires inventées, copiées chez les peuples d'avant.\n\nIbn Kathir relie ce verset au précédent : Allah avait donné à cet homme des biens et des fils. Au lieu de remercier, il rejeta Ses versets.",
+     "source": "Tafsir Ibn Kathir (68:14-15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une marque sur le nez",
+     "texte": "Le mot « khurtûm » désigne le nez. Pour Qatâda, cet homme portera sur le nez, le Jour de la résurrection, une marque qui le fera reconnaître. D'autres parlent d'une honte qui ne le quittera plus, ou d'une blessure reçue à Badr.\n\nAt-Tabari pense que tout cela peut être vrai en même temps, dans ce monde et dans l'autre. Ibn Kathir trouve cet avis bon.",
+     "source": "Tafsir al-Qurtubi (68:16) ; Tafsir Ibn Kathir (68:16)"
+    }
+   ],
+   "noms": []
+  },
   "17": {
    "interet": [
     {
      "theme": "RECIT",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le lien entre le verger et les notables de Quraysh",
-     "texte": "Cette parabole vise directement les habitants riches et orgueilleux de La Mecque. Tout comme les propriétaires de ce verger ont été éprouvés par l'abondance et ont échoué à cause de leur avarice et de leur ingratitude, les notables de Quraysh sont mis en garde contre la perte soudaine de leurs biens et de leur statut. L'image rappelle que toute richesse est un dépôt temporaire confié par Allah, et non un droit acquis à l'abri des épreuves.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Pourquoi raconter cette histoire ?",
+     "texte": "Ibn Kathir explique que c'est un exemple pour les Mecquois. Allah leur avait fait un grand bienfait en leur envoyant le Prophète ﷺ, et ils l'ont rejeté. Les propriétaires du verger avaient reçu de beaux fruits, et ils n'ont pas voulu partager.\n\nAl-Baghawi ajoute que les Mecquois furent éprouvés à leur tour par la sécheresse et la faim.",
+     "source": "Tafsir Ibn Kathir (68:17) ; Tafsir al-Baghawi (68:17)"
     },
     {
      "theme": "RECIT",
@@ -120,9 +236,9 @@
       "LIEU"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "L'origine yéménite des propriétaires du verger",
-     "texte": "Il est rapporté que cette histoire s'est réellement déroulée au Yémen, près de la ville de Sanaa, chez les enfants d'un homme pieux. À sa mort, ce père généreux avait l'habitude de laisser une part de la récolte aux pauvres et aux nécessiteux. Ses fils, héritant du domaine, auraient alors comploté pour récolter les fruits dès l'aube et priver les indigents de leur part habituelle.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 (récit d'après Ibn 'Abbas et d'autres prédécesseurs, sans chaîne authentifiée remontant au Prophète ﷺ)."
+     "titre": "Un père généreux, au Yémen",
+     "texte": "Il est rapporté que ce verger se trouvait au Yémen, près de Sanaa. Son propriétaire gardait de quoi nourrir sa famille pour l'année et donnait le reste en aumône.\n\nAprès sa mort, ses fils trouvèrent qu'il avait été bien sot. Ils décidèrent de tout garder. Ibn Kathir attribue ce récit à des savants anciens, et un autre avis place l'histoire en Abyssinie. Le Coran ne dit pas où elle s'est passée.",
+     "source": "Tafsir Ibn Kathir (68:33), d'après Sa'îd ibn Jubayr et d'autres"
     }
    ],
    "noms": []
@@ -135,9 +251,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'absence de formule « si Allah le veut » (in shâ'a Allâh)",
-     "texte": "Les propriétaires ont juré de cueillir leurs fruits dès le lendemain matin sans émettre de réserve ni dire « si Allah le veut » (in shâ'a Allâh). Dans la langue et la compréhension des pieux prédécesseurs, ce manquement traduit une confiance excessive dans leurs propres forces, comme s'ils maîtrisaient l'avenir indépendamment de la volonté divine. C'est une leçon directe sur la nécessité de toujours lier ses projets à la volonté d'Allah.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Ils n'ont pas dit « si Allah le veut »",
+     "texte": "Ces hommes étaient sûrs d'eux. As-Sa'di explique qu'ils croyaient tenir déjà leur récolte. Ils jurèrent de la cueillir au matin, sans dire « si Allah le veut » (in shâ' Allah).\n\nL'un d'eux le leur rappellera au verset 28. Quand on parle de demain, cette petite phrase reconnaît que l'on ne décide pas de tout.",
+     "source": "Tafsir As-Sa'di (68:17 et 68:28) ; Tafsir al-Baghawi (68:18)"
     }
    ],
    "noms": []
@@ -150,9 +266,22 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens du mot as-sarîm",
-     "texte": "Le mot arabe as-sarîm décrit l'état du verger ravagé au matin. Il signifie littéralement « coupé » ou « moissonné », et est aussi utilisé pour désigner une nuit très sombre. Le châtiment divin a été si rapide et si total durant la nuit que le jardin florissant a pris l'apparence d'une terre calcinée et entièrement dénudée, comme si elle venait d'être fauchée ou plongée dans l'obscurité.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 ; Al-Baghawi, Tafsir de la sourate 68."
+     "titre": "À quoi ressemblait le verger ?",
+     "texte": "Le verset emploie le mot « sarîm ». Ibn 'Abbas le compare à une nuit noire. Ath-Thawrî et As-Suddî pensent à un champ sec, déjà moissonné.\n\nLe verger avait tellement changé que ses propriétaires crurent d'abord s'être trompés de chemin (verset 26). Puis ils comprirent.",
+     "source": "Tafsir Ibn Kathir (68:20 et 68:26-27)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Laisser une part aux pauvres",
+     "texte": "Ils voulaient récolter très tôt, pour que les pauvres ne voient rien. Ils se parlaient tout bas, mais Allah entend les secrets.\n\nAl-Qurtubi en tire une leçon : Allah les punit à cause de ce projet, avant même la récolte. Il cite aussi des savants pour qui celui qui récolte doit donner quelque chose aux personnes présentes. Ils s'appuient sur la sourate 6 (6:141).",
+     "source": "Tafsir al-Qurtubi (68:17) ; Tafsir Ibn Kathir (68:23-24) ; Coran (6:141)"
     }
    ],
    "noms": []
@@ -165,45 +294,37 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "La signification de « le plus modéré d'entre eux » (awsatuhum)",
-     "texte": "L'expression désigne le frère le plus juste, le plus sage et le plus droit de tous. Dans l'usage du Coran, le juste milieu (al-wasat) renvoie toujours à l'excellence morale et à l'équilibre. Ce frère avait tenté de les ramener à la raison avant le désastre en leur rappelant l'importance de glorifier Allah et de remercier Celui qui leur avait accordé cette récolte.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Celui qui avait prévenu les autres",
+     "texte": "Le mot « awsat » peut vouloir dire « celui du milieu ». Ici, Ibn 'Abbas, Mujâhid et d'autres l'expliquent par : le plus juste et le meilleur d'entre eux.\n\nIl leur avait demandé de glorifier Allah. Pour Mujâhid, cela veut dire : dites « si Allah le veut ». Une autre explication est : remerciez-Le pour ce qu'Il vous a donné.",
+     "source": "Tafsir Ibn Kathir (68:28)"
     }
    ],
    "noms": []
   },
   "32": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Ont-ils reçu un autre verger ?",
+     "texte": "Il est rapporté qu'Ibn Mas'ûd avait entendu dire ceci : ces hommes se repentirent sincèrement, et Allah leur donna un meilleur verger.\n\nLe Coran ne raconte pas la suite. Il montre seulement qu'ils reconnurent leur faute et se tournèrent vers leur Seigneur avec espoir.",
+     "source": "Tafsir al-Baghawi (68:32), d'après Ibn Mas'ûd, sans chaîne complète"
+    }
+   ],
    "noms": [
     "ar-rabb"
    ]
   },
-  "36": {
+  "35": {
    "interet": [
     {
      "theme": "OPP",
-     "badges": [
-      "LANGUE"
-     ],
+     "badges": [],
      "fiabilite": "AUTH",
-     "titre": "L'ironie face au jugement absurde des polythéistes",
-     "texte": "Ce verset s'adresse aux polythéistes de Quraysh qui prétendaient que, même si la Résurrection existait, ils y jouiraient des mêmes privilèges et richesses que sur terre, au même titre que les croyants. Allah emploie une interrogation rhétorique tranchante pour dénoncer l'absurdité de cette pensée. Comment un juge sage et juste pourrait-il traiter sur un pied d'égalité le soumis obéissant et le criminel rebelle ? Cette question souligne que l'équité divine exige une séparation nette entre les deux camps.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "37": {
-   "interet": [
-    {
-     "theme": "CROY",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Le défi d'un livre révélé et d'un pacte garanti",
-     "texte": "Allah défie les négateurs de présenter un livre révélé qui confirmerait leurs prétentions, ou un engagement solennel qui leur garantirait d'obtenir tout ce qu'ils souhaitent dans l'au-delà. À cette époque, les polythéistes de La Mecque ne possédaient aucune écriture sainte ; ils s'appuyaient uniquement sur leurs conjectures et l'imitation aveugle de leurs ancêtres. Ce verset montre que la croyance en l'au-delà doit reposer sur une preuve révélée, jamais sur de simples désirs personnels.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "« Nous aurons mieux que vous »",
+     "texte": "Al-Baghawi explique que des polythéistes disaient aux musulmans : dans l'au-delà, nous recevrons mieux que vous. Ces versets leur répondent par des questions.\n\nAvez-vous un livre qui le dit ? Allah vous a-t-Il fait une promesse ? Quelqu'un peut-il s'en porter garant ? Ils n'avaient rien de tout cela.",
+     "source": "Tafsir al-Baghawi (68:34-40) ; Tafsir Ibn Kathir (68:35-41)"
     }
    ],
    "noms": []
@@ -212,16 +333,31 @@
    "interet": [
     {
      "theme": "AKHIRA",
-     "badges": [],
+     "badges": [
+      "LANGUE"
+     ],
      "fiabilite": "AUTH",
-     "titre": "Le dévoilement du Tibia (al-sâq) au Jour du Jugement",
-     "texte": "Selon la compréhension des pieux prédécesseurs (salaf), ce verset affirme qu'Allah Se dévoilera dans Sa majesté en découvrant Son Tibia (sâq), d'une manière qui convient à Sa perfection, sans comparaison ni questionnement sur le comment. Dans un hadith authentique rapporté par Abû Sa'îd al-Khudrî, le Prophète ﷺ explique que lorsque notre Seigneur découvrira Son Tibia, tout croyant et toute croyante se prosterneront aussitôt devant Lui. En revanche, ceux qui ne se prosternaient dans ce bas monde que par hypocrisie ou ostentation verront leur dos se raidir comme une planche et ne pourront pas se prosterner.",
-     "source": "Sahih al-Bukhari (4919) ; Sahih Muslim (183) ; Ibn Kathir, Tafsir de la sourate 68."
+     "titre": "Le moment où la « sâq » sera découverte",
+     "texte": "Mot à mot, le verset dit : « le jour où une jambe (sâq) sera découverte ». Ibn 'Abbas et Mujâhid y voient un moment très dur, car les Arabes employaient cette expression pour une grande difficulté.\n\nLe Prophète ﷺ a dit aussi : « Notre Seigneur découvrira Sa Jambe, et tout croyant et toute croyante se prosterneront devant Lui. » On croit à cet attribut comme il est rapporté, sans dire comment. As-Sa'di le rappelle : rien ne Lui ressemble.",
+     "source": "Sahih al-Bukhari (4919), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (68:42) ; Tafsir As-Sa'di (68:42)"
     }
    ],
    "noms": [
     "as-saq"
    ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi ne pourront-ils pas ?",
+     "texte": "Le Prophète ﷺ parle de ceux qui se prosternaient seulement pour être vus des gens. Ce Jour-là, ils voudront se prosterner, mais leur dos restera raide, d'un seul bloc.\n\nIbn Kathir explique que les mécréants ne le pourront pas non plus. Ils avaient refusé quand ils étaient en bonne santé et que c'était facile.",
+     "source": "Sahih al-Bukhari (4919), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (68:42-43)"
+    }
+   ],
+   "noms": []
   },
   "44": {
    "interet": [
@@ -231,9 +367,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de l'entraînement progressif (al-istidrâj)",
-     "texte": "Le terme arabe al-istidrâj désigne la manière dont Allah mène peu à peu les négateurs vers leur perte sans qu'ils s'en rendent compte. Lorsqu'ils persistent dans le péché et l'orgueil, Allah leur accorde davantage de richesses, de santé et de répit. Trompés par ces bienfaits apparents, ils s'imaginent être dans le vrai et s'enfoncent encore plus dans la rébellion, jusqu'au moment où le châtiment les saisit soudainement.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Une vie facile n'est pas toujours bon signe",
+     "texte": "Ibn Kathir explique que ces gens reçoivent des biens et du temps, et croient qu'Allah les honore. En réalité, ils s'enfoncent peu à peu.\n\nLe verset 45 parle de Son plan contre eux : Il leur laisse un délai, puis Il les saisit. Le Prophète ﷺ a dit qu'Allah laisse du temps à l'injuste, mais que, lorsqu'Il le saisit, Il ne le lâche plus.",
+     "source": "Tafsir Ibn Kathir (68:44-45) ; Sahih al-Bukhari (4686), d'après Abû Mûsâ"
     }
    ],
    "noms": []
@@ -244,24 +380,9 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le compagnon du poisson (Jonas / Yûnus)",
-     "texte": "L'expression « le compagnon du poisson » désigne le prophète Jonas (Yûnus), sur lui la paix. Envoyé à un peuple rebelle, il finit par quitter sa ville en colère et sans attendre l'ordre d'Allah. Il embarqua sur un navire surchargé ; après un tirage au sort, il fut jeté à la mer et avalé par un grand poisson. Dans les ténèbres du ventre de l'animal, il implora le pardon d'Allah en reconnaissant son tort. Allah entendit son invocation, le sauva et le fit rejeter sur la terre ferme. Cet exemple enseigne au Prophète ﷺ à rester patient face à l'obstination des Mecquois et à ne jamais se hâter de quitter son peuple avant l'ordre divin.",
-     "source": "Ibn Kathir, L'Histoire des prophètes (chapitre sur Jonas) et Tafsir de la sourate 68."
-    }
-   ],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "49": {
-   "interet": [
-    {
-     "theme": "PROPH",
-     "badges": [],
-     "fiabilite": "AUTH",
-     "titre": "La grâce qui sauva Jonas",
-     "texte": "Si Jonas n'avait pas reçu la miséricorde d'Allah grâce à son repentir et sa glorification dans le ventre du poisson, il y serait resté jusqu'au Jour de la Résurrection. Au lieu d'être rejeté dans un état de blâme et de disgrâce, il fut sauvé par la grâce de son Seigneur, qui fit pousser au-dessus de lui une plante à larges feuilles (un plant de courge) pour le protéger et le réconforter. Renvoyé ensuite vers son peuple, plus de cent mille personnes crurent en son message.",
-     "source": "Ibn Kathir, L'Histoire des prophètes (chapitre sur Jonas) et Tafsir de la sourate 68."
+     "titre": "L'homme au poisson",
+     "texte": "C'est le prophète Yûnus (Jonas). Il était parti, en colère contre son peuple qui refusait de croire. Un poisson l'avala, et il appela Allah dans les ténèbres. Le Prophète ﷺ est invité à rester patient avec les siens.\n\nCela ne diminue pas le rang de Yûnus : le verset 50 dit qu'Allah l'a choisi. Le Prophète ﷺ a interdit à quiconque de se dire meilleur que lui. Son histoire est racontée sur la page Prophètes du site.",
+     "source": "Tafsir Ibn Kathir (68:48-50) ; Sahih al-Bukhari (3412), d'après Ibn Mas'ûd"
     }
    ],
    "noms": [
@@ -276,92 +397,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les regards pleins de haine et le mauvais œil",
-     "texte": "Ce verset décrit la haine intense des polythéistes de Quraysh lorsqu'ils entendaient le Coran. Ils lançaient au Prophète ﷺ des regards furieux et envieux, si chargés d'animosité qu'ils auraient voulu le faire tomber ou le blesser par le simple fait de le fixer (ce qui inclut la notion de mauvais œil). Parallèlement, pour détourner les gens de lui, ils répétaient leur accusation habituelle en le traitant de fou (majnûn).",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "9": {
-   "interet": [
-    {
-     "theme": "OPP",
-     "badges": [
-      "SABAB"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "La tentative de compromis religieux",
-     "texte": "Face à la persévérance du Prophète ﷺ, les chefs de Quraysh ont cherché à négocier un compromis : ils souhaitaient que le Prophète ﷺ adoucisse sa critique envers leurs idoles et fasse des concessions sur le monothéisme, afin qu'eux-mêmes se montrent plus conciliants en retour. Ce verset interdit catégoriquement toute compromission sur les fondements de la foi. L'appel à l'unicité d'Allah est un tout indivisible qui ne souffre aucune négociation avec le polythéisme.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "15": {
-   "interet": [
-    {
-     "theme": "CROY",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "L'accusation de « légendes des anciens »",
-     "texte": "Lorsque les polythéistes entendaient les récits des prophètes et l'annonce de la Résurrection, ils les rejetaient en les qualifiant de « légendes des anciens » (asâtîr al-awwalîn). Ils voulaient faire croire que le Coran n'était qu'un recueil de vieux contes inventés et transmis de génération en génération. Ce rejet systématique, déjà utilisé par les peuples rebelles du passé, leur servait de prétexte pour ne pas réfléchir aux preuves évidentes de la révélation.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; Al-Baghawi, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "16": {
-   "interet": [
-    {
-     "theme": "AKHIRA",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "La marque d'humiliation sur le nez",
-     "texte": "Le verset annonce un châtiment humiliant : Allah marquera le négateur orgueilleux au fer rouge sur le nez (al-khurtûm, littéralement le groin ou la trompe). Dans la culture arabe de l'époque, le nez est le symbole absolu de la fierté, de la dignité et de l'honneur. Choisir cette partie du corps pour le châtiment souligne le renversement total de l'orgueilleux : lui qui se croyait au-dessus des autres sera couvert d'opprobre devant toute la création au Jour du Jugement.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "10": {
-   "interet": [
-    {
-     "theme": "OPP",
-     "badges": [
-      "SABAB"
-     ],
-     "fiabilite": "FAIBLE",
-     "titre": "L'homme visé par ce portrait sévère",
-     "texte": "Il est rapporté que ces versets visent un chef polythéiste précis de La Mecque. La majorité des exégètes estiment qu'il s'agit d'Al-Walîd ibn al-Mughîra, un notable très riche et influent qui s'acharnait contre le Prophète ﷺ. D'autres savants rapportent qu'il s'agirait plutôt d'Al-Akhnas ibn Sharîq ath-Thaqafî (avis mentionné dans Le Nectar cacheté), d'Abû Jahl ou d'Al-Aswad ibn 'Abd Yaghûth. Cependant, comme aucune chaîne de transmission authentique remontant au Prophète ﷺ ne tranche définitivement l'identité de cette personne, la leçon reste générale : le Coran met en garde contre tout individu réunissant ces vices moraux.",
-     "source": "At-Tabari et Ibn Kathir, Tafsir de la sourate 68 ; Al-Mubarakfuri, Le Nectar cacheté."
+     "titre": "Des regards qui voudraient faire tomber",
+     "texte": "Ibn 'Abbas et Mujâhid expliquent que ces gens voulaient atteindre le Prophète ﷺ par leurs regards, par haine et par jalousie. Allah le protégeait.\n\nIbn Kathir y voit une preuve que le mauvais œil existe, avec la permission d'Allah. Le Prophète ﷺ a dit : « Le mauvais œil est une réalité. »",
+     "source": "Tafsir Ibn Kathir (68:51) ; Sahih al-Bukhari (5740), d'après Abû Hurayra"
     },
     {
-     "theme": "OPP",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Les neuf défauts moraux et le sens du mot « zanîm » (versets 10 à 13)",
-     "texte": "Ces quatre versets dressent un portrait accablant en accumulant neuf défauts qui s'opposent radicalement à la noblesse du Prophète ﷺ : jurer à tout-va par faiblesse morale, être méprisable, diffamer les gens par des gestes ou des paroles, colporter des médisances pour semer la discorde, empêcher le bien (y compris en refusant la foi aux siens), transgresser les limites, multiplier les péchés, et être dur et grossier ('utull). Le neuvième terme, « zanîm », désigne dans la langue un homme rattaché à un clan qui n'est pas le sien. Dans le Sahih al-Bukhari, Ibn 'Abbâs explique qu'il s'agissait d'un homme de Quraysh qui portait une marque par laquelle on le reconnaissait, comparable à l'excroissance qui pend au cou de la chèvre.",
-     "source": "Sahih al-Bukhari (4917), d'après Ibn 'Abbâs ; Ibn Kathir, Tafsir de la sourate 68."
-    }
-   ],
-   "noms": []
-  },
-  "14": {
-   "interet": [
-    {
-     "theme": "OPP",
+     "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "L'orgueil aveuglant lié à la richesse et aux fils",
-     "texte": "Ce verset met en lumière la racine de l'arrogance de ces chefs de Quraysh : ils se croyaient intouchables et refusaient de se soumettre à la révélation simplement parce qu'Allah leur avait accordé une immense fortune et de nombreux fils. Dans la société mecquoise, l'abondance de biens et une large descendance masculine étaient les critères suprêmes de pouvoir et de prestige. Le Coran rappelle ici que ces bienfaits mondains ne constituent en rien une preuve de supériorité morale ou d'agrément divin ; lorsqu'ils mènent à l'orgueil et au rejet de la vérité, ils deviennent au contraire une source de perte.",
-     "source": "Ibn Kathir, Tafsir de la sourate 68 ; As-Sa'di, Tafsir de la sourate 68."
+     "titre": "Que dire quand on admire quelque chose ?",
+     "texte": "'Âmir vit Sahl se laver et admira sa peau. Aussitôt, Sahl tomba à terre. Le Prophète ﷺ dit alors : quand l'un de vous voit chez son frère une chose qui lui plaît, qu'il demande à Allah de la bénir.\n\nOn peut donc admirer quelqu'un sans lui nuire : il suffit de demander du bien pour lui.",
+     "source": "Sunan Ibn Mâjah (3509), d'après Abû Umâma ibn Sahl, jugé authentique par Al-Albani"
     }
    ],
    "noms": []
@@ -379,6 +425,12 @@
    ]
   },
   "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "49": {
    "interet": [],
    "noms": [
     "ar-rabb"
