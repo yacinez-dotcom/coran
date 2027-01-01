@@ -5,19 +5,19 @@
  "ordre": 6,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate Al-Masad est mecquoise et occupe la sixième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Elle est liée à un événement précis, rapporté par Ibn 'Abbas dans un hadith authentique. Lorsque fut révélé l'ordre d'avertir ses plus proches parents (26:214), le Prophète ﷺ monta sur le mont As-Safâ et appela les clans de Quraysh. Il leur demanda s'ils le croiraient s'il leur annonçait qu'une cavalerie ennemie était prête à les attaquer. Ils répondirent oui, car ils ne l'avaient jamais connu que véridique. Il leur dit alors qu'il venait les avertir d'un dur châtiment. Son oncle Abû Lahab le maudit et lui demanda s'il les avait réunis pour cela. La sourate fut révélée en réponse.\n\nAbû Lahab, de son nom 'Abd al-'Uzzâ ibn 'Abd al-Muttalib, était l'un des opposants les plus acharnés du Prophète ﷺ, malgré leur parenté. Son épouse, Umm Jamîl bint Harb, partageait cette hostilité ; c'est pourquoi le Coran l'associe à son châtiment (111:4-5). La sourate annonce la perte d'Abû Lahab, l'inutilité de sa richesse et le Feu qui les attend tous les deux. Elle rappelle que la parenté avec un prophète ne sauve pas celui qui refuse la foi.\n\nUne difficulté demeure. L'appel sur le mont As-Safâ est généralement situé environ trois ans après le début de la mission, ce qui paraît tardif pour une sixième place. Ce classement vient de listes anciennes : il donne un ordre, mais aucune date. Le site le suit sans prétendre résoudre cette question.",
-  "sources": "Sahih al-Bukhari (4770, 4971) et Sahih Muslim (208), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (sourate 111) ; Le Nectar cacheté (chapitre sur l'appel public)"
+  "texte": "Al-Masad est la sixième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), après la sourate 1. Elle compte 5 versets. Al-Qurtubi rapporte un accord des savants : elle est mecquoise.\n\nElle répond à un fait précis. Un jour, le Prophète ﷺ appela les clans de Quraysh depuis la colline d'As-Safâ pour les avertir. Son oncle, Abû Lahab, se fâcha et lui souhaita de périr. La sourate descendit alors. Elle annonce que c'est lui qui est perdu, et que sa femme partagera son sort.\n\nÊtre de la famille du Prophète ﷺ ne suffit donc pas. Chacun répond de ses propres actes.\n\nOn place souvent ce récit environ trois ans après le début de la révélation. C'est tard pour une sixième place. L'ordre du Mushaf égyptien vient de listes anciennes : il donne un rang, mais pas de date.\n\nSon nom vient du dernier mot, « masad », qui désigne des fibres tressées en corde.",
+  "sources": "Sahih al-Bukhari (4770 et 4971) et Sahih Muslim (208), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (111:1) ; Tafsir Ibn Kathir (111:1-5) ; Le Nectar cacheté (chapitre sur l'appel public)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 3,
-   "titre": "La perte d'Abû Lahab et son châtiment"
+   "titre": "L'oncle qui refusa"
   },
   {
    "debut": 4,
    "fin": 5,
-   "titre": "Le châtiment de son épouse"
+   "titre": "La femme à la corde"
   }
  ],
  "decales": [],
@@ -31,9 +31,19 @@
       "LIEU"
      ],
      "fiabilite": "AUTH",
-     "titre": "Abû Lahab, d'As-Safâ aux marchés de La Mecque",
-     "texte": "Sur le mont As-Safâ, Abû Lahab avait lancé au Prophète ﷺ : « Tabban laka ! », c'est-à-dire « Que tu périsses ! ». La sourate lui répond avec le même mot : c'est lui qui est perdu (tabbat). Son hostilité ne s'arrêta pas là. Rabî'a ibn 'Ibâd raconte l'avoir vu au marché de Dhû al-Majâz, près de La Mecque. Le Prophète ﷺ y appelait les gens à dire « Il n'y a de divinité qu'Allah » pour réussir, et un homme au beau visage le suivait partout en le traitant de menteur. Rabî'a demanda qui était cet homme ; on lui répondit que c'était son oncle, Abû Lahab. Cette opposition venue de sa propre famille était particulièrement pénible, car elle décourageait les tribus de l'écouter.",
-     "source": "Sahih al-Bukhari (4770) et Sahih Muslim (208), d'après Ibn 'Abbas ; Musnad Ahmad (16023, 19004), d'après Rabî'a ibn 'Ibâd, jugé authentique par ses autres voies (Al-Arna'ut) ; Tafsir Ibn Kathir (111:1)."
+     "titre": "Le jour d'As-Safâ",
+     "texte": "Le Prophète ﷺ monta sur la colline d'As-Safâ et appela Quraysh. Il leur demanda : si je vous disais que des cavaliers vont vous attaquer, me croiriez-vous ? Ils répondirent oui, car ils ne l'avaient jamais entendu mentir.\n\nIl leur dit alors qu'il les avertissait d'un dur châtiment. Abû Lahab lui lança : « Que tu périsses ! C'est pour cela que tu nous as réunis ? » Cette sourate descendit, et elle reprend son mot contre lui.",
+     "source": "Sahih al-Bukhari (4770 et 4971) et Sahih Muslim (208), d'après Ibn 'Abbas"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Il le suivait de marché en marché",
+     "texte": "Rabî'a ibn 'Ibâd vit le Prophète ﷺ au marché de Dhû al-Majâz, près de La Mecque. Il disait aux gens : « Dites qu'il n'y a pas d'autre dieu qu'Allah, et vous réussirez. »\n\nDerrière lui marchait un homme au beau visage, qui répétait : c'est un menteur. Rabî'a demanda qui c'était. On lui répondit : son oncle, Abû Lahab.",
+     "source": "Musnad Ahmad (16023), d'après Rabî'a ibn 'Ibâd, jugé authentique grâce à d'autres chaînes par Al-Arna'ût ; Tafsir Ibn Kathir (111:1)"
     },
     {
      "theme": null,
@@ -41,9 +51,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de « tabbat », les deux mains et la répétition",
-     "texte": "Le verbe arabe tabbat exprime la perte et l'échec complet. Le verset cite « les deux mains » d'Abû Lahab car, en arabe, la main représente souvent la personne et ce qu'elle fait : ses efforts contre le Prophète ﷺ sont voués à l'échec, et lui avec eux. Le mot revient ensuite à la fin du verset (wa tabb), mais avec un autre rôle. Ibn Kathir explique que la première partie est une invocation contre lui, et que la seconde est une information : cette perte est déjà certaine. C'est pourquoi la traduction dit d'abord « que soit perdu », puis « il est bel et bien perdu ».",
-     "source": "Tafsir Ibn Kathir (111:1)."
+     "titre": "Pourquoi parler de ses mains ?",
+     "texte": "En arabe, le verset dit : « que périssent les deux mains d'Abû Lahab ». Al-Baghawi explique que les mains représentent ici toute la personne. Les Arabes parlaient souvent ainsi.\n\nLe même verbe revient à la fin du verset. Ibn Kathir explique la différence : la première fois, c'est une invocation contre lui. La seconde fois, c'est une annonce : il est vraiment perdu.",
+     "source": "Tafsir al-Baghawi (111:1) ; Tafsir Ibn Kathir (111:1)"
     }
    ],
    "noms": []
@@ -56,9 +66,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "« Ce qu'il a acquis » : ses enfants ou ses œuvres ?",
-     "texte": "Le verset cite d'abord la richesse d'Abû Lahab, puis « ce qu'il a acquis ». Pour Ibn 'Abbas, 'Aïcha, Mujahid, 'Atâ' et Al-Hasan, cette expression désigne ses enfants. En arabe, l'enfant est en effet compté parmi ce que l'homme acquiert, et 'Aïcha rappelait cette idée en citant ce verset. D'autres comprennent l'expression de façon plus large : tout ce qu'il a gagné et accompli. À La Mecque, la fortune et les fils étaient les deux grandes sources de prestige et de protection. Le verset annonce que ni l'une ni les autres ne lui serviront face au châtiment d'Allah.",
-     "source": "Tafsir Ibn Kathir (111:2) ; As-Suyuti, Ad-Durr al-Manthur (111:2)."
+     "titre": "Ni son argent ni ses enfants",
+     "texte": "Le verset parle de ses richesses, puis de « ce qu'il a acquis ». La traduction dit « ses œuvres ». Ibn 'Abbas, 'Aïcha, Mujâhid et d'autres pensent à ses enfants.\n\nÀ La Mecque, l'argent et les fils donnaient de la force à un homme. Rien de cela ne le protégera du châtiment d'Allah.",
+     "source": "Tafsir Ibn Kathir (111:2) ; Tafsir al-Baghawi (111:2)"
     },
     {
      "theme": "OPP",
@@ -66,9 +76,9 @@
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "Abû Lahab pensait-il pouvoir se racheter ?",
-     "texte": "Il est rapporté, d'après Ibn Mas'ûd, que lorsque le Prophète ﷺ appela son peuple à la foi, Abû Lahab aurait répondu que, si les paroles de son neveu étaient vraies, il se rachèterait du châtiment, au Jour de la Résurrection, avec ses biens et ses enfants. Ce verset serait descendu en réponse. Ibn Kathir mentionne ce récit sans chaîne de transmission : on ne peut donc pas le considérer comme établi. L'idée qu'il illustre est en revanche confirmée ailleurs dans le Coran : au Jour du Jugement, ni les biens ni les enfants ne seront utiles, sauf pour celui qui vient à Allah avec un cœur sain (26:88-89).",
-     "source": "Tafsir Ibn Kathir (111:2)."
+     "titre": "Il pensait pouvoir payer",
+     "texte": "Il est rapporté qu'Abû Lahab disait : si mon neveu dit vrai, je me rachèterai du châtiment avec mon argent et mes enfants. Le verset 2 lui répondrait.\n\nIbn Kathir cite ce récit d'après Ibn Mas'ûd, mais sans donner sa chaîne. Le Coran dit la même idée ailleurs : ce Jour-là, l'argent et les enfants ne serviront à rien (26:88-89).",
+     "source": "Tafsir Ibn Kathir (111:2), d'après Ibn Mas'ûd, sans chaîne ; Coran (26:88-89)"
     }
    ],
    "noms": []
@@ -81,17 +91,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le surnom Abû Lahab et le lien avec les flammes",
-     "texte": "Le vrai nom de cet oncle du Prophète ﷺ était 'Abd al-'Uzzâ ibn 'Abd al-Muttalib. Selon Ibn Kathir, on l'appelait Abû Lahab, « le père de la flamme », à cause de l'éclat de son visage. Dans sa bouche et dans celle des siens, c'était donc un surnom flatteur. La sourate reprend le même mot pour décrire son châtiment : un feu « plein de flammes » (dhâta lahab). Le nom dont il était fier annonce ainsi sa fin. Des savants remarquent aussi que son vrai nom signifie « serviteur d'Al-'Uzzâ », une idole de l'époque, ce qui peut expliquer que le Coran ne l'emploie pas.",
-     "source": "Tafsir Ibn Kathir (111:1) ; Al-Baghawi (111:1)."
+     "titre": "« Le père de la flamme »",
+     "texte": "C'est le sens de son surnom, Abû Lahab. Ibn Kathir explique qu'on l'appelait ainsi parce que son visage était lumineux. Ici, le même mot, « lahab », décrit le feu qui l'attend.\n\nSon vrai nom était 'Abd al-'Uzzâ, « le serviteur d'Al-'Uzzâ », une idole. Al-Qurtubi remarque que le Coran n'appelle jamais quelqu'un le serviteur d'une idole. Ce serait une des raisons d'employer son surnom.",
+     "source": "Tafsir Ibn Kathir (111:1) ; Tafsir al-Qurtubi (111:1)"
     },
     {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Un signe de la prophétie",
-     "texte": "Cette sourate fut révélée du vivant d'Abû Lahab. Elle annonce qu'il entrera dans le Feu, ce qui suppose qu'il ne croira jamais, et elle dit la même chose de son épouse. Or, il vécut encore des années et ne mourut que peu après la bataille de Badr. Il lui aurait suffi de se déclarer musulman, même sans sincérité, pour prétendre que le Coran s'était trompé. D'autres grands opposants, comme Abû Sufyân, sont d'ailleurs devenus musulmans par la suite ; lui ne le fit jamais. Ibn Kathir et As-Sa'di voient dans cette annonce une preuve claire de la prophétie : seul Allah, qui connaît l'avenir, pouvait l'affirmer.",
-     "source": "Tafsir Ibn Kathir (sourate 111) ; As-Sa'di (sourate 111)."
+     "titre": "Une annonce qui s'est réalisée",
+     "texte": "Quand cette sourate est descendue, Abû Lahab et sa femme étaient vivants. Elle annonçait qu'ils iraient au Feu, et donc qu'ils ne croiraient pas. D'autres ennemis du Prophète ﷺ devinrent musulmans. Eux, jamais.\n\nIbn Kathir et As-Sa'di y voient une preuve de la prophétie, car Allah seul connaît l'avenir. On ne peut donc pas dire d'une personne vivante qu'elle ira au Feu : seule la révélation le savait.",
+     "source": "Tafsir Ibn Kathir (111:5) ; Tafsir As-Sa'di (111:5)"
     }
    ],
    "noms": []
@@ -102,9 +112,9 @@
      "theme": "OPP",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Qui était Umm Jamîl ?",
-     "texte": "L'épouse d'Abû Lahab se nommait Arwâ bint Harb ibn Umayya ; Umm Jamîl était son surnom. Elle était la sœur d'Abû Sufyân, l'un des grands chefs de Quraysh, qui deviendra musulman bien plus tard. Elle appartenait donc à une famille noble de La Mecque. Malgré ce rang, elle soutenait activement son mari dans son hostilité contre le Prophète ﷺ. Ibn Kathir fait le lien avec le châtiment : elle a aidé son mari dans sa mécréance, et elle sera associée à sa punition en Enfer. Le verset montre ainsi que chacun répond de ses propres actes : elle n'est pas punie parce qu'elle est l'épouse d'Abû Lahab, mais pour ce qu'elle a fait elle-même.",
-     "source": "Tafsir Ibn Kathir (111:4)."
+     "titre": "Umm Jamîl, sa femme",
+     "texte": "Elle s'appelait Arwâ bint Harb, et on la surnommait Umm Jamîl. C'était une grande dame de Quraysh, la sœur d'Abû Sufyân.\n\nIbn Kathir explique qu'elle aidait son mari dans son refus et son hostilité. Elle sera donc avec lui dans le châtiment. Le verset lui reproche ce qu'elle a fait elle-même, et non le fait d'être sa femme.",
+     "source": "Tafsir Ibn Kathir (111:4)"
     },
     {
      "theme": null,
@@ -112,9 +122,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Que signifie « porteuse de bois » ?",
-     "texte": "Les exégètes donnent plusieurs explications. Selon la première, rapportée d'Ibn 'Abbas et d'Ad-Dahhâk, l'expression est à prendre au sens propre : elle ramassait des branches épineuses et les jetait sur le chemin du Prophète ﷺ. Selon la deuxième, celle de Mujahid, de 'Ikrima, d'Al-Hasan et de Qatada, c'est une image : en arabe, « porter du bois » se dit de celui qui rapporte les paroles des uns aux autres pour allumer la discorde, comme on allume un feu. Ibn Kathir mentionne aussi un troisième sens : en Enfer, elle portera le bois qui alimentera le feu de son mari, comme elle l'aidait dans ce monde à faire le mal.",
-     "source": "Tafsir Ibn Kathir (111:4-5) ; At-Tabari (111:4)."
+     "titre": "Que portait-elle ?",
+     "texte": "L'arabe dit : « la porteuse de bois ». Ad-Dahhâk et Ibn Zayd expliquent qu'elle jetait des épines sur le chemin du Prophète ﷺ. La traduction suit cet avis.\n\nMujâhid, Qatâda et d'autres y voient une image : elle rapportait les paroles des uns aux autres, et allumait les disputes comme on allume un feu avec du bois. Ce défaut est expliqué à la sourate 68 (68:11).",
+     "source": "Tafsir Ibn Kathir (111:4) ; Tafsir al-Baghawi (111:4) ; Coran (68:11)"
     }
    ],
    "noms": []
@@ -122,22 +132,32 @@
   "5": {
    "interet": [
     {
-     "theme": null,
+     "theme": "AKHIRA",
      "badges": [
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens du mot « masad » et la corde à son cou",
-     "texte": "Le mot arabe masad désigne une corde solidement tressée, souvent en fibres de palmier. C'est de lui que vient le nom de la sourate. Beaucoup d'exégètes comprennent ce verset comme une description de son châtiment en Enfer : Mujahid parle d'un collier de fer, et 'Urwa ibn az-Zubayr d'une chaîne de soixante-dix coudées. Sa'îd ibn al-Musayyib rapporte qu'elle possédait un collier précieux et qu'elle avait promis de le dépenser pour combattre le Prophète ﷺ : la corde de feu en serait la punition. L'image est celle d'une humiliation : une femme noble, habituée aux bijoux, porte au cou la corde de ceux qui transportent du bois.",
-     "source": "Tafsir Ibn Kathir (111:5)."
+     "titre": "La corde et le collier",
+     "texte": "« Masad » désigne une corde bien tressée. Ash-Sha'bî parle de fibres de palmier. 'Urwa et Mujâhid comprennent que cette corde sera de feu ou de fer, en Enfer.\n\nSa'îd ibn al-Musayyib raconte qu'elle avait un très beau collier et qu'elle avait promis de le dépenser pour combattre le Prophète ﷺ. À la place du collier, elle aura cette corde.",
+     "source": "Tafsir Ibn Kathir (111:5) ; Tafsir al-Baghawi (111:5)"
     },
     {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Umm Jamîl cherche le Prophète ﷺ sans le voir",
-     "texte": "D'après Asmâ' bint Abî Bakr, quand cette sourate fut révélée, Umm Jamîl arriva en colère, une pierre à la main, en criant son rejet du Prophète ﷺ et de sa religion. Il était assis dans la mosquée avec Abû Bakr, qui craignit qu'elle ne le voie. Le Prophète ﷺ lui répondit qu'elle ne le verrait pas, et il récita du Coran. Elle s'arrêta devant Abû Bakr sans voir le Prophète ﷺ. Elle lui demanda si son compagnon s'était moqué d'elle dans des vers, et Abû Bakr jura que non ; elle repartit alors. Un récit proche est rapporté d'Ibn 'Abbas. Une des chaînes comporte un rapporteur inconnu, mais elle est renforcée par une autre, et Al-Hakim juge ce récit authentique.",
-     "source": "Al-Hakim, Al-Mustadrak, et Al-Humaydi, Al-Musnad, d'après Asmâ' ; Sahih Ibn Hibban (6511) et Musnad al-Bazzar, d'après Ibn 'Abbas ; Tafsir Ibn Kathir (111:5)."
+     "titre": "Elle le cherche et ne le voit pas",
+     "texte": "Quand la sourate descendit, Umm Jamîl vint à la mosquée. Le Prophète ﷺ y était assis avec Abû Bakr, qui s'inquiéta. Le Prophète ﷺ le rassura : elle ne me verra pas.\n\nElle parla à Abû Bakr et se plaignit que son compagnon s'était moqué d'elle en vers. Il répondit que non. Elle repartit sans avoir vu le Prophète ﷺ : il expliqua qu'un ange l'avait caché.",
+     "source": "Sahih Ibn Hibbân (6511), d'après Ibn 'Abbas, jugé authentique grâce à d'autres récits par Al-Arna'ût ; Tafsir Ibn Kathir (111:5)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Ils insultent quelqu'un d'autre »",
+     "texte": "Des gens de Quraysh appelaient le Prophète ﷺ « Mudhammam », le blâmé. C'est le contraire de son nom, qui veut dire « le loué ».\n\nIl ne s'en fâchait pas. Il disait : n'est-ce pas étonnant, la façon dont Allah me protège de leurs insultes ? Ils insultent Mudhammam, et moi, je suis Muhammad.",
+     "source": "Sahih al-Bukhari (3533), d'après Abû Hurayra"
     }
    ],
    "noms": []

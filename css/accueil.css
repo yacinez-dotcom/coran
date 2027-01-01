@@ -13,7 +13,7 @@
 }
 .frise .MEC { --t: var(--MEC); } .frise .MED { --t: var(--MED); }
 .frise a { background: var(--t); color: #14201f; font-weight: 600; }
-.frise a.explique { font-weight: 800; box-shadow: 0 0 0 2px var(--band-ink); }
+.frise a.explique { font-weight: 800; }
 .frise a:hover { transform: scale(1.12); }
 .carte-s.explique { border-color: color-mix(in srgb, var(--band) 55%, var(--line)); border-width: 2px; }
 .legende { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-size: 14px; }
