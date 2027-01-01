@@ -1,0 +1,581 @@
+{
+ "numero": 48,
+ "nom": "Al-Fath",
+ "sens": "La Victoire éclatante",
+ "ordre": 111,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Fath est la cent onzième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Jumu'a. Elle compte 29 versets. Al-Qurtubi rapporte un accord des savants : elle est médinoise. Elle fut pourtant révélée sur une route, de nuit, entre La Mecque et Médine.\n\nC'était en l'an 6 de l'Hégire. Le Prophète ﷺ et environ mille quatre cents Compagnons étaient partis visiter la Ka'ba, sans vouloir combattre. Quraysh les arrêta à Al-Hudaybiya, près de La Mecque. Un traité de paix fut signé, et ils durent repartir sans entrer dans la ville. Beaucoup étaient tristes. C'est alors que cette sourate parla de victoire. Son nom vient du premier verset.\n\nElle commence par cette victoire et par le calme donné aux croyants (1 à 7), puis par leur serment (8 à 10). Elle répond à ceux qui n'étaient pas venus (11 à 17). Elle revient ensuite sur l'arbre du serment, la paix et le rêve du Prophète ﷺ (18 à 27). Elle finit par un portrait des Compagnons (28 et 29).\n\nLe traité est raconté dans la page Sîra du site.",
+  "sources": "Tafsir al-Qurtubi (48:1) ; Tafsir Ibn Kathir (48:1-29) ; Sahih al-Bukhari (4150 et 4177) ; Coran (48:1-29)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "Une victoire sans bataille"
+  },
+  {
+   "debut": 8,
+   "fin": 10,
+   "titre": "Une main dans la main"
+  },
+  {
+   "debut": 11,
+   "fin": 17,
+   "titre": "Ceux qui n'étaient pas venus"
+  },
+  {
+   "debut": 18,
+   "fin": 24,
+   "titre": "Sous l'arbre"
+  },
+  {
+   "debut": 25,
+   "fin": 27,
+   "titre": "La paix plutôt que la colère"
+  },
+  {
+   "debut": 28,
+   "fin": 29,
+   "titre": "Le portrait des Compagnons"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Est-ce vraiment une victoire ? »",
+     "texte": "À Al-Hudaybiya, 'Umar trouvait le traité injuste. Le Prophète ﷺ lui répondit : « Je suis le Messager d'Allah, et Allah ne m'abandonnera jamais. » Puis cette sourate fut révélée, et il la récita à 'Umar jusqu'à la fin. 'Umar demanda : est-ce une victoire ? Il répondit : « Oui. »\n\nAl-Barâ' disait plus tard : vous pensez à la conquête de La Mecque, mais pour nous, la victoire est le jour d'Al-Hudaybiya.",
+     "source": "Sahih al-Bukhari (3182), d'après Sahl ibn Hunayf ; Sahih al-Bukhari (4150), d'après Al-Barâ' ibn 'Âzib"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment une trêve peut-elle être une victoire ?",
+     "texte": "Az-Zuhrî l'explique. Avant, on se faisait la guerre. Avec la paix, les gens se rencontrèrent et se parlèrent. Les polythéistes entendirent enfin le message, et beaucoup devinrent musulmans en trois ans.\n\nCette victoire a donc gagné des cœurs, par la parole.",
+     "source": "Tafsir al-Baghawi (48:1) ; Tafsir Ibn Kathir (48:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Umar croit avoir déplu",
+     "texte": "'Umar voyageait de nuit avec le Prophète ﷺ. Il lui posa trois fois une question, sans réponse. Il s'éloigna, inquiet : et si un verset descendait à son sujet ? On l'appela.\n\nLe Prophète ﷺ lui dit que, cette nuit, une sourate lui avait été révélée, et qu'il l'aimait plus que tout ce que le soleil éclaire. C'était celle-ci. Un silence n'est donc pas toujours un reproche.",
+     "source": "Sahih al-Bukhari (4177), d'après Aslam, l'affranchi de 'Umar"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quels péchés parle-t-on ?",
+     "texte": "Ibn Kathir explique que ce pardon complet est un honneur que le Prophète ﷺ est le seul à avoir reçu. Il ajoute qu'il obéissait à Allah en toutes choses, mieux que tout autre être humain. Le verset ne cite aucune faute, et il n'accuse pas le Prophète ﷺ d'une vie de péché.\n\nCe point est aussi expliqué à la sourate 94 (94:2).",
+     "source": "Tafsir Ibn Kathir (48:2) ; Coran (94:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi prier encore autant ?",
+     "texte": "Le Prophète ﷺ priait si longtemps debout que ses pieds enflaient. On lui dit qu'Allah lui avait déjà tout pardonné. Il répondit : « Ne serais-je donc pas un serviteur reconnaissant ? »\n\nIl ne priait pas seulement par peur, mais pour remercier. Personne n'est obligé de faire comme lui jusqu'à souffrir.",
+     "source": "Sahih al-Bukhari (4836), d'après Al-Mughîra ibn Shu'ba"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus fort en acceptant la paix",
+     "texte": "Ibn Kathir relie cette aide au choix du Prophète ﷺ : il s'était soumis à l'ordre d'Allah, et il avait accepté le traité. Il cite un hadith : Allah augmente l'honneur de celui qui pardonne, et Il élève celui qui est humble pour Lui.\n\nCéder sur un détail pour éviter le sang n'est donc pas une faiblesse.",
+     "source": "Tafsir Ibn Kathir (48:3)"
+    }
+   ],
+   "noms": [
+    "an-nasir"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un calme descendu dans les cœurs",
+     "texte": "Le mot « sakîna » désigne ici le calme, d'après Ibn 'Abbas. Les Compagnons étaient déçus et en colère. Leur cœur s'apaisa, et leur foi augmenta. Ibn Kathir indique qu'Al-Bukhari s'appuie sur ce verset : la foi peut grandir.\n\nUne foi fatiguée peut donc redevenir forte. Ce mot est aussi expliqué à la sourate 9 (9:26).",
+     "source": "Tafsir Ibn Kathir (48:4) ; Coran (9:26)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les armées du ciel",
+     "texte": "Ibn Kathir explique qu'un seul ange aurait suffi contre leurs adversaires. Allah n'avait donc besoin de personne. S'Il n'a pas choisi cette voie, c'est par sagesse.",
+     "source": "Tafsir Ibn Kathir (48:4)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Et pour nous ? »",
+     "texte": "Quand le Prophète ﷺ récita l'annonce de son pardon, ses Compagnons le félicitèrent. Puis ils demandèrent : Allah t'a dit ce qu'Il fera de toi, mais que fera-t-Il de nous ? Ce verset fut alors révélé.\n\nIl nomme les croyants et les croyantes, avec la même promesse.",
+     "source": "Sunan At-Tirmidhi (3263), d'après Anas ibn Mâlik, chaîne jugée authentique par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Penser du mal d'Allah",
+     "texte": "Al-Baghawi explique cette pensée : ils croyaient qu'Allah n'aiderait pas Son Prophète ﷺ et les croyants. Ils s'attendaient à les voir disparaître.\n\nLe verset parle d'une conviction, chez des gens hostiles. Une personne qui a peur, qui souffre ou qui se demande où est l'aide d'Allah n'est pas visée.",
+     "source": "Tafsir al-Baghawi (48:6) ; Tafsir Ibn Kathir (48:6)"
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  },
+  "7": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois missions",
+     "texte": "Le verset résume le rôle du Prophète ﷺ : être témoin, annoncer la bonne nouvelle et avertir. Il annonce avant d'avertir.\n\nCe témoignage est expliqué à la sourate 33 (33:45).",
+     "source": "Coran (33:45 ; 48:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Honorer l'un, glorifier l'Autre",
+     "texte": "Le texte arabe emploie trois verbes de suite. Al-Baghawi explique que les deux premiers, soutenir et honorer, parlent du Prophète ﷺ. Le troisième, glorifier, parle d'Allah seul.\n\nLes musulmans respectent et aiment donc le Prophète ﷺ, mais ils ne l'adorent pas.",
+     "source": "Tafsir al-Baghawi (48:9) ; Tafsir Ibn Kathir (48:9)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« La Main d'Allah »",
+     "texte": "Les Compagnons prenaient la main du Prophète ﷺ pour prêter serment. Ibn Kathir explique que c'était en réalité un engagement envers Allah, qui les entendait, les voyait et connaissait leurs cœurs.\n\nOn croit à la Main d'Allah comme Il l'a dit. On ne l'imagine pas, on ne la compare à rien, et on ne demande pas comment. Le Coran parle aussi de Ses deux mains à la sourate 38 (38:75).",
+     "source": "Tafsir Ibn Kathir (48:10) ; Tafsir al-Baghawi (48:10) ; Coran (38:75 ; 48:10)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trahir sa parole, à qui cela nuit-il ?",
+     "texte": "Le verset répond : à soi-même. Ibn Kathir précise qu'Allah n'a pas besoin de nos promesses.\n\nCet engagement fut pris avec le Prophète ﷺ. Un chef de groupe qui exige une obéissance totale ne peut pas se servir de ce verset.",
+     "source": "Tafsir Ibn Kathir (48:10)"
+    }
+   ],
+   "noms": [
+    "al-yadayn"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une excuse qui n'était pas la vraie",
+     "texte": "Avant de partir, le Prophète ﷺ avait invité des tribus bédouines des environs de Médine. Il craignait que Quraysh ne lui barre la route. Beaucoup refusèrent, et dirent ensuite : nos biens et nos familles nous ont retenus.\n\nS'occuper de sa famille n'est pas le problème. Le verset leur reproche de dire une chose et d'en penser une autre.",
+     "source": "Tafsir al-Baghawi (48:11) ; Tafsir Ibn Kathir (48:11)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les Bédouins ?",
+     "texte": "Non. Le verset parle de ceux « qui sont restés », et non d'un peuple.\n\nCe mot est expliqué à la sourate 9, où d'autres Bédouins sont félicités (9:97 ; 9:99).",
+     "source": "Coran (9:97 ; 9:99 ; 48:11)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'ils pensaient vraiment",
+     "texte": "Al-Baghawi rapporte leurs paroles : ils sont trop peu nombreux, ils ne reviendront pas, attendons de voir. Ils avaient donc calculé leur intérêt.\n\nLe verset ajoute que cette pensée leur avait été « embellie ». On peut trouver une mauvaise idée très raisonnable quand elle nous arrange.",
+     "source": "Tafsir al-Baghawi (48:12) ; Coran (48:12)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La porte reste ouverte",
+     "texte": "Après ce reproche, le verset finit par le pardon et la miséricorde. Ibn Kathir précise pour qui : pour celui qui se repent et revient à Allah.\n\nCeux qui avaient menti pouvaient donc encore changer.",
+     "source": "Tafsir Ibn Kathir (48:14)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Absents à l'effort, présents au gain",
+     "texte": "Après Al-Hudaybiya, les musulmans partirent vers Khaybar, une région de palmeraies. Ceux qui n'étaient pas venus voulurent alors les suivre. Al-Baghawi explique qu'Allah avait promis ce butin à ceux d'Al-Hudaybiya.\n\nOn leur répondit non. Ils crièrent à la jalousie, au lieu de se remettre en question. Les raisons de cette expédition sont données dans la page Sîra du site.",
+     "source": "Tafsir al-Baghawi (48:15) ; Tafsir Ibn Kathir (48:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces guerriers redoutables ?",
+     "texte": "Les savants ne sont pas d'accord. Certains pensent aux Hawâzin, d'autres aux Banû Hanîfa, d'autres à la Perse ou à Byzance. At-Tabari ne choisit aucun peuple. Le verset cite deux issues : le combat, ou leur entrée dans l'islam. Ibn Kathir précise que celle-ci se fait sans combat et par choix.\n\nLe verset s'adresse à des hommes de cette époque, qui seraient appelés par leur chef. Il ne désigne donc aucun peuple d'aujourd'hui, et n'autorise personne à forcer quelqu'un à devenir musulman.",
+     "source": "Tafsir Ibn Kathir (48:16) ; Tafsir al-Baghawi (48:16)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Et ceux qui ne peuvent pas ?",
+     "texte": "Il est rapporté que des personnes malades ou handicapées s'inquiétèrent du verset 16 : et nous ? Ce verset leur répondit qu'elles n'avaient rien à se reprocher.\n\nCette dispense est aussi expliquée à la sourate 9 (9:91).",
+     "source": "Tafsir al-Baghawi (48:16-17) ; Coran (9:91)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un serment pour 'Uthmân",
+     "texte": "Le Prophète ﷺ avait envoyé 'Uthmân parler avec les Mecquois. Le serment eut lieu pendant son absence. Le Prophète ﷺ montra alors sa main droite et dit : « Voici la main de 'Uthmân. » Il la posa sur son autre main et prêta serment pour lui.\n\nIbn 'Umar racontait cela à un homme qui reprochait à 'Uthmân d'avoir été absent.",
+     "source": "Sahih al-Bukhari (3698), d'après Ibn 'Umar"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La rumeur avant le serment",
+     "texte": "Il est rapporté que les Mecquois retinrent 'Uthmân, et que le bruit courut qu'il avait été tué. Le Prophète ﷺ appela alors au serment. On apprit ensuite que la nouvelle était fausse.\n\nIbn Ishâq rapporte ce récit dans sa biographie du Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (48:10) ; Tafsir al-Baghawi (48:18)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse de Paradis",
+     "texte": "Jâbir raconte que le Prophète ﷺ leur dit ce jour-là : « Vous êtes les meilleurs des gens de la terre. » Il dit aussi : « Aucun de ceux qui ont prêté serment sous l'arbre n'entrera au Feu. »\n\nLe verset dit qu'Allah connaissait leurs cœurs. C'est leur sincérité qui a compté.",
+     "source": "Sahih al-Bukhari (4154), d'après Jâbir ; Sunan At-Tirmidhi (3860), d'après Jâbir, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où est cet arbre ?",
+     "texte": "Un homme vit des gens prier à un endroit. On lui dit : c'est ici, sous l'arbre. Il le raconta à Sa'îd ibn al-Musayyib. Sa'îd répondit que son père y était, et que l'année suivante, il ne retrouva plus l'arbre.\n\nIbn 'Umar racontait aussi que, l'année suivante, même deux d'entre eux ne se mettaient pas d'accord sur l'endroit. On honore donc le serment, et non l'arbre.",
+     "source": "Sahih al-Bukhari (4163), d'après Sa'îd ibn al-Musayyib ; Sahih al-Bukhari (2958), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": [
+    "ar-rida"
+   ]
+  },
+  "19": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'ils n'avaient pas voulu",
+     "texte": "Quel est ce bien donné tout de suite ? Mujâhid répond : Khaybar. Un avis rapporté d'Ibn 'Abbas répond : le traité lui-même.\n\nIbn Kathir tire une leçon de ce passage : le bien se trouve dans ce qu'Allah choisit pour Ses serviteurs croyants, même quand ils ne l'aiment pas. Cette idée est expliquée à la sourate 2 (2:216).",
+     "source": "Tafsir Ibn Kathir (48:20) ; Coran (2:216)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelle est cette autre promesse ?",
+     "texte": "Qatâda pense à La Mecque, et At-Tabari suit cet avis. Ad-Dahhâk pense à Khaybar. Al-Hasan pense à la Perse et à Byzance.\n\nLe verset insiste sur un point : ils n'en étaient pas capables seuls.",
+     "source": "Tafsir Ibn Kathir (48:21) ; Tafsir al-Baghawi (48:21)"
+    }
+   ],
+   "noms": [
+    "al-qadir",
+    "al-muhit"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les croyants gagnent-ils toujours ?",
+     "texte": "Ibn Kathir donne l'exemple de Badr, où les musulmans étaient peu nombreux et furent aidés. Mais ils connurent aussi la peine et la défaite à Uhud. Le Coran les consola alors, comme l'explique la sourate 3 (3:139).\n\nCe verset n'est donc pas une garantie de gagner chaque combat. Une épreuve ne prouve pas non plus qu'Allah nous a quittés.",
+     "source": "Tafsir Ibn Kathir (48:23) ; Coran (3:139)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quatre-vingts hommes relâchés",
+     "texte": "Anas raconte que quatre-vingts Mecquois armés descendirent du mont At-Tan'îm pour surprendre le Prophète ﷺ et ses Compagnons. Ils furent capturés. Le Prophète ﷺ leur laissa la vie et les libéra. Ce verset fut alors révélé.\n\nIbn Kathir remarque qu'Allah a ainsi protégé les deux côtés, et qu'Il a mis la paix entre eux.",
+     "source": "Sahih Muslim (1808), d'après Anas ibn Mâlik ; Sunan At-Tirmidhi (3264), d'après Anas, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (48:24)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des croyants cachés dans la ville",
+     "texte": "Il y avait à La Mecque des hommes et des femmes qui cachaient leur foi par peur. Ibn Kathir explique que, dans une bataille, les musulmans les auraient tués sans les reconnaître. Le combat fut donc évité.\n\nLa vie de quelques inconnus a compté plus qu'une victoire rapide. Ce passage est donc une leçon contre toute violence qui frappe les gens sans distinction.",
+     "source": "Tafsir Ibn Kathir (48:25) ; Tafsir al-Baghawi (48:25)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Laisser le temps de changer",
+     "texte": "Ibn Kathir voit une autre sagesse dans ce délai : beaucoup de Mecquois allaient revenir à l'islam.\n\nL'ennemi d'un jour peut donc devenir un frère. Khâlid ibn al-Walîd surveillait ce jour-là la route pour Quraysh. Il devint musulman plus tard.",
+     "source": "Tafsir Ibn Kathir (48:24-25)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des mots effacés pour la paix",
+     "texte": "'Ali écrivait le traité. Suhayl refusa les mots « le Tout Miséricordieux », puis « le Messager d'Allah ». Les Compagnons étaient indignés. 'Ali ne voulut pas effacer ce titre. Le Prophète ﷺ l'effaça lui-même, et il fit écrire : fils de 'Abd Allâh.\n\nIl dit qu'il était bien le Messager d'Allah, même s'ils ne le croyaient pas. Il n'a donc pas renié la vérité. Il a accepté une autre formule.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân ; Sahih al-Bukhari (2698), d'après Al-Barâ' ibn 'Âzib"
+    },
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux façons de réagir",
+     "texte": "Le mot « hamiyya » désigne une fierté pleine de colère. Muqâtil rapporte ce que disaient des Mecquois : ils ne vont pas entrer chez nous, que diraient les Arabes ? Ils pensaient à leur image.\n\nEn face, le verset parle de calme. Pour la plupart des savants, la « parole de piété » est : il n'y a pas d'autre divinité qu'Allah.",
+     "source": "Tafsir al-Baghawi (48:26) ; Tafsir Ibn Kathir (48:26)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Abû Jandal enchaîné",
+     "texte": "Le traité demandait de rendre aux Mecquois ceux qui venaient de chez eux. Abû Jandal, le fils de Suhayl, arriva alors avec ses chaînes. Il était musulman et on l'avait torturé. Le Prophète ﷺ demanda une exception pour lui. Suhayl refusa, et Abû Jandal fut rendu.\n\nCe moment fut très dur pour tous. Abû Jandal réussit plus tard à s'échapper, et Quraysh demanda elle-même à abandonner cette règle.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« T'ai-je dit que ce serait cette année ? »",
+     "texte": "Le Prophète ﷺ avait vu en rêve qu'ils entraient à La Mecque. Après le traité, 'Umar lui demanda : ne nous avais-tu pas dit que nous irions à la Ka'ba ? Il répondit : oui, mais t'ai-je dit que ce serait cette année ? 'Umar dit non. « Tu iras, et tu en feras le tour. »\n\nIls y entrèrent l'année suivante. Une promesse d'Allah peut donc prendre plus de temps que prévu.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân ; Tafsir Ibn Kathir (48:27)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le conseil d'Umm Salama",
+     "texte": "Après le traité, le Prophète ﷺ demanda trois fois à ses Compagnons de sacrifier leurs bêtes et de se raser. Personne ne se leva, tant ils étaient tristes. Il en parla à son épouse Umm Salama. Elle lui conseilla de sortir sans rien dire et de commencer lui-même.\n\nIl le fit, et tous le suivirent. Le Prophète ﷺ écouta donc l'avis d'une femme dans un moment très difficile.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi dire « si Allah le veut » ?",
+     "texte": "Allah sait ce qui va arriver. Ibn Kathir explique que ces mots n'expriment ici aucun doute : ils confirment la promesse. Al-Baghawi rapporte un autre avis : ils rappellent la politesse à avoir quand on parle de l'avenir.\n\nDire « in shâ' Allâh » ne devrait donc pas être une façon de dire non.",
+     "source": "Tafsir Ibn Kathir (48:27) ; Tafsir al-Baghawi (48:27)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La guidée et la religion vraie",
+     "texte": "Ibn Kathir explique ces deux mots : la guidée est le savoir utile, et la religion vraie est la bonne action. L'un ne va pas sans l'autre.\n\nLa suite du verset est expliquée à la sourate 9 (9:33) et à la sourate 61 (61:9).",
+     "source": "Tafsir Ibn Kathir (48:28) ; Coran (9:33 ; 61:9)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Durs avec tous les non-musulmans ?",
+     "texte": "Non. Le Résumé de l'Exégèse précise qu'il s'agit de ceux qui combattaient les musulmans. Cette sourate raconte aussi une paix signée avec eux, et des prisonniers libérés.\n\nAvec ceux qui vivent en paix, le Coran demande la bonté et la justice, comme l'explique la sourate 60 (60:8).",
+     "source": "Résumé de l'Exégèse (48:29) ; Coran (48:24 ; 60:8)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une marque sur le front ?",
+     "texte": "Mujâhid explique que cette marque est l'humilité. On lui dit : je croyais que c'était la trace sur le front. Il répondit qu'un homme au cœur plus dur que celui de Pharaon peut aussi l'avoir. Ibn 'Abbas parle d'une belle façon d'être.\n\nD'autres savants pensent à une lumière le Jour de la résurrection, ou à la terre restée sur le front. Personne n'a donc à chercher cette trace, ni à juger celui qui ne l'a pas.",
+     "source": "Tafsir Ibn Kathir (48:29) ; Tafsir al-Baghawi (48:29)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une graine qui devient solide",
+     "texte": "Al-Baghawi explique l'image : les Compagnons étaient d'abord peu nombreux, puis ils devinrent nombreux et forts. Ibn Kathir voit en eux les pousses qui entourent et soutiennent la plante.\n\nUne plante ne grandit pas en un jour, et elle ne tient pas seule.",
+     "source": "Tafsir al-Baghawi (48:29) ; Tafsir Ibn Kathir (48:29)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« N'insultez pas mes Compagnons »",
+     "texte": "Le Prophète ﷺ a dit : « N'insultez pas mes Compagnons. » Il ajouta que, même avec un don en or grand comme le mont Uhud, on n'atteindrait pas la valeur du peu donné par l'un d'eux.\n\nLes respecter ne veut pas dire qu'ils ne se trompaient jamais. Ce passage demande le respect, et non la haine de ceux qui pensent autrement.",
+     "source": "Sahih al-Bukhari (3673), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": [
+    "ar-rida"
+   ]
+  }
+ }
+}
