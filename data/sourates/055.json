@@ -1,0 +1,827 @@
+{
+ "numero": 55,
+ "nom": "Ar-Rahmân",
+ "sens": "Le Tout-Miséricordieux",
+ "ordre": 97,
+ "type": "MED",
+ "intro": {
+  "texte": "Ar-Rahmân est la quatre-vingt-dix-septième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ar-Ra'd. Elle compte 78 versets.\n\nLe Mushaf égyptien la classe comme médinoise, et le site suit ce classement. Cet avis est rapporté d'Ibn Mas'ûd et de Muqâtil. Mais Al-Âlûsî indique que, pour la plupart des savants, elle est mecquoise. Al-Qurtubi juge aussi cet avis plus juste.\n\nSon nom vient du premier verset : Ar-Rahmân, le Tout-Miséricordieux, est un nom d'Allah.\n\nUne même question revient trente et une fois : « Lequel des bienfaits de votre Seigneur oserez-vous renier ? » Elle s'adresse aux hommes et aux djinns.\n\nDans le Mushaf, elle vient après la sourate Al-Qamar (54). Al-Âlûsî rapporte un lien entre elles : la fin de la sourate 54 parle en peu de mots des coupables et des gens pieux, et la sourate 55 décrit plus longuement ce qui les attend.\n\nLa sourate cite d'abord les bienfaits d'Allah dans ce monde (1 à 25). Elle rappelle que tout disparaît, sauf Lui (26 à 30). Elle parle ensuite du Jour du jugement et du châtiment (31 à 45). La fin décrit quatre jardins du Paradis (46 à 78).",
+  "sources": "Tafsir al-Qurtubi (55:1) ; Tafsir al-Âlûsî (introduction de la sourate 55) ; Tafsir Ibn Kathir (55:1-78) ; Coran (55:1-78)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 13,
+   "titre": "Le Coran, le ciel et la terre"
+  },
+  {
+   "debut": 14,
+   "fin": 25,
+   "titre": "L'argile, le feu et la mer"
+  },
+  {
+   "debut": 26,
+   "fin": 30,
+   "titre": "Tout disparaît, Allah demeure"
+  },
+  {
+   "debut": 31,
+   "fin": 36,
+   "titre": "Personne ne peut s'enfuir"
+  },
+  {
+   "debut": 37,
+   "fin": 45,
+   "titre": "Le jour où le ciel se déchire"
+  },
+  {
+   "debut": 46,
+   "fin": 61,
+   "titre": "Les deux premiers jardins"
+  },
+  {
+   "debut": 62,
+   "fin": 78,
+   "titre": "Deux autres jardins"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un verset d'un seul mot",
+     "texte": "Ce verset est un seul mot : Ar-Rahmân. Ce nom vient de la miséricorde. Le Résumé de l'Exégèse l'explique ainsi : Celui dont la miséricorde est étendue.\n\nDes Mecquois refusaient ce nom. Cela est expliqué à la sourate 25 (25:60).",
+     "source": "Résumé de l'Exégèse (55:1) ; Coran (25:60)"
+    }
+   ],
+   "noms": [
+    "ar-rahman"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le premier bienfait cité",
+     "texte": "Avant le soleil, la terre et les fruits, la sourate cite l'enseignement du Coran. Ibn Kathir explique qu'Allah a rendu facile de l'apprendre et de le comprendre, pour ceux à qui Il fait miséricorde.\n\nAvoir du mal à le lire n'est pas un échec. Le Prophète ﷺ a dit que celui qui le récite avec difficulté a deux récompenses.",
+     "source": "Tafsir Ibn Kathir (55:2) ; Sahih Muslim (798), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Récitée devant Quraysh",
+     "texte": "Il est rapporté, d'après 'Urwa ibn az-Zubayr, qu'Ibn Mas'ûd fut le premier, après le Prophète ﷺ, à réciter le Coran à voix haute à La Mecque. Ses amis avaient peur pour lui, car il n'avait pas de clan pour le défendre. Il alla près de la Ka'ba et récita le début de cette sourate. Des hommes de Quraysh le frappèrent au visage.\n\n'Urwa n'a pas vu la scène : il est né après l'Hégire.",
+     "source": "Tafsir al-Qurtubi (55:1)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Exprimer ce que l'on pense",
+     "texte": "Le mot « bayân » a plusieurs explications. Al-Hasan pense à la parole. Le Résumé de l'Exégèse parle de la parole orale et écrite : elle permet de dire ce que l'on a dans l'esprit.\n\nUne personne qui ne parle pas s'exprime autrement, par l'écrit ou par des signes. Elle n'a pas moins de valeur.",
+     "source": "Tafsir Ibn Kathir (55:4) ; Résumé de l'Exégèse (55:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mouvement réglé",
+     "texte": "Le mot « husbân » vient du calcul. Ibn Kathir explique que le soleil et la lune suivent leur route avec précision, sans retard ni désordre.\n\nLe Résumé de l'Exégèse cite une utilité : les gens peuvent ainsi compter les années.",
+     "source": "Tafsir Ibn Kathir (55:5) ; Résumé de l'Exégèse (55:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des herbes ou des étoiles ?",
+     "texte": "Le mot « najm » a deux sens. Pour Ibn 'Abbas, il désigne ici les plantes sans tronc. At-Tabari choisit ce sens, et la traduction aussi. Pour Mujâhid, Al-Hasan et Qatâda, il s'agit des étoiles. Ibn Kathir préfère cet avis, car un autre verset cite les étoiles et les arbres qui se prosternent (22:18).",
+     "source": "Tafsir Ibn Kathir (55:6) ; Coran (22:18)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une balance entre le ciel et la terre",
+     "texte": "Mot à mot, le verset dit qu'Allah a « établi la balance ». Ibn Kathir explique qu'elle représente la justice.\n\nLes versets 8 et 9 passent à la vie de tous les jours : peser juste et ne pas tricher. Être honnête dans une vente fait donc partie de cette justice. La petite fraude est expliquée à la sourate 83 (83:1).",
+     "source": "Tafsir Ibn Kathir (55:7-9) ; Coran (55:8-9 ; 83:1)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La terre, pour qui ?",
+     "texte": "Mot à mot, la terre est faite pour « al-anâm ». Ibn 'Abbas, Mujâhid et Qatâda expliquent que ce mot désigne les créatures. Ad-Dahhâk parle de tout ce qui marche sur la terre.\n\nDans ce sens, les animaux y ont aussi leur place.",
+     "source": "Tafsir Ibn Kathir (55:10) ; Tafsir al-Qurtubi (55:10)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La paille et le parfum",
+     "texte": "Le mot « 'asf » désigne la paille pour Ibn 'Abbas, Qatâda et Ad-Dahhâk. La note de la traduction remarque que le même épi nourrit ainsi les hommes et leurs bêtes.\n\nLe mot « rayhân » a plusieurs sens : les plantes parfumées pour Al-Hasan, les feuilles vertes ou la nourriture dans des avis rapportés d'Ibn 'Abbas.",
+     "source": "Tafsir Ibn Kathir (55:12) ; Tafsir al-Baghawi (55:12) ; note de la traduction (55:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi répéter cette question ?",
+     "texte": "Dans la phrase arabe, « votre » s'adresse à deux : les hommes et les djinns. La question revient trente et une fois.\n\nAl-Qurtubi rapporte une comparaison. Une personne aide un ami, qui ne le reconnaît pas. Elle lui cite ses services un par un : « Tu étais pauvre et je t'ai aidé, vas-tu le nier ? » La question suit donc chaque bienfait, pour qu'on s'y arrête.",
+     "source": "Tafsir Ibn Kathir (55:13) ; Tafsir al-Qurtubi (55:13)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La réponse des djinns",
+     "texte": "Le Prophète ﷺ récita cette sourate à ses Compagnons, et ils gardèrent le silence. Il leur dit que les djinns avaient mieux répondu. À chaque fois que cette question revenait, ils disaient qu'ils ne niaient aucun des bienfaits de leur Seigneur, et que la louange était à Lui.\n\nLa nuit où il récita le Coran à des djinns est présentée à la sourate 46 (46:29).",
+     "source": "Sunan At-Tirmidhi (3291), d'après Jâbir, jugé bon (hasan) par Al-Albani ; Coran (46:29)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une argile qui sonne",
+     "texte": "Le Résumé de l'Exégèse explique que le verset parle d'Âdam (Adam), créé d'une argile sèche qui sonne comme la terre cuite.\n\nLes autres mots du Coran pour cette argile sont expliqués à la sourate 15 (15:26).",
+     "source": "Résumé de l'Exégèse (55:14) ; Coran (15:26)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Lumière, feu et argile",
+     "texte": "Le mot « mârij » désigne la pointe d'une flamme, sans fumée, selon Ibn 'Abbas.\n\nLe Prophète ﷺ a dit que les anges ont été créés de lumière, les djinns d'une flamme, et Âdam de ce que le Coran a décrit. On croit aux djinns et aux anges parce que le Coran et la Sunna en parlent, même si on ne les voit pas.",
+     "source": "Sahih Muslim (2996), d'après 'Aïcha ; Tafsir Ibn Kathir (55:15)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux levants, deux couchants",
+     "texte": "Ibn Kathir explique qu'il s'agit du lever et du coucher du soleil en été et en hiver. Il cite un bienfait : ces changements sont utiles aux créatures.\n\nD'autres versets parlent d'un seul levant, ou de plusieurs. Cela est expliqué à la sourate 37 (37:5).",
+     "source": "Tafsir Ibn Kathir (55:17) ; Coran (37:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quelles sont ces deux mers ?",
+     "texte": "Pour Ibn Kathir, il s'agit de l'eau douce des fleuves et de l'eau salée. La barrière est la terre qui les sépare. Chacune garde ainsi son goût.\n\nD'autres avis existent. Al-Hasan pense à deux grandes mers séparées par des terres. At-Tabari préfère l'eau du ciel et l'eau de la terre.\n\nL'explication d'Ibn Kathir est détaillée à la sourate 25 (25:53).",
+     "source": "Tafsir Ibn Kathir (55:19-20) ; Tafsir al-Baghawi (55:19) ; Tafsir at-Tabari (55:19) ; Coran (25:53)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Perles ou corail ?",
+     "texte": "Le mot « marjân » est traduit ici par « corail ». Beaucoup de savants anciens, comme Mujâhid et Qatâda, l'expliquent autrement : de petites perles. Un autre avis parle de grandes perles.\n\nIbn Kathir rappelle que ces bijoux sont un bienfait. Porter de belles choses est donc permis.",
+     "source": "Tafsir Ibn Kathir (55:22)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des bateaux grands comme des montagnes",
+     "texte": "Ibn Kathir explique que les bateaux transportent des marchandises d'un pays à l'autre. Les hommes reçoivent ainsi ce qui leur manque.\n\nLa comparaison avec les montagnes est expliquée à la sourate 42 (42:32).",
+     "source": "Tafsir Ibn Kathir (55:24) ; Coran (42:32)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas s'arrêter là",
+     "texte": "Ash-Sha'bî conseillait de ne pas s'arrêter après ce verset, et de lire aussi le suivant. Le premier dit que tout disparaît. Le second dit Qui demeure.\n\nAl-Qurtubi se demande où est le bienfait dans la mort. Il rapporte deux réponses : elle rend tous les hommes égaux, et elle mène vers la récompense. Cela n'interdit pas de pleurer ceux que l'on perd. Le Prophète ﷺ a pleuré un enfant mourant, comme l'explique la sourate 13 (13:8).",
+     "source": "Tafsir Ibn Kathir (55:26) ; Tafsir al-Qurtubi (55:27) ; Coran (13:8 ; 55:27)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Visage d'Allah",
+     "texte": "Le verset affirme qu'Allah a un Visage, plein de majesté. On y croit comme le texte le dit, sans chercher comment il est et sans le comparer à celui des créatures. Ce point est expliqué à la sourate 28 (28:88).\n\nIbn 'Abbas explique les mots « dhû al-jalâl wa-l-ikrâm » : Celui qui possède la grandeur.",
+     "source": "Tafsir Ibn Kathir (55:27) ; Coran (28:88)"
+    }
+   ],
+   "noms": [
+    "al-wajh",
+    "ar-rabb"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que fait Allah chaque jour ?",
+     "texte": "Le Prophète ﷺ a expliqué ce verset par des exemples : Allah pardonne un péché, soulage une peine, élève des gens et en abaisse d'autres.\n\nIbn Kathir ajoute que tous ont besoin de Lui, et qu'Il n'a besoin de personne.\n\nUne peine qui dure ne veut pas dire qu'Allah a oublié quelqu'un. On peut Lui demander à tout moment.",
+     "source": "Sunan Ibn Majah (202), d'après Abû ad-Dardâ', jugé bon (hasan) par Al-Albani ; Tafsir Ibn Kathir (55:29)"
+    }
+   ],
+   "noms": [
+    "at-tadbir"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah serait-Il occupé ?",
+     "texte": "Mot à mot, le verset dit : « Nous allons Nous libérer pour vous ». Cela ne veut pas dire qu'Allah est occupé. Al-Bukhari explique que rien ne L'empêche de s'occuper d'autre chose. En arabe, on le dit pour annoncer un avertissement : Nous vous jugerons.\n\nLes « thaqalân » sont les hommes et les djinns.",
+     "source": "Tafsir Ibn Kathir (55:31) ; Tafsir al-Baghawi (55:31)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset parle-t-il de l'espace ?",
+     "texte": "Certains lisent ce verset comme une annonce des voyages dans l'espace. Ibn Kathir et le Résumé de l'Exégèse l'expliquent autrement : il s'agit du Jour du rassemblement. Les anges entoureront les créatures, et personne ne pourra s'enfuir.\n\nLe mot « sultân » est traduit par « pouvoir ». Ibn Kathir parle ici d'un ordre d'Allah. At-Tabari préfère le sens de preuve.",
+     "source": "Tafsir Ibn Kathir (55:33) ; Résumé de l'Exégèse (55:33) ; Tafsir at-Tabari (55:33)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De la fumée ou du cuivre ?",
+     "texte": "Le mot « nuhâs » a deux explications. Pour Ibn 'Abbas et Sa'îd ibn Jubayr, c'est une fumée. Pour Mujâhid et Qatâda, c'est du cuivre fondu. La traduction choisit le premier sens, et sa note cite le second.\n\nIbn Kathir relie ce verset à celui d'avant : ceux qui essaieront de fuir ce Jour-là seront ramenés.",
+     "source": "Tafsir Ibn Kathir (55:35) ; note de la traduction (55:35) ; Coran (55:33)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un ciel couleur de rose",
+     "texte": "Le mot « warda » veut dire une rose. As-Suddî explique que le ciel prendra cette couleur. Le mot « dihân » a plusieurs explications : Mujâhid pense à des teintures, et d'autres à l'huile.\n\nLe Résumé de l'Exégèse dit que le ciel se fendra pour que les anges en descendent.",
+     "source": "Tafsir Ibn Kathir (55:37) ; Résumé de l'Exégèse (55:37) ; note de la traduction (55:37)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pas de question ce Jour-là ?",
+     "texte": "D'autres versets disent que tous seront interrogés. Ibn Kathir explique qu'il y aura plusieurs moments : à celui-ci, on ne demande rien. Le Résumé de l'Exégèse ajoute qu'Allah connaît déjà les péchés.\n\nCe sujet est détaillé à la sourate 15 (15:93).",
+     "source": "Tafsir Ibn Kathir (55:39) ; Résumé de l'Exégèse (55:39) ; Coran (15:93)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des signes pour ce Jour seulement",
+     "texte": "Al-Hasan et Qatâda parlent de visages assombris et d'yeux bleus. Ces signes apparaîtront ce Jour-là. La couleur de la peau ou des yeux d'une personne dans ce monde ne dit rien de sa foi.\n\nIbn Kathir cite le signe inverse, celui des croyants : une lumière sur les parties du corps lavées pour la prière.",
+     "source": "Tafsir Ibn Kathir (55:41) ; Sahih al-Bukhari (136), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Où est le bienfait ici ?",
+     "texte": "La question sur les bienfaits revient aussi après la description de l'Enfer. Ibn Kathir explique pourquoi : cet avertissement est utile, car il aide à s'éloigner du mal avant qu'il soit trop tard.\n\nIl cite aussi la justice d'Allah. Tant qu'une personne vit, elle peut revenir vers Lui, comme l'explique la sourate 39 (39:53).",
+     "source": "Tafsir Ibn Kathir (55:45) ; Coran (39:53)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être tenté, puis renoncer",
+     "texte": "Mujâhid et Ibrâhîm An-Nakha'î donnent un exemple : une personne est sur le point de commettre un péché. Elle pense à Allah, et elle y renonce.\n\nLe verset ne parle donc pas de gens qui ne sont jamais tentés. Cette crainte aide à bien agir, comme l'explique la sourate 79 (79:40).\n\nIbn Kathir précise que la promesse vaut pour les hommes et pour les djinns. Ce point est expliqué à la sourate 46 (46:31).",
+     "source": "Tafsir al-Baghawi (55:46) ; Tafsir Ibn Kathir (55:46) ; Coran (46:31 ; 79:40)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les mêmes noms, mais pas les mêmes fruits",
+     "texte": "Ibn 'Abbas dit que ce monde n'a en commun avec l'au-delà que les noms. Ibn Kathir explique sa parole : la différence entre les deux est immense.\n\nOn connaît donc le mot « fruit », mais on ne peut pas imaginer ceux du Paradis. Un hadith sur ce qu'aucun œil n'a vu est présenté à la sourate 32 (32:17).",
+     "source": "Tafsir Ibn Kathir (55:52) ; Coran (32:17)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Si l'intérieur est ainsi…",
+     "texte": "Le brocart, « istabraq », est une soie épaisse. Le verset ne décrit que la doublure des tapis. Ibn Mas'ûd en tire une question : si l'intérieur est ainsi, comment est l'extérieur ?\n\nLes fruits sont proches. Qatâda explique que ni la distance ni les épines n'empêchent de les cueillir.",
+     "source": "Tafsir Ibn Kathir (55:54) ; Tafsir al-Baghawi (55:54)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un regard pour un seul",
+     "texte": "Mot à mot, le verset parle de celles « qui limitent leur regard ». Ibn 'Abbas et Qatâda expliquent qu'elles ne désirent que leur époux.\n\nLe Paradis est promis aux croyants et aux croyantes, sans différence, comme le dit la sourate 4 (4:124). Le Prophète ﷺ a dit que personne n'y sera sans époux ou épouse.\n\nIl n'y aura plus de dispute ni de haine : les cœurs seront comme un seul cœur.",
+     "source": "Tafsir Ibn Kathir (55:56) ; Sahih Muslim (2834) et Sahih al-Bukhari (3246), d'après Abû Hurayra ; Coran (4:124)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le rubis et la perle",
+     "texte": "Mujâhid et Al-Hasan expliquent la comparaison : la pureté du rubis et la blancheur de la perle. Le verset compare leur éclat à des pierres précieuses.\n\nCe n'est pas un modèle de beauté pour les femmes de ce monde. Aucune couleur de peau ne vaut mieux qu'une autre auprès d'Allah. Ce qui compte est la piété, comme le dit la sourate 49 (49:13).",
+     "source": "Tafsir Ibn Kathir (55:58) ; Coran (49:13)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le bien pour le bien",
+     "texte": "Le même mot, « ihsân », est employé deux fois : le bien que l'on fait, et le bien que l'on reçoit.\n\nIbn Kathir précise que cette récompense dépasse nos actes. Elle vient de la générosité d'Allah. La place des actes dans l'entrée au Paradis est expliquée à la sourate 35 (35:35).",
+     "source": "Tafsir Ibn Kathir (55:60) ; Coran (35:35)"
+    }
+   ],
+   "noms": []
+  },
+  "62": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux jardins d'or, deux jardins d'argent",
+     "texte": "Le Prophète ﷺ a parlé de deux jardins où tout est en argent, et de deux jardins où tout est en or. Il a ajouté que les gens du Paradis verront leur Seigneur. Cette vision est expliquée à la sourate 75 (75:23).\n\nAbû Mûsâ explique que les jardins d'or sont pour les plus proches d'Allah, et ceux d'argent pour les gens de la droite. Ces deux groupes sont cités dans la sourate 56.",
+     "source": "Sahih al-Bukhari (4878) et Sahih Muslim (180), d'après Abû Mûsâ al-Ash'arî ; Tafsir Ibn Kathir (55:62) ; Coran (56:8-11 ; 75:23)"
+    }
+   ],
+   "noms": []
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un verset d'un seul mot, encore",
+     "texte": "Ce verset est lui aussi un seul mot : « mudhâmmatân ». Ibn 'Abbas l'explique : un vert devenu très foncé, parce que les plantes ont reçu beaucoup d'eau.",
+     "source": "Tafsir Ibn Kathir (55:64)"
+    }
+   ],
+   "noms": []
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Couler ou jaillir",
+     "texte": "Les sources du verset 50 coulent, et celles-ci jaillissent. Ibn 'Abbas dit que l'eau qui coule est plus forte. Ibn Kathir y voit l'un des signes que les deux premiers jardins ont un rang plus haut.\n\nLes seconds restent une immense récompense : leurs sources ne s'arrêtent pas.",
+     "source": "Tafsir Ibn Kathir (55:66) ; Coran (55:50)"
+    }
+   ],
+   "noms": []
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi citer deux fruits à part ?",
+     "texte": "Le verset parle de fruits, puis cite les dattiers et les grenadiers. Al-Baghawi explique que, pour la plupart des savants, ce sont aussi des fruits. On les nomme à part pour les mettre en valeur.\n\nIl compare avec un verset qui cite les anges, puis Jibrîl (Gabriel) et Mîkâ'îl (Michel), qui sont aussi des anges (2:98).",
+     "source": "Tafsir al-Baghawi (55:68) ; Coran (2:98)"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La bonté avant la beauté",
+     "texte": "Le verset emploie deux mots : « khayrât », qui vient du bien, puis « hisân », qui parle de la beauté. Pour la plupart des savants, il s'agit de femmes au bon caractère et belles. Pour Qatâda, il s'agit de toutes les bonnes choses de ces jardins.\n\nLe bon caractère est donc cité en premier.",
+     "source": "Tafsir Ibn Kathir (55:70)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une tente dans une seule perle",
+     "texte": "Le Prophète ﷺ a décrit une tente du Paradis : une seule perle creuse, large de soixante milles. Le croyant y a une famille dans chaque coin.\n\nOn croit à cette description comme elle est rapportée. Elle parle du Paradis : ce verset n'est pas une règle qui oblige les femmes de ce monde à rester enfermées.",
+     "source": "Sahih al-Bukhari (4879) et Sahih Muslim (2838), d'après Abû Mûsâ al-Ash'arî ; Tafsir Ibn Kathir (55:72)"
+    }
+   ],
+   "noms": []
+  },
+  "76": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des coussins verts",
+     "texte": "Le mot « rafraf » désigne des coussins pour Ibn 'Abbas, Mujâhid et d'autres. Le mot « 'abqarî » désigne de beaux tapis.\n\nAprès les efforts de cette vie, le verset décrit donc le repos.",
+     "source": "Tafsir Ibn Kathir (55:76)"
+    }
+   ],
+   "noms": []
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des mots à répéter",
+     "texte": "La sourate commence par un nom d'Allah et se termine en bénissant Son nom. Le Prophète ﷺ a demandé de répéter souvent : « Yâ Dhâ al-jalâl wa-l-ikrâm », « Ô Toi qui possèdes la majesté et la générosité ».\n\nAprès la prière, il employait aussi ces mots. Il disait qu'Allah est la Paix, que la paix vient de Lui, et qu'Il est béni.",
+     "source": "Sunan At-Tirmidhi (3525), d'après Anas, jugé authentique par Al-Albani ; Sahih Muslim (591), d'après Thawbân ; Tafsir Ibn Kathir (55:78)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "16": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "28": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "32": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "36": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "38": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "47": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "49": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "51": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "53": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "55": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "57": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "59": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "61": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "63": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "65": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "67": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "69": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "71": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "73": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "75": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "77": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}

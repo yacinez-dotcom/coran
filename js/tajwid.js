@@ -63,6 +63,7 @@ Site.module('tajwid', {
 
     /* Bouton, ajouté à la barre de la sourate sans toucher au module sourate. */
     const poserBouton = () => {
+      if (app.dataset.rendu !== 'sourate') return; // pas de texte arabe à lire sur les pages Sîra et Prophètes
       const barre = app.querySelector('.barre .wrap');
       if (!barre || barre.querySelector('[data-bascule=tajwid]')) return;
       barre.insertAdjacentHTML('beforeend', `
