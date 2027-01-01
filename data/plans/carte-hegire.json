@@ -1,9 +1,9 @@
 {
  "id": "carte-hegire",
  "titre": "Voir la route de l'Hégire",
- "intro": "Quatre étapes. Gardez une image en tête : pour aller au nord, partir d'abord vers le sud.",
+ "intro": "Quatre étapes. Gardez une image en tête : pour aller au nord, partir d'abord vers le sud.",
  "description": "Carte du Hijâz. Médine est au nord, La Mecque au sud, la mer Rouge à l'ouest. Un cercle agrandit les environs de La Mecque.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 419,
@@ -43,7 +43,7 @@
      "texte": "Le complot de Quraysh."
     }
    ],
-   "question": "La route directe de Médine part vers le nord. Où vous cacheriez-vous ?"
+   "question": "La route directe de Médine part vers le nord. Où vous cacheriez-vous ?"
   },
   {
    "court": "La grotte",
@@ -63,12 +63,12 @@
    "textes": [
     {
      "fiabilite": "AUTH",
-     "texte": "Ils se cachent trois nuits dans une grotte du mont Thawr. Les poursuivants arrivent tout près. Le Prophète ﷺ rassure Abû Bakr : que penses-tu de deux personnes dont Allah est le troisième ?",
+     "texte": "Ils se cachent trois nuits dans une grotte du mont Thawr. Les poursuivants arrivent tout près. Le Prophète ﷺ rassure Abû Bakr : que penses-tu de deux personnes dont Allah est le troisième ?",
      "source": "Sahih al-Bukhari (3905), d'après 'Aïcha, et (3653), d'après Abû Bakr"
     },
     {
      "fiabilite": "FAIBLE",
-     "texte": "Le mont Thawr est au sud de La Mecque, du côté du Yémen : le sens opposé à Médine.",
+     "texte": "Le mont Thawr est au sud de La Mecque, du côté du Yémen : le sens opposé à Médine.",
      "source": "Le Nectar cacheté, sur le départ du Prophète ﷺ"
     }
    ],

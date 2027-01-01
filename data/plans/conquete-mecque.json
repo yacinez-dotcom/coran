@@ -1,9 +1,9 @@
 {
  "id": "conquete-mecque",
  "titre": "Comprendre l'entrée pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : plusieurs chemins, un seul but, la Ka'ba.",
+ "intro": "Cinq étapes. Gardez une image en tête : plusieurs chemins, un seul but, la Ka'ba.",
  "description": "Plan simplifié de La Mecque, le nord en haut. Les montagnes entourent la vallée et la Ka'ba est au centre.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 424,
@@ -83,7 +83,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "La trêve a été rompue. Le Prophète ﷺ part avec dix mille hommes et campe près de La Mecque.",
-     "source": "Le Nectar cacheté, « L'expédition Ghazwa de conquête de la Mecque »"
+     "source": "Le Nectar cacheté, « L'expédition Ghazwa de conquête de la Mecque »"
     },
     {
      "fiabilite": "AUTH",
@@ -120,7 +120,7 @@
     }
    ],
    "versets": [],
-   "question": "Dix mille hommes vont entrer. Pourquoi annoncer d'abord comment être en sécurité ?"
+   "question": "Dix mille hommes vont entrer. Pourquoi annoncer d'abord comment être en sécurité ?"
   },
   {
    "court": "Les chemins",
@@ -158,12 +158,12 @@
     {
      "fiabilite": "AUTH",
      "texte": "Le Prophète ﷺ confie les deux ailes à Khâlid et à Az-Zubayr, et les hommes sans armure à Abû 'Ubayda, par le fond de la vallée. Le rendez-vous est à As-Safâ. Lui-même entre par le haut de la ville.",
-     "source": "Sahih Muslim (1780), d'après Abû Hurayra ; Sahih al-Bukhari (4290), d'après 'Aïcha"
+     "source": "Sahih Muslim (1780), d'après Abû Hurayra ; Sahih al-Bukhari (4290), d'après 'Aïcha"
     },
     {
      "fiabilite": "FAIBLE",
      "texte": "Khâlid doit entrer par le bas de la ville, et Az-Zubayr par le haut. Les troupes arrivent ainsi de plusieurs côtés.",
-     "source": "Le Nectar cacheté, « L'armée musulmane à Thi-Touwa »"
+     "source": "Le Nectar cacheté, « L'armée musulmane à Thi-Touwa »"
     }
    ],
    "versets": [],
@@ -208,7 +208,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Un petit groupe de Quraysh résiste à Al-Khandama. Khâlid le disperse rapidement. Ailleurs, les troupes avancent sans bataille.",
-     "source": "Le Nectar cacheté, « L'armée islamique entre à la Mecque »"
+     "source": "Le Nectar cacheté, « L'armée islamique entre à la Mecque »"
     }
    ],
    "versets": []
@@ -241,7 +241,7 @@
     {
      "fiabilite": "",
      "texte": "La majorité des Mecquois sont pardonnés. Les récits du pardon sont dans la suite de la fiche.",
-     "source": "Le Nectar cacheté, « Pas de récrimination contre vous aujourd'hui »"
+     "source": "Le Nectar cacheté, « Pas de récrimination contre vous aujourd'hui »"
     }
    ],
    "versets": [

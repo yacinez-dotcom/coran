@@ -1,9 +1,9 @@
 {
  "id": "carte-pelerinage",
  "titre": "Suivre le pèlerinage jour par jour",
- "intro": "Cinq étapes. Gardez une image en tête : un aller-retour. On s'éloigne de la Ka'ba jusqu'à 'Arafa, puis on revient vers elle.",
- "description": "Carte des lieux du pèlerinage, d'ouest en est : La Mecque, Minâ, Muzdalifa et 'Arafa.",
- "note": "Les lieux sont placés selon leur position réelle ; la taille des zones est approximative et les chemins sont simplifiés.",
+ "intro": "Cinq étapes. Gardez une image en tête : un aller-retour. On s'éloigne de la Ka'ba jusqu'à 'Arafa, puis on revient vers elle.",
+ "description": "Carte des lieux du pèlerinage, d'ouest en est : La Mecque, Minâ, Muzdalifa et 'Arafa.",
+ "note": "Les lieux sont placés selon leur position réelle ; la taille des zones est approximative et les chemins sont simplifiés.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 303,
@@ -70,7 +70,7 @@
      "texte": "Partir du même lieu que les autres."
     }
    ],
-   "question": "Pourquoi est-ce important que Quraysh aille au même endroit que tous les autres ?"
+   "question": "Pourquoi est-ce important que Quraysh aille au même endroit que tous les autres ?"
   },
   {
    "court": "Le discours",

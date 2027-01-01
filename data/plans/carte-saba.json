@@ -1,0 +1,168 @@
+{
+ "id": "carte-saba",
+ "titre": "Suivre la lettre, le cadeau et le trône",
+ "intro": "Cinq étapes. Gardez une image en tête : quatre voyages entre deux palais, et aucune bataille.",
+ "description": "Carte de l'Arabie, avec Jérusalem au nord et Saba au sud, au Yémen.",
+ "note": "Côtes réelles (Natural Earth). Le Coran donne rarement le nom des lieux : les endroits et les routes viennent surtout des historiens et des exégètes. Le tracé est simplifié.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 474,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"474\"/><path class=\"terre\" d=\"M180 405L183.1 407.8L174.3 407.1L173.8 405.2L176.3 405.6L173.6 404.1L174.9 402.2L174 400.9L176.8 402L178.6 406.4L180 405ZM371.4 84.4L360 76.7L363.9 76.6L364.6 74.5L360 73.7L360.8 75L357.8 77.7L358.3 82.3L356.6 84.3L348.8 86.4L342.3 84.1L339.1 84.8L342.4 94.6L338.8 93.6L333.7 98.6L340.5 99.5L343.2 107.9L356.1 132.1L355.8 136L364.9 141.2L363.6 142.4L368.3 148.1L380.6 156.3L380.6 424.4L371.3 427L362.1 432L353.2 442L345.1 443.2L339.2 442.1L327.2 450.7L314.5 455.1L291.2 457.9L285.8 464L281.1 465.6L278.5 469.7L272.7 470.8L269.9 469.6L264.5 472.9L257.3 474.3L249.6 471.2L246.6 472.3L241.3 459.6L242.4 450L238.4 442.9L235.3 422.1L233.6 417.8L229.5 415.6L230.4 413.5L232.2 414.8L230.8 406.1L233.3 397.7L230.4 381.9L223.9 373.3L222 366.3L209 353.5L200.1 338.4L197.8 329.4L190.5 314.3L176.5 302.9L169.3 300.1L160 287.1L156.2 279.5L157.3 274.9L154 266.7L156.3 255.3L155.6 250.8L143.3 225.8L132.1 215.2L124.3 212.8L116.9 201L118.6 197.8L116.2 190.4L111.5 182.6L108.3 180.1L106.5 173.7L103.2 172.2L97.7 161.3L75.7 129L66.3 126.9L64.3 128.4L67.5 118.5L71.5 95L66.6 101.4L59.7 129.5L56 135.1L46.5 128.7L36 117.1L33.5 107.9L25.1 95.8L21.9 85.6L20 86.7L17.7 93.3L22.6 100.2L23.8 109L35 125.1L42.1 132.1L42.2 138.6L48.3 148.1L50.6 160L63.1 181.5L76 208.7L88.1 220.7L83.1 221.1L82.4 224.3L82.8 231.8L86.4 242.9L90.8 247.5L97.3 250L110.5 263.7L111.6 273.4L118.5 284.1L118.4 285.6L116.2 284.2L116 286.9L117.8 296.4L117.1 306.2L118.3 318.2L122.8 335.3L132.1 341.2L137.9 348L139.5 347.2L145.5 352L155 374.1L160.4 400.2L170.4 418L172.1 410.2L175.7 413.3L179.1 420.5L186.1 422.3L191.3 426.5L199.1 429.3L209 443.5L221 452.4L224.2 460.8L226.8 460.6L232.4 468.6L235.9 469.8L236.6 467.8L238.3 469.5L245 483.7L242.2 488.6L232.4 493.7L229.9 496.9L-20.6 496.9L-20.6 52.2L-11.9 50L-19.3 53.3L-10.2 52.3L-8.6 49.2L0.5 52.4L8 50.6L13.1 55L8.1 51.9L5.6 56.1L10.5 57.7L12.4 60.6L16.1 58.2L15.4 56.1L22.7 61.1L33.5 58.9L34.9 60.8L44.6 59.7L55.1 55.9L65.4 42.6L74.2 16L84.6 -5.2L85.3 -10L92.1 -16.7L90.9 -22.4L380.6 -22.4L380.6 80.4L371.4 84.4ZM41.2 -22.4L29.7 -17.4L28.1 -19.3L24.5 -19L18.5 -22.4L41.2 -22.4ZM219.5 382.5L219.2 385.6L217.5 383.4L213.9 383.1L211.4 379.4L213.1 378.4L213.1 375.9L214.9 377.4L214.9 381.6L217.3 382.5L217.2 380.4L219.5 382.5ZM341.8 88.4L343.2 85.5L346.6 89.9L345.1 93.5L343.1 93.7L341.8 88.4Z\"/><text class=\"lieu-nom doux eau\" x=\"119.3\" y=\"273.1\" text-anchor=\"middle\"><tspan x=\"119.3\" dy=\"0\">Mer</tspan><tspan x=\"119.3\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-AKHIRA\" cx=\"284.5\" cy=\"411.1\" rx=\"46\" ry=\"28\" transform=\"rotate(0 284.5 411.1)\"/><g><circle class=\"ville \" cx=\"76.5\" cy=\"45.4\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"85.5\" y=\"43.4\" text-anchor=\"start\">Jérusalem</text></g><g><circle class=\"ville \" cx=\"284.5\" cy=\"411.1\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"284.5\" y=\"431.1\" text-anchor=\"middle\">Saba</text></g><g data-etapes=\"1 2\"><path class=\"oiseau\" d=\"M232 196q9-12 17 0q8-12 17 0\"/></g><g data-etapes=\"2\"><path class=\"traite\" d=\"M242 212h26v18h-26z\"/><path class=\"traite-ligne\" d=\"M242 212l13 10 13-10\"/></g><g data-etapes=\"3\"><path class=\"cadeau\" d=\"M236 196h30v24h-30zM236 196h30M251 196v24M251 196q-12-12-14-2t14 2q12-12 14-2t-14 2\"/></g><g data-etapes=\"4 5\"><path class=\"trone\" d=\"M158 68v-34h6v22h18v-22h6v34h-6v-7h-18v7z\"/></g><text class=\"lieu-nom accent\" x=\"173\" y=\"84\" text-anchor=\"middle\" data-etapes=\"4 5\">Le trône</text>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "zone",
+   "texte": "depuis Jérusalem"
+  },
+  {
+   "camp": "AKHIRA",
+   "forme": "zone",
+   "texte": "depuis Saba"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "La nouvelle",
+   "titre": "La huppe revient du sud",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "AKHIRA",
+     "d": "M284.5 411.1C282.0 397.8 280.9 361.3 269.5 331.2C258.1 301.1 237.3 266.3 216 230.5C194.7 194.7 165.2 147.2 141.9 116.4C118.7 85.6 87.4 57.2 76.5 45.4"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La huppe manque à l'appel. Elle revient avec une nouvelle sûre : à Saba, une reine et son peuple adorent le soleil. Elle possède un trône immense.",
+     "source": "Coran (27:20-24)"
+    },
+    {
+     "fiabilite": "",
+     "texte": "Saba se trouvait au Yémen. Le Coran ne nomme pas la ville de Sulaymân. La carte indique Jérusalem, car il y a rebâti la mosquée.",
+     "source": "Tafsir Ibn Kathir (27:22) ; Sunan an-Nasâ'î (693)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 27,
+     "debut": 22,
+     "fin": 24,
+     "texte": "Des nouvelles de Saba."
+    }
+   ]
+  },
+  {
+   "court": "La lettre",
+   "titre": "Au nom d'Allah",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M76.5 45.4C84.3 61.3 103.9 102.7 123.4 141C142.9 179.3 172.5 237.6 193.4 275.3C214.3 313.0 233.7 344.5 248.9 367.1C264.1 389.7 278.6 403.8 284.5 411.1"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Sulaymân lui confie une lettre. Elle commence par le nom d'Allah, le Tout Miséricordieux, et invite la reine à venir en se soumettant.",
+     "source": "Coran (27:28-31)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 27,
+     "debut": 28,
+     "fin": 31,
+     "texte": "Le contenu de la lettre."
+    }
+   ]
+  },
+  {
+   "court": "Le cadeau",
+   "titre": "Un test",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "AKHIRA",
+     "d": "M284.5 411.1C282.0 397.8 280.9 361.3 269.5 331.2C258.1 301.1 237.3 266.3 216 230.5C194.7 194.7 165.2 147.2 141.9 116.4C118.7 85.6 87.4 57.2 76.5 45.4"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ses notables sont prêts à la guerre. Elle préfère envoyer un cadeau et attendre la réponse. Sulaymân le refuse : ce qu'Allah lui a donné vaut mieux.",
+     "source": "Coran (27:32-37)"
+    },
+    {
+     "fiabilite": "",
+     "texte": "Selon Ibn 'Abbas, elle pensait : s'il accepte, c'est un roi ; s'il refuse, c'est un prophète.",
+     "source": "Tafsir Ibn Kathir (27:35)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 27,
+     "debut": 35,
+     "fin": 37,
+     "texte": "Le cadeau refusé."
+    }
+   ],
+   "question": "Le cadeau est refusé. Que fera la reine, la guerre ou le voyage ?"
+  },
+  {
+   "court": "Le trône",
+   "titre": "Arrivé avant elle",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Avant son arrivée, un homme qui avait une science du Livre fait venir le trône en un clin d'œil. Sulaymân dit que c'est une faveur de son Seigneur, pour voir s'il sera reconnaissant.",
+     "source": "Coran (27:38-40)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 27,
+     "debut": 38,
+     "fin": 40,
+     "texte": "Le trône en un clin d'œil."
+    }
+   ]
+  },
+  {
+   "court": "La reine",
+   "titre": "Elle reconnaît la vérité",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "AKHIRA",
+     "d": "M284.5 411.1C282.0 397.8 280.9 361.3 269.5 331.2C258.1 301.1 237.3 266.3 216 230.5C194.7 194.7 165.2 147.2 141.9 116.4C118.7 85.6 87.4 57.2 76.5 45.4"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Elle trouve que le trône ressemble au sien. Puis elle prend un sol de cristal pour de l'eau. Elle comprend son erreur et se soumet, avec Sulaymân, au Seigneur des mondes.",
+     "source": "Coran (27:42-44)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 27,
+     "debut": 44,
+     "fin": 44,
+     "texte": "Sa soumission à Allah."
+    }
+   ],
+   "idee": "Nouvelle → lettre → cadeau → trône → foi. La reine observe, teste, puis change d'avis quand la vérité est claire. Personne n'a combattu."
+  }
+ ]
+}

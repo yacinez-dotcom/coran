@@ -1,9 +1,9 @@
 {
  "id": "bataille-khaybar",
  "titre": "Comprendre la campagne pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : une rangée de forteresses. Quand l'une tombe, on se réfugie dans la suivante.",
- "description": "Plan simplifié de l'oasis de Khaybar : trois groupes de forteresses, entourés de palmiers.",
- "note": "Schéma indicatif : les sources donnent les noms et les groupes de forteresses, pas un plan. Aucune personne n'y est représentée.",
+ "intro": "Cinq étapes. Gardez une image en tête : une rangée de forteresses. Quand l'une tombe, on se réfugie dans la suivante.",
+ "description": "Plan simplifié de l'oasis de Khaybar : trois groupes de forteresses, entourés de palmiers.",
+ "note": "Schéma indicatif : les sources donnent les noms et les groupes de forteresses, pas un plan. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 396,
@@ -41,8 +41,8 @@
    "textes": [
     {
      "fiabilite": "FAIBLE",
-     "texte": "Khaybar est une grande oasis, habitée par des tribus juives. Ses forteresses forment deux parties : cinq d'abord, puis trois. Des chefs des Banû An-Nadîr y vivent. Ils avaient aidé à réunir les Coalisés contre Médine.",
-     "source": "Le Nectar cacheté, « Les châteaux de Khaybar »"
+     "texte": "Khaybar est une grande oasis, habitée par des tribus juives. Ses forteresses forment deux parties : cinq d'abord, puis trois. Des chefs des Banû An-Nadîr y vivent. Ils avaient aidé à réunir les Coalisés contre Médine.",
+     "source": "Le Nectar cacheté, « Les châteaux de Khaybar »"
     }
    ],
    "versets": []
@@ -67,7 +67,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Al-Hubâb fait remarquer que le camp est trop près des flèches. Le Prophète ﷺ accepte son conseil et le déplace, comme à Badr.",
-     "source": "Le Nectar cacheté, « Campement de l'armée musulmane »"
+     "source": "Le Nectar cacheté, « Campement de l'armée musulmane »"
     }
    ],
    "versets": []
@@ -97,11 +97,11 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "La première forteresse prise est celle de Nâ'im.",
-     "source": "Le Nectar cacheté, « Début de la bataille et conquête du château de Nâ'im »"
+     "source": "Le Nectar cacheté, « Début de la bataille et conquête du château de Nâ'im »"
     }
    ],
    "versets": [],
-   "question": "Les défenseurs passent dans la forteresse suivante. Comment venir à bout d'un lieu imprenable ?"
+   "question": "Les défenseurs passent dans la forteresse suivante. Comment venir à bout d'un lieu imprenable ?"
   },
   {
    "court": "De l'une à l'autre",
@@ -147,7 +147,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Après quatorze jours de siège, les derniers défenseurs demandent à négocier.",
-     "source": "Le Nectar cacheté, « Conquête de la deuxième partie de Khaybar » et « La négociation »"
+     "source": "Le Nectar cacheté, « Conquête de la deuxième partie de Khaybar » et « La négociation »"
     },
     {
      "fiabilite": "AUTH",

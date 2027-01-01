@@ -1,0 +1,154 @@
+{
+ "id": "plan-hajar",
+ "titre": "Comprendre la course de Hâjar",
+ "intro": "Cinq étapes. Gardez une image en tête : elle court, puis elle reçoit. L'eau n'arrive pas là où elle cherchait.",
+ "description": "Plan simplifié de la vallée de La Mecque, vue de dessus : deux collines à droite, As-Safâ et Al-Marwa, et l'emplacement de la future Ka'ba à gauche.",
+ "note": "Plan simplifié, vu de dessus, pas à l'échelle. Aucune personne n'y est représentée.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 360,
+ "fond": "<path class=\"mont\" d=\"M0 0H44C60 60 38 120 46 180S34 300 52 360H0Z\"/><path class=\"mont\" d=\"M360 0H336C322 70 342 140 334 200S346 300 330 360H360Z\"/><path class=\"colline\" d=\"M210 306q10-30 52-30t52 30q-4 20-52 20t-52-20z\"/><path class=\"colline\" d=\"M210 68q10-30 52-30t52 30q-4 20-52 20t-52-20z\"/><text class=\"lieu-nom\" x=\"262\" y=\"308\" text-anchor=\"middle\">As-Safâ</text><text class=\"lieu-nom\" x=\"262\" y=\"70\" text-anchor=\"middle\">Al-Marwa</text><path class=\"sol-clair\" d=\"M78 190q6-34 52-34t54 34q-6 26-54 26t-52-26z\"/><text class=\"lieu-nom doux\" x=\"130\" y=\"140\" text-anchor=\"middle\" data-etapes=\"1 2 3 4\"><tspan x=\"130\" dy=\"0\">Lieu de la</tspan><tspan x=\"130\" dy=\"15\">future Ka'ba</tspan></text><g data-etapes=\"5\"><rect class=\"kaaba\" x=\"116\" y=\"172\" width=\"28\" height=\"28\"/><path class=\"kaaba-bande\" d=\"M116 181h28\"/><text class=\"lieu-nom\" x=\"130\" y=\"148\" text-anchor=\"middle\">La Ka'ba</text></g><path class=\"arbre\" d=\"M172 262v-20\"/><circle class=\"arbre-feuilles\" cx=\"172\" cy=\"232\" r=\"13\"/><g data-etapes=\"1 2\"><path class=\"outre\" d=\"M140 254q-8 14 4 16t8-16q-2-6-6-6t-6 6z\"/><text class=\"lieu-nom doux\" x=\"122\" y=\"288\" text-anchor=\"middle\">Une outre, des dattes</text></g><g data-etapes=\"4 5\"><circle class=\"onde\" cx=\"160\" cy=\"268\" r=\"26\"/><circle class=\"onde\" cx=\"160\" cy=\"268\" r=\"16\"/><circle class=\"puits\" cx=\"160\" cy=\"268\" r=\"7\"/><text class=\"lieu-nom\" x=\"160\" y=\"312\" text-anchor=\"middle\">Zamzam</text></g><path class=\"oiseau\" data-etapes=\"5\" d=\"M176 214q7-9 13 0q6-9 13 0M192 200q5-7 10 0q5-7 10 0\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:0\" d=\"M226 274V86\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:1\" d=\"M238 86V274\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:2\" d=\"M250 274V86\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:3\" d=\"M262 86V274\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:4\" d=\"M274 274V86\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:5\" d=\"M286 86V274\" marker-end=\"url(#pointe-AKHIRA)\"/><path class=\"course\" data-etapes=\"3\" style=\"--n:6\" d=\"M298 274V86\" marker-end=\"url(#pointe-AKHIRA)\"/><text class=\"lieu-nom accent\" x=\"188\" y=\"112\" text-anchor=\"middle\" data-etapes=\"3\">7 trajets</text>",
+ "legende": [
+  {
+   "camp": "AKHIRA",
+   "forme": "zone",
+   "texte": "les sept trajets"
+  },
+  {
+   "camp": "PROPH",
+   "forme": "zone",
+   "texte": "la source"
+  },
+  {
+   "camp": "MED",
+   "forme": "carre",
+   "texte": "la tribu de Jurhum (nombre inconnu)"
+  }
+ ],
+ "unites": [
+  {
+   "id": "jurhum",
+   "camp": "MED",
+   "forme": "carre",
+   "nombre": 8,
+   "colonnes": 4,
+   "nom": "Jurhum",
+   "nomY": 28
+  }
+ ],
+ "etapes": [
+  {
+   "court": "La vallée",
+   "titre": "Ni eau, ni habitants",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M190 228C208 160 208 90 198 18"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ibrâhîm installe Hâjar et Ismâ'îl sous un arbre, près de l'endroit de Zamzam. Il leur laisse des dattes et une outre d'eau, puis il repart.",
+     "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 14,
+     "debut": 37,
+     "fin": 37,
+     "texte": "L'invocation d'Ibrâhîm."
+    }
+   ]
+  },
+  {
+   "court": "La confiance",
+   "titre": "« Alors Il ne nous abandonnera pas »",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Hâjar le suit et lui demande plusieurs fois où il va. Puis elle dit : est-ce Allah qui te l'a ordonné ? Il répond oui. Elle dit qu'alors, Il ne les abandonnera pas, et elle revient sur ses pas.",
+     "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": [],
+   "question": "Elle fait confiance à Allah. Va-t-elle donc s'asseoir et attendre ?"
+  },
+  {
+   "court": "La course",
+   "titre": "Sept trajets entre deux collines",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "L'eau est finie et l'enfant souffre. Hâjar monte sur As-Safâ et ne voit personne. Elle descend, court dans le creux de la vallée, monte sur Al-Marwa. Elle le fait sept fois.",
+     "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 158,
+     "fin": 158,
+     "texte": "As-Safâ et Al-Marwa."
+    }
+   ]
+  },
+  {
+   "court": "La source",
+   "titre": "L'eau jaillit près de l'enfant",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M216 76C170 120 214 210 186 254"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "À Al-Marwa, elle entend une voix. Elle voit un ange à l'endroit de Zamzam : il creuse, et l'eau sort. Il lui dit de ne pas craindre : ici sera bâtie la maison d'Allah, et Allah n'abandonne pas les siens.",
+     "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "La ville",
+   "titre": "Une source, puis une ville",
+   "places": {
+    "jurhum": [
+     94,
+     288
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Des gens de Jurhum voient un oiseau tourner et comprennent qu'il y a de l'eau. Ils demandent à Hâjar la permission de s'installer. Ismâ'îl grandit parmi eux. Plus tard, il bâtit la Ka'ba avec son père.",
+     "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 127,
+     "fin": 127,
+     "texte": "Le père et le fils bâtissent."
+    }
+   ],
+   "idee": "Confiance → effort → secours → source → ville → Ka'ba. Les pèlerins refont ces sept trajets : avoir confiance en Allah n'empêche pas de courir."
+  }
+ ]
+}

@@ -358,6 +358,7 @@
      "date": "Nûh (Noé)",
      "lieu": "L'arche, puis le mont Al-Jûdî",
      "titre": "L'arche et le déluge",
+     "plan": "plan-arche",
      "resume": "Nûh construit une arche sous les moqueries. Le déluge emporte son peuple, et même l'un de ses fils.",
      "recits": [
       {
@@ -527,6 +528,7 @@
      "date": "Sâlih",
      "lieu": "Al-Hijr, au nord-ouest de l'Arabie",
      "titre": "Sâlih et la chamelle de Thamûd",
+     "plan": "carte-peuples",
      "resume": "Allah envoie aux Thamûd une chamelle comme signe. Ils la tuent, et un cri les anéantit.",
      "recits": [
       {
@@ -623,6 +625,7 @@
      "date": "Ibrâhîm (Abraham)",
      "lieu": "Babylone, selon les historiens",
      "titre": "Le jeune homme qui brisa les idoles",
+     "plan": "carte-ibrahim",
      "resume": "Ibrâhîm discute avec son père, son peuple et un roi. Jeté au feu, il en sort indemne.",
      "recits": [
       {
@@ -711,6 +714,7 @@
      "date": "Ibrâhîm, Hâjar et Ismâ'îl",
      "lieu": "La vallée de La Mecque",
      "titre": "Hâjar et la source de Zamzam",
+     "plan": "plan-hajar",
      "resume": "Laissée avec son bébé dans une vallée déserte, Hâjar fait confiance à Allah. L'eau jaillit.",
      "recits": [
       {
@@ -1096,6 +1100,7 @@
      "date": "Ya'qûb (Jacob) et Yûsuf (Joseph)",
      "lieu": "Du pays de Ya'qûb à l'Égypte",
      "titre": "Le rêve et le puits",
+     "plan": "plan-yusuf",
      "resume": "Jaloux, les frères de Yûsuf le jettent dans un puits. Il est vendu en Égypte.",
      "recits": [
       {
@@ -1273,6 +1278,7 @@
      "date": "Yûnus (Jonas)",
      "lieu": "Ninive et la mer",
      "titre": "Yûnus dans le ventre du poisson",
+     "plan": "plan-yunus",
      "resume": "Yûnus quitte son peuple avant d'en avoir reçu l'ordre. Avalé par un poisson, il invoque Allah et il est sauvé.",
      "recits": [
       {
@@ -1396,6 +1402,7 @@
      "date": "Mûsâ (Moïse)",
      "lieu": "Madyan, puis la vallée de Tuwâ",
      "titre": "La fuite, le mariage et le buisson",
+     "plan": "carte-musa",
      "resume": "Mûsâ tue un homme par erreur et fuit à Madyan. Des années plus tard, Allah lui parle et l'envoie à Pharaon.",
      "recits": [
       {
@@ -1532,6 +1539,7 @@
      "date": "Mûsâ (Moïse)",
      "lieu": "La mer, à la sortie d'Égypte",
      "titre": "La mer s'ouvre",
+     "plan": "plan-mer",
      "resume": "Poursuivi jusqu'à la mer, Mûsâ garde confiance. Les eaux s'ouvrent pour les croyants et engloutissent Pharaon.",
      "recits": [
       {
@@ -1737,6 +1745,7 @@
      "date": "Mûsâ et Al-Khadir",
      "lieu": "Le confluent des deux mers",
      "titre": "Mûsâ et l'homme au savoir caché",
+     "plan": "plan-khadir",
      "resume": "Mûsâ voyage pour apprendre. Trois actes d'Al-Khadir le choquent, avant qu'il en découvre le sens.",
      "recits": [
       {
@@ -1846,6 +1855,7 @@
      "date": "Tâlût (Saül) et Dâwûd (David)",
      "lieu": "La Terre sainte",
      "titre": "Tâlût, Jâlût et le jeune Dâwûd",
+     "plan": "plan-talut",
      "resume": "Une petite armée croyante affronte Jâlût (Goliath). Un jeune homme, Dâwûd, le tue.",
      "recits": [
       {
@@ -2029,6 +2039,7 @@
      "date": "Sulaymân (Salomon)",
      "lieu": "Jérusalem et Saba, au Yémen",
      "titre": "La huppe et la reine de Saba",
+     "plan": "carte-saba",
      "resume": "Une huppe découvre un peuple qui adore le soleil. Sa reine choisit la sagesse, puis la foi.",
      "recits": [
       {

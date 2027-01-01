@@ -1,9 +1,9 @@
 {
  "id": "bataille-tranchee",
  "titre": "Comprendre le siège pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : une maison fermée de trois côtés, à qui il manque une porte.",
+ "intro": "Cinq étapes. Gardez une image en tête : une maison fermée de trois côtés, à qui il manque une porte.",
  "description": "Plan simplifié de Médine, le nord en haut. Des terrains de lave ferment l'est et l'ouest, des palmiers et des maisons le sud. Le nord est ouvert.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 424,
@@ -64,8 +64,8 @@
    "textes": [
     {
      "fiabilite": "FAIBLE",
-     "texte": "Médine est protégée par des plateaux, des montagnes et des palmiers. Seul le nord est ouvert : une grande armée ne peut venir que de là.",
-     "source": "Le Nectar cacheté, « L'expédition Ghazwa contre Al Ahzab (les coalisés) »"
+     "texte": "Médine est protégée par des plateaux, des montagnes et des palmiers. Seul le nord est ouvert : une grande armée ne peut venir que de là.",
+     "source": "Le Nectar cacheté, « L'expédition Ghazwa contre Al Ahzab (les coalisés) »"
     }
    ],
    "versets": []
@@ -179,7 +179,7 @@
      "texte": "L'épreuve des croyants."
     }
    ],
-   "question": "La tranchée protège le nord. Qu'est-ce qui peut encore sauver la ville ?"
+   "question": "La tranchée protège le nord. Qu'est-ce qui peut encore sauver la ville ?"
   },
   {
    "court": "Le vent",
@@ -204,12 +204,12 @@
     {
      "fiabilite": "AUTH",
      "texte": "Allah envoie un vent violent et des armées invisibles. Par une nuit glaciale, le Prophète ﷺ charge Hudhayfa d'aller observer l'ennemi.",
-     "source": "Coran (33:9) ; Sahih Muslim (1788), d'après Hudhayfa"
+     "source": "Coran (33:9) ; Sahih Muslim (1788), d'après Hudhayfa"
     },
     {
      "fiabilite": "AUTH",
      "texte": "Les Coalisés repartent sans avoir rien obtenu. Le Prophète ﷺ annonce que désormais, ils ne viendront plus les attaquer.",
-     "source": "Coran (33:25) ; Sahih al-Bukhari (4110), d'après Sulaymân ibn Surad"
+     "source": "Coran (33:25) ; Sahih al-Bukhari (4110), d'après Sulaymân ibn Surad"
     }
    ],
    "versets": [

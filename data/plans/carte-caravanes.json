@@ -1,9 +1,9 @@
 {
  "id": "carte-caravanes",
  "titre": "Voir les routes du commerce",
- "intro": "Quatre étapes. Gardez une image en tête : une balance, avec La Mecque au centre, un plateau au sud l'hiver et un plateau au nord l'été.",
+ "intro": "Quatre étapes. Gardez une image en tête : une balance, avec La Mecque au centre, un plateau au sud l'hiver et un plateau au nord l'été.",
  "description": "Carte de l'Arabie avec La Mecque au centre, la route d'hiver vers le Yémen et la route d'été vers la Syrie.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 524,
@@ -31,8 +31,8 @@
    "textes": [
     {
      "fiabilite": "",
-     "texte": "La vallée de La Mecque est aride : on n'y cultive presque rien. Quraysh vit donc du commerce.",
-     "source": "Le Nectar cacheté, « La situation économique »"
+     "texte": "La vallée de La Mecque est aride : on n'y cultive presque rien. Quraysh vit donc du commerce.",
+     "source": "Le Nectar cacheté, « La situation économique »"
     }
    ],
    "versets": []
@@ -105,7 +105,7 @@
      "texte": "Adorer le Seigneur de cette maison."
     }
    ],
-   "idee": "La Ka'ba donne le respect → le respect donne la sécurité → la sécurité permet le commerce → le commerce donne à manger. La sourate 106 remonte toute la chaîne : il faut donc adorer le Seigneur de cette maison."
+   "idee": "La Ka'ba donne le respect → le respect donne la sécurité → la sécurité permet le commerce → le commerce donne à manger. La sourate 106 remonte toute la chaîne : il faut donc adorer le Seigneur de cette maison."
   }
  ]
 }

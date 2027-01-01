@@ -32,7 +32,7 @@ Site.module('plan', {
       ${t.versets.map(verset).join('')}`;
 
     const monter = (hote, d) => {
-      const total = d.etapes.length, positions = {}, camps = [...new Set(d.etapes.flatMap(t => t.fleches.map(f => f.camp)))];
+      const total = d.etapes.length, positions = {}, camps = [...new Set([...d.etapes.flatMap(t => t.fleches.map(f => f.camp)), ...Array.from(d.fond.matchAll(/#pointe-([A-Z]+)/g), m => m[1])])];
       /* Une carte reste lisible sans les récits faibles ; un plan de bataille, non. */
       hote.closest('.plan').classList.toggle('libre', d.masquer === false);
       hote.innerHTML = `

@@ -1,9 +1,9 @@
 {
  "id": "carte-tabouk",
  "titre": "Voir la longue marche",
- "intro": "Cinq étapes. Gardez une image en tête : un tamis. Il n'y a pas de bataille, mais la route trie les cœurs.",
+ "intro": "Cinq étapes. Gardez une image en tête : un tamis. Il n'y a pas de bataille, mais la route trie les cœurs.",
  "description": "Carte du nord-ouest de l'Arabie. Médine est au sud, Al-Hijr au milieu, Tabûk au nord, et la Syrie byzantine plus au nord.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 403,
@@ -24,7 +24,7 @@
  "etapes": [
   {
    "court": "La menace",
-   "titre": "Une armée au nord ?",
+   "titre": "Une armée au nord ?",
    "places": {},
    "fleches": [
     {
@@ -36,8 +36,8 @@
    "textes": [
     {
      "fiabilite": "FAIBLE",
-     "texte": "Des nouvelles arrivent à Médine : les Byzantins et leurs alliés arabes prépareraient une attaque.",
-     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+     "texte": "Des nouvelles arrivent à Médine : les Byzantins et leurs alliés arabes prépareraient une attaque.",
+     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
     },
     {
      "fiabilite": "AUTH",
@@ -68,7 +68,7 @@
      "texte": "Si le voyage avait été facile…"
     }
    ],
-   "question": "Qui part, qui reste, et pour quelle raison ?"
+   "question": "Qui part, qui reste, et pour quelle raison ?"
   },
   {
    "court": "Al-Hijr",
@@ -112,12 +112,12 @@
     {
      "fiabilite": "AUTH",
      "texte": "Le Prophète ﷺ reste vingt jours à Tabûk.",
-     "source": "Sunan Abî Dâwûd (1235), d'après Jâbir ; authentifié par Al-Albani"
+     "source": "Sunan Abî Dâwûd (1235), d'après Jâbir ; authentifié par Al-Albani"
     },
     {
      "fiabilite": "FAIBLE",
      "texte": "Aucune armée byzantine ne se présente. Des chefs de la région concluent la paix avec lui.",
-     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
     }
    ],
    "versets": []
@@ -136,7 +136,7 @@
    "textes": [
     {
      "fiabilite": "AUTH",
-     "texte": "Au retour, plus de quatre-vingts hommes présentent des excuses. Ka'b ibn Mâlik et deux autres disent la vérité : ils n'avaient aucune excuse. Après cinquante nuits d'épreuve, Allah accepte leur repentir.",
+     "texte": "Au retour, plus de quatre-vingts hommes présentent des excuses. Ka'b ibn Mâlik et deux autres disent la vérité : ils n'avaient aucune excuse. Après cinquante nuits d'épreuve, Allah accepte leur repentir.",
      "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
     }
    ],

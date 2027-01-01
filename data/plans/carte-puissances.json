@@ -1,9 +1,9 @@
 {
  "id": "carte-puissances",
  "titre": "Voir la carte de l'époque",
- "intro": "Quatre étapes. Gardez une image en tête : deux géants au nord, un pays disputé au sud, et une ville libre entre les deux.",
+ "intro": "Quatre étapes. Gardez une image en tête : deux géants au nord, un pays disputé au sud, et une ville libre entre les deux.",
  "description": "Carte de l'Arabie au VIe siècle, avec la Syrie byzantine et l'Irak perse au nord, le Yémen et l'Abyssinie au sud, et La Mecque au centre.",
- "note": "Côtes réelles (Natural Earth). Les zones colorées donnent une idée des lieux d'influence : ce ne sont pas des frontières.",
+ "note": "Côtes réelles (Natural Earth). Les zones colorées donnent une idée des lieux d'influence : ce ne sont pas des frontières.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 524,
@@ -50,8 +50,8 @@
    "textes": [
     {
      "fiabilite": "",
-     "texte": "Les Byzantins, chrétiens, tiennent la Syrie. Les Perses sassanides tiennent l'Irak. Ils se font souvent la guerre. Le Coran parle de ces Byzantins sous le nom de « Romains ».",
-     "source": "Le Nectar cacheté, « La situation politique »"
+     "texte": "Les Byzantins, chrétiens, tiennent la Syrie. Les Perses sassanides tiennent l'Irak. Ils se font souvent la guerre. Le Coran parle de ces Byzantins sous le nom de « Romains ».",
+     "source": "Le Nectar cacheté, « La situation politique »"
     }
    ],
    "versets": [
@@ -72,8 +72,8 @@
    "textes": [
     {
      "fiabilite": "",
-     "texte": "Chaque empire s'appuie sur un royaume arabe qui garde le désert : les Ghassanides pour Byzance, les Lakhmides pour la Perse. Des Arabes se combattent donc pour des maîtres étrangers.",
-     "source": "Le Nectar cacheté, « La monarchie de Hîra » et « La monarchie de la Syrie »"
+     "texte": "Chaque empire s'appuie sur un royaume arabe qui garde le désert : les Ghassanides pour Byzance, les Lakhmides pour la Perse. Des Arabes se combattent donc pour des maîtres étrangers.",
+     "source": "Le Nectar cacheté, « La monarchie de Hîra » et « La monarchie de la Syrie »"
     }
    ],
    "versets": []
@@ -93,7 +93,7 @@
     {
      "fiabilite": "",
      "texte": "Au sud, l'Abyssinie traverse la mer et occupe le Yémen. Son gouverneur Abraha marchera contre la Ka'ba. Vers 575, les Yéménites chassent les Abyssiniens avec l'aide des Perses.",
-     "source": "Le Nectar cacheté, « La monarchie du Yémen »"
+     "source": "Le Nectar cacheté, « La monarchie du Yémen »"
     }
    ],
    "versets": [
@@ -114,8 +114,8 @@
    "textes": [
     {
      "fiabilite": "",
-     "texte": "Le Hijâz est aride et loin des empires : aucun ne le gouverne. La Mecque garde la Ka'ba et peut commercer avec tous.",
-     "source": "Le Nectar cacheté, « Le pouvoir au Hijâz »"
+     "texte": "Le Hijâz est aride et loin des empires : aucun ne le gouverne. La Mecque garde la Ka'ba et peut commercer avec tous.",
+     "source": "Le Nectar cacheté, « Le pouvoir au Hijâz »"
     }
    ],
    "versets": [],

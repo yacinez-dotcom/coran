@@ -1,0 +1,143 @@
+{
+ "id": "plan-khadir",
+ "titre": "Voir l'envers des trois actes",
+ "intro": "Cinq étapes. Gardez une image en tête : une broderie. Au dos, des fils emmêlés ; à l'endroit, un dessin.",
+ "description": "Tableau en deux rangées. En haut, ce que Mûsâ voit : un bateau abîmé, un garçon tué, un mur réparé. En bas, ce qui lui est caché.",
+ "note": "Image d'aide à la mémoire, et non une reconstitution. Aucun prophète n'y est représenté.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 340,
+ "fond": "<text class=\"lieu-nom\" x=\"180\" y=\"22\" text-anchor=\"middle\">Ce que l'on voit</text><text class=\"lieu-nom\" x=\"180\" y=\"196\" text-anchor=\"middle\">Ce qui est caché</text><rect class=\"carte-haut\" x=\"8\" y=\"34\" width=\"108\" height=\"132\" rx=\"8\"/><rect class=\"carte-bas\" x=\"8\" y=\"206\" width=\"108\" height=\"122\" rx=\"8\"/><rect class=\"carte-haut\" x=\"126\" y=\"34\" width=\"108\" height=\"132\" rx=\"8\"/><rect class=\"carte-bas\" x=\"126\" y=\"206\" width=\"108\" height=\"122\" rx=\"8\"/><rect class=\"carte-haut\" x=\"244\" y=\"34\" width=\"108\" height=\"132\" rx=\"8\"/><rect class=\"carte-bas\" x=\"244\" y=\"206\" width=\"108\" height=\"122\" rx=\"8\"/><g data-etapes=\"1 2 3 4\"><text class=\"interro\" x=\"62\" y=\"282\" text-anchor=\"middle\">?</text></g><g data-etapes=\"1 2 3 4\"><text class=\"interro\" x=\"180\" y=\"282\" text-anchor=\"middle\">?</text></g><g data-etapes=\"1 2 3 4\"><text class=\"interro\" x=\"298\" y=\"282\" text-anchor=\"middle\">?</text></g><g data-etapes=\"2 3 4 5\"><path class=\"bois\" d=\"M28 100h68l-12 20h-44z\"/><path class=\"bois-trait\" d=\"M62 100V58\"/><path class=\"voile\" d=\"M65 62q24 12 0 32z\"/><path class=\"trou\" d=\"M50 112l7-7 6 8 7-6\"/></g><text class=\"lieu-nom doux\" x=\"62\" y=\"146\" text-anchor=\"middle\" data-etapes=\"2 3 4 5\"><tspan x=\"62\" dy=\"0\">Un bateau</tspan><tspan x=\"62\" dy=\"15\">abîmé</tspan></text><g data-etapes=\"3 4 5\"><path class=\"maison\" d=\"M154 118v-30l26-20 26 20v30z\"/><path class=\"porte-vide\" d=\"M172 118v-20h16v20\"/></g><text class=\"lieu-nom doux\" x=\"180\" y=\"146\" text-anchor=\"middle\" data-etapes=\"3 4 5\"><tspan x=\"180\" dy=\"0\">Un garçon</tspan><tspan x=\"180\" dy=\"15\">tué</tspan></text><g data-etapes=\"4 5\"><path class=\"mur\" d=\"M262 62h72v56h-72zM262 76h72M262 90h72M262 104h72M280 62v14M308 62v14M270 76v14M298 76v14M324 76v14M284 90v14M312 90v14M272 104v14M298 104v14M322 104v14\"/></g><text class=\"lieu-nom doux\" x=\"298\" y=\"146\" text-anchor=\"middle\" data-etapes=\"4 5\"><tspan x=\"298\" dy=\"0\">Un mur réparé</tspan><tspan x=\"298\" dy=\"15\">sans salaire</tspan></text><text class=\"lieu-nom\" x=\"62\" y=\"240\" text-anchor=\"middle\" data-etapes=\"5\"><tspan x=\"62\" dy=\"0\">Un roi volait</tspan><tspan x=\"62\" dy=\"15\">les bateaux</tspan><tspan x=\"62\" dy=\"15\">en bon état</tspan></text><text class=\"lieu-nom\" x=\"180\" y=\"240\" text-anchor=\"middle\" data-etapes=\"5\"><tspan x=\"180\" dy=\"0\">Il aurait</tspan><tspan x=\"180\" dy=\"15\">entraîné ses</tspan><tspan x=\"180\" dy=\"15\">parents vers</tspan><tspan x=\"180\" dy=\"15\">la mécréance</tspan></text><text class=\"lieu-nom\" x=\"298\" y=\"240\" text-anchor=\"middle\" data-etapes=\"5\"><tspan x=\"298\" dy=\"0\">Dessous,</tspan><tspan x=\"298\" dy=\"15\">le trésor de</tspan><tspan x=\"298\" dy=\"15\">deux orphelins</tspan></text>",
+ "legende": [
+  {
+   "camp": "OPP",
+   "forme": "carre",
+   "texte": "ce qui choque"
+  },
+  {
+   "camp": "SIRA",
+   "forme": "carre",
+   "texte": "la sagesse cachée"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "La promesse",
+   "titre": "Apprendre demande de la patience",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Mûsâ avait dit qu'il était le plus savant. Allah lui indique un serviteur au confluent des deux mers, qui sait ce que lui ne sait pas. Mûsâ promet d'être patient.",
+     "source": "Sahih al-Bukhari (122 et 4726), d'après Ubayy ibn Ka'b ; Coran (18:60-70)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 18,
+     "debut": 66,
+     "fin": 70,
+     "texte": "La promesse de Mûsâ."
+    }
+   ]
+  },
+  {
+   "court": "Le bateau",
+   "titre": "Premier acte",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Al-Khadir fait une brèche dans un bateau. Mûsâ proteste : veut-il noyer ceux qui sont à bord ?",
+     "source": "Coran (18:71-73)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 18,
+     "debut": 71,
+     "fin": 73,
+     "texte": "Le bateau."
+    }
+   ]
+  },
+  {
+   "court": "Le garçon",
+   "titre": "Deuxième acte",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Il tue un jeune garçon. Mûsâ proteste encore plus fort : une vie innocente !",
+     "source": "Coran (18:74-76)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 18,
+     "debut": 74,
+     "fin": 76,
+     "texte": "Le garçon."
+    }
+   ]
+  },
+  {
+   "court": "Le mur",
+   "titre": "Troisième acte",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Une cité leur refuse l'hospitalité. Il y redresse pourtant un mur qui allait tomber, sans demander de salaire. Mûsâ s'étonne, et ils doivent se séparer.",
+     "source": "Coran (18:77-78)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 18,
+     "debut": 77,
+     "fin": 78,
+     "texte": "Le mur, puis la séparation."
+    }
+   ],
+   "question": "Trois actes étranges. Que faudrait-il savoir pour les comprendre ?"
+  },
+  {
+   "court": "L'envers",
+   "titre": "On retourne la broderie",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le bateau abîmé a échappé à un roi voleur. Les parents du garçon étaient croyants, et Allah leur donnera mieux. Le mur protège le trésor de deux orphelins. Il dit qu'il n'a pas agi de lui-même.",
+     "source": "Coran (18:79-82)"
+    },
+    {
+     "fiabilite": "",
+     "texte": "Ces actes venaient d'un ordre d'Allah, et non de son propre avis. Ils ne servent donc pas d'excuse pour désobéir à Sa loi.",
+     "source": "Tafsir Ibn Kathir (18:82)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 18,
+     "debut": 79,
+     "fin": 82,
+     "texte": "Les trois explications."
+    }
+   ],
+   "idee": "Voir → juger → apprendre → comprendre. Nous ne voyons que le haut du tableau ; Allah connaît aussi le bas."
+  }
+ ]
+}

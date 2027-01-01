@@ -1,9 +1,9 @@
 {
  "id": "bataille-muta",
  "titre": "Comprendre la bataille pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : les mêmes hommes, placés dans un autre ordre.",
+ "intro": "Cinq étapes. Gardez une image en tête : les mêmes hommes, placés dans un autre ordre.",
  "description": "Plan simplifié de la bataille de Mu'ta. L'armée byzantine est en haut, les musulmans en bas, Médine vers le sud.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 424,
@@ -110,7 +110,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Un gouverneur allié de Byzance fait tuer un messager du Prophète ﷺ. Trois mille hommes partent, avec l'ordre de ne tuer ni enfants, ni femmes, ni vieillards, ni ermites.",
-     "source": "Le Nectar cacheté, « La bataille de Moatah »"
+     "source": "Le Nectar cacheté, « La bataille de Moatah »"
     },
     {
      "fiabilite": "AUTH",
@@ -186,12 +186,12 @@
    "textes": [
     {
      "fiabilite": "AUTH",
-     "texte": "À Médine, avant l'arrivée de la nouvelle, le Prophète ﷺ annonce la mort de Zayd, de Ja'far, puis d'Ibn Rawâha. Ses yeux pleurent. Il dit ensuite qu'une épée parmi les épées d'Allah a pris l'étendard : c'est Khâlid ibn Al-Walîd.",
+     "texte": "À Médine, avant l'arrivée de la nouvelle, le Prophète ﷺ annonce la mort de Zayd, de Ja'far, puis d'Ibn Rawâha. Ses yeux pleurent. Il dit ensuite qu'une épée parmi les épées d'Allah a pris l'étendard : c'est Khâlid ibn Al-Walîd.",
      "source": "Sahih al-Bukhari (4262), d'après Anas"
     }
    ],
    "versets": [],
-   "question": "Il faut rentrer sans être poursuivi. Comment faire, à trois mille contre une armée immense ?"
+   "question": "Il faut rentrer sans être poursuivi. Comment faire, à trois mille contre une armée immense ?"
   },
   {
    "court": "L'échange",
@@ -223,8 +223,8 @@
    "textes": [
     {
      "fiabilite": "FAIBLE",
-     "texte": "Il est rapporté que Khâlid change tout le lendemain : l'avant passe à l'arrière, et la droite à gauche. L'ennemi voit de nouveaux visages et croit que des renforts sont arrivés.",
-     "source": "Le Nectar cacheté, « La fin de la bataille »"
+     "texte": "Il est rapporté que Khâlid change tout le lendemain : l'avant passe à l'arrière, et la droite à gauche. L'ennemi voit de nouveaux visages et croit que des renforts sont arrivés.",
+     "source": "Le Nectar cacheté, « La fin de la bataille »"
     }
    ],
    "versets": []
@@ -265,7 +265,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "L'armée recule peu à peu. L'ennemi craint un piège et ne la suit pas. Douze musulmans sont morts.",
-     "source": "Le Nectar cacheté, « La fin de la bataille » et « Les tués de part et d'autre »"
+     "source": "Le Nectar cacheté, « La fin de la bataille » et « Les tués de part et d'autre »"
     },
     {
      "fiabilite": "AUTH",

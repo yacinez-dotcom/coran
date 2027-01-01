@@ -1,9 +1,9 @@
 {
  "id": "carte-abyssinie",
  "titre": "Voir le voyage des premiers émigrés",
- "intro": "Quatre étapes. Gardez une image en tête : une mer entre eux et le danger.",
+ "intro": "Quatre étapes. Gardez une image en tête : une mer entre eux et le danger.",
  "description": "Carte de la mer Rouge, avec La Mecque et Médine à l'est, et l'Abyssinie à l'ouest.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. Axoum est la capitale du royaume à l'époque antique ; les sources musulmanes ne nomment pas toujours la ville du Négus.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. Axoum est la capitale du royaume à l'époque antique ; les sources musulmanes ne nomment pas toujours la ville du Négus.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 468,
@@ -24,7 +24,7 @@
  "etapes": [
   {
    "court": "Partir",
-   "titre": "Pourquoi quitter La Mecque ?",
+   "titre": "Pourquoi quitter La Mecque ?",
    "places": {},
    "fleches": [],
    "reperes": [],
@@ -32,7 +32,7 @@
     {
      "fiabilite": "",
      "texte": "Les musulmans les plus faibles sont persécutés. De l'autre côté de la mer règne un roi chrétien connu pour sa justice, le Négus. Le Prophète ﷺ leur permet d'aller chez lui.",
-     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
     }
    ],
    "versets": [
@@ -59,11 +59,11 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Il est rapporté qu'ils rejoignirent de nuit le port d'Ash-Shu'ayba. Deux navires marchands allaient partir. Quand les poursuivants de Quraysh arrivèrent sur la côte, ils étaient déjà en mer.",
-     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
     },
     {
      "fiabilite": "",
-     "texte": "Le tracé en mer est une hypothèse : les sources ne décrivent pas la traversée.",
+     "texte": "Le tracé en mer est une hypothèse : les sources ne décrivent pas la traversée.",
      "source": "Note du site"
     }
    ],
@@ -79,7 +79,7 @@
     {
      "fiabilite": "AUTH",
      "texte": "Quraysh envoie deux hommes avec des cadeaux pour qu'on lui livre les musulmans. Le Négus veut d'abord les entendre. Ja'far lui récite le début de la sourate Maryam. Le Négus pleure et refuse de les livrer.",
-     "source": "Musnad Ahmad (1740), d'après Umm Salama ; hadith jugé bon"
+     "source": "Musnad Ahmad (1740), d'après Umm Salama ; hadith jugé bon"
     }
    ],
    "versets": [
@@ -110,7 +110,7 @@
     }
    ],
    "versets": [],
-   "idee": "Persécution → mer traversée → roi juste → sécurité → retour à Médine. Émigrer ne veut pas dire abandonner : c'est mettre sa foi à l'abri."
+   "idee": "Persécution → mer traversée → roi juste → sécurité → retour à Médine. Émigrer ne veut pas dire abandonner : c'est mettre sa foi à l'abri."
   }
  ]
 }

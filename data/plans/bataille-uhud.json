@@ -1,9 +1,9 @@
 {
  "id": "bataille-uhud",
  "titre": "Comprendre la bataille pas à pas",
- "intro": "Six étapes pour voir comment la situation s'est retournée. Gardez une image en tête : un mur, une porte et un verrou.",
+ "intro": "Six étapes pour voir comment la situation s'est retournée. Gardez une image en tête : un mur, une porte et un verrou.",
  "description": "Plan simplifié du champ de bataille, le nord en haut. Le mont Uhud est au nord, la colline des archers au sud-est du camp musulman, Médine au sud.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "largeur": 360,
  "hauteur": 424,
  "unites": [
@@ -69,8 +69,8 @@
    "textes": [
     {
      "fiabilite": "FAIBLE",
-     "texte": "Le mont Uhud protège l'arrière et la droite de l'armée musulmane : c'est le mur. Il reste une seule ouverture, par où des cavaliers pourraient arriver dans son dos : c'est la porte. Une petite colline se trouve juste à côté : c'est l'endroit du verrou.",
-     "source": "Le Nectar cacheté, « Le plan de défense » (l'image du mur, de la porte et du verrou est une aide ajoutée par le site)"
+     "texte": "Le mont Uhud protège l'arrière et la droite de l'armée musulmane : c'est le mur. Il reste une seule ouverture, par où des cavaliers pourraient arriver dans son dos : c'est la porte. Une petite colline se trouve juste à côté : c'est l'endroit du verrou.",
+     "source": "Le Nectar cacheté, « Le plan de défense » (l'image du mur, de la porte et du verrou est une aide ajoutée par le site)"
     }
    ],
    "versets": []
@@ -111,11 +111,11 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Environ sept cents musulmans font face à trois mille hommes. Khâlid ibn Al-Walîd et 'Ikrima, qui ne sont pas encore musulmans, sont sur les deux côtés de l'armée de Quraysh.",
-     "source": "Le Nectar cacheté, « Le plan de défense » et « Préparatifs de l'armée mecquoise »"
+     "source": "Le Nectar cacheté, « Le plan de défense » et « Préparatifs de l'armée mecquoise »"
     },
     {
      "fiabilite": "AUTH",
-     "texte": "Le Prophète ﷺ place cinquante archers et leur donne un ordre clair : ne pas quitter leur poste, que les musulmans gagnent ou perdent, tant qu'il ne les a pas fait appeler.",
+     "texte": "Le Prophète ﷺ place cinquante archers et leur donne un ordre clair : ne pas quitter leur poste, que les musulmans gagnent ou perdent, tant qu'il ne les a pas fait appeler.",
      "source": "Sahih al-Bukhari (3039 et 4043), d'après Al-Barâ' ibn 'Âzib"
     }
    ],
@@ -182,16 +182,16 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Il est rapporté que les cavaliers de Khâlid essaient trois fois de passer par le côté. Trois fois, les flèches des archers les arrêtent.",
-     "source": "Le Nectar cacheté, « Rôle des archers dans la bataille »"
+     "source": "Le Nectar cacheté, « Rôle des archers dans la bataille »"
     }
    ],
-   "question": "Avant de continuer, regardez le passage à droite. Que peut-il arriver si les archers descendent ?",
+   "question": "Avant de continuer, regardez le passage à droite. Que peut-il arriver si les archers descendent ?",
    "versets": [
     {
      "sourate": 3,
      "debut": 152,
      "fin": 152,
-     "texte": "Le début du verset : Allah a tenu Sa promesse."
+     "texte": "Le début du verset : Allah a tenu Sa promesse."
     }
    ]
   },
@@ -255,7 +255,7 @@
      "sourate": 3,
      "debut": 152,
      "fin": 152,
-     "texte": "La suite du verset : la désobéissance, après avoir vu la victoire."
+     "texte": "La suite du verset : la désobéissance, après avoir vu la victoire."
     }
    ]
   },
@@ -352,7 +352,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Il est rapporté que le Prophète ﷺ rejoint les siens et se replie avec eux vers la montagne. Les attaques suivantes échouent. Quraysh repart sans entrer à Médine.",
-     "source": "Le Nectar cacheté, « Le Messager d'Allah continue la lutte et sauve la situation » et la suite du récit"
+     "source": "Le Nectar cacheté, « Le Messager d'Allah continue la lutte et sauve la situation » et la suite du récit"
     },
     {
      "fiabilite": "AUTH",

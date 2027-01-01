@@ -20,7 +20,7 @@
 }
 .masquer-faibles .plan:not(.libre) .plan-contenu { display: none; }
 .masquer-faibles .plan:not(.libre) .plan-masque { display: block; }
-.masquer-faibles .plan-texte[data-fiabilite=FAIBLE] { display: none; }
+.masquer-faibles .plan-texte[data-fiabilite=FAIBLE], .masquer-faibles .plan-texte[data-fiabilite=ISRA] { display: none; }
 
 .plan-etapes { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
 .plan-etapes button, .plan-nav button {
@@ -82,6 +82,31 @@
 .plan-carte .traite { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.5; } .plan-carte .traite-ligne { stroke: var(--ink-2); stroke-width: 2; fill: none; }
 .plan-carte .fort { fill: color-mix(in srgb, var(--c) 75%, var(--bg)); stroke: var(--c); stroke-width: 1.5; }
 .plan-carte .source-eau { fill: none; stroke: var(--PROPH); stroke-width: 5; stroke-dasharray: 5 7; stroke-linecap: round; }
+.plan-carte .sol { fill: color-mix(in srgb, var(--MEC) 42%, var(--bg)); } .plan-carte .sol-clair { fill: color-mix(in srgb, var(--MEC) 30%, var(--bg)); stroke: color-mix(in srgb, var(--MEC) 60%, var(--bg)); }
+.plan-carte .bois, .plan-carte .outre { fill: color-mix(in srgb, var(--CROY) 72%, var(--bg)); stroke: color-mix(in srgb, var(--CROY) 70%, var(--ink)); stroke-width: 1.5; stroke-linejoin: round; }
+.plan-carte .bois-trait { fill: none; stroke: color-mix(in srgb, var(--CROY) 70%, var(--ink)); stroke-width: 2; }
+.plan-carte .voile { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.5; }
+.plan-carte .eau-montee { fill: color-mix(in srgb, var(--GHAYB) 48%, var(--bg)); fill-opacity: .82; stroke: var(--GHAYB); stroke-width: 1.5; }
+.plan-carte .mer-pleine { fill: color-mix(in srgb, var(--GHAYB) 46%, var(--bg)); stroke: var(--GHAYB); stroke-width: 1.5; }
+.plan-carte .vagues { fill: none; stroke: color-mix(in srgb, var(--GHAYB) 80%, var(--bg)); stroke-width: 2; }
+.plan-carte .fond-sec { fill: color-mix(in srgb, var(--MEC) 48%, var(--bg)); }
+.plan-carte .nuage { fill: color-mix(in srgb, var(--MORT) 50%, var(--bg)); } .plan-carte .jet { fill: none; stroke: var(--PROPH); stroke-width: 3; stroke-linecap: round; }
+.plan-carte .course { fill: none; stroke: var(--AKHIRA); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 190; animation: plan-course .55s ease-in-out both; animation-delay: calc(var(--n) * .5s); }
+@keyframes plan-course { from { stroke-dashoffset: 190; opacity: 0; } 5% { opacity: 1; } }
+.plan-carte .onde { fill: none; stroke: var(--PROPH); stroke-width: 2; opacity: .6; } .plan-carte .oiseau { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+.plan-carte .niveau { stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 2 6; }
+.plan-carte .puits-mur { fill: color-mix(in srgb, var(--MORT) 30%, var(--bg)); stroke: var(--MORT); stroke-width: 2; } .plan-carte .puits-eau { fill: var(--PROPH); } .plan-carte .barreaux { stroke: var(--ink-2); stroke-width: 2.5; }
+.plan-carte .grenier { fill: color-mix(in srgb, var(--AKHIRA) 60%, var(--bg)); stroke: var(--AKHIRA); stroke-width: 1.5; }
+.plan-carte .etoile, .plan-carte .lune-fond { fill: var(--AKHIRA); }
+.plan-carte .nuit { fill: light-dark(#26324d, #070b18); } .plan-carte .point-nuit { fill: #f3ecd0; } .plan-carte .clair { fill: #ffd9a8; stroke: none; }
+.plan-carte .poisson { fill: color-mix(in srgb, var(--MORT) 72%, var(--bg)); stroke: var(--MORT); stroke-width: 2; } .plan-carte .poisson-trait { fill: none; stroke: var(--MORT); stroke-width: 2; } .plan-carte .oeil { fill: var(--bg); }
+.plan-carte .plant { fill: color-mix(in srgb, var(--MED) 60%, var(--bg)); stroke: var(--MED); stroke-width: 3; stroke-linecap: round; }
+.plan-carte .carte-haut { fill: color-mix(in srgb, var(--OPP) 9%, var(--bg)); stroke: color-mix(in srgb, var(--OPP) 50%, var(--bg)); } .plan-carte .carte-bas { fill: color-mix(in srgb, var(--SIRA) 11%, var(--bg)); stroke: color-mix(in srgb, var(--SIRA) 55%, var(--bg)); }
+.plan-carte .interro { font-size: 44px; fill: color-mix(in srgb, var(--SIRA) 60%, var(--bg)); stroke: none; }
+.plan-carte .trou { fill: none; stroke: var(--OPP); stroke-width: 3.5; stroke-linecap: round; } .plan-carte .porte-vide { fill: var(--bg); }
+.plan-carte .mur { fill: color-mix(in srgb, var(--CROY) 34%, var(--bg)); stroke: var(--CROY); stroke-width: 1.5; }
+.plan-carte .riviere { fill: none; stroke: color-mix(in srgb, var(--GHAYB) 48%, var(--bg)); stroke-width: 34; }
+.plan-carte .cadeau, .plan-carte .trone { fill: color-mix(in srgb, var(--AKHIRA) 55%, var(--bg)); stroke: color-mix(in srgb, var(--AKHIRA) 75%, var(--ink)); stroke-width: 1.8; stroke-linejoin: round; }
 .plan-carte .repere { font-style: italic; }
 
 .plan-legende { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }

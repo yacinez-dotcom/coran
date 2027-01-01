@@ -1,0 +1,234 @@
+{
+ "id": "plan-talut",
+ "titre": "Comprendre l'épreuve de la rivière",
+ "intro": "Cinq étapes. Gardez une image en tête : un filtre. Beaucoup arrivent, peu passent, et ce peu suffit.",
+ "description": "Plan vu de dessus : une rivière au milieu, l'armée de Tâlût à gauche, celle de Jâlût à droite.",
+ "note": "Plan simplifié. Un carré ne représente pas un nombre précis, sauf les quatre carrés verts (environ 80 hommes chacun).",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 370,
+ "fond": "<path class=\"riviere\" d=\"M196 0C176 60 212 120 190 180S206 300 184 370\"/><text class=\"lieu-nom\" x=\"190\" y=\"24\" text-anchor=\"middle\">La rivière</text><text class=\"lieu-nom doux\" x=\"48\" y=\"24\" text-anchor=\"middle\">Départ</text>",
+ "legende": [
+  {
+   "camp": "MORT",
+   "forme": "carre",
+   "texte": "ceux qui boivent"
+  },
+  {
+   "camp": "SIRA",
+   "forme": "carre",
+   "texte": "ceux qui passent : un peu plus de 310"
+  },
+  {
+   "camp": "OPP",
+   "forme": "carre",
+   "texte": "l'armée de Jâlût (nombre inconnu)"
+  }
+ ],
+ "unites": [
+  {
+   "id": "masse",
+   "camp": "MORT",
+   "forme": "carre",
+   "nombre": 40,
+   "colonnes": 6,
+   "nom": "",
+   "nomY": 0
+  },
+  {
+   "id": "croyants",
+   "camp": "SIRA",
+   "forme": "carre",
+   "nombre": 4,
+   "colonnes": 2,
+   "nom": "",
+   "nomY": 0
+  },
+  {
+   "id": "jalut",
+   "camp": "OPP",
+   "forme": "carre",
+   "nombre": 42,
+   "colonnes": 6,
+   "nom": "Jâlût",
+   "nomY": 72
+  }
+ ],
+ "etapes": [
+  {
+   "court": "Le roi",
+   "titre": "Un chef choisi pour son savoir",
+   "places": {
+    "masse": [
+     64,
+     150
+    ],
+    "croyants": [
+     64,
+     244
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Les fils d'Israël demandent un roi pour combattre. Allah leur envoie Tâlût. Ils protestent, car il n'est pas riche. Leur prophète répond qu'Allah l'a choisi pour son savoir et sa force.",
+     "source": "Coran (2:246-247)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 247,
+     "fin": 247,
+     "texte": "Le choix de Tâlût."
+    }
+   ]
+  },
+  {
+   "court": "L'épreuve",
+   "titre": "Une règle simple",
+   "places": {
+    "masse": [
+     106,
+     150
+    ],
+    "croyants": [
+     106,
+     244
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Tâlût annonce que la rivière est une épreuve. Celui qui boit ne le suivra pas, sauf une gorgée dans le creux de la main.",
+     "source": "Coran (2:249)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 249,
+     "fin": 249,
+     "texte": "L'épreuve de la rivière."
+    }
+   ],
+   "question": "Combien résisteront, avec la soif et la rivière devant eux ?"
+  },
+  {
+   "court": "Le filtre",
+   "titre": "Presque tous boivent",
+   "places": {
+    "masse": [
+     106,
+     150
+    ],
+    "croyants": [
+     236,
+     244
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M130 244H212"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Tous boivent, sauf quelques-uns. Ceux qui traversent sont aussi nombreux que les compagnons de Badr : un peu plus de trois cent dix. Seuls des croyants ont traversé.",
+     "source": "Coran (2:249) ; Sahih al-Bukhari (3957 et 3958), d'après Al-Barâ' ibn 'Âzib"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 249,
+     "fin": 249,
+     "texte": "Une poignée seulement."
+    }
+   ]
+  },
+  {
+   "court": "Le doute",
+   "titre": "La peur, puis la certitude",
+   "places": {
+    "masse": [
+     66,
+     150
+    ],
+    "croyants": [
+     240,
+     300
+    ],
+    "jalut": [
+     298,
+     150
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Face à l'armée de Jâlût, certains se sentent trop faibles. Ceux qui sont sûrs de rencontrer Allah répondent : combien de petites troupes ont vaincu une grande, avec Sa permission !",
+     "source": "Coran (2:249-250)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 250,
+     "fin": 250,
+     "texte": "Leur invocation."
+    }
+   ]
+  },
+  {
+   "court": "La victoire",
+   "titre": "Dâwûd tue Jâlût",
+   "places": {
+    "masse": [
+     66,
+     150
+    ],
+    "croyants": [
+     270,
+     190
+    ],
+    "jalut": [
+     470,
+     150
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M288 190H330"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ils l'emportent avec la permission d'Allah. Dâwûd tue Jâlût, et Allah lui donne la royauté et la sagesse.",
+     "source": "Coran (2:251)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 2,
+     "debut": 251,
+     "fin": 251,
+     "texte": "La victoire et Dâwûd."
+    }
+   ],
+   "idee": "Beaucoup partent → une petite épreuve → peu restent → ce peu l'emporte. La rivière a retiré ceux qui n'auraient pas tenu au combat. Badr suivra le même modèle."
+  }
+ ]
+}

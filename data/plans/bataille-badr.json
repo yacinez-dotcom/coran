@@ -1,9 +1,9 @@
 {
  "id": "bataille-badr",
  "titre": "Comprendre la bataille pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : un rendez-vous que personne n'avait fixé.",
+ "intro": "Cinq étapes. Gardez une image en tête : un rendez-vous que personne n'avait fixé.",
  "description": "Plan simplifié de la vallée de Badr. Médine est vers le nord-est, La Mecque vers le sud, la mer Rouge à l'ouest.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 424,
@@ -168,7 +168,7 @@
     }
    ],
    "versets": [],
-   "question": "Avant de continuer, comparez les deux armées. Sur quoi les croyants peuvent-ils compter ?"
+   "question": "Avant de continuer, comparez les deux armées. Sur quoi les croyants peuvent-ils compter ?"
   },
   {
    "court": "L'aide",
@@ -194,7 +194,7 @@
     {
      "fiabilite": "AUTH",
      "texte": "Ils sont trois cent dix-neuf face à mille hommes. Le Prophète ﷺ lève les mains et invoque Allah longuement. Allah répond et envoie des anges pour les aider.",
-     "source": "Coran (8:9) ; Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+     "source": "Coran (8:9) ; Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
     }
    ],
    "versets": [

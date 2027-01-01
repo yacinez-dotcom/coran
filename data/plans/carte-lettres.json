@@ -1,9 +1,9 @@
 {
  "id": "carte-lettres",
  "titre": "Voir le voyage des lettres",
- "intro": "Cinq étapes. Gardez une image en tête : une petite ville au centre, qui écrit aux plus grands rois de son temps.",
+ "intro": "Cinq étapes. Gardez une image en tête : une petite ville au centre, qui écrit aux plus grands rois de son temps.",
  "description": "Carte du Proche-Orient. Médine est au centre. Jérusalem est au nord, la Perse au nord-est, l'Égypte au nord-ouest, l'Abyssinie au sud.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 422,
@@ -64,7 +64,7 @@
     {
      "fiabilite": "",
      "texte": "La trêve d'Al-Hudaybiya vient d'apporter la paix avec Quraysh. Le Prophète ﷺ peut se tourner vers les souverains.",
-     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
     }
    ],
    "versets": [
@@ -135,7 +135,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Al-Muqawqis, le chef de l'Égypte, reçoit la lettre avec respect et envoie des cadeaux, sans devenir musulman.",
-     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+     "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
     },
     {
      "fiabilite": "AUTH",
@@ -144,7 +144,7 @@
     }
    ],
    "versets": [],
-   "question": "Ils ont reçu le même appel. Qu'est-ce qui fait la différence entre eux ?"
+   "question": "Ils ont reçu le même appel. Qu'est-ce qui fait la différence entre eux ?"
   },
   {
    "court": "Le bilan",
@@ -160,7 +160,7 @@
     }
    ],
    "versets": [],
-   "idee": "Paix avec Quraysh → lettres scellées → quatre directions → quatre réponses. Six ans plus tôt, le Prophète ﷺ quittait La Mecque sous la menace ; il écrit maintenant aux rois."
+   "idee": "Paix avec Quraysh → lettres scellées → quatre directions → quatre réponses. Six ans plus tôt, le Prophète ﷺ quittait La Mecque sous la menace ; il écrit maintenant aux rois."
   }
  ]
 }

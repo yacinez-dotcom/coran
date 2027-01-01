@@ -1,9 +1,9 @@
 {
  "id": "carte-taif",
  "titre": "Voir le voyage à Tâ'if",
- "intro": "Quatre étapes. Gardez une image en tête : une porte se ferme sur terre, et l'aide vient du ciel.",
+ "intro": "Quatre étapes. Gardez une image en tête : une porte se ferme sur terre, et l'aide vient du ciel.",
  "description": "Carte de la région de La Mecque. La mer Rouge est à l'ouest, Tâ'if au sud-est de La Mecque.",
- "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. La place de Qarn ath-Tha'âlib et de Nakhla est approximative.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. La place de Qarn ath-Tha'âlib et de Nakhla est approximative.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 335,
@@ -32,12 +32,12 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Abû Tâlib est mort, et Quraysh est devenue plus agressive. Le Prophète ﷺ part à pied avec Zayd ibn Hâritha vers Tâ'if, à une centaine de kilomètres de route. Il appelle à l'islam les tribus du chemin.",
-     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
     },
     {
      "fiabilite": "",
      "texte": "Après la perte de son oncle, il a besoin d'une ville qui protège son message.",
-     "source": "Le Nectar cacheté, « L'année noire »"
+     "source": "Le Nectar cacheté, « L'année noire »"
     }
    ],
    "versets": []
@@ -57,11 +57,11 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Il est rapporté qu'il resta dix jours. Puis on lança contre lui des enfants et des esclaves, qui lui jetèrent des pierres.",
-     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
     }
    ],
    "versets": [],
-   "question": "On lui propose alors de faire disparaître ceux qui l'ont rejeté. Que répond-il ?"
+   "question": "On lui propose alors de faire disparaître ceux qui l'ont rejeté. Que répond-il ?"
   },
   {
    "court": "La réponse",
@@ -77,7 +77,7 @@
    "textes": [
     {
      "fiabilite": "AUTH",
-     "texte": "À Qarn ath-Tha'âlib, Jibrîl l'appelle. L'ange des montagnes propose de refermer les deux montagnes sur son peuple. Le Prophète ﷺ refuse : il espère que leurs descendants adoreront Allah seul.",
+     "texte": "À Qarn ath-Tha'âlib, Jibrîl l'appelle. L'ange des montagnes propose de refermer les deux montagnes sur son peuple. Le Prophète ﷺ refuse : il espère que leurs descendants adoreront Allah seul.",
      "source": "Sahih al-Bukhari (3231) et Sahih Muslim (1795), d'après 'Aïcha"
     }
    ],
@@ -110,7 +110,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Les biographes situent une écoute des djinns au retour de Tâ'if. Le Prophète ﷺ rentre ensuite à La Mecque sous la protection d'un notable, Al-Mut'im ibn 'Adî.",
-     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
     }
    ],
    "versets": [
@@ -127,7 +127,7 @@
      "texte": "Un groupe de djinns écoute."
     }
    ],
-   "idee": "Protection perdue → voyage → refus → offre de vengeance → pardon → de nouveaux croyants. Des hommes ont fermé leur porte ; le message a continué son chemin."
+   "idee": "Protection perdue → voyage → refus → offre de vengeance → pardon → de nouveaux croyants. Des hommes ont fermé leur porte ; le message a continué son chemin."
   }
  ]
 }

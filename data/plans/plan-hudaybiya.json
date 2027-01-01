@@ -1,9 +1,9 @@
 {
  "id": "plan-hudaybiya",
  "titre": "Comprendre le traité pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : un pas en arrière qui permet d'aller beaucoup plus loin.",
+ "intro": "Cinq étapes. Gardez une image en tête : un pas en arrière qui permet d'aller beaucoup plus loin.",
  "description": "Plan simplifié des environs de La Mecque. Médine est vers le nord, Al-Hudaybiya à l'ouest de La Mecque.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": false,
  "largeur": 360,
  "hauteur": 396,
@@ -65,7 +65,7 @@
     {
      "fiabilite": "AUTH",
      "texte": "Le Prophète ﷺ part pour la 'umra, le petit pèlerinage, avec environ mille quatre cents compagnons. Ils emmènent des bêtes à sacrifier et ne viennent pas pour combattre.",
-     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân ; Sahih Muslim (1856), d'après Jâbir"
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân ; Sahih Muslim (1856), d'après Jâbir"
     }
    ],
    "versets": []
@@ -125,12 +125,12 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Il est rapporté que 'Uthmân, envoyé à La Mecque, tarda à revenir, et qu'on le crut mort.",
-     "source": "Le Nectar cacheté, « La 'Oumra d'Al-Houdaybiyya »"
+     "source": "Le Nectar cacheté, « La 'Oumra d'Al-Houdaybiyya »"
     },
     {
      "fiabilite": "AUTH",
-     "texte": "Les compagnons prêtent serment au Prophète ﷺ sous l'arbre : ils ne fuiront pas. Allah dit qu'Il est satisfait d'eux.",
-     "source": "Coran (48:18) ; Sahih Muslim (1856), d'après Jâbir"
+     "texte": "Les compagnons prêtent serment au Prophète ﷺ sous l'arbre : ils ne fuiront pas. Allah dit qu'Il est satisfait d'eux.",
+     "source": "Coran (48:18) ; Sahih Muslim (1856), d'après Jâbir"
     }
    ],
    "versets": [
@@ -157,11 +157,11 @@
     {
      "fiabilite": "AUTH",
      "texte": "La guerre s'arrête pour dix ans. Les musulmans rentrent sans 'umra et reviendront l'année suivante. Un homme de La Mecque qui rejoint le Prophète ﷺ devra être rendu, même musulman. 'Umar ne comprend pas ces conditions.",
-     "source": "Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sunan Abî Dâwûd (2766), pour les dix ans"
+     "source": "Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sunan Abî Dâwûd (2766), pour les dix ans"
     }
    ],
    "versets": [],
-   "question": "Les conditions semblent injustes. Comment Allah peut-Il appeler cela une victoire ?"
+   "question": "Les conditions semblent injustes. Comment Allah peut-Il appeler cela une victoire ?"
   },
   {
    "court": "La victoire",
@@ -187,12 +187,12 @@
     {
      "fiabilite": "AUTH",
      "texte": "Au retour, Allah révèle que c'est une victoire éclatante.",
-     "source": "Coran (48:1) ; Sahih al-Bukhari (4172), d'après Anas"
+     "source": "Coran (48:1) ; Sahih al-Bukhari (4172), d'après Anas"
     },
     {
      "fiabilite": "",
      "texte": "La paix permet aux gens de se rencontrer et de se parler sans crainte. Ils étaient mille quatre cents à Al-Hudaybiya. Deux ans plus tard, ils sont dix mille à entrer à La Mecque.",
-     "source": "Le Nectar cacheté, « Conséquences du pacte de réconciliation »"
+     "source": "Le Nectar cacheté, « Conséquences du pacte de réconciliation »"
     }
    ],
    "versets": [

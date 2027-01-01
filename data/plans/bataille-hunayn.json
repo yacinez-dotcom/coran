@@ -1,9 +1,9 @@
 {
  "id": "bataille-hunayn",
  "titre": "Comprendre la bataille pas à pas",
- "intro": "Cinq étapes. Gardez une image en tête : un entonnoir, large à l'entrée, étroit au milieu.",
- "description": "Plan simplifié de la vallée de Hunayn : large en haut, resserrée au milieu entre deux pentes. L'orientation n'est pas précisée.",
- "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "intro": "Cinq étapes. Gardez une image en tête : un entonnoir, large à l'entrée, étroit au milieu.",
+ "description": "Plan simplifié de la vallée de Hunayn : large en haut, resserrée au milieu entre deux pentes. L'orientation n'est pas précisée.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
  "masquer": true,
  "largeur": 360,
  "hauteur": 424,
@@ -87,7 +87,7 @@
     {
      "fiabilite": "FAIBLE",
      "texte": "Mâlik ibn 'Awf arrive le premier dans la vallée, pendant la nuit. Il cache ses hommes dans les passages étroits et leur ordonne de tirer tous ensemble. Il a fait venir les familles et les troupeaux, pour que personne ne fuie.",
-     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Hounayn »"
+     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Hounayn »"
     }
    ],
    "versets": []
@@ -135,7 +135,7 @@
      "texte": "Le jour de Hunayn."
     }
    ],
-   "question": "Dans un passage étroit, à quoi servent douze mille hommes ?"
+   "question": "Dans un passage étroit, à quoi servent douze mille hommes ?"
   },
   {
    "court": "Les flèches",
@@ -225,7 +225,7 @@
     {
      "fiabilite": "AUTH",
      "texte": "Le Prophète ﷺ avance vers l'ennemi en disant qu'il est le Prophète, sans mensonge. À sa demande, Al-'Abbâs, qui a la voix forte, appelle ceux qui avaient prêté serment sous l'arbre. Ils reviennent aussitôt.",
-     "source": "Sahih Muslim (1775), d'après Al-'Abbâs ; Sahih al-Bukhari (4315), d'après Al-Barâ'"
+     "source": "Sahih Muslim (1775), d'après Al-'Abbâs ; Sahih al-Bukhari (4315), d'après Al-Barâ'"
     }
    ],
    "versets": [
@@ -269,12 +269,12 @@
     {
      "fiabilite": "AUTH",
      "texte": "Allah fait descendre Sa sérénité sur Son messager et sur les croyants, et des armées invisibles. L'ennemi est vaincu.",
-     "source": "Coran (9:26) ; Sahih Muslim (1775), d'après Al-'Abbâs"
+     "source": "Coran (9:26) ; Sahih Muslim (1775), d'après Al-'Abbâs"
     },
     {
      "fiabilite": "FAIBLE",
      "texte": "Les vaincus fuient vers At-Tâ'if, Nakhla et Awtâs. Ils laissent derrière eux leurs familles et leurs troupeaux.",
-     "source": "Le Nectar cacheté, « L'opération de poursuite » et « Le butin »"
+     "source": "Le Nectar cacheté, « L'opération de poursuite » et « Le butin »"
     }
    ],
    "versets": [
@@ -285,7 +285,7 @@
      "texte": "L'aide d'Allah."
     }
    ],
-   "idee": "Grand nombre → confiance → surprise → recul → appel → retour. À Badr, ils étaient peu et ont gagné ; à Hunayn, ils étaient nombreux et ont d'abord reculé."
+   "idee": "Grand nombre → confiance → surprise → recul → appel → retour. À Badr, ils étaient peu et ont gagné ; à Hunayn, ils étaient nombreux et ont d'abord reculé."
   }
  ]
 }

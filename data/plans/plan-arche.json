@@ -1,0 +1,126 @@
+{
+ "id": "plan-arche",
+ "titre": "Comprendre le récit pas à pas",
+ "intro": "Quatre étapes. Gardez une image en tête : un abri se construit avant la pluie, pas pendant.",
+ "description": "Dessin en coupe : une plaine, une montagne à gauche, le mont Al-Jûdî à droite, et l'eau qui monte puis redescend.",
+ "note": "Image d'aide à la mémoire, et non une reconstitution. Aucun prophète n'y est représenté.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 400,
+ "fond": "<path class=\"mont\" d=\"M0 360V250L34 210L62 168L92 214L122 262L150 330L160 360Z\"/><path class=\"mont\" d=\"M206 360L226 318L262 262L300 226L332 250L360 292V360Z\"/><path class=\"sol\" d=\"M0 330H360V400H0Z\"/><g data-etapes=\"1\"><circle class=\"soleil-rond\" cx=\"312\" cy=\"48\" r=\"18\"/></g><g data-etapes=\"2\"><path class=\"eau-montee\" d=\"M0 300Q45 292 90 300T180 300T270 300T360 300V400H0Z\"/></g><g data-etapes=\"3\"><path class=\"eau-montee\" d=\"M0 152Q45 140 90 152T180 152T270 152T360 152V400H0Z\"/></g><g data-etapes=\"4\"><path class=\"eau-montee\" d=\"M0 344Q45 338 90 344T180 344T270 344T360 344V400H0Z\"/></g><path class=\"nuage\" data-etapes=\"2 3\" d=\"M30 44c-16 0-16-22 2-22 4-16 30-16 36-2 16-8 34 4 28 20 0 4-4 4-8 4zM190 40c-16 0-16-22 2-22 4-16 30-16 36-2 16-8 34 4 28 20 0 4-4 4-8 4z\"/><g data-etapes=\"2 3\"><path class=\"pluie\" d=\"M26 62l-4 13\"/><path class=\"pluie\" d=\"M56 62l-4 13\"/><path class=\"pluie\" d=\"M86 62l-4 13\"/><path class=\"pluie\" d=\"M116 62l-4 13\"/><path class=\"pluie\" d=\"M146 62l-4 13\"/><path class=\"pluie\" d=\"M176 62l-4 13\"/><path class=\"pluie\" d=\"M206 62l-4 13\"/><path class=\"pluie\" d=\"M236 62l-4 13\"/><path class=\"pluie\" d=\"M266 62l-4 13\"/><path class=\"pluie\" d=\"M296 62l-4 13\"/><path class=\"pluie\" d=\"M326 62l-4 13\"/><path class=\"pluie\" d=\"M36 92l-4 13\"/><path class=\"pluie\" d=\"M66 92l-4 13\"/><path class=\"pluie\" d=\"M96 92l-4 13\"/><path class=\"pluie\" d=\"M126 92l-4 13\"/><path class=\"pluie\" d=\"M156 92l-4 13\"/><path class=\"pluie\" d=\"M186 92l-4 13\"/><path class=\"pluie\" d=\"M216 92l-4 13\"/><path class=\"pluie\" d=\"M246 92l-4 13\"/><path class=\"pluie\" d=\"M276 92l-4 13\"/><path class=\"pluie\" d=\"M306 92l-4 13\"/><path class=\"pluie\" d=\"M336 92l-4 13\"/><path class=\"pluie\" d=\"M26 122l-4 13\"/><path class=\"pluie\" d=\"M56 122l-4 13\"/><path class=\"pluie\" d=\"M86 122l-4 13\"/><path class=\"pluie\" d=\"M116 122l-4 13\"/><path class=\"pluie\" d=\"M146 122l-4 13\"/><path class=\"pluie\" d=\"M176 122l-4 13\"/><path class=\"pluie\" d=\"M206 122l-4 13\"/><path class=\"pluie\" d=\"M236 122l-4 13\"/><path class=\"pluie\" d=\"M266 122l-4 13\"/><path class=\"pluie\" d=\"M296 122l-4 13\"/><path class=\"pluie\" d=\"M326 122l-4 13\"/></g><g data-etapes=\"2\"><path class=\"jet\" d=\"M30 300v-22m-6 5l6-7 6 7\"/><path class=\"jet\" d=\"M108 300v-22m-6 5l6-7 6 7\"/><path class=\"jet\" d=\"M262 300v-22m-6 5l6-7 6 7\"/><path class=\"jet\" d=\"M334 300v-22m-6 5l6-7 6 7\"/></g><g data-etapes=\"1\"><path class=\"bois\" d=\"M134 304h92l-14 26h-64z\"/><path class=\"bois\" d=\"M154 284h52v20h-52z\"/><path class=\"bois-trait\" d=\"M139 313h82M144 322h72M148 284l32-14 32 14\"/></g><g data-etapes=\"2\"><path class=\"bois\" d=\"M134 276h92l-14 26h-64z\"/><path class=\"bois\" d=\"M154 256h52v20h-52z\"/><path class=\"bois-trait\" d=\"M139 285h82M144 294h72M148 256l32-14 32 14\"/></g><g data-etapes=\"3\"><path class=\"bois\" d=\"M168 128h92l-14 26h-64z\"/><path class=\"bois\" d=\"M188 108h52v20h-52z\"/><path class=\"bois-trait\" d=\"M173 137h82M178 146h72M182 108l32-14 32 14\"/></g><g data-etapes=\"4\"><path class=\"bois\" d=\"M254 200h92l-14 26h-64z\"/><path class=\"bois\" d=\"M274 180h52v20h-52z\"/><path class=\"bois-trait\" d=\"M259 209h82M264 218h72M268 180l32-14 32 14\"/></g><text class=\"lieu-nom doux\" x=\"62\" y=\"388\" text-anchor=\"middle\" data-etapes=\"1 2\">Une montagne</text><text class=\"lieu-nom doux\" x=\"300\" y=\"388\" text-anchor=\"middle\" data-etapes=\"1 2 4\">Mont Al-Jûdî</text><text class=\"lieu-nom accent\" x=\"74\" y=\"196\" text-anchor=\"middle\" data-etapes=\"3\">Sous l'eau</text>",
+ "legende": [
+  {
+   "camp": "CROY",
+   "forme": "carre",
+   "texte": "l'arche"
+  },
+  {
+   "camp": "PROPH",
+   "forme": "zone",
+   "texte": "l'eau"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "Construire",
+   "titre": "Un bateau sur la terre sèche",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Allah ordonne à Nûh de construire l'arche. Le déluge n'a pas commencé. Chaque fois que des notables passent, ils se moquent de lui.",
+     "source": "Coran (11:37-38)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 11,
+     "debut": 37,
+     "fin": 38,
+     "texte": "L'ordre, puis les moqueries."
+    }
+   ],
+   "question": "Pourquoi se moquer de celui qui se prépare ?"
+  },
+  {
+   "court": "L'eau",
+   "titre": "D'en bas et d'en haut",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "L'eau jaillit de la terre et tombe du ciel. Un couple de chaque espèce monte à bord, avec la famille de Nûh et les croyants. Ils sont peu nombreux.",
+     "source": "Coran (11:40 ; 54:11-12)"
+    },
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Il est rapporté d'Ibn 'Abbas qu'ils étaient quatre-vingts. Le Coran ne donne pas de nombre.",
+     "source": "Tafsir Ibn Kathir (11:40)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 54,
+     "debut": 11,
+     "fin": 12,
+     "texte": "Les eaux se rejoignent."
+    }
+   ]
+  },
+  {
+   "court": "Le refuge",
+   "titre": "La montagne ne protège pas",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Un fils de Nûh refuse de monter : il ira sur une montagne. Nûh lui répond que rien ne protège aujourd'hui de l'ordre d'Allah, sauf Sa miséricorde. Une vague les sépare, et le fils est noyé.",
+     "source": "Coran (11:42-43)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 11,
+     "debut": 42,
+     "fin": 43,
+     "texte": "Le dernier échange."
+    }
+   ]
+  },
+  {
+   "court": "L'arrivée",
+   "titre": "L'eau redescend",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La terre avale son eau, le ciel s'arrête, et l'arche se pose sur le mont Al-Jûdî.",
+     "source": "Coran (11:44)"
+    },
+    {
+     "fiabilite": "",
+     "texte": "Pour Mujâhid, cette montagne se trouve en Al-Jazîra, la Haute-Mésopotamie.",
+     "source": "Tafsir Ibn Kathir (11:44)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 11,
+     "debut": 44,
+     "fin": 44,
+     "texte": "L'arche sur Al-Jûdî."
+    }
+   ],
+   "idee": "Ordre → construction malgré les moqueries → déluge → un abri tient, l'autre non → terre ferme. La montagne semblait plus solide que le bateau : mais seule la miséricorde d'Allah protège."
+  }
+ ]
+}
