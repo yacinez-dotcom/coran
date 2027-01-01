@@ -1,0 +1,356 @@
+{
+ "numero": 66,
+ "nom": "At-Tahrîm",
+ "sens": "L'Interdiction",
+ "ordre": 107,
+ "type": "MED",
+ "intro": {
+  "texte": "At-Tahrîm est la cent septième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Hujurât. Elle compte 12 versets. Al-Qurtubi la dit médinoise selon tous. Al-Âlûsî rapporte pourtant un avis de Qatâda : les deux derniers versets seraient mecquois.\n\nSon nom vient du premier verset. Le Prophète ﷺ s'était interdit une chose permise, pour faire plaisir à ses épouses. On l'appelle aussi « la sourate du Prophète ».\n\nElle commence dans la maison du Prophète ﷺ : un secret est répété, et deux de ses épouses sont invitées au repentir (1 à 5). Elle parle ensuite à toutes les familles : se protéger du Feu, et revenir à Allah sincèrement (6 à 9).\n\nElle finit par quatre femmes. Deux vivaient avec un prophète et n'ont pas cru. Une autre vivait avec Pharaon et a cru. La dernière est Maryam (Marie). Chacun répond donc de sa propre foi (10 à 12).",
+  "sources": "Tafsir al-Qurtubi (66:1) ; Tafsir al-Âlûsî (66:1) ; Tafsir Ibn Kathir (66:1-12) ; Coran (66:1-12)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Un secret dans la maison du Prophète ﷺ"
+  },
+  {
+   "debut": 6,
+   "fin": 9,
+   "titre": "Protéger sa famille, revenir à Allah"
+  },
+  {
+   "debut": 10,
+   "fin": 12,
+   "titre": "Quatre femmes, quatre choix"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 11,
+   "fin": 12,
+   "contexte": "Selon Qatâda, la sourate est médinoise jusqu'au verset 10, et le reste est mecquois. Les autres savants la disent entièrement médinoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Âlûsî (66:1) ; Tafsir al-Qurtubi (66:1)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une histoire de miel",
+     "texte": "Le Prophète ﷺ restait parfois chez son épouse Zaynab et y buvait du miel. 'Aïcha et Hafsa se mirent d'accord pour lui dire : tu sens la résine. Cette résine sucrée, « maghâfîr », avait une odeur désagréable.\n\nIl répondit qu'il avait seulement bu du miel, et il promit de ne plus en boire. Ce verset fut alors révélé. C'est 'Aïcha elle-même qui raconte cette histoire, sans cacher sa part.",
+     "source": "Sahih al-Bukhari (6691), d'après 'Aïcha ; Tafsir Ibn Kathir (66:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parle-t-on aussi de Mâriya ?",
+     "texte": "Le Résumé de l'Exégèse donne une autre cause. Anas raconte que le Prophète ﷺ avait une servante, de condition esclave, avec qui les relations lui étaient permises. 'Aïcha et Hafsa insistèrent, et il se l'interdit. Les commentateurs disent qu'il s'agit de Mâriya l'Égyptienne, la mère de son fils Ibrâhîm.\n\nIbn Kathir et Al-Qurtubi connaissent ce récit, mais ils retiennent l'histoire du miel. Dans les deux cas, la leçon est la même : ne pas s'interdire ce qu'Allah a permis.",
+     "source": "Sunan An-Nasa'i (3959), d'après Anas ibn Mâlik, chaîne jugée authentique par Al-Albani ; Tafsir Ibn Kathir (66:1) ; Tafsir al-Qurtubi (66:1)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset qu'il n'a pas caché",
+     "texte": "Allah corrige ici Son Prophète ﷺ avec douceur, et finit par le pardon. Ce verset parle de sa vie privée, et il l'a pourtant récité à tous. Il n'a rien caché de ce qui lui était révélé.\n\nIl voulait faire plaisir à ses proches. C'est une belle intention, mais elle ne change pas ce qui est permis.",
+     "source": "Coran (66:1)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sortir d'un serment",
+     "texte": "Il existe une façon de se libérer d'un serment : une compensation. Ibn 'Abbas disait la même chose de celui qui déclare une chose permise « interdite » pour lui : il compense. Les savants ne sont pas tous d'accord sur les cas où elle est obligatoire.\n\nCette compensation est expliquée à la sourate 5 (5:89). Un mari qui a dit une telle parole à sa femme doit demander à un savant.",
+     "source": "Sahih al-Bukhari (4911), d'après Ibn 'Abbas ; Tafsir al-Baghawi (66:2) ; Coran (5:89)"
+    }
+   ],
+   "noms": [
+    "al-mawla",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas tout reprocher",
+     "texte": "Le Prophète ﷺ savait tout ce que son épouse avait répété. Il ne lui en rappela qu'une partie, et se tut sur le reste.\n\nAl-Hasan en tire une leçon : une personne généreuse ne va jamais jusqu'au bout de ses reproches. On peut dire ce qui a blessé sans dresser toute la liste.",
+     "source": "Tafsir al-Baghawi (66:3) ; Coran (66:3)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un secret reste un secret",
+     "texte": "Le verset montre qu'une confidence peut faire du mal quand elle est répétée, même à une amie proche.\n\nIl y a une limite. Un enfant à qui l'on demande de cacher un geste ou une parole qui lui fait du mal doit en parler à un adulte de confiance. Ce secret-là, il ne faut pas le garder.",
+     "source": "Coran (66:3)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-khabir"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces deux épouses ?",
+     "texte": "Ibn 'Abbas attendit longtemps avant d'oser poser la question à 'Umar. Il la posa pendant un voyage de pèlerinage. 'Umar répondit : 'Aïcha et Hafsa. Hafsa était pourtant sa propre fille.\n\nElles étaient jalouses, et Allah les appela au repentir. Plus tard, toutes les deux choisirent Allah, Son Messager et la Demeure dernière. Ce choix est expliqué à la sourate 33 (33:28). On parle donc d'elles avec respect : elles sont les mères des croyants.",
+     "source": "Sahih al-Bukhari (2468), d'après Ibn 'Abbas ; Coran (33:6 ; 33:28)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est « le vertueux des croyants » ?",
+     "texte": "Sa'îd ibn Jubayr, 'Ikrima et d'autres citent Abû Bakr et 'Umar. Ils étaient les pères de ces deux épouses. Mujâhid pense à 'Ali. Ibn Kathir précise qu'un hadith qui nomme 'Ali à cet endroit est faible. Pour Al-Kalbî, il s'agit de tous les croyants sincères.\n\nLa traduction suit ce sens large : « les croyants vertueux ».",
+     "source": "Tafsir Ibn Kathir (66:4) ; Tafsir al-Baghawi (66:4)"
+    }
+   ],
+   "noms": [
+    "al-mawla"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les mots de 'Umar",
+     "texte": "Les épouses du Prophète ﷺ s'étaient unies par jalousie. 'Umar leur dit : s'il vous répudie, son Seigneur lui donnera peut-être des épouses meilleures que vous. Le verset fut révélé avec ces mots.\n\nAl-Baghawi explique qu'il parle de ce qu'Allah peut faire, et non de ce qui allait arriver. Le Prophète ﷺ ne les avait pas répudiées.",
+     "source": "Sahih al-Bukhari (4916), d'après 'Umar ibn al-Khattâb ; Tafsir al-Baghawi (66:5)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui fait la valeur d'une épouse",
+     "texte": "Le verset cite d'abord la foi, l'obéissance à Allah, le repentir et l'adoration. Il ne parle ni de beauté ni de richesse.\n\nLe mot « sâ'ihât » vient d'un verbe qui veut dire voyager. Ibn 'Abbas, 'Aïcha et beaucoup d'autres l'expliquent par le jeûne. Pour Zayd ibn Aslam, il s'agit de celles qui ont émigré. Ibn Kathir préfère le premier sens.",
+     "source": "Tafsir Ibn Kathir (66:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment protéger les siens ?",
+     "texte": "Ibn 'Abbas explique : obéissez à Allah, évitez ce qu'Il interdit, et encouragez vos familles à se souvenir de Lui. Mujâhid dit : craignez Allah, et conseillez à vos familles de Le craindre.\n\nLe verset dit « vous-mêmes » avant « vos familles ». L'exemple vient donc avant les paroles.",
+     "source": "Tafsir Ibn Kathir (66:6)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Chacun est un berger",
+     "texte": "Le Prophète ﷺ a dit : « Chacun de vous est un berger, et chacun répondra de son troupeau. » Il cita l'homme dans sa famille et la femme dans sa maison.\n\nUn berger guide et protège. On ne protège donc pas sa famille par la violence, l'humiliation ou la peur. Et des parents qui ont fait de leur mieux ne sont pas coupables du choix de leur enfant : le fils de Nûh (Noé) refusa de croire. Son histoire est expliquée à la sourate 11 (11:46).",
+     "source": "Sahih al-Bukhari (893), d'après Ibn 'Umar ; Coran (11:46)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des anges qui ne désobéissent jamais",
+     "texte": "Ces anges gardent le Feu. Ils font tout ce qu'Allah leur ordonne. Ibn Kathir précise qu'ils n'attendent pas un instant, et qu'ils en ont la force.\n\nLeur nombre est expliqué à la sourate 74 (74:31).",
+     "source": "Tafsir Ibn Kathir (66:6) ; Coran (74:31)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi des pierres ?",
+     "texte": "Les savants donnent deux explications. Pour certains, ce sont les idoles de pierre que des gens adoraient. Pour Ibn Mas'ûd et Mujâhid, ce sont des pierres de soufre.\n\nLe verset prévient pour protéger : il parle du danger quand on peut encore l'éviter.",
+     "source": "Tafsir Ibn Kathir (66:6)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un jour où l'excuse ne sert plus",
+     "texte": "Ibn Kathir explique que cette parole sera dite le Jour de la résurrection. Les excuses ne seront plus acceptées, et chacun recevra selon ses actes.\n\nLe verset suivant s'adresse aux vivants : pour eux, la porte du repentir est encore ouverte.",
+     "source": "Tafsir Ibn Kathir (66:7) ; Coran (66:7-8)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un repentir sincère, c'est quoi ?",
+     "texte": "Le mot « nasûh » vient d'une racine qui parle de conseil sincère. Ibn Kathir rapporte trois conditions : arrêter la faute, la regretter, et décider de ne pas recommencer. Si l'on a pris son droit à quelqu'un, il faut aussi le lui rendre.\n\nLe Prophète ﷺ a dit : « Le regret est un repentir. »",
+     "source": "Tafsir Ibn Kathir (66:8) ; Tafsir al-Baghawi (66:8) ; Sunan Ibn Majah (4252), d'après Ibn Mas'ûd, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si je retombe ?",
+     "texte": "'Umar disait que le repentir sincère est de ne plus revenir à la faute. Al-Hasan parle de la décision : regretter, et être décidé à ne plus recommencer. Ibn Kathir présente la question et les arguments des deux côtés.\n\nCelui qui retombe peut se repentir encore, sans désespérer. Le Prophète ﷺ a dit qu'Allah Se réjouit du repentir de Son serviteur, plus qu'un homme qui retrouve son chameau perdu dans le désert.",
+     "source": "Tafsir Ibn Kathir (66:8) ; Tafsir al-Baghawi (66:8) ; Sahih al-Bukhari (6309), d'après Anas ibn Mâlik"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Parfais notre lumière »",
+     "texte": "Mujâhid, Al-Hasan et d'autres expliquent quand les croyants diront cela : en voyant s'éteindre la lumière des hypocrites. Ils demanderont alors à Allah de garder la leur.\n\nCette lumière est expliquée à la sourate 57 (57:12).",
+     "source": "Tafsir Ibn Kathir (66:8) ; Coran (57:12)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-qadir"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quelle lutte, et par qui ?",
+     "texte": "Le verset s'adresse au Prophète ﷺ, qui dirigeait Médine et avait des ennemis armés. Al-Qurtubi cite le combat, mais aussi les bons conseils, l'appel à Allah et, pour les hypocrites, les arguments. Le mot « jihâd » veut dire l'effort, la lutte.\n\nCe verset ne permet donc à personne de s'en prendre à son voisin, ni d'accuser quelqu'un d'hypocrisie. La même phrase est expliquée à la sourate 9 (9:73).",
+     "source": "Tafsir al-Qurtubi (66:9) ; Coran (9:73)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quelle trahison parle-t-on ?",
+     "texte": "Ce n'est pas une infidélité de couple. Ibn 'Abbas explique que leur trahison concernait la religion. La femme de Nûh (Noé) disait que son mari était fou. Celle de Lût (Loth) prévenait son peuple quand il recevait des invités.\n\nIbn Kathir ajoute qu'Allah a préservé les épouses des prophètes de l'adultère, par respect pour eux.",
+     "source": "Tafsir Ibn Kathir (66:10) ; Tafsir al-Baghawi (66:10)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Vivre près d'un prophète ne suffit pas",
+     "texte": "Ces deux femmes partageaient les repas et la maison d'un prophète. Ibn Kathir explique que cela ne leur servit à rien, car elles n'avaient pas cru.\n\nAl-Baghawi en tire une leçon : on ne peut pas compter sur la piété d'un autre pour être sauvé.",
+     "source": "Tafsir Ibn Kathir (66:10) ; Tafsir al-Baghawi (66:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une croyante chez Pharaon",
+     "texte": "Qatâda remarque que Pharaon était l'homme le plus rebelle de la terre. Son refus de croire ne fit pourtant aucun tort à la foi de sa femme. Allah est juste : Il ne reproche à personne la faute d'un autre.\n\nAllah la donne en exemple à tous les croyants, hommes et femmes. Âsiya est présentée à la sourate 28 (28:9).",
+     "source": "Tafsir Ibn Kathir (66:11) ; Coran (28:9)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le voisin avant la maison",
+     "texte": "Dans le texte arabe, elle dit « auprès de Toi » avant de dire « une maison ». Des savants l'ont remarqué : elle a choisi le Voisin avant la demeure.\n\nElle vivait dans un palais, et elle demanda une maison près d'Allah.",
+     "source": "Tafsir Ibn Kathir (66:11)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Délivre-moi »",
+     "texte": "Elle demande à Allah de la sauver de Pharaon et de ce qu'il fait. Le Coran ne lui reproche pas de vouloir partir. Il en fait un modèle.\n\nUne personne qui vit avec quelqu'un de violent peut donc prier, et aussi chercher de l'aide et se mettre à l'abri. Ce n'est pas un manque de foi ni de patience.",
+     "source": "Coran (66:11)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Des ailes pour faire de l'ombre",
+     "texte": "Il est rapporté de Salmân que Pharaon fit souffrir sa femme en plein soleil. Quand il s'éloignait, des anges lui faisaient de l'ombre avec leurs ailes, et elle voyait sa maison au Paradis.\n\nCe récit est une parole de Salmân. Il ne dit pas de qui il le tient.",
+     "source": "Tafsir Ibn Kathir (66:11) ; Tafsir al-Baghawi (66:11)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le souffle de l'ange",
+     "texte": "Ibn Kathir explique qu'Allah envoya l'ange Jibrîl à Maryam (Marie). Il souffla dans l'ouverture de son vêtement, et elle porta 'Îsâ (Jésus). Pour Al-Qurtubi, « Notre Esprit » désigne ici l'esprit de 'Îsâ.\n\nCet esprit est créé : il n'est pas une partie d'Allah. Ce point est expliqué à la sourate 4 (4:171), et l'ange envoyé à Maryam à la sourate 19 (19:17).",
+     "source": "Tafsir Ibn Kathir (66:12) ; Tafsir al-Qurtubi (66:12) ; Coran (4:171 ; 19:17)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux femmes au plus haut rang",
+     "texte": "Le Prophète ﷺ a dit que beaucoup d'hommes ont atteint la perfection et, parmi les femmes, Âsiya et Maryam. Il ajouta que 'Aïcha dépasse les autres femmes comme le « tharîd », un plat de pain et de viande, dépasse les autres plats.\n\nCette sourate commence donc par un reproche à 'Aïcha et finit par deux modèles. Et 'Aïcha reste honorée.",
+     "source": "Sahih al-Bukhari (3411), d'après Abû Mûsâ al-Ash'arî"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
