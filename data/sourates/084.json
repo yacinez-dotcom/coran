@@ -1,0 +1,218 @@
+{
+ "numero": 84,
+ "nom": "Al-Inshiqâq",
+ "sens": "La Déchirure",
+ "ordre": 83,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-Inshiqâq est la quatre-vingt-troisième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Infitâr. Elle compte 25 versets. Ibn Kathir et Al-Marâghî la classent comme mecquoise.\n\nSon nom vient du verset 1, où le ciel se déchire. Ibn Kathir explique que cet événement arrivera au Jour de la résurrection.\n\nDans le Mushaf, elle vient après la sourate Al-Mutaffifîn (83). Al-Marâghî explique leur lien : la sourate 83 dit où se trouvent les registres des actes, et la sourate 84 parle du moment où ils seront présentés.\n\nAbû Râfi' raconte qu'il a prié la prière de la nuit derrière Abû Hurayra. Abû Hurayra a récité cette sourate et s'est prosterné. Il a expliqué qu'il s'était prosterné ainsi derrière le Prophète ﷺ, et qu'il continuerait à le faire jusqu'à le retrouver. Ce hadith est rapporté par Al-Bukhari et Muslim.\n\nLa sourate montre d'abord le ciel et la terre qui obéissent à leur Seigneur (1 à 5). Chacun rencontre ensuite son Seigneur et reçoit son registre (6 à 15).\n\nAllah jure par le crépuscule, la nuit et la lune (16 à 19). La fin parle de ceux qui refusent de croire et de ceux qui croient (20 à 25).",
+  "sources": "Tafsir Ibn Kathir (84:1) ; Tafsir al-Marâghî (introduction de la sourate 84) ; Sahih al-Bukhari (766) et Sahih Muslim (578), d'après Abû Hurayra ; Coran (84:1-25)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Le ciel et la terre obéissent"
+  },
+  {
+   "debut": 6,
+   "fin": 15,
+   "titre": "Chacun rencontre son Seigneur"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "Par le crépuscule, la nuit et la lune"
+  },
+  {
+   "debut": 20,
+   "fin": 25,
+   "titre": "Refuser ou croire"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un ciel qui écoute",
+     "texte": "Le verbe « adhinat » veut dire « écouter ». Ibn Kathir explique que le ciel écoute son Seigneur et Lui obéit en se déchirant. Il est juste qu'il obéisse, car rien ne peut s'opposer à Allah.\n\nLa même phrase revient au verset 5, à propos de la terre.\n\nÀ la sourate 41, le ciel et la terre répondent aussi à l'ordre d'Allah (41:11).",
+     "source": "Tafsir Ibn Kathir (84:2) ; Coran (41:11 ; 84:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une terre élargie",
+     "texte": "Le verbe « muddat » veut dire « être étendue ». Ibn Kathir explique que la terre sera aplanie et élargie ce Jour-là. La note de la traduction ajoute que les montagnes auront disparu.\n\nLa sourate 79 emploie un autre verbe. Elle parle de la terre au moment de la création, et non de la fin du monde (79:30).",
+     "source": "Tafsir Ibn Kathir (84:3) ; note de la traduction (84:3) ; Coran (79:30)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que va-t-on rencontrer ?",
+     "texte": "Le mot « kâdih » désigne celui qui fait des efforts et qui agit. La fin du verset a deux explications : l'homme rencontrera ses propres œuvres, ou il rencontrera son Seigneur.\n\nIbn Kathir explique que les deux sens vont ensemble, car Allah donnera à chacun selon ses œuvres. Qatâda en tire un conseil : que chacun mette ses efforts, s'il le peut, dans l'obéissance à Allah.\n\nLa sourate 90 parle aussi d'une vie faite d'efforts (90:4).",
+     "source": "Tafsir Ibn Kathir (84:6) ; Coran (90:4)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La question de 'Aïcha",
+     "texte": "Le Prophète ﷺ a dit que celui dont les comptes seront examinés en détail sera puni. 'Aïcha pensa à ce verset, qui parle d'un jugement facile, et elle l'interrogea.\n\nLe Prophète ﷺ répondit que le verset ne parle pas de cet examen. Il parle du moment où les œuvres sont seulement présentées.\n\nDans un autre hadith, le Prophète ﷺ explique que la personne regarde son livre et reçoit le pardon.\n\nUn hadith sur les fautes pardonnées en secret est présenté à la sourate 69 (69:19). Les registres sont présentés à la sourate 81 (81:10).",
+     "source": "Sahih al-Bukhari (4939) et Sahih Muslim (2876), d'après 'Aïcha ; Musnad Ahmad, cité par Ibn Kathir (84:8) ; Coran (69:19 ; 81:10)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Retrouver les siens",
+     "texte": "Qatâda et Ad-Dahhâk expliquent que cette personne ira retrouver sa famille au Paradis. Ibn Kathir précise le sens de sa joie : elle est heureuse de ce qu'Allah lui a donné.",
+     "source": "Tafsir Ibn Kathir (84:9)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le verbe « yahûr », revenir",
+     "texte": "Le verbe « yahûr » veut dire « revenir ». Ibn 'Abbas et Qatâda l'expliquent ainsi : cet homme pensait qu'il ne reviendrait pas à Allah et qu'il ne serait pas ressuscité. Le verset 15 lui répond que son Seigneur le voyait.\n\nLe refus de croire à la résurrection est présenté à la sourate 50 (50:3).",
+     "source": "Tafsir Ibn Kathir (84:14) ; Coran (50:3 ; 84:15)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [],
+   "noms": [
+    "ar-rabb",
+    "al-basir"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une lumière qui règle la prière",
+     "texte": "Le mot « shafaq » désigne la rougeur qui reste à l'horizon après le coucher du soleil. C'est l'avis de 'Ali, d'Ibn 'Abbas, d'Ibn 'Umar et de Mâlik, et Ibn Kathir le retient.\n\nLe Prophète ﷺ emploie ce mot pour la prière du coucher du soleil (maghrib) : le temps de cette prière dure tant que le « shafaq » n'a pas disparu.\n\nLa sourate 92 explique pourquoi Allah jure par Ses créatures (92:1).",
+     "source": "Tafsir Ibn Kathir (84:16) ; Sahih Muslim (612), d'après 'Abd Allah ibn 'Amr ; Coran (92:1)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que la nuit rassemble",
+     "texte": "Le verbe « wasaqa » veut dire « rassembler ». Ibn 'Abbas, Mujâhid, Al-Hasan al-Basrî et Qatâda l'expliquent ainsi.\n\nPour Qatâda, il s'agit des étoiles et des animaux que la nuit réunit. 'Ikrima pense à l'obscurité : quand la nuit arrive, chacun rentre dans son abri.",
+     "source": "Tafsir Ibn Kathir (84:17)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "D'un état à un autre",
+     "texte": "L'expression « tabaqan 'an tabaq » a reçu beaucoup d'explications. Ibn 'Abbas la comprend ainsi : « un état après un autre ». Beaucoup de savants, comme 'Ikrima, Mujâhid et Al-Hasan al-Basrî, disent la même chose.\n\n'Ikrima donne l'exemple de la vie : l'enfant grandit, puis le jeune devient vieux. Al-Hasan al-Basrî parle des changements que chacun traverse : la difficulté et la facilité, la maladie et la santé.\n\nD'autres savants pensent que le verset s'adresse au Prophète ﷺ. At-Tabari retient cet avis, et précise que tous les hommes sont aussi concernés.",
+     "source": "Sahih al-Bukhari (4940), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (84:19)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se prosterne-t-on à ce verset ?",
+     "texte": "Le Mushaf porte un signe de prosternation à ce verset. Abû Hurayra dit qu'il s'est prosterné avec le Prophète ﷺ dans cette sourate et dans la sourate 96.\n\nLes écoles de droit n'ont pas toutes le même avis. L'imam Ash-Shâfi'î compte une prosternation ici. L'imam Mâlik, dans son livre Al-Muwatta', n'en compte pas dans les dernières sourates du Coran.\n\nLes avis des écoles sont expliqués à la sourate 53 (53:62). La façon de faire cette prosternation est expliquée à la sourate 96 (96:19).",
+     "source": "Mushaf (signe de prosternation au verset 84:21) ; Sahih Muslim (578), d'après Abû Hurayra ; Al-Muwatta' de l'imam Mâlik ; Coran (53:62 ; 96:19)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense sans fin",
+     "texte": "L'expression « ghayr mamnûn » a plusieurs explications. Pour Ibn 'Abbas, cette récompense ne diminue pas. Pour Mujâhid et Ad-Dahhâk, elle est donnée sans compter. Ibn Kathir réunit ces sens : elle ne s'arrête jamais. Il cite un verset de la sourate 11 qui parle d'un don sans fin (11:108).\n\nUn autre avis sur cette expression est présenté à la sourate 41 (41:8). La sourate 95 l'explique à propos du croyant âgé ou malade (95:6).",
+     "source": "Tafsir Ibn Kathir (84:25) ; Coran (11:108 ; 41:8 ; 95:6)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
