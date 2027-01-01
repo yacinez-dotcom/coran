@@ -1,0 +1,598 @@
+{
+ "numero": 29,
+ "nom": "Al-'Ankabût",
+ "sens": "L'Araignée",
+ "ordre": 85,
+ "type": "MEC",
+ "intro": {
+  "texte": "La sourate Al-'Ankabût est la quatre-vingt-cinquième dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ar-Rûm. Elle compte 69 versets.\n\nLes savants ne sont pas tous d'accord sur son classement. Pour Al-Hasan al-Basrî, 'Ikrima et 'Atâ', elle est entièrement mecquoise. Al-Marâghî la classe aussi comme mecquoise, mais il met à part les versets 1 à 11.\n\nSon nom veut dire « L'araignée ». Le verset 41 compare les fausses divinités à la toile d'une araignée : une maison très fragile. La sourate commence par trois lettres : « Alif, Lâm, Mîm ». Elles sont présentées à la sourate 31 (31:1).\n\nLe début parle des épreuves que vivent les croyants. Le Prophète ﷺ a dit que les prophètes sont les plus éprouvés, puis les gens de bien, chacun selon la force de sa foi. Ce hadith est rapporté par At-Tirmidhi, qui le juge authentique.\n\nDans le Mushaf, elle vient après la sourate Al-Qasas (28). Al-Marâghî explique un de leurs liens : la sourate 28 raconte ce que Pharaon a fait subir aux Enfants d'Israël, et la sourate 29 parle des croyants que les polythéistes faisaient souffrir. Elle les console et les encourage à la patience.\n\nLa sourate parle d'abord de la foi et des épreuves (1 à 13). Elle raconte ensuite l'histoire de Nûh (Noé), d'Ibrâhîm (Abraham), de Lût (Loth) et d'autres peuples (14 à 40). Puis vient l'image de l'araignée (41 à 44).\n\nLa suite parle de la prière, du Coran et de la façon de parler avec les gens du Livre (45 à 55). Elle rappelle que la terre d'Allah est vaste, et que c'est Lui qui nourrit toutes les créatures (56 à 60). La fin pose des questions aux polythéistes et parle de ceux qui font des efforts pour Allah (61 à 69).",
+  "sources": "Tafsir al-Marâghî (introduction de la sourate 29) ; Tafsir al-Qurtubi (29:1) ; Tafsir Ibn Kathir (29:2) ; Jami' at-Tirmidhi (2398), d'après Sa'd ibn Abî Waqqâs ; Coran (29:1-69 ; 31:1)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 7,
+   "titre": "La foi et les épreuves"
+  },
+  {
+   "debut": 8,
+   "fin": 13,
+   "titre": "Les parents, la pression des autres et la responsabilité"
+  },
+  {
+   "debut": 14,
+   "fin": 15,
+   "titre": "Nûh et l'Arche"
+  },
+  {
+   "debut": 16,
+   "fin": 23,
+   "titre": "L'appel d'Ibrâhîm à son peuple"
+  },
+  {
+   "debut": 24,
+   "fin": 27,
+   "titre": "Ibrâhîm sauvé du feu"
+  },
+  {
+   "debut": 28,
+   "fin": 35,
+   "titre": "Lût et son peuple"
+  },
+  {
+   "debut": 36,
+   "fin": 40,
+   "titre": "D'autres peuples et leur fin"
+  },
+  {
+   "debut": 41,
+   "fin": 44,
+   "titre": "La maison de l'araignée"
+  },
+  {
+   "debut": 45,
+   "fin": 49,
+   "titre": "La prière, le Livre et le dialogue"
+  },
+  {
+   "debut": 50,
+   "fin": 55,
+   "titre": "Ceux qui demandent des miracles"
+  },
+  {
+   "debut": 56,
+   "fin": 60,
+   "titre": "La terre d'Allah est vaste"
+  },
+  {
+   "debut": 61,
+   "fin": 66,
+   "titre": "Des questions aux polythéistes"
+  },
+  {
+   "debut": 67,
+   "fin": 69,
+   "titre": "Un lieu sûr et une promesse"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 1,
+   "fin": 11,
+   "contexte": "Il est rapporté que ces versets furent révélés à Médine : c'est l'avis d'Al-Marâghî, et un avis proche est attribué à Ibn 'Abbas et à Qatâda pour les dix premiers versets. Pour Al-Hasan al-Basrî, 'Ikrima et 'Atâ', toute la sourate est mecquoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Marâghî (introduction de la sourate 29) ; Tafsir al-Qurtubi (29:1)"
+  }
+ ],
+ "versets": {
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah ne le savait-Il pas déjà ?",
+     "texte": "Le texte arabe dit qu'Allah « saura » qui est sincère. Le Résumé de l'Exégèse explique qu'Allah le sait déjà. L'épreuve fait apparaître cette sincérité aux yeux des gens. Elle n'apprend donc rien à Allah.\n\nLe hadith sur les prophètes, les plus éprouvés de tous, est présenté dans l'introduction de cette sourate.\n\nUne épreuve peut aussi être un bonheur : la sourate 21 l'explique (21:35).",
+     "source": "Résumé de l'Exégèse (29:3) ; Coran (21:35)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Faire des efforts pour soi-même",
+     "texte": "Le verbe « jâhada » veut dire faire de grands efforts. Le Résumé de l'Exégèse cite d'abord l'effort sur soi-même : obéir à Allah et éviter ce qu'Il interdit.\n\nCelui qui fait cet effort en profite lui-même, car Allah n'a besoin de personne.\n\nLe même verbe revient au dernier verset de la sourate (29:69).",
+     "source": "Résumé de l'Exégèse (29:6) ; Coran (29:69)"
+    }
+   ],
+   "noms": [
+    "al-ghani"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le compagnon Sa'd et sa mère",
+     "texte": "Sa'd ibn Abî Waqqâs raconte que ce verset fut révélé à son sujet. Sa mère refusait son islam : elle jura de ne plus manger ni boire tant qu'il ne quitterait pas sa religion.\n\nLe verset garde les deux choses : rester bon envers ses parents, et ne pas leur obéir s'ils demandent d'adorer un autre qu'Allah.\n\nLa suite de ce récit est à la sourate 31 (31:15).",
+     "source": "Jami' at-Tirmidhi, d'après Sa'd ibn Abî Waqqâs, cité par Ibn Kathir (29:8) ; Coran (31:15)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand la pression devient trop forte",
+     "texte": "Le mot « fitna » désigne ici les souffrances que des gens font subir à un croyant à cause de sa foi. Ibn 'Abbas explique que certains quittaient alors leur religion.\n\nLe verset parle de gens qui disaient croire sans que leur foi soit bien installée. Celui qui était forcé par la torture, et dont le cœur restait croyant, n'est pas concerné : la sourate 16 parle de son cas (16:106).",
+     "source": "Tafsir Ibn Kathir (29:10) ; Coran (16:106)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-alim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le poids de ceux que l'on entraîne",
+     "texte": "Le verset 12 dit que personne ne portera les péchés d'un autre. Le verset 13 ajoute que ceux qui égarent les gens porteront un poids de plus.\n\nLe Prophète ﷺ a expliqué ce point : celui qui appelle au bien reçoit une récompense égale à celle de ceux qui le suivent, et celui qui appelle au mal porte une faute égale à la leur. La part des autres ne diminue pas.\n\nCette question est aussi expliquée à la sourate 53 (53:38).",
+     "source": "Tafsir Ibn Kathir (29:13) ; Sahih Muslim (2674), d'après Abû Hurayra ; Coran (29:12 ; 53:38)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un chiffre pour consoler",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ. Nûh (Noé) appela son peuple pendant neuf cent cinquante ans, et peu de gens crurent.\n\nLe verset ne dit pas quel âge Nûh avait au début, ni combien de temps il vécut après le Déluge. Les anciens savants donnent des chiffres différents. Ibn Kathir s'en tient au sens clair du verset : neuf cent cinquante ans d'appel.\n\nL'invocation de Nûh après cette longue patience est expliquée à la sourate 71 (71:26).",
+     "source": "Tafsir Ibn Kathir (29:14) ; Coran (71:26)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'Arche ou tous les bateaux ?",
+     "texte": "Le verset dit que l'Arche est un signe. Ibn Kathir rapporte deux explications.\n\nPour Qatâda, l'Arche elle-même est restée visible jusqu'aux débuts de l'islam, sur le mont Al-Jûdî. Selon l'autre explication, ce sont les bateaux en général qui rappellent ce sauvetage.\n\nLa question est aussi expliquée à la sourate 54 (54:15), et le mont Al-Jûdî à la sourate 11 (11:44).",
+     "source": "Tafsir Ibn Kathir (29:15) ; Coran (11:44 ; 54:15)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Fabriquer un mensonge",
+     "texte": "Ibrâhîm (Abraham) dit à son peuple : « takhluqûna ifkan ». Le mot « ifk » veut dire un mensonge.\n\nCette phrase a deux explications. Selon la première, ces gens inventaient des noms et appelaient leurs statues des divinités. Selon la seconde, ils les taillaient de leurs propres mains. Ce second avis est rapporté de 'Ikrima, d'Al-Hasan al-Basrî et de Qatâda, et At-Tabari le retient.\n\nIbrâhîm donne ensuite un argument simple : ces statues ne peuvent nourrir personne.",
+     "source": "Tafsir Ibn Kathir (29:17)"
+    }
+   ],
+   "noms": [
+    "ar-razzaq"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Commencer, puis recommencer",
+     "texte": "Les versets 19 et 20 répondent à ceux qui refusent la résurrection : Celui qui a créé une première fois peut recommencer.\n\nL'expression « plus facile », employée à ce sujet, est expliquée à la sourate 30 (30:27). L'exemple de la naissance de chacun est présenté à la sourate 19 (19:67).",
+     "source": "Résumé de l'Exégèse (29:19-20) ; Coran (19:67 ; 30:27)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "20": {
+   "interet": [],
+   "noms": [
+    "al-khaliq",
+    "al-qadir"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des idoles pour rester ensemble",
+     "texte": "Ibrâhîm (Abraham) explique pourquoi son peuple gardait ses idoles : elles servaient à maintenir des liens entre les gens.\n\nLe Résumé de l'Exégèse précise que ces liens se rompront au Jour de la résurrection. Ils ne reposaient donc pas sur la vérité.\n\nLa parole d'Ibrâhîm au moment où il fut jeté dans le feu est présentée à la sourate 21 (21:69).",
+     "source": "Résumé de l'Exégèse (29:25) ; Coran (21:69)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui dit « je quitte cette terre » ?",
+     "texte": "Deux avis existent. Dans la phrase arabe, Lût (Loth) est le nom le plus proche du verbe : il peut donc être celui qui parle. Pour Ibn 'Abbas et Ad-Dahhâk, c'est Ibrâhîm. La note de la traduction dit que c'est l'avis de la majorité.\n\nQatâda raconte qu'ils partirent ensemble d'Irak vers le Shâm, la région de la Syrie et de la Palestine.\n\nLe lien de famille entre Lût et Ibrâhîm est expliqué à la sourate 7 (7:80).",
+     "source": "Tafsir Ibn Kathir (29:26) ; note de la traduction (29:26) ; Coran (7:80)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une récompense dès cette vie",
+     "texte": "Le verset dit qu'Ibrâhîm fut récompensé dans ce monde. Ibn Kathir cite de bonnes ressources, une belle maison, une épouse vertueuse et une bonne réputation.\n\nIl explique aussi que tous les prophètes venus après Ibrâhîm sont de sa descendance. Ceux des Enfants d'Israël descendent de son fils Ishâq (Isaac). Le Prophète ﷺ descend de son fils Ismâ'îl (Ismaël).",
+     "source": "Tafsir Ibn Kathir (29:27)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Des voyageurs attaqués et moqués",
+     "texte": "Il est rapporté qu'Umm Hâni', une cousine du Prophète ﷺ, l'interrogea sur le mal que ces gens faisaient dans leurs réunions. Il répondit qu'ils lançaient des projectiles sur les passants et se moquaient d'eux. At-Tirmidhi rapporte ce récit, connu par une seule chaîne.\n\nIbn Kathir explique aussi l'expression « couper la route » : ils arrêtaient les voyageurs, les tuaient et prenaient leurs biens.",
+     "source": "Jami' at-Tirmidhi (3190), d'après Umm Hâni' ; Tafsir Ibn Kathir (29:29)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ibrâhîm s'inquiète pour Lût",
+     "texte": "Ibrâhîm (Abraham) pense aussitôt à Lût (Loth), qui vit dans cette cité. Les anges le rassurent : Lût et les siens seront sauvés.\n\nIbn Kathir explique pourquoi la femme de Lût ne le sera pas : elle soutenait son peuple dans son refus de croire et dans ses mauvaises actions.\n\nL'inquiétude de Lût à l'arrivée de ses hôtes est présentée à la sourate 54 (54:37). La discussion d'Ibrâhîm avec les anges est à la sourate 11 (11:74).",
+     "source": "Tafsir Ibn Kathir (29:32) ; Coran (11:74 ; 54:37)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des ruines que les Mecquois connaissaient",
+     "texte": "Le verset s'adresse aux Mecquois. Le Résumé de l'Exégèse explique qu'ils connaissaient les lieux où avaient vécu ces deux peuples : les 'Âd dans la région du Hadramaout, au sud de l'Arabie, et les Thamûd à Hégra, au nord. Ils pouvaient donc voir eux-mêmes ce qu'il en restait.\n\nLe peuple de Madyan, cité au verset 36, est présenté à la sourate 7 (7:85).",
+     "source": "Résumé de l'Exégèse (29:38) ; Coran (7:85 ; 29:36)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quatre fins, quatre peuples",
+     "texte": "Le verset cite quatre fins différentes, sans donner de noms. Ibn Kathir les relie à ceux qui viennent d'être cités : le vent pour les 'Âd, le cri pour les Thamûd, la terre pour Qârûn (Coré), et l'eau pour Pharaon et Hâmân. La note de la traduction relie aussi l'eau au peuple de Nûh (Noé).\n\nLa fin du verset rappelle qu'Allah n'a été injuste envers aucun d'eux.\n\nQârûn est présenté à la sourate 28 (28:76).",
+     "source": "Tafsir Ibn Kathir (29:40) ; note de la traduction (29:40) ; Coran (28:76)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une maison qui ne protège pas",
+     "texte": "Ibn Kathir explique cette image. Les polythéistes attendaient de leurs idoles de l'aide, de la nourriture et un secours dans les difficultés. Ils ressemblent à l'araignée, dont la toile ne la protège de rien.\n\nIbn Kathir compare avec le croyant, qui tient une poignée solide qui ne casse pas.\n\nUne autre image sur les idoles, la peau d'un noyau de datte, est expliquée à la sourate 35 (35:13).",
+     "source": "Tafsir Ibn Kathir (29:41) ; Coran (35:13)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim",
+    "al-alim"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Triste de ne pas comprendre",
+     "texte": "'Amr ibn Murra, un savant ancien, disait qu'il était triste quand il lisait dans le Coran une image qu'il ne comprenait pas, à cause de ce verset.\n\nIbn Kathir explique que ces images sont données à tous, mais que les savants les comprennent mieux, car ils y réfléchissent. Le verset invite donc à prendre le temps de chercher le sens.",
+     "source": "Tafsir Ibn Kathir (29:43)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Prier et faire encore des erreurs",
+     "texte": "On dit au Prophète ﷺ qu'un homme priait la nuit, mais volait au matin. Il répondit que sa prière finirait par l'en empêcher. Ce hadith est rapporté par l'imam Ahmad, et Al-Haythamî juge ses rapporteurs fiables. La prière aide donc peu à peu : celui qui fait encore des erreurs n'a pas à l'abandonner.\n\nLa fin du verset dit que le rappel d'Allah (« dhikr ») est « plus grand ». Ibn 'Abbas l'explique ainsi : quand une personne se souvient d'Allah, Allah se souvient d'elle, et cela est plus grand encore. At-Tabari retient cet avis.\n\nLe calme du cœur dans la prière est expliqué à la sourate 23 (23:2).",
+     "source": "Musnad Ahmad, d'après Abû Hurayra, cité par Ibn Kathir (29:45) ; Tafsir Ibn Kathir (29:45) ; Coran (23:2)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni croire ni démentir",
+     "texte": "Les gens du Livre sont les juifs et les chrétiens. Certains d'entre eux lisaient la Torah en hébreu et l'expliquaient en arabe aux musulmans. Le Prophète ﷺ donna ce conseil : ne pas dire que c'est vrai, ne pas dire que c'est faux, mais dire que l'on croit en ce qu'Allah a révélé.\n\nIbn Kathir explique que l'on évite ainsi de se tromper sur ce que l'on ne peut pas vérifier. At-Tabari retient que ce verset reste valable pour celui qui veut dialoguer.\n\nLa sourate 16 présente trois façons de parler aux gens (16:125).",
+     "source": "Sahih al-Bukhari (4485), d'après Abû Hurayra ; Tafsir Ibn Kathir (29:46) ; Coran (16:125)"
+    }
+   ],
+   "noms": [
+    "al-ilah",
+    "al-wahid"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ ne lisait pas et n'écrivait pas",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ n'a jamais écrit une seule ligne de sa main. Des compagnons écrivaient pour lui le Coran et ses lettres.\n\nLe verset donne la raison : s'il avait su lire, ses adversaires auraient dit qu'il copiait des livres anciens.\n\nCette accusation existait pourtant à La Mecque : elle est expliquée à la sourate 25 (25:5).",
+     "source": "Tafsir Ibn Kathir (29:48) ; Coran (25:5)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un livre gardé dans les cœurs",
+     "texte": "L'expression arabe parle des « poitrines » de ceux qui ont reçu la science. Dans un avis d'Ibn 'Abbas, il s'agit du Coran appris par cœur, et Ibn Kathir préfère ce sens. Il cite un hadith où Allah dit que l'eau ne peut pas effacer ce Livre.\n\nPour Qatâda, il s'agit du Prophète ﷺ : les savants des gens du Livre savaient qu'il ne lisait pas et n'écrivait pas.",
+     "source": "Tafsir Ibn Kathir (29:49) ; Sahih Muslim (2865), d'après 'Iyâd ibn Himâr"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un signe qui reste",
+     "texte": "Des Mecquois demandaient au Prophète ﷺ des miracles visibles. Le verset répond que le Coran leur suffit.\n\nLe Prophète ﷺ a dit que chaque prophète a reçu des signes pour que les gens croient, et que le sien est une révélation. Il espérait avoir le plus grand nombre de fidèles au Jour de la résurrection.\n\nUn exemple de ces demandes, une colline changée en or, est raconté à la sourate 17 (17:59).",
+     "source": "Tafsir Ibn Kathir (29:51) ; Sahih al-Bukhari (4981) et Sahih Muslim (152), d'après Abû Hurayra ; Coran (17:59)"
+    }
+   ],
+   "noms": []
+  },
+  "52": {
+   "interet": [],
+   "noms": [
+    "ash-shahid",
+    "al-alim"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi rien n'arrivait",
+     "texte": "Des Mecquois demandaient, par défi, que le châtiment vienne tout de suite.\n\nLe Résumé de l'Exégèse explique la réponse : Allah a fixé un moment, qui ne sera ni avancé ni retardé. Ce délai n'est donc pas un oubli.\n\nUne demande semblable est présentée à la sourate 38 (38:16), et une autre à la sourate 70 (70:1).",
+     "source": "Résumé de l'Exégèse (29:53) ; Coran (38:16 ; 70:1)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Partir pour pouvoir adorer Allah",
+     "texte": "Ibn Kathir relie ce verset à la situation des musulmans persécutés à La Mecque. Certains partirent en Abyssinie, l'actuelle Éthiopie. Le Négus, son roi, les accueillit et les protégea. Plus tard, le Prophète ﷺ et ses autres compagnons émigrèrent à Médine.\n\nLe verset 57 rappelle que toute personne mourra un jour : la peur de la mort ne devait donc pas les arrêter.\n\nCeux qui partirent en Abyssinie sont présentés à la sourate 16 (16:41).",
+     "source": "Tafsir Ibn Kathir (29:56) ; Résumé de l'Exégèse (29:57) ; Coran (16:41)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils ne font pas de réserves",
+     "texte": "Ibn Kathir explique que ces animaux ne peuvent ni rassembler ni garder leur nourriture pour le lendemain. Allah leur facilite pourtant ce dont ils ont besoin, de la fourmi aux oiseaux et aux poissons.\n\nLe Résumé de l'Exégèse relie ce verset à l'émigration : la peur de manquer ne devait pas empêcher les croyants de partir.\n\nTravailler en faisant confiance à Allah est expliqué à la sourate 67 (67:15).",
+     "source": "Tafsir Ibn Kathir (29:60) ; Résumé de l'Exégèse (29:60) ; Coran (67:15)"
+    }
+   ],
+   "noms": [
+    "ar-razzaq",
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils connaissaient la réponse",
+     "texte": "Les versets 61 et 63 posent deux questions : qui a créé les cieux et la terre, et qui fait descendre la pluie ? Ces polythéistes répondaient : Allah. Pourtant, ils adoraient aussi des idoles. En mer, face au danger, ils n'appelaient qu'Allah (29:65).\n\nCette contradiction est expliquée à la sourate 27 (27:60). L'attitude d'hommes sauvés d'une tempête est présentée à la sourate 31 (31:32).",
+     "source": "Coran (27:60 ; 29:61-65 ; 31:32)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "62": {
+   "interet": [],
+   "noms": [
+    "ar-razzaq",
+    "al-basit",
+    "al-qabid",
+    "al-alim"
+   ]
+  },
+  "63": {
+   "interet": [],
+   "noms": [
+    "al-ihya-wal-imata"
+   ]
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mot « hayawân », la vraie vie",
+     "texte": "Le mot « hayawân » désigne souvent un animal. Ici, il veut dire la vie. Ibn Kathir explique qu'il s'agit de la vie véritable, celle qui dure et ne finit pas.\n\nLe verset compare deux choses : ce qui passe vite et ce qui reste. Il ne dit pas que la vie présente n'a pas de valeur : la sourate 67 explique que c'est le moment où l'on agit (67:2).",
+     "source": "Tafsir Ibn Kathir (29:64) ; Coran (67:2)"
+    }
+   ],
+   "noms": []
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "En sécurité au milieu des attaques",
+     "texte": "Le verset rappelle un bienfait aux Mecquois : leur ville était un lieu sacré, où ils vivaient en paix. Autour d'eux, des tribus s'attaquaient et se pillaient.\n\nCette sécurité est expliquée à la sourate 106 (106:4). La raison pour laquelle La Mecque est appelée « sûre » est présentée à la sourate 95 (95:3).",
+     "source": "Résumé de l'Exégèse (29:67) ; Coran (95:3 ; 106:4)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Agir avec ce que l'on sait",
+     "texte": "Le verbe « jâhada » revient ici, comme au verset 6. Le Résumé de l'Exégèse parle de l'effort que l'on fait sur soi-même pour plaire à Allah.\n\n'Abbâs al-Hamdânî, un ancien savant, explique la promesse du verset : celui qui met en pratique ce qu'il sait, Allah le guide vers ce qu'il ne sait pas encore. La sourate commence par les épreuves et finit par cette promesse.\n\nLe verset se termine par les mots « avec les bienfaisants ». Le sens du mot « avec » est expliqué à la sourate 16 (16:128).",
+     "source": "Tafsir Ibn Kathir (29:69) ; Résumé de l'Exégèse (29:69) ; Coran (16:128)"
+    }
+   ],
+   "noms": [
+    "al-hidayah",
+    "al-maiyya"
+   ]
+  },
+  "30": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "50": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "59": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
