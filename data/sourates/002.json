@@ -1518,8 +1518,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Les trois questions de 'Abd Allâh ibn Salâm",
-     "texte": "'Abd Allâh ibn Salâm était un savant juif de Médine. Quand le Prophète ﷺ arriva dans la ville, il vint lui poser trois questions auxquelles, disait-il, seul un prophète pouvait répondre.\n\nLe Prophète ﷺ lui dit que Jibrîl (Gabriel) venait de lui donner les réponses. 'Abd Allâh remarqua que des Juifs voyaient cet ange comme un ennemi. Le Prophète ﷺ récita alors ce verset, puis il répondit aux trois questions. 'Abd Allâh ibn Salâm devint musulman.",
-     "source": "Sahih al-Bukhari (4480), d'après Anas"
+     "texte": "'Abd Allâh ibn Salâm était un savant juif de Médine. Quand le Prophète ﷺ arriva dans la ville, il vint lui poser trois questions. Seul un prophète, disait-il, pouvait y répondre.\n\nLe Prophète ﷺ lui dit que Jibrîl (Gabriel) venait de lui donner les réponses. 'Abd Allâh remarqua que des juifs voyaient cet ange comme un ennemi. Le Prophète ﷺ récita alors ce verset, puis il répondit aux questions. 'Abd Allâh devint musulman.",
+     "source": "Sahih al-Bukhari (4480), d'après Anas ibn Mâlik"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi en vouloir à un ange ?",
+     "texte": "Qatâda explique leur idée : pour eux, Jibrîl apportait les malheurs, et Mîkâ'îl (Michel) apportait la pluie et les bonnes récoltes.\n\nIbn Kathir répond avec le verset : Jibrîl ne décide rien lui-même. Il descend seulement sur l'ordre d'Allah. Refuser le messager, c'est donc refuser Celui qui l'envoie.",
+     "source": "Tafsir Ibn Kathir (2:97) ; Tafsir al-Baghawi (2:97)"
     }
    ],
    "noms": []
@@ -1532,9 +1540,24 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Peut-on aimer un ange et en détester un autre ?",
-     "texte": "Non. Ibn Kathir explique que Jibrîl ne descend que sur l'ordre d'Allah. Le rejeter revient donc à rejeter Celui qui l'envoie. De la même façon, rejeter un seul messager revient à les rejeter tous.\n\n'Ikrima explique les noms de Jibrîl et de Mîkâ'îl (Michel) : la première partie veut dire « serviteur », et « îl » désigne Allah.\n\nUne invocation du Prophète ﷺ qui cite ces deux anges est présentée à la sourate 39 (39:46).",
-     "source": "Tafsir Ibn Kathir (2:97-98) ; Coran (39:46)"
+     "titre": "Pourquoi nommer deux anges à part ?",
+     "texte": "Jibrîl et Mîkâ'îl font déjà partie des anges. Al-Baghawi explique que le verset les nomme ensuite pour les honorer. Ibn Kathir ajoute que l'on ne peut pas aimer l'un et détester l'autre : ils servent le même Seigneur.\n\n'Ikrima explique leurs noms : la fin, « îl », désigne Allah, et le début veut dire « serviteur ». Une invocation qui cite ces deux anges se trouve à la sourate 39 (39:46).",
+     "source": "Tafsir al-Baghawi (2:98) ; Tafsir Ibn Kathir (2:97-98) ; Coran (39:46)"
+    }
+   ],
+   "noms": []
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un livre bien décoré, mais pas suivi",
+     "texte": "L'arabe dit qu'ils ont jeté le Livre « derrière leur dos ». Ach-Cha'bî explique qu'ils le lisaient toujours, mais sans le mettre en pratique.\n\nSufyân ibn 'Uyayna donne une image : ils l'enveloppaient de soie et le décoraient d'or, sans faire ce qu'il disait. Cette leçon vaut aussi pour nous. Un beau Coran posé sur une étagère attend d'être lu et suivi.",
+     "source": "Tafsir al-Baghawi (2:101)"
     }
    ],
    "noms": []
@@ -1546,32 +1569,42 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Sulaymân n'a jamais été sorcier",
-     "texte": "Des gens prétendaient que Sulaymân (Salomon) régnait grâce à la magie. Ce verset le défend : il n'a jamais renié la foi, et ce sont les démons qui enseignaient la magie.\n\nSulaymân était un prophète. Son pouvoir était un don d'Allah, accordé après une invocation (38:35-36).",
-     "source": "Coran (2:102 ; 38:35-36) ; Tafsir Ibn Kathir (2:102)"
+     "texte": "Des gens disaient que Sulaymân (Salomon) régnait grâce à la magie. Le verset le défend : il n'a jamais renié la foi. Ce sont les démons qui enseignaient la magie.\n\nSulaymân était un prophète. Son pouvoir était un don d'Allah, qu'il avait demandé dans une invocation (38:35).",
+     "source": "Coran (2:102 ; 38:35) ; Tafsir Ibn Kathir (2:102) ; Tafsir al-Baghawi (2:102)"
     },
     {
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "FAIBLE",
      "titre": "Des livres cachés sous un trône ?",
-     "texte": "Il est rapporté que des démons écrivirent des livres de magie et les enterrèrent sous le trône de Sulaymân. Après sa mort, on les sortit de terre, et des gens crurent qu'il s'en servait.\n\nIbn Kathir cite ce récit d'après plusieurs anciens savants.",
-     "source": "Tafsir Ibn Kathir (2:102)"
+     "texte": "Il est rapporté que des écrits de magie furent enterrés sous le trône de Sulaymân. Après sa mort, des démons les montrèrent aux gens et dirent : voilà le secret de son pouvoir.\n\nCe récit existe en plusieurs versions. Dans certaines, les démons avaient enterré ces écrits. Dans d'autres, c'est Sulaymân lui-même, pour que personne ne s'en serve.",
+     "source": "Tafsir Ibn Kathir (2:102) ; Tafsir al-Baghawi (2:102)"
     },
     {
      "theme": "GHAYB",
-     "badges": [],
+     "badges": [
+      "LIEU"
+     ],
      "fiabilite": "AUTH",
      "titre": "Que sait-on de Hârût et Mârût ?",
-     "texte": "Peu de choses sont sûres. Le Coran dit qu'ils étaient à Babel et qu'ils prévenaient les gens avant tout enseignement : c'était une épreuve.\n\nUne longue histoire circule à leur sujet. Ibn Kathir explique qu'elle vient surtout des traditions des Enfants d'Israël, et qu'aucun hadith authentique ne la confirme. Il refuse les versions qui disent que ces anges ont péché. Il conseille de s'arrêter à ce que dit le Coran, sans chercher de détails.",
-     "source": "Tafsir Ibn Kathir (2:102)"
+     "texte": "Peu de choses. Ils étaient à Babel, dans l'Irak actuel, et ils avertissaient chaque personne : nous sommes une épreuve, ne renie pas la foi. Ibn 'Abbas précise qu'ils déconseillaient fortement la magie à ceux qui venaient.\n\nUne longue histoire circule sur eux. Ibn Kathir dit qu'aucun hadith sûr ne la confirme, et que ses détails viennent des récits des Enfants d'Israël. Il conclut : nous croyons à ce que dit le Coran, et Allah sait mieux ce qui s'est passé.",
+     "source": "Tafsir Ibn Kathir (2:102) ; Tafsir al-Baghawi (2:102)"
     },
     {
      "theme": "GHAYB",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La magie n'a pas le dernier mot",
-     "texte": "Le verset le dit clairement : la magie ne peut nuire à personne sans la permission d'Allah.\n\nIl cite la séparation des époux. Le Prophète ﷺ a dit que le démon le plus proche d'Iblîs est celui qui réussit à séparer un homme de sa femme. Protéger la paix de son couple est donc une chose importante. La plupart des disputes ont des causes ordinaires, et l'on peut en parler ensemble.\n\nLes sourates 113 et 114 apprennent à demander la protection d'Allah. La sorcellerie est expliquée à la sourate 113 (113:4).",
-     "source": "Coran (2:102 ; 113:4) ; Sahih Muslim (2813), d'après Jâbir"
+     "texte": "La magie existe, rappelle Al-Baghawi. Mais le verset rassure : elle ne peut nuire à personne sans la permission d'Allah.\n\nLe verset parle des couples que l'on sépare. Le Prophète ﷺ a dit que le démon préféré d'Iblîs est celui qui sépare un mari et sa femme. Cela ne veut pas dire que chaque dispute vient de la magie. Le plus souvent, les causes sont ordinaires, et il faut en parler ensemble.",
+     "source": "Tafsir al-Baghawi (2:102) ; Sahih Muslim (2813), d'après Jâbir ibn 'Abd Allâh"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni sorcier, ni voyant",
+     "texte": "Pratiquer la magie est un péché très grave, comme l'explique la sourate 113 (113:4). Consulter un voyant est aussi interdit. Le Prophète ﷺ a dit que celui qui va l'interroger voit sa prière refusée pendant quarante nuits.\n\nQuand on a peur ou que l'on souffre, on demande l'aide d'Allah, et l'on va voir un médecin si l'on est malade.",
+     "source": "Sahih Muslim (2230), d'après une épouse du Prophète ﷺ ; Coran (113:4)"
     }
    ],
    "noms": []
@@ -1582,8 +1615,8 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "« Vous qui croyez » : tendre l'oreille",
-     "texte": "Ibn Mas'ûd conseillait de bien écouter chaque fois que le Coran dit « vous qui croyez ». Ce qui suit est soit un bien qu'Allah ordonne, soit un mal qu'Il interdit.\n\nDans l'ordre du Mushaf, c'est la première fois que cet appel apparaît.",
+     "titre": "« Vous qui croyez » : tends l'oreille",
+     "texte": "Dans l'ordre du Mushaf, c'est la première fois que cet appel apparaît.\n\nUn homme demanda un conseil à Ibn Mas'ûd. Il répondit : quand tu entends Allah dire « vous qui croyez », écoute bien. Ce qui suit est un bien qu'Il ordonne, ou un mal qu'Il interdit.",
      "source": "Tafsir Ibn Kathir (2:104)"
     },
     {
@@ -1593,8 +1626,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Pourquoi changer de mot ?",
-     "texte": "Les musulmans disaient au Prophète ﷺ « râ'inâ », qui veut dire « prête-nous attention ». Ibn 'Abbas donne ce sens.\n\nMais des gens utilisaient ce mot avec un double sens, pour se moquer du Prophète ﷺ. Allah demanda donc aux croyants de dire « unzurnâ », un mot qui n'avait pas ce double sens.\n\nUne parole peut être bonne dans l'intention et blesser quand même : mieux vaut alors en choisir une autre.",
-     "source": "Tafsir Ibn Kathir (2:104)"
+     "texte": "Les musulmans disaient au Prophète ﷺ « râ'inâ ». Ibn 'Abbas traduit : prête-nous attention. Mais d'autres personnes disaient ce mot avec un double sens, pour se moquer de lui.\n\nAllah demanda donc aux croyants de dire « unzurnâ », qui veut dire « regarde-nous » ou « attends-nous ». Ce mot-là ne pouvait pas servir à une moquerie. Même avec une bonne intention, on choisit des mots qui ne blessent pas.",
+     "source": "Tafsir Ibn Kathir (2:104) ; Tafsir al-Baghawi (2:104)"
     }
    ],
    "noms": []
@@ -1608,8 +1641,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Qu'est-ce que l'abrogation ?",
-     "texte": "Le mot arabe est « naskh ». Abroger, c'est remplacer une règle par une autre. At-Tabarî précise que cela concerne seulement les ordres et les interdictions, jamais les récits.\n\nIbn 'Abbas explique que la nouvelle règle est plus utile ou plus facile pour les croyants. Un exemple se trouve dans cette sourate : la direction de la prière, qui passa de Jérusalem à La Mecque (2:144).\n\nLa réaction des opposants à ces changements est expliquée à la sourate 16 (16:101).",
-     "source": "Tafsir Ibn Kathir (2:106) ; Coran (2:144 ; 16:101)"
+     "texte": "En arabe, on dit « naskh ». Allah remplace une règle par une autre. Un exemple se trouve dans cette sourate : la direction de la prière, qui passa de Jérusalem à La Mecque (2:144).\n\nCela touche seulement les ordres et les interdictions. Un récit du Coran ne change jamais, rappellent At-Tabari et Al-Baghawi. Parfois, le verset reste et sa règle change. Parfois, Allah a retiré le verset lui-même.",
+     "source": "Tafsir Ibn Kathir (2:106) ; Tafsir al-Baghawi (2:106) ; Coran (2:144)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset « meilleur » qu'un autre ?",
+     "texte": "Al-Baghawi répond : toute la parole d'Allah est bonne. « Meilleur » veut dire ici meilleur pour vous. Ibn 'Abbas explique : plus utile et plus facile.\n\nLa règle peut aussi être plus difficile, et la récompense est alors plus grande. Allah connaissait ce changement depuis toujours. La réaction des opposants est expliquée à la sourate 16 (16:101).",
+     "source": "Tafsir al-Baghawi (2:106) ; Tafsir Ibn Kathir (2:106) ; Coran (16:101)"
     }
    ],
    "noms": [
@@ -1632,7 +1673,7 @@
      ],
      "fiabilite": "FAIBLE",
      "titre": "Un livre tombé du ciel et des rivières",
-     "texte": "Il est rapporté que des hommes demandèrent au Prophète ﷺ de faire descendre un livre du ciel et de faire jaillir des rivières. Ce verset leur répondit. Ibn Ishâq rapporte ce récit.\n\nIbn Kathir précise que le verset vise les questions posées par provocation.\n\nCe sujet est expliqué plus haut dans la sourate (2:68).",
+     "texte": "Il est rapporté, d'après Ibn 'Abbas, qu'un homme de Médine dit au Prophète ﷺ : fais descendre un livre du ciel, fais couler des rivières, et nous te suivrons. Ce verset lui répondit.\n\nIbn Kathir explique que le reproche vise les questions posées pour provoquer. Le peuple de Mûsâ avait fait la même chose. Ce sujet est expliqué plus haut (2:68).",
      "source": "Tafsir Ibn Kathir (2:108) ; Coran (2:68)"
     }
    ],
@@ -1645,7 +1686,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Pardonner malgré les blessures",
-     "texte": "Usâma ibn Zayd raconte que le Prophète ﷺ et ses Compagnons pardonnaient aux polythéistes et aux gens du Livre, et qu'ils supportaient leurs paroles blessantes, comme Allah le leur avait demandé.\n\nLe verset donne une limite : jusqu'à ce qu'Allah prononce Son jugement. Ibn 'Abbas et Qatâda disent que cette consigne fut remplacée plus tard, quand le combat fut permis.",
+     "texte": "Usâma ibn Zayd raconte que le Prophète ﷺ et ses Compagnons pardonnaient aux polythéistes et aux gens du Livre. Ils supportaient leurs paroles blessantes, car Allah le leur avait demandé.\n\nLe verset fixe une limite : jusqu'à ce qu'Allah prononce Son jugement. Usâma dit que cela dura jusqu'au jour où Allah leur permit de combattre. Pour Ibn 'Abbas et Qatâda, des versets de la sourate 9 ont remplacé cette consigne.",
      "source": "Sahih al-Bukhari (4566), d'après Usâma ibn Zayd ; Tafsir Ibn Kathir (2:109)"
     }
    ],
@@ -1654,19 +1695,41 @@
    ]
   },
   "110": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une datte devenue une montagne",
+     "texte": "Le verset promet que l'on retrouvera auprès d'Allah tout le bien que l'on a fait. Al-Baghawi cite même un fruit ou une bouchée de nourriture.\n\nLe Prophète ﷺ a dit que celui qui donne la valeur d'une datte, gagnée honnêtement, verra Allah faire grandir ce don, jusqu'à devenir comme une montagne.",
+     "source": "Tafsir al-Baghawi (2:110) ; Sahih al-Bukhari (1410) et Sahih Muslim (1014), d'après Abû Hurayra"
+    }
+   ],
    "noms": [
     "al-basir"
    ]
   },
+  "111": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une affirmation demande une preuve",
+     "texte": "Chaque groupe disait : le Paradis est pour nous seuls. Abû al-'Âliya et Qatâda parlent de souhaits sans fondement.\n\nLe verset ne répond pas par une insulte. Il dit : « Apportez-en la preuve. » Le verset suivant donne la vraie condition. Ce n'est pas le nom d'un groupe qui sauve, mais la soumission sincère à Allah et le bien que l'on fait.",
+     "source": "Tafsir Ibn Kathir (2:111) ; Tafsir al-Baghawi (2:111) ; Coran (2:112)"
+    }
+   ],
+   "noms": []
+  },
   "112": {
    "interet": [
     {
-     "theme": null,
+     "theme": "REGLE",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Deux conditions pour qu'une œuvre soit acceptée",
-     "texte": "Ibn Kathir tire deux conditions de ce verset. La première est la sincérité : agir pour Allah seul. La seconde est de suivre ce que le Prophète ﷺ a enseigné.\n\nUne action faite pour être vu des gens ne remplit pas la première condition. Le Prophète ﷺ a dit que celui qui fait une œuvre contraire à son enseignement la verra refusée.",
+     "titre": "Deux conditions pour qu'une action soit acceptée",
+     "texte": "Ibn Kathir les tire de ce verset. La première est la sincérité : agir pour Allah seul, et non pour être vu. La seconde est de suivre ce que le Prophète ﷺ a enseigné.\n\nLe Prophète ﷺ a dit que celui qui fait une œuvre contraire à son enseignement la verra refusée.",
      "source": "Tafsir Ibn Kathir (2:112) ; Sahih Muslim (1718), d'après 'Aïcha"
     }
    ],
@@ -1683,8 +1746,8 @@
      ],
      "fiabilite": "FAIBLE",
      "titre": "Une dispute devant le Prophète ﷺ",
-     "texte": "Il est rapporté que des chrétiens de Najrân, une ville du sud de l'Arabie, vinrent voir le Prophète ﷺ. Des savants juifs les rejoignirent, et ils se disputèrent. Chaque groupe dit que la religion de l'autre ne valait rien.\n\nIbn 'Abbas rapporte ce récit. Ibn Kathir remarque que la Torah et l'Évangile venaient tous deux d'Allah, et que chacun rejetait donc une part de vérité.",
-     "source": "Tafsir Ibn Kathir (2:113)"
+     "texte": "Il est rapporté, d'après Ibn 'Abbas, que des chrétiens de Najrân, au sud de l'Arabie, vinrent voir le Prophète ﷺ. Des savants juifs les rejoignirent et une dispute commença. Chaque groupe dit que la religion de l'autre ne valait rien.\n\nPourtant, la Torah annonçait 'Îsâ, et l'Évangile confirmait Mûsâ. Mujâhid rappelle que les premiers juifs et les premiers chrétiens suivaient bien une vraie religion.",
+     "source": "Tafsir Ibn Kathir (2:113) ; Tafsir al-Baghawi (2:113)"
     }
    ],
    "noms": []
@@ -1693,18 +1756,20 @@
    "interet": [
     {
      "theme": "SIRA",
-     "badges": [],
+     "badges": [
+      "LIEU"
+     ],
      "fiabilite": "AUTH",
      "titre": "Qui empêchait de prier ?",
-     "texte": "Le verset ne nomme personne. Pour Ibn Zayd, il s'agit des polythéistes de Quraysh : ils empêchèrent le Prophète ﷺ et ses Compagnons d'entrer dans la Mosquée sacrée l'année d'Al-Hudaybiya. Ibn Kathir préfère cet avis.\n\nAt-Tabarî pense plutôt à une destruction plus ancienne, celle du Temple de Jérusalem. Ibn Kathir ajoute que le sens reste général : il concerne toute personne qui agit ainsi.",
-     "source": "Tafsir Ibn Kathir (2:114)"
+     "texte": "Le verset ne nomme personne. Pour Ibn Zayd, ce sont les polythéistes de Quraysh. L'année d'Al-Hudaybiya, ils empêchèrent le Prophète ﷺ et ses Compagnons d'aller à la Mosquée sacrée. Ibn Kathir préfère cet avis.\n\nAt-Tabari pense à un événement plus ancien : la destruction du lieu de prière de Jérusalem. Ibn Kathir n'exclut pas ce cas, car le sens du verset est large.",
+     "source": "Tafsir Ibn Kathir (2:114) ; Tafsir al-Baghawi (2:114)"
     },
     {
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Faire vivre une mosquée",
-     "texte": "Ibn Kathir explique que faire vivre une mosquée, ce n'est pas seulement la construire ou la décorer. C'est surtout y invoquer Allah, y prier et la garder propre.\n\nUne petite salle simple où l'on prie est donc plus vivante qu'un grand bâtiment vide.",
+     "texte": "Quraysh n'avait pas démoli la Ka'ba. Comment parler alors de destruction ? Ibn Kathir répond : ils en avaient chassé les croyants et y avaient mis des idoles.\n\nFaire vivre une mosquée, dit-il, ce n'est pas seulement la décorer. C'est y invoquer Allah et la garder propre.",
      "source": "Tafsir Ibn Kathir (2:114)"
     }
    ],
@@ -1714,11 +1779,23 @@
    "interet": [
     {
      "theme": "SIRA",
-     "badges": [],
+     "badges": [
+      "SABAB"
+     ],
      "fiabilite": "AUTH",
      "titre": "Prier en voyage, sur sa monture",
-     "texte": "Ibn 'Umar raconte que le Prophète ﷺ faisait des prières facultatives sur sa monture pendant ses voyages, quelle que soit la direction qu'elle prenait. Ibn 'Umar relie ce verset à cette situation.\n\nD'autres savants pensent que le verset parle de ceux qui se trompent de direction sans le savoir, ou qu'il consolait les musulmans chassés de La Mecque.\n\nPour les prières obligatoires, la direction est fixée plus loin dans la sourate (2:144).",
-     "source": "Sahih Muslim (700), d'après Ibn 'Umar ; Tafsir Ibn Kathir (2:115) ; Coran (2:144)"
+     "texte": "Ibn 'Umar raconte que le Prophète ﷺ, en voyage, faisait des prières facultatives sur sa monture, quelle que soit la direction. Ibn 'Umar récitait ce verset et disait qu'il fut révélé à ce sujet.\n\nPour les prières obligatoires, la direction est fixée plus loin (2:144). Celui qui se trompe sans le savoir, après avoir cherché, n'a pas à s'inquiéter : des savants lui appliquent aussi ce verset.",
+     "source": "Sahih Muslim (700) et Sunan At-Tirmidhi (2958), d'après Ibn 'Umar, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (2:115) ; Coran (2:144)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Là est le Visage d'Allah",
+     "texte": "C'est la traduction mot à mot. Mujâhid explique qu'il s'agit ici de la direction qu'Allah accepte pour la prière.\n\nD'autres versets affirment qu'Allah a un Visage. On y croit sans chercher comment il est et sans le comparer à celui des créatures (55:27). Ibn Kathir précise aussi que le savoir d'Allah entoure tout, mais qu'Allah n'est contenu dans aucune de Ses créatures.",
+     "source": "Tafsir Ibn Kathir (2:115) ; Tafsir al-Baghawi (2:115) ; note de la traduction (2:115) ; Coran (55:27)"
     }
    ],
    "noms": [
@@ -1733,9 +1810,9 @@
      "theme": "CROY",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Allah nourrit même ceux qui parlent mal de Lui",
-     "texte": "Plusieurs groupes disaient qu'Allah a un enfant. Des polythéistes d'Arabie le disaient des anges.\n\nLe Prophète ﷺ a dit que personne n'est plus patient qu'Allah face à une mauvaise parole : des gens Lui attribuent un enfant, et Il continue pourtant à les nourrir et à leur donner la santé.\n\nCes croyances sont présentées à la sourate 112 (112:3).",
-     "source": "Tafsir Ibn Kathir (2:116) ; Sahih al-Bukhari (6099) et Sahih Muslim (2804), d'après Abû Mûsâ ; Coran (112:3)"
+     "titre": "Une parole grave",
+     "texte": "Plusieurs groupes disaient qu'Allah a un enfant. Ces croyances sont présentées à la sourate 112 (112:3).\n\nLe Prophète ﷺ rapporte qu'Allah dit : le fils d'Âdam M'insulte quand il dit que J'ai un enfant. Ibn Kathir explique pourquoi c'est impossible : un enfant ressemble à son père. Or rien ne ressemble à Allah, et tout Lui appartient.",
+     "source": "Sahih al-Bukhari (4482), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:116) ; Coran (112:3)"
     },
     {
      "theme": null,
@@ -1744,8 +1821,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Comment tout Lui est-il soumis ?",
-     "texte": "Le mot arabe est « qânitûn ». Ibn 'Abbas parle de prière. 'Ikrima parle de reconnaître que l'on est serviteur d'Allah.\n\nMujâhid explique qu'il s'agit d'obéissance : même celui qui ne croit pas suit les lois qu'Allah a mises dans Sa création. Ibn Kathir préfère cette explication, car elle réunit toutes les autres.",
-     "source": "Tafsir Ibn Kathir (2:116)"
+     "texte": "Le mot arabe est « qânitûn ». Pour 'Ikrima, cela veut dire reconnaître que l'on est serviteur d'Allah. Pour Mujâhid, cela veut dire obéir.\n\nMais tout le monde n'obéit pas ! Mujâhid répond : même l'ombre de celui qui refuse se prosterne. Personne ne sort donc de ce qu'Allah a décidé pour Sa création. Ibn Kathir trouve que cet avis réunit tous les autres.",
+     "source": "Tafsir Ibn Kathir (2:116) ; Tafsir al-Baghawi (2:116)"
     }
    ],
    "noms": []
@@ -1759,8 +1836,47 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Créer sans modèle",
-     "texte": "Le mot « Badî' » désigne Celui qui crée une chose sans modèle avant elle. Mujâhid et As-Suddî donnent ce sens.\n\nAt-Tabarî y voit une réponse au verset précédent : Celui qui a créé les cieux et la terre sans modèle peut créer 'Îsâ (Jésus) sans père, par un seul mot, « Sois ». Ibn Kathir approuve cette explication.",
-     "source": "Tafsir Ibn Kathir (2:117)"
+     "texte": "Le mot « Badî' » désigne Celui qui crée une chose sans aucun modèle avant elle. Mujâhid et As-Suddî donnent ce sens.\n\nAt-Tabari y voit une réponse : Celui qui a créé les cieux et la terre à partir de rien a aussi créé 'Îsâ (Jésus) sans père. Il dit « Sois », et la chose existe. Ibn Kathir approuve cette explication.",
+     "source": "Tafsir Ibn Kathir (2:117) ; Tafsir al-Baghawi (2:117)"
+    }
+   ],
+   "noms": []
+  },
+  "118": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Pourquoi Allah ne nous parle-t-Il pas ? »",
+     "texte": "Qui disait cela ? Pour Abû al-'Âliya et Qatâda, ce sont les polythéistes arabes. D'autres avis citent des juifs ou des chrétiens.\n\nLe verset remarque que des peuples plus anciens disaient la même chose. Leurs cœurs se ressemblent, même à des siècles de distance. Ibn Kathir explique que les preuves étaient déjà claires pour celui qui voulait vraiment savoir.",
+     "source": "Tafsir Ibn Kathir (2:118) ; Tafsir al-Baghawi (2:118)"
+    }
+   ],
+   "noms": []
+  },
+  "119": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Transmettre, sans porter le choix des autres",
+     "texte": "Le Prophète ﷺ annonce le Paradis et met en garde contre l'Enfer. Ibn Kathir explique qu'Allah ne lui demandera pas de comptes pour ceux qui refusent.\n\nCela peut soulager un parent ou un ami. On conseille avec douceur, on invoque Allah, mais on ne choisit pas à la place des autres. La sourate 13 le rappelle aussi (13:40).",
+     "source": "Tafsir Ibn Kathir (2:119) ; Tafsir al-Baghawi (2:119) ; Coran (13:40)"
+    }
+   ],
+   "noms": []
+  },
+  "120": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas changer de religion pour plaire",
+     "texte": "At-Tabari résume ce que ce verset demande au Prophète ﷺ : ne pas chercher à plaire à ces gens, mais à Allah. Un récit d'Ibn 'Abbas le relie à la direction de la prière : des gens de Médine et de Najrân espéraient qu'il garderait la leur.\n\nLe sujet est donc la religion, pas la vie de tous les jours. Le Coran permet d'être bon et juste avec ceux qui ne combattent pas les musulmans (60:8).",
+     "source": "Tafsir Ibn Kathir (2:120) ; Tafsir al-Baghawi (2:120) ; Coran (60:8)"
     }
    ],
    "noms": []
@@ -1772,8 +1888,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Bien lire le Livre d'Allah",
-     "texte": "Pour Ibn Mas'ûd, bien lire le Livre, c'est suivre ce qu'il permet et ce qu'il interdit, sans changer ses mots ni leur sens. Al-Hasan al-Basrî ajoute : agir selon ses versets clairs, croire aux autres, et laisser à Allah ce que l'on ne comprend pas.\n\n'Umar donnait un exemple : en lisant un passage sur le Paradis, on le demande à Allah ; en lisant un passage sur l'Enfer, on demande Sa protection.\n\nUne lecture lente, même avec des hésitations, peut donc être une bonne lecture.",
-     "source": "Tafsir Ibn Kathir (2:121)"
+     "texte": "Pour Ibn Mas'ûd, c'est suivre ce que le Livre permet et interdit, et ne changer ni ses mots ni leur sens. Al-Hasan al-Basrî ajoute : ce que l'on ne comprend pas, on le laisse à Celui qui le sait.\n\nHudhayfa pria une nuit avec le Prophète ﷺ. Il le vit s'arrêter sur les versets : il demandait à Allah Ses bienfaits, ou Sa protection, selon ce qu'il lisait.",
+     "source": "Tafsir Ibn Kathir (2:121) ; Tafsir al-Baghawi (2:121) ; Sahih Muslim (772), d'après Hudhayfa"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si je lis mal ?",
+     "texte": "Le Prophète ﷺ a dit que celui qui lit le Coran avec peine, en hésitant, a deux récompenses. Celui qui le lit très bien est avec les anges nobles.\n\nTes hésitations ne sont donc pas une raison d'arrêter.",
+     "source": "Sahih al-Bukhari (4937) et Sahih Muslim (798), d'après 'Aïcha"
     }
    ],
    "noms": []
