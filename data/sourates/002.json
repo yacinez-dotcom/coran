@@ -5,8 +5,8 @@
  "ordre": 87,
  "type": "MED",
  "intro": {
-  "texte": "Al-Baqara est la quatre-vingt-septième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Dans cet ordre, c'est la première sourate révélée à Médine. Elle compte 286 versets : c'est la plus longue du Coran. On peut la découvrir petit à petit, à son rythme.\n\nIbn Kathir dit qu'elle est médinoise, sans désaccord entre les savants. Al-Marâghî précise que la plus grande partie a été révélée au début de l'Hégire, et il met à part le verset 281.\n\nSon nom veut dire « La vache ». Il vient d'un récit sur Mûsâ (Moïse) et son peuple (2:67-73). La sourate commence par trois lettres : « Alif, Lâm, Mîm ». Ces lettres sont présentées à la sourate 31 (31:1).\n\nÀ Médine, les musulmans forment une communauté. Ils vivent avec des tribus juives et avec des hypocrites, c'est-à-dire des gens qui disent croire sans croire. La sourate donne aussi des règles pour la vie de tous les jours.\n\nDans un hadith rapporté par Muslim, le Prophète ﷺ demande de ne pas faire de ses maisons des cimetières. Il dit que Shaytân (Satan) fuit la maison où l'on récite Al-Baqara. Cette parole encourage à prier et à lire le Coran chez soi.\n\nDeux versets très connus se trouvent dans cette sourate : le « verset du Trône » (2:255) et le plus long verset du Coran, qui parle des dettes (2:282).\n\nLa sourate présente d'abord les croyants, ceux qui refusent de croire et les hypocrites (1 à 29), puis le récit d'Âdam (Adam) et des anges (30 à 39). Elle s'adresse ensuite aux Enfants d'Israël et rappelle leur histoire (40 à 123). Elle parle après cela d'Ibrâhîm (Abraham), de la Ka'ba et de la direction de la prière (124 à 152).\n\nLa patience, la foi en un seul Dieu et la vraie piété viennent ensuite (153 à 177). Suivent des règles sur la justice, le jeûne, le combat et le pèlerinage (178 à 203), puis d'autres questions posées au Prophète ﷺ, le mariage et le divorce (204 à 242).\n\nLe récit de Tâlût (Saül) et de Dâwûd (David) précède le verset du Trône (243 à 260). Viennent alors l'aumône, l'usure et les dettes (261 à 283). Une invocation termine la sourate (284 à 286).",
-  "sources": "Tafsir Ibn Kathir (introduction de la sourate 2) ; Tafsir al-Marâghî (introduction de la sourate 2) ; Sahih Muslim (780), d'après Abû Hurayra ; Coran (2:1-286 ; 31:1)"
+  "texte": "Al-Baqara est la quatre-vingt-septième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), après la sourate 83. C'est la première de Médine dans cet ordre, et la plus longue du Coran : 286 versets. Ibn Kathir dit que tous les savants la considèrent comme médinoise.\n\nLe Prophète ﷺ a dit : « Ne faites pas de vos maisons des cimetières. Shaytân fuit la maison où l'on récite Al-Baqara. »\n\nÀ Médine, les musulmans vivent avec des tribus juives et avec des hypocrites, des gens qui disent croire sans croire. Il faut aussi des règles pour la vie de tous les jours. La sourate parle de tout cela.\n\nElle commence par trois groupes : les croyants, ceux qui refusent et les hypocrites. Elle raconte ensuite Âdam, puis l'histoire des Enfants d'Israël, et Ibrâhîm qui construit la Ka'ba. Viennent alors les règles : le jeûne, le pèlerinage, le mariage, le divorce, l'aumône et les dettes. Une invocation la termine.\n\nOn y trouve le verset du Trône (2:255), et le plus long verset du Coran, sur les dettes (2:282). Son nom, « La Vache », vient d'un récit sur Mûsâ et son peuple (2:67).",
+  "sources": "Tafsir Ibn Kathir (introduction de la sourate 2) ; Sahih Muslim (780), d'après Abû Hurayra ; Coran (2:67 ; 2:255 ; 2:282)"
  },
  "passages": [
   {
@@ -290,6 +290,21 @@
   }
  ],
  "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Marcher sur un chemin plein d'épines",
+     "texte": "Il est rapporté que 'Umar demanda à un autre compagnon, Ubayy ibn Ka'b, ce qu'est la « taqwâ », la crainte d'Allah. Ubayy lui répondit : as-tu déjà marché sur un chemin plein d'épines ? Qu'as-tu fait ? 'Umar dit : j'ai relevé mon vêtement et j'ai fait attention. Ubayy dit : c'est cela, la taqwâ.\n\nCette image correspond au sens du mot. Il vient d'un verbe arabe qui veut dire « se protéger ».",
+     "source": "Tafsir Ibn Kathir (2:2), qui cite ce récit sans chaîne ; Tafsir al-Baghawi (2:2), qui nomme Ka'b al-Ahbâr au lieu d'Ubayy"
+    }
+   ],
+   "noms": []
+  },
   "3": {
    "interet": [
     {
@@ -298,9 +313,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Croire à ce que l'on ne voit pas",
-     "texte": "Le mot arabe « ghayb » désigne ce qui est caché à nos sens. Abû al-'Âliya y place Allah, les anges, les Livres, les messagers, le Jour dernier, le Paradis et l'Enfer.\n\nIbn Mas'ûd disait que personne n'a eu une foi meilleure que celle de croire sans avoir vu. Il récitait ensuite le début de cette sourate. Cette parole encourage aussi tous ceux qui n'ont pas connu le Prophète ﷺ.",
-     "source": "Tafsir Ibn Kathir (2:3)"
+     "titre": "Croire sans avoir vu",
+     "texte": "Le mot « ghayb » désigne ce que nos yeux ne voient pas. Abû al-'Âliya y met Allah, les anges, les Livres, les messagers, le Jour dernier, le Paradis et l'Enfer.\n\nDes gens parlaient un jour des compagnons du Prophète ﷺ devant Ibn Mas'ûd. Il leur dit que le Prophète ﷺ était une évidence pour ceux qui le voyaient. Puis il jura que personne n'a une foi meilleure que celle de croire sans avoir vu. Et il récita ces versets.",
+     "source": "Tafsir Ibn Kathir (2:3) ; Tafsir al-Baghawi (2:3)"
     },
     {
      "theme": null,
@@ -308,9 +323,35 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Que veut dire le mot « salât » ?",
-     "texte": "Dans la langue arabe ancienne, « salât » veut dire « invocation », c'est-à-dire une demande adressée à Allah. Dans l'islam, ce mot désigne la prière, avec ses gestes et ses paroles.\n\nQatâda explique qu'accomplir la prière, c'est respecter ses heures, ses ablutions, ses inclinaisons et ses prosternations. Ibn Kathir remarque que le Coran cite souvent ensemble la prière et le don.",
-     "source": "Tafsir Ibn Kathir (2:3)"
+     "titre": "Prier, puis donner",
+     "texte": "À l'origine, « salât » veut dire « invocation ». Dans l'islam, le mot désigne la prière, avec ses gestes et ses heures. Ibn Kathir remarque que le Coran la cite souvent avec le don. La prière est tournée vers Allah, et le don fait du bien aux autres.\n\nQatâda disait : tes biens te sont prêtés, fils d'Âdam, et tu vas bientôt les quitter.",
+     "source": "Tafsir Ibn Kathir (2:3) ; Tafsir al-Baghawi (2:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un seul groupe, ou deux ?",
+     "texte": "Le verset 4 parle de ceux qui croient aussi aux Livres venus avant le Coran. Pour At-Tabari, il s'agit de juifs et de chrétiens devenus musulmans, et le verset 3 parle des Arabes.\n\nMujâhid pense que les deux versets décrivent tous les croyants, et Ibn Kathir choisit cet avis. Car ces qualités vont ensemble : on ne peut pas croire au Coran et refuser les Livres d'avant.",
+     "source": "Tafsir Ibn Kathir (2:4) ; Tafsir al-Baghawi (2:4)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il voulait que tous croient",
+     "texte": "Ibn 'Abbas raconte que le Prophète ﷺ désirait beaucoup que tous les gens croient et le suivent. Ce verset lui apprit que certains ne croiraient pas.\n\nIbn Kathir en tire un conseil pour lui : transmets le message, et ne sois pas triste pour ceux qui s'en vont. Il devait donc avertir, mais les cœurs ne dépendaient pas de lui.",
+     "source": "Tafsir Ibn Kathir (2:6)"
     }
    ],
    "noms": []
@@ -321,9 +362,9 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Un cœur se ferme peu à peu",
-     "texte": "Mujâhid explique que les péchés entourent le cœur peu à peu, jusqu'à le fermer.\n\nLe Prophète ﷺ a dit que, lorsqu'une personne commet un péché, une tache noire se pose sur son cœur. Si elle arrête, demande pardon et se repent, son cœur redevient propre. Si elle recommence, la tache grandit.\n\nIbn Kathir retient cette explication : le cœur se ferme à cause des péchés répétés, et ce n'est pas une injustice.\n\nCe hadith montre aussi que le repentir nettoie le cœur.",
-     "source": "Tafsir Ibn Kathir (2:7) ; Sunan At-Tirmidhi (3334), d'après Abû Hurayra, jugé bon et authentique par At-Tirmidhi"
+     "titre": "Une main qui se ferme, doigt après doigt",
+     "texte": "Mujâhid montrait sa main ouverte : voilà le cœur. À chaque péché, il pliait un doigt, jusqu'à fermer la main. Le Prophète ﷺ a parlé d'une tache noire sur le cœur. Si la personne arrête et demande pardon, son cœur redevient propre. Si elle recommence, la tache grandit.\n\nAllah ne ferme donc pas un cœur sans raison. Ibn Kathir dit que c'est une juste réponse à ceux qui ont insisté dans le faux.",
+     "source": "Tafsir Ibn Kathir (2:7) ; Sunan At-Tirmidhi (3334), d'après Abû Hurayra, jugé bon (hasan) par Al-Albani"
     }
    ],
    "noms": []
@@ -332,10 +373,12 @@
    "interet": [
     {
      "theme": "SIRA",
-     "badges": [],
+     "badges": [
+      "LIEU"
+     ],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi à Médine et pas à La Mecque ?",
-     "texte": "Ibn Kathir explique qu'il n'y avait pas d'hypocrites à La Mecque. Les musulmans y étaient faibles, et certains devaient même cacher leur foi.\n\nÀ Médine, après la victoire de Badr, les musulmans sont devenus plus forts. Des gens ont alors dit qu'ils croyaient, sans le penser. Leur chef était 'Abd Allâh ibn Ubayy, un notable de la tribu des Khazraj, qui espérait devenir roi.\n\nIbn Kathir précise qu'il n'y avait aucun hypocrite parmi les Émigrés venus de La Mecque.",
+     "titre": "Pourquoi à Médine, et pas à La Mecque ?",
+     "texte": "À La Mecque, les musulmans étaient faibles. Personne n'avait intérêt à faire semblant de croire. Certains devaient même cacher leur foi.\n\nÀ Médine, la victoire de Badr changea tout. 'Abd Allâh ibn Ubayy, un chef que l'on voulait faire roi, comprit que l'islam était installé. Il dit alors qu'il croyait, et d'autres firent comme lui. Ibn Kathir ajoute qu'il n'y avait aucun hypocrite parmi les Émigrés de La Mecque : ils avaient tout quitté pour Allah.",
      "source": "Tafsir Ibn Kathir (2:8)"
     },
     {
@@ -345,7 +388,7 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Deux sortes d'hypocrisie",
-     "texte": "Le mot arabe « nifâq » veut dire montrer le bien et cacher le mal. Ibn Kathir en distingue deux sortes.\n\nLa première touche la foi : dire que l'on croit alors que l'on ne croit pas. C'est celle dont parlent ces versets. La seconde touche les actes : c'est un grand péché. Le Prophète ﷺ en a donné trois signes : mentir quand on parle, ne pas tenir sa promesse et trahir la confiance.\n\nCes signes servent à se corriger soi-même, pas à accuser les autres.",
+     "texte": "Ibn Kathir explique le mot « nifâq » : montrer le bien et cacher le mal. Il y en a deux sortes. La première touche la foi : dire que l'on croit, sans croire. Ces versets parlent de celle-là.\n\nLa seconde touche les actes, et c'est un grand péché. Le Prophète ﷺ en a donné trois signes : mentir, ne pas tenir sa promesse et trahir la confiance. Ces signes servent à se corriger soi-même, pas à accuser les autres.",
      "source": "Tafsir Ibn Kathir (2:8) ; Sahih al-Bukhari (33) et Sahih Muslim (59), d'après Abû Hurayra"
     }
    ],
@@ -360,25 +403,77 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Quelle est cette maladie du cœur ?",
-     "texte": "Le verset parle d'une maladie dans les cœurs. Pour Ibn 'Abbas, Ibn Mas'ûd, Mujâhid et Qatâda, il s'agit du doute. 'Ikrima parle de l'envie d'être vu par les gens.\n\n'Abd ar-Rahmân ibn Zayd précise que cette maladie touche la religion et non le corps. Ce verset ne parle donc pas des personnes malades, ni de celles qui souffrent d'angoisse ou de tristesse.",
-     "source": "Tafsir Ibn Kathir (2:10)"
+     "texte": "Ibn 'Abbas, Mujâhid, Qatâda et d'autres répondent : le doute. Tâwûs et 'Ikrima parlent aussi de l'envie d'être vu par les gens.\n\nAl-Baghawi explique l'image : le doute affaiblit la foi comme la maladie affaiblit le corps. 'Abd ar-Rahmân ibn Zayd précise qu'il ne s'agit pas d'une maladie du corps. Ce verset ne parle donc pas des personnes malades, ni de celles qui souffrent d'angoisse ou de tristesse.",
+     "source": "Tafsir Ibn Kathir (2:10) ; Tafsir al-Baghawi (2:10)"
     },
     {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Pourquoi le Prophète ﷺ ne les a pas punis",
-     "texte": "'Umar demanda un jour la permission de tuer 'Abd Allâh ibn Ubayy. Le Prophète ﷺ refusa : il ne voulait pas que les gens disent qu'il tuait ses compagnons.\n\nAsh-Shâfi'î explique aussi que l'on juge les gens sur ce qu'ils montrent. Ce qu'ils cachent appartient à Allah.",
-     "source": "Tafsir Ibn Kathir (2:10) ; Sahih al-Bukhari (4905) et Sahih Muslim (2584), d'après Jâbir ibn 'Abd Allâh"
+     "texte": "'Umar demanda un jour la permission de tuer 'Abd Allâh ibn Ubayy. Le Prophète ﷺ refusa : il ne voulait pas que l'on dise qu'il tuait ses compagnons.\n\nAsh-Shâfi'î donne une autre raison. Ils montraient l'islam, et on juge les gens sur ce qu'ils montrent. Ce qu'ils cachent appartient à Allah.",
+     "source": "Sahih al-Bukhari (4905) et Sahih Muslim (2584), d'après Jâbir ibn 'Abd Allâh ; Tafsir Ibn Kathir (2:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils pensaient faire le bien",
+     "texte": "Abû al-'Âliya explique ce qu'est « répandre le mal » : désobéir à Allah, ou pousser les autres à le faire. La terre va bien quand on obéit à Allah.\n\nQue répondaient ces hypocrites ? Ibn 'Abbas rapporte leur idée : nous voulons seulement mettre d'accord les deux camps. Ils trompaient donc les croyants, et ils appelaient cela faire la paix. Le verset 12 dit qu'ils ne s'en rendaient même pas compte.",
+     "source": "Tafsir Ibn Kathir (2:11-12)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ces « démons » ?",
+     "texte": "Ici, ce sont des hommes. Pour Ibn 'Abbas et Ibn Mas'ûd, le mot désigne leurs chefs dans le refus de croire. Mujâhid y voit leurs amis hypocrites et polythéistes.\n\nAl-Baghawi explique que l'arabe appelle « shaytân » tout être rebelle, humain, djinn ou autre. Ce mot vient d'une racine qui veut dire « être loin » : loin du bien.",
+     "source": "Tafsir Ibn Kathir (2:14) ; Tafsir al-Baghawi (2:14)"
     }
    ],
    "noms": []
   },
   "15": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah se moque-t-il vraiment ?",
+     "texte": "Le verset répond à des gens qui se moquaient des croyants. Ibn Kathir explique que la moquerie par jeu ou par amusement est impossible pour Allah. Mais répondre aux moqueurs avec justice ne l'est pas.\n\nOn accepte donc le verset comme il est, sans comparer Allah à un homme qui se moque. As-Sa'di donne un exemple : au Jour dernier, ces hypocrites auront une lumière, puis elle s'éteindra. La sourate 57 le raconte (57:13).",
+     "source": "Tafsir Ibn Kathir (2:15) ; Tafsir As-Sa'di (2:15) ; Coran (57:13)"
+    }
+   ],
    "noms": [
     "al-istihza"
    ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une très mauvaise affaire",
+     "texte": "L'arabe parle ici comme au marché : ils ont « acheté » l'égarement et payé avec la guidance, et leur commerce n'a rien rapporté.\n\nQatâda décrit ce qu'ils ont perdu : ils sont passés de la guidance à l'égarement, du groupe à la division et de la sécurité à la peur.",
+     "source": "Tafsir Ibn Kathir (2:16) ; Tafsir al-Baghawi (2:16)"
+    }
+   ],
+   "noms": []
   },
   "17": {
    "interet": [
@@ -386,9 +481,9 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Ont-ils cru au début ?",
-     "texte": "Les savants ne sont pas d'accord sur ce point. Pour At-Tabarî, ces hypocrites de Médine n'ont jamais vraiment cru.\n\nPour Ibn Kathir, ils ont d'abord cru, puis ils ont abandonné la foi. Il s'appuie sur un verset de la sourate 63 (63:3). L'image du feu va dans ce sens, car ils avaient une lumière et ils l'ont perdue.\n\nAr-Râzî trouve cette image très juste : celui qui perd une lumière est plus égaré que celui qui ne l'a jamais eue.",
-     "source": "Tafsir Ibn Kathir (2:17) ; Coran (63:3)"
+     "titre": "Un feu qui s'éteint dans la nuit",
+     "texte": "Un homme est perdu dans le noir. Il allume un feu, voit autour de lui et se sent rassuré. Soudain, le feu s'éteint. Que représente cette lumière ?\n\nPour Ibn Kathir, c'est une foi qu'ils ont eue, puis perdue, comme le dit la sourate 63 (63:3). Pour At-Tabari, ils n'ont jamais cru : cette lumière, ce sont leurs paroles de croyants, qui les protégeaient dans cette vie.",
+     "source": "Tafsir Ibn Kathir (2:17) ; Tafsir al-Baghawi (2:17) ; Coran (63:3)"
     }
    ],
    "noms": []
@@ -397,13 +492,11 @@
    "interet": [
     {
      "theme": null,
-     "badges": [
-      "LANGUE"
-     ],
+     "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Que représente chaque élément de l'orage ?",
-     "texte": "Le mot « sayyib » désigne la pluie pour la plupart des savants. Ad-Dahhâk y voit plutôt le nuage.\n\nIbn Kathir explique cette image ainsi : les ténèbres sont le doute ; le tonnerre est la peur qui saisit le cœur ; l'éclair est la lumière de la foi, qui brille par moments. Pour lui, cette seconde image parle d'hypocrites de Médine qui hésitent : la vérité leur apparaît, puis ils doutent de nouveau.\n\nLe Résumé de l'Exégèse explique certains éléments autrement : pour lui, le tonnerre représente les avertissements du Coran.",
-     "source": "Tafsir Ibn Kathir (2:19) ; Résumé de l'Exégèse (2:20)"
+     "titre": "Que représente l'orage ?",
+     "texte": "Pour Ibn Kathir, les ténèbres sont le doute, le tonnerre est la peur, et l'éclair est la lumière de la foi, qui brille par moments. Cette image parle d'hypocrites qui hésitent. Ils sont moins loin que ceux du feu.\n\nAl-Baghawi cite une autre explication. La pluie est le Coran, qui fait vivre les cœurs. Le tonnerre, ce sont ses avertissements, et l'éclair, ses promesses. Le Résumé de l'Exégèse suit une explication proche.",
+     "source": "Tafsir Ibn Kathir (2:19-20) ; Tafsir al-Baghawi (2:19-20) ; Résumé de l'Exégèse (2:20)"
     }
    ],
    "noms": [
@@ -411,9 +504,33 @@
    ]
   },
   "20": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire quand tout va bien",
+     "texte": "Dans l'orage, ils avancent quand l'éclair brille et s'arrêtent quand il fait noir. Ibn 'Abbas l'explique ainsi : quand les musulmans gagnaient, ces hypocrites étaient contents d'être avec eux. Quand un malheur arrivait, ils voulaient repartir.\n\nUne autre explication, qu'Ibn Kathir préfère, parle de leur cœur : ils voient la vérité et la suivent, puis le doute revient et ils restent perdus.",
+     "source": "Tafsir Ibn Kathir (2:20)"
+    }
+   ],
    "noms": [
     "al-qadir"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les traces de pas dans le désert",
+     "texte": "On demanda à un bédouin comment il savait que le Seigneur existe. Il répondit : les traces de pas montrent que quelqu'un est passé. Alors que dire d'un ciel plein d'étoiles, d'une terre pleine de chemins et d'une mer pleine de vagues ?\n\nIbn Kathir rapporte cette parole pour expliquer les versets 21 et 22. Celui qui a tout créé, et qui nourrit tous les êtres, est le seul qui mérite d'être adoré.",
+     "source": "Tafsir Ibn Kathir (2:21-22)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
    ]
   },
   "22": {
@@ -425,16 +542,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Le plus grand péché",
-     "texte": "Le mot « andâd » désigne des égaux que l'on donne à Allah.\n\nIbn Mas'ûd demanda au Prophète ﷺ quel était le plus grand péché. Il lui répondit : donner un égal à Allah, alors que c'est Lui qui t'a créé.\n\nDans un autre hadith, le Prophète ﷺ apprit à Mu'âdh quel est le droit d'Allah sur Ses serviteurs : L'adorer sans rien Lui associer.",
-     "source": "Tafsir Ibn Kathir (2:22) ; Sahih al-Bukhari (4477), d'après Ibn Mas'ûd ; Sahih al-Bukhari (7373), d'après Mu'âdh"
+     "texte": "L'arabe dit « andâd », des égaux que l'on donne à Allah. Ibn Mas'ûd demanda au Prophète ﷺ quel est le plus grand péché. Il répondit : donner un égal à Allah, alors que c'est Lui qui t'a créé.\n\nIl apprit aussi à Mu'âdh le droit d'Allah sur Ses serviteurs : L'adorer, sans rien Lui associer. Et s'ils le font, Il ne les punira pas.",
+     "source": "Sahih al-Bukhari (4477), d'après Ibn Mas'ûd ; Sahih al-Bukhari (7373), d'après Mu'âdh ibn Jabal ; Tafsir Ibn Kathir (2:22)"
     },
     {
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un petit mot qui change tout",
-     "texte": "Le Prophète ﷺ a demandé de ne pas dire « ce qu'Allah veut et ce qu'untel veut », mais « ce qu'Allah veut, puis ce qu'untel veut ».\n\nLe mot « et » met les deux volontés au même niveau. Le mot « puis » montre que la volonté de l'homme vient après celle d'Allah.\n\nIbn 'Abbas citait ce genre de phrases pour expliquer ce verset.",
-     "source": "Sunan Abû Dâwûd (4980), d'après Hudhayfa, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (2:22)"
+     "texte": "Le Prophète ﷺ a dit : ne dites pas « ce qu'Allah veut et ce qu'untel veut ». Dites : « ce qu'Allah veut, puis ce qu'untel veut. »\n\nAvec « et », on met les deux au même niveau. Avec « puis », la volonté de l'homme vient après celle d'Allah. Ibn 'Abbas citait ce genre de phrases pour expliquer ce verset.",
+     "source": "Sunan Abî Dâwûd (4980), d'après Hudhayfa, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (2:22)"
     }
    ],
    "noms": []
@@ -446,8 +563,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le défi continue à Médine",
-     "texte": "Ce défi avait déjà été lancé dans des sourates de La Mecque (10:38 ; 11:13 ; 17:88). Il revient ici, dans une sourate de Médine, et porte sur une seule sourate.\n\nLes étapes de ce défi sont expliquées à la sourate 10 (10:38).",
-     "source": "Coran (2:23 ; 10:38 ; 11:13 ; 17:88)"
+     "texte": "Ce défi avait déjà été lancé à La Mecque. Ici, il porte sur une seule sourate. Ibn Kathir précise que toutes les sourates comptent, même les plus courtes.\n\nSes étapes sont expliquées à la sourate 10 (10:38). Le verset 24 annonce que personne n'y arrivera jamais. Ibn Kathir y voit un autre signe : les adversaires du Prophète ﷺ parlaient très bien l'arabe et voulaient le faire taire, mais ils n'ont pas réussi.",
+     "source": "Tafsir Ibn Kathir (2:23-24) ; Coran (10:38)"
     }
    ],
    "noms": []
@@ -459,8 +576,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Des fruits qui se ressemblent",
-     "texte": "Les habitants du Paradis diront que ces fruits ressemblent à ceux qu'ils ont déjà reçus. Pour Qatâda et d'autres, ils parlent des fruits de la terre. Pour 'Ikrima, ils parlent des fruits de la veille, au Paradis.\n\nAt-Tabarî explique que l'apparence et la couleur se ressemblent, mais pas le goût. Ibn 'Abbas disait que les choses du Paradis n'ont en commun avec celles de la terre que les noms.",
-     "source": "Tafsir Ibn Kathir (2:25)"
+     "texte": "Les gens du Paradis diront que ces fruits ressemblent à ceux qu'ils ont déjà reçus. De quoi parlent-ils ? Pour Qatâda, des fruits de la terre. Pour 'Ikrima, des fruits de la veille, au Paradis. Mais seule la couleur se ressemble : le goût est différent.\n\nIbn 'Abbas disait que le Paradis et la terre n'ont en commun que les noms des choses.",
+     "source": "Tafsir Ibn Kathir (2:25) ; Tafsir al-Baghawi (2:25)"
     }
    ],
    "noms": []
@@ -473,9 +590,9 @@
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "Pourquoi ce verset fut-il révélé ?",
-     "texte": "Il est rapporté que des hypocrites critiquèrent les deux images du feu et de l'orage (2:17 ; 2:19). Ils disaient qu'Allah est trop grand pour donner de tels exemples.\n\nAs-Suddî rapporte ce récit. Qatâda en donne un autre : des gens s'étaient moqués des versets qui citent la mouche et l'araignée. At-Tabarî préfère le premier, car il va mieux avec le début de la sourate.",
-     "source": "Tafsir Ibn Kathir (2:26)"
+     "titre": "Des critiques contre les exemples du Coran",
+     "texte": "Il est rapporté que des hypocrites critiquèrent les images du feu et de l'orage (2:17 ; 2:19). Ils disaient qu'Allah est trop grand pour donner de tels exemples. As-Suddî transmet ce récit, et At-Tabari le préfère, car il va bien avec ce passage.\n\nQatâda raconte autre chose : des gens s'étaient moqués des versets qui parlent de la mouche et de l'araignée.",
+     "source": "Tafsir Ibn Kathir (2:26) ; Tafsir al-Baghawi (2:26) ; Coran (2:17 ; 2:19)"
     },
     {
      "theme": null,
@@ -484,8 +601,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Plus petit ou plus grand qu'un moustique ?",
-     "texte": "L'expression arabe veut dire mot à mot « et ce qui est au-dessus ». Certains savants comprennent : encore plus petit. D'autres, comme Qatâda et At-Tabarî, comprennent : plus grand.\n\nCes derniers citent un hadith qui utilise la même expression : quand un musulman est piqué par une épine, « ou ce qui est au-dessus », Allah lui écrit une bonne action et lui efface une faute.\n\nLa traduction du site suit le premier sens.",
-     "source": "Tafsir Ibn Kathir (2:26) ; Sahih Muslim (2572), d'après 'Aïcha"
+     "texte": "L'arabe dit : « un moustique et ce qui est au-dessus ». Certains savants comprennent : encore plus petit. La traduction suit cet avis. Qatâda et At-Tabari comprennent : plus grand.\n\nDans les deux cas, l'idée est la même. Ibn Kathir explique qu'Allah a créé le moustique, et qu'Il peut le donner en exemple. Aucune créature n'est trop petite pour enseigner quelque chose.",
+     "source": "Tafsir Ibn Kathir (2:26)"
     }
    ],
    "noms": [
@@ -498,9 +615,9 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "De quels liens s'agit-il ?",
-     "texte": "Pour Qatâda, il s'agit des liens de famille. At-Tabarî préfère aussi ce sens. D'autres savants l'élargissent à tout lien qu'Allah a demandé de garder.\n\nL'engagement du verset a lui aussi plusieurs explications. Pour certains, c'est l'ensemble des ordres transmis par les prophètes. Pour d'autres, c'est l'engagement pris par les descendants d'Âdam (Adam), raconté à la sourate 7 (7:172).",
-     "source": "Tafsir Ibn Kathir (2:27) ; Coran (7:172)"
+     "titre": "Quel engagement, et quels liens ?",
+     "texte": "Pour certains savants, l'engagement désigne les ordres d'Allah transmis par les prophètes. Pour d'autres, c'est celui des enfants d'Âdam, raconté à la sourate 7 (7:172).\n\nLes liens sont ceux de la famille, selon Qatâda, et At-Tabari préfère cet avis. D'autres y mettent tout ce qu'Allah a demandé de garder uni.",
+     "source": "Tafsir Ibn Kathir (2:27) ; Tafsir al-Baghawi (2:27) ; Coran (7:172)"
     }
    ],
    "noms": []
@@ -509,11 +626,13 @@
    "interet": [
     {
      "theme": "AKHIRA",
-     "badges": [],
+     "badges": [
+      "LANGUE"
+     ],
      "fiabilite": "AUTH",
      "titre": "Deux morts et deux vies",
-     "texte": "Ce verset cite deux vies et deux morts. La première mort correspond à l'état qui précède la naissance.\n\nCette explication d'Ibn Mas'ûd est présentée à la sourate 40 (40:11).",
-     "source": "Coran (2:28 ; 40:11) ; Tafsir Ibn Kathir (40:11)"
+     "texte": "L'arabe dit : « vous étiez morts, et Il vous a donné la vie ». Cette première mort est le temps d'avant la création, explique Ibn 'Abbas : vous n'étiez rien. Viennent ensuite la vie, la mort, puis la résurrection.\n\nIbn Mas'ûd relie ce verset à un autre, à la sourate 40 (40:11). Ibn Kathir voit dans ce verset une preuve de l'existence d'Allah et de Son pouvoir.",
+     "source": "Tafsir Ibn Kathir (2:28) ; Coran (40:11)"
     }
    ],
    "noms": [
@@ -521,7 +640,18 @@
    ]
   },
   "29": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tout cela est pour vous",
+     "texte": "As-Sa'di tire une règle de ce verset : ce qui est sur terre est permis, sauf ce qui est interdit ou nuisible. Car Allah l'a créé pour nous faire du bien.\n\nL'arabe dit ensuite « istawâ » vers le ciel. Ibn 'Abbas et la plupart des anciens comprennent : Il S'éleva. Ibn Kathir comprend : Il voulut le créer. On ne dit pas comment. L'ordre entre la terre et le ciel est expliqué à la sourate 41 (41:9).",
+     "source": "Tafsir As-Sa'di (2:29) ; Tafsir al-Baghawi (2:29) ; Tafsir Ibn Kathir (2:29) ; Coran (41:9)"
+    }
+   ],
    "noms": [
     "al-alim"
    ]
@@ -3715,12 +3845,6 @@
    ]
   },
   "5": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "21": {
    "interet": [],
    "noms": [
     "ar-rabb"
