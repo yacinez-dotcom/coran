@@ -5219,8 +5219,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "« Tu paies, ou tu augmentes »",
-     "texte": "Le mot « ribâ » veut dire « augmentation ». Il désigne ici l'usure. Ibn Kathir décrit ce qui se passait avant l'islam : quand une dette arrivait à sa date, le prêteur disait à celui qui lui devait de l'argent : « Tu paies, ou tu augmentes. » La dette grossissait, et le pauvre ne pouvait plus s'en sortir.\n\nCe mot a un autre sens à la sourate 30 (30:39).",
-     "source": "Tafsir Ibn Kathir (2:275 ; 2:280) ; Coran (30:39)"
+     "texte": "Le mot « ribâ » veut dire « augmentation ». Il désigne ici l'usure. Ibn Kathir décrit ce qui se passait avant l'islam : quand une dette arrivait à sa date, le prêteur disait à celui qui lui devait de l'argent : « Tu paies, ou tu augmentes. »\n\nLa dette grossissait, et le pauvre ne pouvait plus s'en sortir. Ce mot a un autre sens à la sourate 30 (30:39).",
+     "source": "Tafsir Ibn Kathir (2:280) ; Tafsir al-Baghawi (2:275) ; Coran (30:39)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le commerce n'est pas l'usure",
+     "texte": "Certains disaient : vendre avec un bénéfice ou faire grossir une dette, c'est pareil. Le verset répond que non. Al-Baghawi explique que gagner de l'argent par le commerce est permis. Mais prêter en exigeant de recevoir plus que l'on a donné, c'est de l'usure.\n\nIbn Kathir reconnaît que ce sujet est difficile, même pour des savants. Pour un crédit ou un placement d'aujourd'hui, il vaut mieux interroger quelqu'un de compétent.",
+     "source": "Tafsir al-Baghawi (2:275) ; Tafsir Ibn Kathir (2:275)"
     },
     {
      "theme": "SIRA",
@@ -5242,8 +5250,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Une datte qui devient une montagne",
-     "texte": "Le Prophète ﷺ a dit qu'Allah accepte une aumône de la valeur d'une datte, si elle vient d'un argent honnête.\n\nAllah la fait grandir pour celui qui l'a donnée, comme une personne élève son poulain, jusqu'à ce qu'elle soit comme une montagne. Même un petit don compte donc beaucoup.",
-     "source": "Sahih al-Bukhari (1410) et Sahih Muslim (1014), d'après Abû Hurayra"
+     "texte": "Le Prophète ﷺ a dit qu'Allah accepte une aumône de la valeur d'une datte, si elle vient d'un argent honnête. Allah la fait grandir pour celui qui l'a donnée, comme une personne élève son poulain, jusqu'à ce qu'elle soit comme une montagne.\n\nL'usure fait le contraire. Ibn Kathir explique que cet argent disparaît, ou qu'il perd sa bénédiction. Ce qui semble augmenter diminue, et ce qui semble diminuer augmente.",
+     "source": "Sahih al-Bukhari (1410) et Sahih Muslim (1014), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:276)"
     }
    ],
    "noms": []
@@ -5263,15 +5271,49 @@
    ],
    "noms": []
   },
+  "279": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne léser personne",
+     "texte": "Le verset emploie un mot très fort : une guerre. Ibn Kathir y voit une menace sévère contre celui qui continue l'usure après l'avertissement. Selon Ibn 'Abbas, c'est le chef des musulmans qui devait s'en occuper. Personne ne se fait donc justice lui-même.\n\nLe verset donne aussitôt une issue juste. Celui qui arrête reprend la somme qu'il a prêtée, sans plus ni moins. Personne n'est lésé : ni celui qui a emprunté, ni celui qui a prêté.",
+     "source": "Tafsir Ibn Kathir (2:279)"
+    }
+   ],
+   "noms": []
+  },
   "280": {
    "interet": [
     {
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le commerçant qui laissait du temps",
+     "titre": "Le commerçant qui pardonnait",
      "texte": "Le Prophète ﷺ raconta l'histoire d'un commerçant qui prêtait aux gens. Quand il voyait quelqu'un en difficulté, il demandait à ses employés de ne pas insister. Il espérait qu'Allah lui pardonnerait aussi ses fautes.\n\nAllah lui pardonna. Être en difficulté pour rembourser n'est donc pas une honte : le verset demande d'abord de la patience à celui qui a prêté.",
      "source": "Sahih al-Bukhari (2078) et Sahih Muslim (1562), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:280)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'homme qui se cachait",
+     "texte": "Abû Qatâda avait prêté de l'argent à un homme, et cet homme se cachait de lui. Quand il le trouva enfin, l'homme avoua : je n'ai pas de quoi payer.\n\nAbû Qatâda se souvint alors d'une parole du Prophète ﷺ. Celui qui veut qu'Allah le sauve des angoisses du Jour de la résurrection doit soulager une personne en difficulté, ou effacer sa dette.",
+     "source": "Sahih Muslim (1563), d'après Abû Qatâda ; Tafsir Ibn Kathir (2:280)"
+    }
+   ],
+   "noms": []
+  },
+  "281": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le dernier verset révélé ?",
+     "texte": "Selon Ibn 'Abbas, ce verset est le dernier qui fut révélé. Le Prophète ﷺ mourut peu de temps après : neuf jours, vingt et un ou trente et un, selon les récits.\n\nUn autre récit d'Ibn 'Abbas dit que le dernier fut le verset de l'usure. Or ces versets se suivent ici. Le message final parle donc d'argent, puis du retour vers Allah, où personne ne sera traité injustement.",
+     "source": "Tafsir Ibn Kathir (2:281) ; Tafsir al-Baghawi (2:281) ; Sahih al-Bukhari (4544), d'après Ibn 'Abbas"
     }
    ],
    "noms": []
@@ -5283,8 +5325,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le plus long verset parle d'argent",
-     "texte": "Ibn Kathir rappelle que ce verset est le plus long du Coran. Il parle d'une chose très concrète : les dettes.\n\nÉcrire le montant et la date aide les témoins et évite les oublis. Pour Ibn Kathir, c'est un conseil et non une obligation. Écrire n'est pas un manque de confiance : cela protège les deux personnes, et leur entente.",
-     "source": "Tafsir Ibn Kathir (2:282)"
+     "texte": "Ibn Kathir rappelle que ce verset est le plus long du Coran. Il parle d'une chose très concrète : les dettes.\n\nÉcrire le montant et la date aide les témoins et évite les oublis. Pour la plupart des savants, c'est un conseil et non une obligation. Écrire n'est pas un manque de confiance : cela protège les deux personnes, et leur entente.",
+     "source": "Tafsir Ibn Kathir (2:282) ; Tafsir al-Baghawi (2:282)"
     },
     {
      "theme": "SIRA",
@@ -5293,6 +5335,22 @@
      "titre": "Payer maintenant, recevoir plus tard",
      "texte": "Quand le Prophète ﷺ arriva à Médine, les gens payaient parfois des fruits un ou deux ans avant de les recevoir. Le Prophète ﷺ n'interdit pas cette vente, mais il demanda de fixer la mesure, le poids et la date.\n\nIbn 'Abbas relie le verset à ce type de vente. Une règle claire au départ évite donc les disputes à la fin.",
      "source": "Sahih al-Bukhari (2240) et Sahih Muslim (1604), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:282)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi deux femmes ?",
+     "texte": "Le verset donne lui-même la raison : si l'une oublie, l'autre lui rappelle. Ibn Taymiyya dit que ces deux témoins servent à cela. Ibn al-Qayyim explique que les femmes venaient rarement devant les juges, et que les hommes de son époque retenaient mieux ces affaires. Le verset conseille ici à chacun le moyen le plus sûr de protéger son argent.\n\nCette règle parle des contrats d'argent, et non de la valeur d'une personne. Sur un sujet comme l'allaitement, Ibn al-Qayyim rappelle que la parole d'une seule femme suffit. Le Prophète ﷺ l'accepta ainsi au sujet d'un couple. D'autres savants en demandent plusieurs.",
+     "source": "Ibn al-Qayyim, At-Turuq al-Hukmiyya ; Sahih al-Bukhari (2659), d'après 'Uqba ibn al-Hârith ; Tafsir al-Baghawi (2:282)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Mille pièces d'or dans un morceau de bois",
+     "texte": "Le Prophète ﷺ raconta l'histoire d'un homme des Enfants d'Israël. Il emprunta mille pièces d'or et prit Allah pour seul témoin. Le jour venu, il ne trouva aucun bateau pour aller rembourser.\n\nIl creusa un morceau de bois, y mit l'argent et une lettre, et le confia à la mer. Le prêteur ramassa ce bois pour faire du feu, et il trouva son argent. L'emprunteur vint quand même plus tard avec mille autres pièces, mais la dette était déjà payée.",
+     "source": "Sahih al-Bukhari (2291), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:282)"
     }
    ],
    "noms": [
@@ -5307,7 +5365,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "L'armure laissée en gage",
-     "texte": "Un gage est un objet que l'on confie en attendant de payer. 'Aïcha raconte qu'à la mort du Prophète ﷺ, son armure était en gage chez un Juif, pour trente mesures d'orge.\n\nCette orge nourrissait la famille du Prophète ﷺ. Il vivait donc simplement, et il faisait des affaires avec des personnes d'une autre religion.",
+     "texte": "Un gage est un objet que l'on confie en attendant de payer. 'Aïcha raconte qu'à la mort du Prophète ﷺ, son armure était en gage chez un juif, pour trente mesures d'orge.\n\nCette orge nourrissait la famille du Prophète ﷺ. Il vivait donc simplement, et il faisait des affaires avec des personnes d'une autre religion.",
      "source": "Sahih al-Bukhari (2916), d'après 'Aïcha ; Tafsir Ibn Kathir (2:283)"
     },
     {
@@ -5315,7 +5373,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Se taire peut faire du tort",
-     "texte": "Ibn Kathir explique que cacher son témoignage est une faute grave, comme le faux témoignage. Le silence peut priver quelqu'un de son droit.\n\nDire ce que l'on a vu sans rien changer est présenté à la sourate 70 (70:33).",
+     "texte": "Ibn 'Abbas et d'autres disent que cacher son témoignage est une faute très grave, comme le faux témoignage. Le silence peut priver quelqu'un de son droit.\n\nDire ce que l'on a vu sans rien changer est présenté à la sourate 70 (70:33).",
      "source": "Tafsir Ibn Kathir (2:283) ; Coran (70:33)"
     }
    ],
@@ -5335,6 +5393,14 @@
      "titre": "Le verset qui inquiéta les Compagnons",
      "texte": "Ce verset dit qu'Allah demandera des comptes même sur ce que l'on garde en soi. Les Compagnons eurent très peur : personne ne contrôle toutes ses pensées.\n\nIls vinrent voir le Prophète ﷺ et se mirent à genoux. Ils dirent qu'ils ne pouvaient pas supporter cela. Le Prophète ﷺ leur demanda de répondre : « Nous avons entendu et nous avons obéi. » Ils le dirent avec sincérité, et Allah révéla ensuite les versets suivants, qui les soulagèrent.",
      "source": "Sahih Muslim (125), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:284)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset est-il remplacé ?",
+     "texte": "Pour beaucoup de Compagnons, dont Ibn 'Umar et Ibn Mas'ûd, le verset 286 a remplacé cette règle. Pour Al-Hasan et At-Tabari, elle reste valable, car demander des comptes ne veut pas dire punir.\n\nAllah montrera au croyant ce qu'il cachait, puis Il lui pardonnera. Un hadith raconte cette scène, à l'abri des regards : il est présenté à la sourate 11 (11:18). Les deux avis se rejoignent donc sur la miséricorde d'Allah.",
+     "source": "Tafsir Ibn Kathir (2:284) ; Sahih al-Bukhari (4545), d'après Ibn 'Umar ; Coran (2:286 ; 11:18)"
     }
    ],
    "noms": [
@@ -5358,6 +5424,14 @@
      "titre": "Deux lumières descendues du ciel",
      "texte": "Ibn 'Abbas raconte que l'ange Jibrîl (Gabriel) était assis près du Prophète ﷺ. Un bruit se fit entendre au-dessus d'eux : une porte du ciel s'ouvrait pour la première fois.\n\nUn ange en descendit et annonça deux lumières qu'aucun prophète n'avait reçues avant : la Fâtiha et la fin de la sourate Al-Baqara.",
      "source": "Sahih Muslim (806), d'après Ibn 'Abbas"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les messagers, sans exception",
+     "texte": "Les croyants disent ici qu'ils ne font pas de différence entre les messagers. Ibn Kathir explique : ils n'acceptent pas les uns en rejetant les autres. Pour eux, tous ont dit la vérité.\n\nLe verset 253 dit pourtant que les messagers ont des rangs différents. Ce n'est pas contraire : le rang change, mais la foi en chacun reste la même.",
+     "source": "Tafsir Ibn Kathir (2:285) ; Coran (2:253)"
     }
    ],
    "noms": [
@@ -5368,10 +5442,20 @@
    "interet": [
     {
      "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Moins que ce que l'on peut porter",
+     "texte": "Le mot « wus' » veut dire ce que l'on fait sans être écrasé. Sufyân ibn 'Uyayna explique qu'Allah demande ce qui est facile, et non la limite des forces. Al-Baghawi trouve cette explication belle.\n\nCe verset parle des obligations. Il ne demande pas à quelqu'un qui souffre de se taire. Quand une épreuve devient trop lourde, on peut demander de l'aide à ses proches ou à un médecin.",
+     "source": "Tafsir al-Baghawi (2:286)"
+    },
+    {
+     "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "« Je l'ai fait »",
-     "texte": "Ce verset contient plusieurs demandes : ne pas être puni pour un oubli ou une erreur, ne pas porter une charge trop lourde, être pardonné.\n\nIbn 'Abbas rapporte qu'après ces demandes, Allah répondit : « Je l'ai fait. » Celui qui récite cette invocation demande donc une chose qu'Allah a déjà promis d'accorder.",
+     "texte": "Ce verset contient plusieurs demandes : ne pas être puni pour un oubli ou une erreur, ne pas porter une charge trop lourde, être pardonné.\n\nIbn 'Abbas rapporte qu'après ces demandes, Allah répondit : « Je l'ai fait. » Ibn Kathir explique qu'Allah apprend aux croyants quoi demander, et qu'Il s'est engagé à répondre. Mu'âdh ibn Jabal disait « âmîn » en terminant cette sourate.",
      "source": "Sahih Muslim (126), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:286)"
     },
     {
