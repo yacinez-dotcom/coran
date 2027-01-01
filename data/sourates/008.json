@@ -1,0 +1,974 @@
+{
+ "numero": 8,
+ "nom": "Al-Anfâl",
+ "sens": "Le Butin",
+ "ordre": 88,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Anfâl est la quatre-vingt-huitième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Baqara. Elle compte 75 versets.\n\nPour Al-Hasan al-Basrî, 'Ikrima et 'Atâ', elle est médinoise. Un avis met à part sept versets, à partir du verset 30, qui seraient mecquois. Al-Baghawi pense que ces versets ont aussi été révélés à Médine : ils rappellent des faits qui s'étaient passés à La Mecque.\n\nSon nom veut dire « Le butin » : ce sont les biens pris à l'ennemi pendant une bataille.\n\nIbn 'Abbas dit qu'elle fut révélée à propos de Badr. Cette bataille eut lieu en l'an 2 de l'Hégire, entre les musulmans de Médine et les Mecquois.\n\n'Ubâda ibn as-Sâmit, un Compagnon présent à Badr, raconte qu'après la bataille, les musulmans n'étaient pas d'accord sur le partage du butin. Le début de la sourate fut révélé, et le Prophète ﷺ le partagea entre eux à parts égales.\n\nDans le Mushaf, elle vient après la sourate Al-A'râf (7). Al-Âlûsî explique un de leurs liens : la sourate 7 raconte ce que des prophètes ont vécu avec leurs peuples, et la sourate 8 parle de ce que le Prophète ﷺ a vécu avec le sien.\n\nLa sourate parle d'abord du butin, des vrais croyants et du départ vers Badr (1 à 8). Elle rappelle ensuite l'aide d'Allah et appelle à Lui obéir (9 à 29). Puis viennent les projets des Mecquois contre le Prophète ﷺ (30 à 40).\n\nLa suite revient sur le partage du butin et le jour de Badr (41 à 54). Elle parle aussi des pactes, de la défense et de la paix (55 à 66). Les derniers versets parlent des prisonniers et des liens entre les croyants (67 à 75).",
+  "sources": "Tafsir al-Qurtubi (8:1) ; Tafsir al-Baghawi (introduction de la sourate 8) ; Tafsir Ibn Kathir (8:1) ; Tafsir al-Âlûsî (introduction de la sourate 8) ; Sahih al-Bukhari (4645), d'après Ibn 'Abbas ; Musnad Ahmad, d'après 'Ubâda ibn as-Sâmit ; Coran (8:1-75)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Le butin et les vrais croyants"
+  },
+  {
+   "debut": 5,
+   "fin": 8,
+   "titre": "Partir vers Badr"
+  },
+  {
+   "debut": 9,
+   "fin": 14,
+   "titre": "Une aide venue d'Allah"
+  },
+  {
+   "debut": 15,
+   "fin": 19,
+   "titre": "Tenir ferme"
+  },
+  {
+   "debut": 20,
+   "fin": 26,
+   "titre": "Répondre à l'appel"
+  },
+  {
+   "debut": 27,
+   "fin": 29,
+   "titre": "La confiance et la crainte d'Allah"
+  },
+  {
+   "debut": 30,
+   "fin": 35,
+   "titre": "Les projets des Mecquois"
+  },
+  {
+   "debut": 36,
+   "fin": 40,
+   "titre": "La porte du pardon reste ouverte"
+  },
+  {
+   "debut": 41,
+   "fin": 44,
+   "titre": "Le partage du butin et le jour de Badr"
+  },
+  {
+   "debut": 45,
+   "fin": 49,
+   "titre": "La patience et l'unité"
+  },
+  {
+   "debut": 50,
+   "fin": 54,
+   "titre": "L'exemple du peuple de Pharaon"
+  },
+  {
+   "debut": 55,
+   "fin": 59,
+   "titre": "Les pactes trahis"
+  },
+  {
+   "debut": 60,
+   "fin": 63,
+   "titre": "Se préparer et accepter la paix"
+  },
+  {
+   "debut": 64,
+   "fin": 66,
+   "titre": "Un ordre allégé"
+  },
+  {
+   "debut": 67,
+   "fin": 71,
+   "titre": "Les prisonniers de Badr"
+  },
+  {
+   "debut": 72,
+   "fin": 75,
+   "titre": "Ceux qui ont émigré et ceux qui les ont accueillis"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 30,
+   "fin": 36,
+   "contexte": "Il est rapporté que ces versets furent révélés à La Mecque : un avis proche est attribué à Ibn 'Abbas. Al-Baghawi pense qu'ils furent révélés à Médine, et qu'ils rappellent des faits qui s'étaient passés à La Mecque.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir al-Qurtubi (8:1) ; Tafsir al-Baghawi (introduction de la sourate 8)"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les jeunes et les anciens",
+     "texte": "Ibn 'Abbas raconte qu'à Badr, les jeunes avancèrent, et que les anciens restèrent près des drapeaux. Après la victoire, les anciens demandèrent leur part : ils étaient là pour protéger les jeunes en cas de défaite. Les jeunes refusèrent.\n\nCe verset fut alors révélé. Il ne donne raison à aucun groupe : il confie la décision à Allah et à Son Messager, et il demande de se réconcilier.",
+     "source": "Sunan Abû Dâwûd (2737), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Coran (8:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'épée de Sa'd",
+     "texte": "Sa'd ibn Abî Waqqâs demanda au Prophète ﷺ une épée prise à Badr. Le Prophète ﷺ répondit qu'elle n'était ni à lui ni à Sa'd.\n\nSa'd eut peur qu'elle soit donnée à un homme qui avait fait moins d'efforts que lui. Puis le Prophète ﷺ revint le voir : maintenant, l'épée lui appartenait, et il la donna à Sa'd.\n\nSa'd relie ce verset à cet événement.",
+     "source": "Sunan At-Tirmidhi (3079), d'après Sa'd ibn Abî Waqqâs, jugé bon et authentique par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La foi peut grandir",
+     "texte": "As-Suddî donne un exemple de cette crainte : un homme veut commettre une injustice, on lui dit de craindre Allah, et il s'arrête.\n\nLe verset dit aussi que la foi augmente quand on écoute le Coran. Ibn Kathir explique que des savants comme Al-Bukhari, Ash-Shâfi'î et Ahmad s'appuient sur ce sens : la foi n'est pas toujours au même niveau, et elle peut grandir. Il cite un verset semblable (9:124).",
+     "source": "Tafsir Ibn Kathir (8:2) ; Coran (9:124)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des rangs différents",
+     "texte": "Le mot « darajât » veut dire des degrés, des rangs. Ibn Kathir explique que les croyants n'auront pas tous le même rang au Paradis.\n\nLe hadith sur les demeures vues de loin, comme une étoile, est raconté à la sourate 17 (17:21).",
+     "source": "Tafsir Ibn Kathir (8:4) ; Coran (17:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Partis pour une caravane",
+     "texte": "Ka'b ibn Mâlik raconte que le Prophète ﷺ était sorti pour une caravane de Quraysh, et qu'Allah leur fit rencontrer l'ennemi sans rendez-vous. Ceux qui étaient restés à Médine ne reçurent aucun reproche.\n\nCela aide à comprendre ce passage : des croyants ne s'étaient pas préparés à une bataille, et ils eurent peur. Les deux groupes du verset 7 sont la caravane et l'armée venue de La Mecque.\n\nIbn Kathir rapproche ce passage d'un verset de la sourate 2 : une chose que l'on n'aime pas peut être un bien (2:216).\n\nLa bataille est racontée dans la page Sîra du site.",
+     "source": "Sahih al-Bukhari (3951), d'après Ka'b ibn Mâlik ; Tafsir Ibn Kathir (8:5-7) ; Coran (2:216)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Le Prophète ﷺ demande leur avis",
+     "texte": "Il est rapporté que le Prophète ﷺ apprit que l'armée de Quraysh approchait, et qu'il demanda l'avis de ses Compagnons. Abû Bakr, 'Umar et Al-Miqdâd l'encouragèrent.\n\nIl attendait aussi la réponse des Ansâr, les musulmans de Médine. Ils avaient promis de le protéger dans leur ville, mais pas au-dehors. Sa'd ibn Mu'âdh répondit pour eux : ils le suivraient, même s'il fallait traverser la mer.\n\nLa réponse d'Al-Miqdâd est racontée à la sourate 5 (5:24).",
+     "source": "Tafsir Ibn Kathir (8:7), d'après Ibn Ishâq ; Coran (5:24)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les mains levées vers le ciel",
+     "texte": "'Umar raconte que, le jour de Badr, le Prophète ﷺ se tourna vers la qibla, la direction de la prière, et leva les mains. Il demanda à Allah d'accomplir Sa promesse.\n\nIl invoqua si longtemps que son manteau tomba de ses épaules. Abû Bakr le lui remit et lui dit que son Seigneur tiendrait Sa promesse. Ce verset fut alors révélé.\n\nLa présence de l'ange Jibrîl (Gabriel) à Badr est expliquée à la sourate 3 (3:125).",
+     "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb ; Coran (3:125)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "10": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La nuit avant Badr",
+     "texte": "'Ali raconte que, cette nuit-là, tout le monde dormait, sauf le Prophète ﷺ. Il priait sous un arbre et pleurait, jusqu'au matin.\n\nIbn Mas'ûd voit dans la somnolence au combat un signe de sécurité venu d'Allah. Ibn Kathir la rapproche d'un autre passage : avec la difficulté vient une facilité (94:5-6).",
+     "source": "Musnad Ahmad (1023), d'après 'Ali ibn Abî Tâlib ; Tafsir Ibn Kathir (8:11) ; Coran (94:5-6)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La pluie sur le sable",
+     "texte": "Il est rapporté que les musulmans campaient sur un sol de sable. La pluie rendit ce sol plus ferme, et ils purent avancer. Du côté de Quraysh, elle rendit la marche difficile. Ce récit est transmis par 'Urwa ibn az-Zubayr.\n\nLe verset cite aussi deux autres bienfaits de cette eau : elle permit aux croyants de se purifier, et elle éloigna d'eux les suggestions de Satan.",
+     "source": "Tafsir Ibn Kathir (8:11), d'après Ibn Ishâq ; Coran (8:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui parle ce verset ?",
+     "texte": "Allah parle ici aux anges envoyés à Badr. Ibn Kathir explique qu'ils devaient soutenir les croyants et les rendre plus fermes.\n\nLa suite du verset parle de frapper l'ennemi. Il s'agit du combat de ce jour-là, entre deux armées face à face. Ce n'est pas un ordre donné au lecteur.\n\nCe qui reste interdit, même à la guerre, est expliqué à la sourate 2 (2:190).",
+     "source": "Tafsir Ibn Kathir (8:12) ; Coran (2:190)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-maiyya"
+   ]
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Seulement à Badr, ou toujours ?",
+     "texte": "Abû Sa'îd al-Khudrî dit que ce verset fut révélé le jour de Badr. Ibn 'Umar pensait qu'il parlait seulement de ce jour-là. Ibn Kathir explique que fuir le combat sans raison reste interdit.\n\nLe verset cite deux exceptions : reculer par stratégie, et rejoindre un autre groupe.\n\nCette règle parle des combattants d'une armée. Elle ne parle pas d'une personne qui fuit un danger.\n\nLa fuite le jour du combat fait partie des sept péchés cités à la sourate 53 (53:32).",
+     "source": "Sunan Abû Dâwûd (2648), d'après Abû Sa'îd al-Khudrî, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (8:16) ; Coran (53:32)"
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une poignée de sable",
+     "texte": "Ibn Kathir explique que le Prophète ﷺ sortit de son abri et lança une poignée de sable vers l'ennemi. Lancer ce sable était son geste. Le faire arriver dans les yeux de toute une armée venait d'Allah.\n\nC'est pourquoi le verset dit à la fois que le Prophète ﷺ a lancé, et que c'est Allah qui a lancé.\n\nPour Ibn Kathir, la victoire vient d'Allah, et non du nombre ou des armes. 'Urwa ibn az-Zubayr ajoute que ce bienfait appelle à être reconnaissant.",
+     "source": "Tafsir Ibn Kathir (8:17)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Abû Jahl demande un jugement",
+     "texte": "'Abd Allâh ibn Tha'laba raconte que, le jour de Badr, Abû Jahl invoqua Allah contre le camp qui avait le plus rompu les liens de famille. Il pensait aux musulmans. Sa demande se retourna contre lui, et ce verset fut révélé.\n\nLe verset laisse pourtant une porte ouverte : s'arrêter serait mieux pour eux.",
+     "source": "Al-Mustadrak d'Al-Hâkim (jugé authentique par Al-Hâkim), d'après 'Abd Allâh ibn Tha'laba ; Tafsir Ibn Kathir (8:19)"
+    }
+   ],
+   "noms": [
+    "al-maiyya"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des oreilles qui refusent d'entendre",
+     "texte": "Les mots « sourds » et « muets » sont une image. Ils ne parlent pas des personnes sourdes ou muettes. Ibn Kathir explique qu'il s'agit de gens qui n'écoutent pas la vérité et ne la comprennent pas.\n\nIbn 'Abbas précise que le verset vise des hommes des Banû 'Abd ad-Dâr, un clan de Quraysh. Ibn Ishâq pense plutôt aux hypocrites. Pour Ibn Kathir, les deux avis ne se contredisent pas.",
+     "source": "Sahih al-Bukhari (4646), explication d'Ibn 'Abbas ; Tafsir Ibn Kathir (8:22)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Appelé pendant sa prière",
+     "texte": "Abû Sa'îd ibn al-Mu'allâ priait quand le Prophète ﷺ l'appela. Il termina sa prière, puis il vint. Le Prophète ﷺ lui demanda pourquoi il n'avait pas répondu, et lui rappela ce verset.\n\nIl lui promit ensuite de lui apprendre la plus grande sourate du Coran : c'est Al-Fâtiha.\n\nSon autre nom, « les sept versets répétés », est expliqué à la sourate 15 (15:87).",
+     "source": "Sahih al-Bukhari (4647), d'après Abû Sa'îd ibn al-Mu'allâ ; Coran (15:87)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander un cœur ferme",
+     "texte": "Anas raconte que le Prophète ﷺ demandait souvent à Celui qui retourne les cœurs d'affermir son cœur dans Sa religion.\n\nAnas lui demanda s'il avait peur pour eux. Il répondit que oui : les cœurs sont entre deux Doigts d'Allah, et Il les retourne comme Il veut. On croit à cette parole telle qu'elle est rapportée, sans chercher comment et sans comparer.\n\nCette invocation est aussi expliquée à la sourate 3 (3:8).",
+     "source": "Sunan At-Tirmidhi (2140), d'après Anas, jugé authentique par Al-Albani ; Coran (3:8)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un trou dans le bateau",
+     "texte": "Ibn 'Abbas explique qu'Allah demande aux croyants de ne pas laisser le mal s'installer parmi eux.\n\nIbn Kathir cite une comparaison du Prophète ﷺ. Des gens partagent un bateau : certains sont en haut, d'autres en bas. Ceux d'en bas doivent monter pour prendre de l'eau. Pour ne plus déranger, ils pensent faire un trou dans leur partie. Si les autres les laissent faire, tous périssent. S'ils les arrêtent, tous sont sauvés.\n\nCe verset ne dit pas qu'une personne touchée par un malheur est coupable.",
+     "source": "Tafsir Ibn Kathir (8:25) ; Sahih al-Bukhari (2493), d'après An-Nu'mân ibn Bashîr"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De la peur à l'abri",
+     "texte": "Ibn Kathir explique que ce verset rappelle le temps de La Mecque. Les musulmans étaient peu nombreux, et ils cachaient leur foi.\n\nAllah leur donna ensuite un abri à Médine. Les habitants de cette ville les accueillirent et partagèrent leurs biens avec eux.\n\nSe souvenir des moments difficiles aide à être reconnaissant.",
+     "source": "Tafsir Ibn Kathir (8:26)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tout ce qui nous est confié",
+     "texte": "Le mot « amânât » désigne ce qui est confié à quelqu'un. Ibn 'Abbas l'explique de façon large : ce sont les devoirs qu'Allah a confiés aux hommes.\n\nIbn Kathir cite l'histoire de Hâtib, un Compagnon qui écrivit une lettre aux Mecquois pour les avertir. Il précise que le verset a un sens général. Il concerne toutes les trahisons, petites et grandes.\n\nL'histoire de Hâtib est racontée dans la page Sîra du site. Rendre ce qui nous a été confié est expliqué à la sourate 4 (4:58).",
+     "source": "Tafsir Ibn Kathir (8:27) ; Coran (4:58)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Nos enfants sont-ils un problème ?",
+     "texte": "Le mot « fitna » veut dire ici une épreuve, un test. Le verset ne dit pas que les biens et les enfants sont mauvais.\n\nIbn Kathir explique qu'Allah les donne aux hommes pour voir qui sera reconnaissant et Lui obéira, et qui sera occupé par eux au point de L'oublier.\n\nAimer ses enfants et travailler pour eux n'est donc pas un reproche.",
+     "source": "Tafsir Ibn Kathir (8:28)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Voir plus clair",
+     "texte": "Le mot « furqân » a été expliqué de plusieurs façons. Pour Ibn 'Abbas et Mujâhid, c'est une issue, une sortie des difficultés. Pour Ibn Ishâq, c'est ce qui permet de distinguer le vrai du faux.\n\nIbn Kathir trouve ce second sens plus large, car il contient aussi le premier : celui qui voit plus clair trouve une issue.\n\nCe mot est aussi expliqué à la sourate 2 (2:53).",
+     "source": "Tafsir Ibn Kathir (8:29) ; Coran (2:53)"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La nuit du départ",
+     "texte": "Il est rapporté que des chefs de Quraysh se réunirent à Dâr an-Nadwa, la maison où ils prenaient leurs décisions. L'un proposa d'enfermer le Prophète ﷺ, un autre de l'expulser. Abû Jahl proposa de le tuer, avec un jeune homme de chaque tribu, pour que son clan ne puisse pas se venger.\n\nJibrîl (Gabriel) avertit le Prophète ﷺ de ne pas dormir dans son lit cette nuit-là, et il quitta La Mecque.\n\nCette réunion est aussi citée à la sourate 52 (52:30). L'Hégire est racontée dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (8:30), d'après Ibn Ishâq ; Coran (52:30)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un complot qui échoue",
+     "texte": "'Urwa ibn az-Zubayr explique la fin du verset : Allah répondit à leur complot et sauva le Prophète ﷺ.\n\nLe mot « makr », quand il est attribué à Allah, est expliqué à la sourate 86 (86:16).",
+     "source": "Tafsir Ibn Kathir (8:30) ; Coran (86:16)"
+    }
+   ],
+   "noms": [
+    "al-makr"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des mots sans preuve",
+     "texte": "Ces hommes disaient qu'ils pourraient faire un texte semblable au Coran. Ibn Kathir remarque qu'on leur avait demandé plusieurs fois d'apporter une seule sourate, et qu'ils n'y sont jamais arrivés.\n\nL'expression « légendes des anciens » est expliquée à la sourate 68 (68:15).",
+     "source": "Tafsir Ibn Kathir (8:31) ; Coran (68:15)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux protections",
+     "texte": "Anas raconte que la demande du verset 32 fut faite par Abû Jahl, et que les versets 33 et 34 furent révélés en réponse. Ibn Kathir remarque qu'il aurait fallu demander autre chose : être guidé vers cette vérité.\n\nIbn 'Abbas explique que les Mecquois avaient deux protections : la présence du Prophète ﷺ et la demande de pardon. Le Prophète ﷺ est parti, et la demande de pardon est restée.\n\nChacun peut donc encore demander pardon à Allah.",
+     "source": "Sahih al-Bukhari (4648), d'après Anas ; Tafsir Ibn Kathir (8:32-33)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Siffler et battre des mains",
+     "texte": "Deux mots rares décrivent ce que faisaient des Mecquois près de la Ka'ba. « Mukâ' » veut dire siffler, et « tasdiya » veut dire battre des mains. Ibn 'Umar et Ibn 'Abbas l'expliquent ainsi.\n\nIbn 'Abbas précise qu'ils le faisaient en tournant autour de la Ka'ba.\n\nUne autre coutume de cette époque, autour de la Ka'ba, est expliquée à la sourate 7 (7:28).",
+     "source": "Tafsir Ibn Kathir (8:35) ; Coran (7:28)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "L'argent de la caravane",
+     "texte": "Il est rapporté qu'après la défaite de Badr, des hommes de Quraysh qui avaient perdu des proches allèrent voir Abû Sufyân. Ils demandèrent que l'argent de la caravane serve à préparer une nouvelle bataille, et leur demande fut acceptée. Cela mena à la bataille d'Uhud.\n\nIbn Kathir précise que le sens du verset reste général.\n\nLe début d'Uhud est expliqué à la sourate 3 (3:121).",
+     "source": "Tafsir Ibn Kathir (8:36), d'après Ibn Ishâq ; Coran (3:121)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Amr pose une condition",
+     "texte": "'Amr ibn al-'Âs avait été un grand ennemi du Prophète ﷺ. Quand il voulut devenir musulman, le Prophète ﷺ lui tendit la main, mais 'Amr retira la sienne. Il voulait poser une condition : être pardonné.\n\nLe Prophète ﷺ lui répondit que l'islam efface ce qui était avant lui.\n\n'Amr raconta ce souvenir en pleurant, peu avant sa mort. Il dit que personne ne lui était devenu plus cher que le Prophète ﷺ.\n\nCe verset fait la même promesse à ceux qui avaient refusé la foi.",
+     "source": "Sahih Muslim (121), d'après 'Amr ibn al-'Âs ; Tafsir Ibn Kathir (8:38)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Jusqu'à la fin de la « fitna »",
+     "texte": "Le mot « fitna » a plusieurs sens en arabe. Ibn 'Abbas l'explique ici par l'association de divinités à Allah. 'Urwa ibn az-Zubayr et d'autres l'expliquent par la persécution : des musulmans étaient maltraités pour qu'ils quittent leur religion.\n\nIbn 'Umar donne aussi ce contexte : les musulmans étaient peu nombreux, et on les tuait ou on les emprisonnait à cause de leur foi.\n\nCe verset fut révélé pendant la guerre avec Quraysh. Personne ne peut décider seul de l'appliquer aujourd'hui.\n\nIbn 'Umar refusa qu'on utilise ces mots pour pousser des musulmans à se battre entre eux. Sa réponse est racontée à la sourate 2 (2:193). La même sourate dit aussi qu'il n'y a pas de contrainte en religion (2:256).",
+     "source": "Tafsir Ibn Kathir (8:39) ; Sahih al-Bukhari (4650), d'après Ibn 'Umar ; Coran (2:193 ; 2:256)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "40": {
+   "interet": [],
+   "noms": [
+    "al-mawla",
+    "an-nasir"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une part pour les plus faibles",
+     "texte": "Le verset 1 confiait la décision à Allah et à Son Messager. Celui-ci donne la règle du partage : quatre parts sur cinq vont aux combattants. La cinquième aide, entre autres, les orphelins, les pauvres et les voyageurs sans ressources.\n\nUn jour, le Prophète ﷺ prit un poil sur le flanc d'un chameau du butin. Il dit qu'il n'avait pas droit même à cela, sauf la cinquième part, et que cette part revenait aux musulmans.\n\nPrendre en secret dans le butin est expliqué à la sourate 3 (3:161).",
+     "source": "Sunan Abû Dâwûd (2755), d'après 'Amr ibn 'Abasa, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (8:41) ; Coran (3:161 ; 8:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « le jour du discernement » ?",
+     "texte": "Ibn 'Abbas explique que ce jour est celui de Badr. Le mot arabe est « furqân », ce qui sépare. Ce jour-là, Allah sépara le vrai du faux.\n\nLe même mot est employé au verset 29 de cette sourate.",
+     "source": "Tafsir Ibn Kathir (8:41) ; Coran (8:29)"
+    }
+   ],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "42": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois groupes dans une vallée",
+     "texte": "Ce verset décrit les lieux. Ibn Kathir explique que les musulmans étaient du côté de Médine, et l'armée de Quraysh du côté de La Mecque. La caravane d'Abû Sufyân passait plus bas, près de la mer.\n\nPersonne n'avait fixé ce rendez-vous. Ibn Ishâq explique que, si les musulmans avaient connu d'avance le nombre de leurs ennemis, ils ne seraient pas venus.\n\nLe lieu de Badr est présenté à la sourate 3 (3:123).",
+     "source": "Tafsir Ibn Kathir (8:42) ; Coran (3:123)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un rêve qui rassure",
+     "texte": "Mujâhid explique que le Prophète ﷺ vit en rêve une armée peu nombreuse. Il le raconta à ses Compagnons, et cela leur donna du courage.\n\nLe verset 44 parle d'un autre moment : quand les deux armées se virent, chacune parut petite à l'autre. La sourate 3 dit pourtant qu'un groupe voyait l'autre deux fois plus nombreux. Ibn Kathir explique que cela arriva plus tard, une fois le combat commencé. Ce point est expliqué à la sourate 3 (3:13).",
+     "source": "Tafsir Ibn Kathir (8:43-44) ; Coran (3:13)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "45": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne souhaitez pas la guerre",
+     "texte": "Le Prophète ﷺ dit un jour à ses Compagnons de ne pas souhaiter rencontrer l'ennemi, et de demander à Allah de les protéger. S'ils devaient le rencontrer, ils devaient être patients.\n\nCe verset n'invite donc pas à chercher la bataille. À ceux qui s'y trouvent, il demande deux choses : rester ferme, et se souvenir beaucoup d'Allah, même dans un moment de peur.",
+     "source": "Sahih al-Bukhari (2966), d'après 'Abd Allâh ibn Abî Awfâ ; Tafsir Ibn Kathir (8:45)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Perdre son vent",
+     "texte": "Mot à mot, le texte arabe dit : « votre vent s'en ira ». Ibn Kathir explique que ce vent désigne la force et le courage. Un groupe qui se dispute perd son élan.\n\nLe début de la sourate parlait déjà d'un désaccord, celui du butin. Le remède est donné dans la suite du verset : la patience.",
+     "source": "Tafsir Ibn Kathir (8:46) ; Coran (8:1)"
+    }
+   ],
+   "noms": [
+    "al-maiyya"
+   ]
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une fête avant la bataille",
+     "texte": "Il est rapporté que la caravane de Quraysh était sauvée, et qu'on proposa à l'armée de rentrer à La Mecque. Abû Jahl refusa. Il voulait aller jusqu'au puits de Badr, faire un grand repas, boire du vin et écouter des chanteuses, pour que tous les Arabes parlent d'eux.\n\nIbn Kathir voit dans ce verset l'orgueil et l'envie d'être admiré. Il est demandé aux croyants de ne pas leur ressembler.",
+     "source": "Tafsir Ibn Kathir (8:47)"
+    }
+   ],
+   "noms": [
+    "al-muhit"
+   ]
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Sous les traits de Surâqa",
+     "texte": "Il est rapporté, d'après Ibn 'Abbas, que Satan vint à Badr sous l'apparence de Surâqa ibn Mâlik, un chef de la tribu des Banû Mudlij. Il promit son aide aux Mecquois. Quand il vit les anges, il s'enfuit.\n\nLe verset lui-même ne dit pas sous quelle forme il leur parla. Il montre une chose : Satan pousse vers le mal, puis il abandonne ceux qui l'ont suivi.",
+     "source": "Tafsir Ibn Kathir (8:48) ; Coran (8:48)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trompés par leur religion ?",
+     "texte": "Qui parle ainsi ? 'Âmir ash-Sha'bî pense à des Mecquois qui étaient attirés par l'islam. Venus à Badr avec Quraysh, ils virent le petit nombre des musulmans et doutèrent.\n\nPour eux, une armée aussi petite ne pouvait que perdre. Le verset répond en parlant de la confiance en Allah.\n\nLa maladie du cœur est expliquée à la sourate 2 (2:10).",
+     "source": "Tafsir Ibn Kathir (8:49) ; Coran (2:10)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "50": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À Badr, ou à chaque mort ?",
+     "texte": "Ces versets parlent des anges qui prennent les âmes de ceux qui ont refusé la foi. Mujâhid les relie au jour de Badr. Ibn Kathir explique que leur sens est général.\n\nIl les rapproche d'un passage de la sourate 6 (6:93). L'ange de la mort est présenté à la sourate 32 (32:11).\n\nLe verset 51 rappelle qu'Allah n'est injuste envers personne.",
+     "source": "Tafsir Ibn Kathir (8:50-51) ; Coran (6:93 ; 32:11)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [],
+   "noms": [
+    "al-adl"
+   ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La même façon d'agir",
+     "texte": "Le mot « da'b » veut dire une habitude, une façon d'agir. Ibn Kathir explique la comparaison : ces Mecquois se comportent avec le Prophète ﷺ comme le peuple de Pharaon avec Mûsâ (Moïse).\n\nLa même phrase revient au verset 54, qui ajoute un détail : ils furent noyés.",
+     "source": "Tafsir Ibn Kathir (8:52) ; Coran (8:54)"
+    }
+   ],
+   "noms": [
+    "al-qawi"
+   ]
+  },
+  "53": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand un bienfait est-il retiré ?",
+     "texte": "Ibn Kathir explique que ce verset montre la justice d'Allah : Il ne retire pas un bienfait à un peuple sans raison. Il cite un verset semblable de la sourate 13 (13:11).\n\nLe verset parle de peuples entiers qui ont rejeté la vérité. On ne peut donc pas dire à une personne malade, pauvre ou en deuil que son malheur vient de ses fautes. Des prophètes aussi ont été éprouvés.",
+     "source": "Tafsir Ibn Kathir (8:53) ; Coran (13:11)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim",
+    "al-adl"
+   ]
+  },
+  "54": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "56": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle-t-on ?",
+     "texte": "Le Résumé de l'Exégèse donne l'exemple des Banû Qurayza, l'une des tribus juives de Médine. Le reproche porte sur un acte : rompre un accord à chaque fois.\n\nIl ne vise donc pas tous les juifs, ni toutes les personnes d'une autre religion. Le verset 61 demande d'accepter la paix quand elle est proposée.\n\nLa bataille de la Tranchée est racontée dans la page Sîra du site.",
+     "source": "Résumé de l'Exégèse (8:56) ; Coran (8:61)"
+    }
+   ],
+   "noms": []
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pour éviter d'autres trahisons",
+     "texte": "Ce verset parle de gens qui ont rompu leur accord et qui combattent. Il demande au Prophète ﷺ d'être sévère avec eux à la guerre.\n\nAs-Suddî explique le but : que d'autres réfléchissent avant de trahir leur parole à leur tour. C'est un ordre donné au chef d'une armée pendant une guerre, et non à chaque lecteur.",
+     "source": "Tafsir Ibn Kathir (8:57)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« La loyauté, pas la trahison ! »",
+     "texte": "Mu'âwiya avait un accord de paix avec les Byzantins. Il s'approcha de leur pays avec son armée, pour attaquer dès la fin de l'accord. Un homme arriva à cheval en criant qu'il fallait être loyal. C'était 'Amr ibn 'Abasa, un Compagnon.\n\nIl rapporta une parole du Prophète ﷺ : celui qui a un accord avec un peuple le respecte jusqu'à son terme, ou annonce clairement qu'il y met fin. Mu'âwiya fit alors demi-tour.\n\nIbn Kathir précise que la trahison est interdite même envers ceux qui ne croient pas.",
+     "source": "Sunan Abû Dâwûd (2759) et Sunan At-Tirmidhi (1580), d'après 'Amr ibn 'Abasa, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (8:58)"
+    }
+   ],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une force qui décourage d'attaquer",
+     "texte": "'Uqba ibn 'Âmir entendit le Prophète ﷺ réciter ce verset. Il dit trois fois que la force, c'est le tir. À cette époque, il s'agissait de l'arc et des flèches.\n\nLe verbe arabe « turhibûn » veut dire faire craindre. Le verset parle d'un ennemi en guerre, que cette préparation doit impressionner. Il ne parle pas de faire peur à des innocents ni de les attaquer.\n\nLe verset suivant demande d'accepter la paix. Ce qui reste interdit, même à la guerre, est expliqué à la sourate 2 (2:190).",
+     "source": "Sahih Muslim (1917), d'après 'Uqba ibn 'Âmir ; Coran (2:190 ; 8:61)"
+    }
+   ],
+   "noms": []
+  },
+  "61": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pencher vers la paix",
+     "texte": "Le verbe « janaha » veut dire pencher. Si l'autre camp penche vers la paix, le Prophète ﷺ doit pencher vers elle aussi. Ibn Kathir donne l'exemple d'Al-Hudaybiya : il accepta la paix avec Quraysh, avec les conditions qu'ils demandaient.\n\nPlusieurs savants anciens, comme Qatâda et 'Ikrima, pensent que cette règle fut remplacée par des versets de la sourate 9. At-Tabari et Ibn Kathir ne sont pas d'accord : pour eux, ces versets ne se contredisent pas.\n\nLe verset 62 répond à une crainte : et si l'autre camp voulait tromper ? Allah suffit alors comme soutien.\n\nLe traité d'Al-Hudaybiya est raconté dans la page Sîra du site.",
+     "source": "Tafsir Ibn Kathir (8:61) ; Tafsir at-Tabari (8:61)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'argent ne peut pas acheter",
+     "texte": "Ibn Kathir explique que ce verset parle des Aws et des Khazraj, deux tribus de Médine. Elles s'étaient fait la guerre pendant longtemps avant l'islam.\n\nLe Prophète ﷺ rappela un jour aux Ansâr, les musulmans de Médine, qu'ils étaient divisés et qu'Allah les avait unis par lui. Ils répondirent que le bienfait venait d'Allah et de Son Messager.\n\nLeur ancienne guerre est expliquée à la sourate 3 (3:103).",
+     "source": "Tafsir Ibn Kathir (8:63) ; Coran (3:103)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui suffit à qui ?",
+     "texte": "La phrase arabe peut se lire de deux façons. Selon la première, Allah suffit au Prophète ﷺ et aux croyants qui le suivent. C'est le sens retenu par la traduction, par Ibn Kathir et par le Résumé de l'Exégèse.\n\nLa note de la traduction signale une autre lecture : Allah soutient le Prophète ﷺ, et les croyants le soutiennent aussi. Le verset 62 cite de même le secours d'Allah et celui des croyants.",
+     "source": "Tafsir Ibn Kathir (8:64) ; Résumé de l'Exégèse (8:64) ; note de la traduction (8:64) ; Coran (8:62)"
+    }
+   ],
+   "noms": []
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De dix à deux",
+     "texte": "Ibn 'Abbas raconte que le verset 65 parut difficile aux musulmans : un combattant ne devait pas fuir devant dix ennemis. Allah allégea alors cette règle. Un combattant ne devait plus en affronter que deux.\n\nLes deux versets se suivent dans le Coran : on y lit la première règle, puis celle qui l'a remplacée.\n\nAllah connaît la faiblesse des hommes, et Il en tient compte.",
+     "source": "Sahih al-Bukhari (4653), d'après Ibn 'Abbas ; Coran (8:65-66)"
+    }
+   ],
+   "noms": [
+    "al-maiyya"
+   ]
+  },
+  "67": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que faire des prisonniers ?",
+     "texte": "Soixante-dix Mecquois furent faits prisonniers à Badr. Le Prophète ﷺ demanda l'avis de ses Compagnons. Abû Bakr proposa de les libérer contre une rançon : c'étaient des proches, et Allah les guiderait peut-être. 'Umar voulait une décision plus dure. Le Prophète ﷺ choisit la rançon.\n\nCes versets furent alors révélés : il ne fallait pas prendre de prisonniers si tôt. Le verset 69 leur permit pourtant de garder ce qu'ils avaient reçu.\n\nLe Prophète ﷺ transmit ces versets, même s'ils corrigeaient sa décision. Cet épisode est raconté dans la page Sîra du site.",
+     "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb ; Coran (8:69)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "68": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un décret déjà écrit",
+     "texte": "Ibn 'Abbas explique ce décret : il était déjà écrit que le butin et la rançon des prisonniers seraient permis aux musulmans.\n\nLe Prophète ﷺ a dit que le butin n'était permis à personne avant lui. Abû Hurayra précise que les musulmans en prirent à Badr avant d'en avoir reçu la permission, et il relie ce verset à cet événement.",
+     "source": "Sahih al-Bukhari (335), d'après Jâbir ibn 'Abd Allâh ; Sunan At-Tirmidhi (3085), d'après Abû Hurayra, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (8:68)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "70": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le collier de Khadîja",
+     "texte": "Abû al-'Âs, le mari de Zaynab, la fille du Prophète ﷺ, était parmi les prisonniers. Pour le libérer, Zaynab envoya de l'argent et un collier. Sa mère Khadîja le lui avait donné pour son mariage.\n\nEn voyant ce collier, le Prophète ﷺ fut très ému. Il demanda à ses Compagnons s'ils acceptaient de libérer cet homme et de rendre à Zaynab ce qui était à elle. Ils acceptèrent.",
+     "source": "Sunan Abû Dâwûd (2692), d'après 'Aïcha, jugé bon (hasan) par Al-Albani"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La promesse faite à Al-'Abbâs",
+     "texte": "Il est rapporté qu'Al-'Abbâs, l'oncle du Prophète ﷺ, était prisonnier lui aussi. Il disait qu'il n'avait plus d'argent pour sa rançon. Le Prophète ﷺ lui parla d'une somme qu'il avait cachée avec son épouse, et que personne d'autre ne connaissait. Al-'Abbâs paya.\n\nPlus tard, il dit qu'Allah lui avait donné mieux que ce qu'il avait perdu, et qu'il espérait aussi le pardon promis par ce verset.",
+     "source": "Tafsir Ibn Kathir (8:70), d'après Ibn Ishâq"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "71": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois situations différentes",
+     "texte": "Ibn Kathir explique que ce verset distingue trois groupes. Les Muhâjirûn ont quitté La Mecque et leurs biens. Les Ansâr, à Médine, les ont accueillis chez eux. D'autres croyants sont restés dans leur pays.\n\nLe Prophète ﷺ avait créé un lien de fraternité entre les deux premiers groupes. Cette fraternité est racontée dans la page Sîra du site.\n\nCe verset parle de l'époque où il fallait rejoindre Médine. Les personnes trop faibles pour partir sont excusées à la sourate 4 (4:98).",
+     "source": "Tafsir Ibn Kathir (8:72) ; Coran (4:98)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un accord reste un accord",
+     "texte": "Des croyants restés au loin pouvaient demander de l'aide. Il fallait les aider, sauf contre un peuple lié aux musulmans par un accord. Ibn Kathir explique qu'il ne faut ni rompre ses engagements ni trahir sa parole.\n\nLa parole donnée compte donc même dans cette situation. Le verset 58 interdit aussi la trahison.",
+     "source": "Tafsir Ibn Kathir (8:72) ; Coran (8:58)"
+    }
+   ],
+   "noms": [
+    "al-basir"
+   ]
+  },
+  "73": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quelle alliance parle-t-on ?",
+     "texte": "Ce passage parle d'alliances en temps de guerre : qui soutient qui, et qui hérite de qui. Ibn Kathir explique que les croyants doivent se soutenir entre eux, sinon le désordre s'installe.\n\nIl ne s'agit pas d'être injuste avec les autres. Le Coran permet d'être bon et juste envers ceux qui ne combattent pas les musulmans à cause de leur religion (60:8).",
+     "source": "Tafsir Ibn Kathir (8:73) ; Coran (60:8)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La famille hérite de nouveau",
+     "texte": "Ibn 'Abbas explique qu'au début, un émigré et un croyant resté au loin n'héritaient pas l'un de l'autre, même s'ils étaient de la même famille. Ce verset changea la règle : les proches parents passent en premier.\n\nCeux qui arrivent plus tard ne sont pas oubliés : le verset dit qu'ils font partie du groupe.\n\nL'héritage entre frères d'émigration est aussi expliqué à la sourate 4 (4:33).",
+     "source": "Sunan Abû Dâwûd (2924), d'après Ibn 'Abbas, jugé bon et authentique par Al-Albani ; Coran (4:33)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  }
+ }
+}
