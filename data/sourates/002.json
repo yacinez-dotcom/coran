@@ -4247,10 +4247,20 @@
    "interet": [
     {
      "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une mère est-elle obligée d'allaiter ?",
+     "texte": "Le texte arabe dit : « les mères allaitent ». Al-Baghawi explique que c'est un conseil, et non une obligation, quand l'enfant peut être nourri autrement. Il ajoute qu'on ne force pas une mère qui ne le veut pas.\n\nDeux ans est la durée complète. Le verset dit qu'elle est pour « celle qui désire » aller jusque-là. Une mère qui ne peut pas allaiter ne commet donc pas de faute.",
+     "source": "Tafsir al-Baghawi (2:233) ; Tafsir Ibn Kathir (2:233)"
+    },
+    {
+     "theme": "REGLE",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "L'enfant n'est pas une arme",
-     "texte": "Ce verset vient au milieu de versets sur le divorce. Ibn Kathir explique que la mère ne doit pas se servir de l'enfant pour nuire au père. Le père ne doit pas non plus retirer l'enfant à la mère pour faire du mal à celle-ci.\n\nLe père continue à payer la nourriture et les vêtements de la mère, selon ses moyens. Même séparés, les parents gardent donc des devoirs.",
+     "texte": "Ce verset vient au milieu de versets sur le divorce. Ibn Kathir explique que la mère ne doit pas se servir de l'enfant pour nuire au père. Le père ne doit pas non plus retirer l'enfant à la mère pour lui faire du mal.\n\nLe père continue à payer la nourriture et les vêtements de la mère, selon ses moyens. Même séparés, les parents gardent donc des devoirs.",
      "source": "Tafsir Ibn Kathir (2:233)"
     },
     {
@@ -4258,8 +4268,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Décider à deux",
-     "texte": "Le verset permet d'arrêter l'allaitement avant deux ans si le père et la mère sont d'accord et en ont parlé ensemble.\n\nIbn Kathir en tire une leçon : aucun des deux ne décide seul. Cette discussion protège l'enfant. La famille peut aussi choisir une nourrice, à condition de bien la payer.",
-     "source": "Tafsir Ibn Kathir (2:233)"
+     "texte": "Le verset permet d'arrêter l'allaitement avant deux ans si le père et la mère sont d'accord et en ont parlé ensemble.\n\nIbn Kathir en tire une leçon : aucun des deux ne décide seul. Cette discussion protège l'enfant. Al-Baghawi conseille aussi d'interroger des gens qui s'y connaissent, pour être sûr que l'enfant n'en souffrira pas. Aujourd'hui, ce peut être un médecin ou une sage-femme.",
+     "source": "Tafsir Ibn Kathir (2:233) ; Tafsir al-Baghawi (2:233)"
     }
    ],
    "noms": [
@@ -4273,16 +4283,24 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Une année enfermée avant l'islam",
-     "texte": "Zaynab, la fille d'Umm Salama, racontait ce que vivait une veuve avant l'islam. Cette femme entrait dans une toute petite pièce, portait ses vêtements les plus abîmés et ne se parfumait plus. Cela durait un an.\n\nLe Prophète ﷺ rappela cette coutume à une mère qui s'inquiétait pour sa fille, devenue veuve. L'islam fixa le délai à quatre mois et dix jours, sans cet enfermement dur.",
-     "source": "Sahih al-Bukhari (5336 ; 5337) et Sahih Muslim (1488), d'après Umm Salama"
+     "texte": "Zaynab, la fille d'Umm Salama, racontait ce que vivait une veuve avant l'islam. Cette femme entrait dans une toute petite pièce, portait ses vêtements les plus abîmés et ne se parfumait plus. Cela durait un an.\n\nLe Prophète ﷺ rappela cette coutume à une mère dont la fille était devenue veuve. L'islam fixa le délai à quatre mois et dix jours.",
+     "source": "Sahih al-Bukhari (5336 ; 5337), d'après Zaynab bint Abî Salama et sa mère Umm Salama"
     },
     {
      "theme": "REGLE",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Pourquoi un délai ?",
-     "texte": "Sa'îd ibn al-Musayyab explique que ce délai permet de savoir si la veuve attend un enfant. L'histoire de Subay'a al-Aslamiyya éclaire aussi cette règle.\n\nSon mari mourut alors qu'elle était enceinte, et elle accoucha peu après. Un homme lui dit qu'elle devait encore attendre. Elle interrogea le Prophète ﷺ, qui lui répondit que son délai avait pris fin à la naissance du bébé.",
-     "source": "Tafsir Ibn Kathir (2:234) ; Sahih al-Bukhari (5319) et Sahih Muslim (1484), d'après Subay'a al-Aslamiyya"
+     "texte": "Sa'îd ibn al-Musayyab et Abû al-'Âliya expliquent que ce délai permet de savoir si la veuve attend un enfant.\n\nSubay'a al-Aslamiyya était enceinte à la mort de son mari, et elle accoucha peu après. Un homme lui dit qu'elle devait encore attendre. Elle interrogea le Prophète ﷺ, qui lui répondit que son délai avait pris fin à la naissance du bébé. Cette règle est aussi à la sourate 65 (65:4).",
+     "source": "Tafsir Ibn Kathir (2:234) ; Sahih al-Bukhari (5319) et Sahih Muslim (1484), d'après Subay'a al-Aslamiyya ; Coran (65:4)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois jours, puis la vie reprend",
+     "texte": "Quand son père mourut, Umm Habîba, une épouse du Prophète ﷺ, demanda du parfum et s'en mit. Elle dit qu'elle n'en avait pas besoin. Mais le Prophète ﷺ avait dit qu'une femme ne porte pas le deuil plus de trois jours, sauf pour son mari : quatre mois et dix jours.\n\nPorter le deuil veut dire ici laisser le parfum et les parures. Cela ne fixe pas de limite à la tristesse : on peut pleurer un proche bien plus longtemps.",
+     "source": "Sahih al-Bukhari (5334), d'après Umm Habîba ; Tafsir Ibn Kathir (2:234)"
     }
    ],
    "noms": [
@@ -4298,6 +4316,16 @@
      "titre": "Parler avec délicatesse",
      "texte": "Ibn 'Abbas donne un exemple de parole permise pendant ce délai. Un homme peut dire qu'il souhaite se marier, ou qu'il aimerait trouver une femme vertueuse. Il ne fait pas de demande directe.\n\nLa veuve vit un deuil : le verset demande du respect et de la patience autour d'elle.",
      "source": "Sahih al-Bukhari (5124), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:235)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pas de promesse en secret",
+     "texte": "Le verset interdit un engagement caché. Pour Ibn 'Abbas, c'est lui dire : promets-moi de n'épouser personne d'autre. Pour Al-Hasan et Qatâda, c'est une relation interdite, cachée derrière des mots de mariage. Ibn Kathir pense que le verset peut viser tout cela.\n\nCette règle protège une femme fragile : personne ne doit profiter de sa peine. Ibn Kathir remarque que le verset avertit d'abord, puis se termine par le pardon, pour ne décourager personne.",
+     "source": "Tafsir Ibn Kathir (2:235)"
     }
    ],
    "noms": [
@@ -4312,7 +4340,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un cadeau pour consoler",
-     "texte": "Ce verset parle d'un mariage rompu avant la vie commune. Ibn Kathir explique que le cadeau sert à consoler la femme de cette rupture.\n\nLe montant dépend des moyens de l'homme : le riche donne plus, le pauvre donne moins. Le verset montre ainsi que la peine de cette femme compte.",
+     "texte": "Ce verset parle d'un mariage rompu avant la vie commune, quand la dot n'avait pas encore été fixée. Ibn Kathir explique que cette rupture brise le cœur de la femme, et que le cadeau sert à la consoler.\n\nLe montant dépend des moyens de l'homme : le riche donne plus, le pauvre donne moins. Le verset montre ainsi que la peine de cette femme compte.",
      "source": "Tafsir Ibn Kathir (2:236)"
     }
    ],
@@ -4321,13 +4349,21 @@
   "237": {
    "interet": [
     {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La moitié de la dot",
+     "texte": "Ici, la dot était déjà fixée, mais le couple n'a pas encore vécu ensemble. Ibn Kathir dit que les savants sont d'accord : la femme garde la moitié.\n\nLe verset cite ensuite celui qui peut renoncer à sa part. Pour 'Alî et beaucoup de savants, c'est le mari : il laisse alors toute la dot à la femme. Pour d'autres, c'est le tuteur de la femme.",
+     "source": "Tafsir Ibn Kathir (2:237) ; Tafsir al-Baghawi (2:237)"
+    },
+    {
      "theme": null,
      "badges": [
       "LANGUE"
      ],
      "fiabilite": "AUTH",
      "titre": "Ne pas oublier la générosité",
-     "texte": "Le mot « fadl » désigne ici ce que l'on donne en plus de son devoir. Mujâhid et Ad-Dahhâk donnent deux exemples : la femme laisse sa moitié de la dot, ou l'homme verse la dot entière.\n\nPour Ibn 'Abbas, celui des deux qui pardonne est le plus proche de la piété. Le verset demande donc de se séparer avec élégance, et pas seulement de compter ses droits.",
+     "texte": "Le mot « fadl » désigne ici ce que l'on donne en plus de son devoir. Mujâhid et Ad-Dahhâk donnent deux exemples : la femme laisse sa moitié de la dot, ou l'homme verse la dot entière.\n\nSelon une explication citée par Ibn Kathir, celui des deux qui renonce à son droit est le plus proche de la piété. Le verset demande donc de se séparer avec élégance, et pas seulement de compter ses droits.",
      "source": "Tafsir Ibn Kathir (2:237)"
     }
    ],
@@ -4344,18 +4380,27 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Quelle est la prière du milieu ?",
-     "texte": "L'expression « as-salât al-wustâ » veut dire « la prière du milieu ». Les savants ont donné plusieurs avis : l'aube, le midi, l'après-midi et d'autres.\n\nIbn Kathir retient la prière de l'après-midi, « al-'asr ». Le jour de la bataille des Coalisés, le Prophète ﷺ dit que l'ennemi l'avait empêché de faire la prière du milieu, celle de l'après-midi.",
-     "source": "Sahih Muslim (627), d'après 'Alî ; Tafsir Ibn Kathir (2:238)"
+     "texte": "L'expression « as-salât al-wustâ » veut dire « la prière du milieu ». Les savants ont donné plusieurs avis : l'aube, le midi, l'après-midi et d'autres.\n\nPour la plupart, et pour Ibn Kathir, c'est la prière de l'après-midi, « al-'asr ». Le jour de la bataille des Coalisés, les ennemis empêchèrent le Prophète ﷺ de prier à l'heure. Il dit qu'ils l'avaient détourné de la prière du milieu, celle de l'après-midi.",
+     "source": "Sahih Muslim (628), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (2:238) ; Tafsir al-Baghawi (2:238)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'acte préféré d'Allah",
+     "texte": "Ibn Mas'ûd demanda au Prophète ﷺ quel acte Allah aime le plus. Il répondit : la prière faite à son heure. Ensuite vient la bonté envers ses parents, puis l'effort dans le chemin d'Allah.\n\nCe verset se trouve entre des règles de divorce et de veuvage. Le Coran relie donc la prière à la façon de traiter les autres.",
+     "source": "Sahih al-Bukhari (527) et Sahih Muslim (85), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (2:238)"
     },
     {
      "theme": "REGLE",
      "badges": [
-      "SABAB"
+      "SABAB",
+      "LANGUE"
      ],
      "fiabilite": "AUTH",
      "titre": "Quand on parlait pendant la prière",
-     "texte": "Zayd ibn Arqam raconte qu'au début, des musulmans se parlaient pendant la prière. L'un disait à son voisin ce dont il avait besoin.\n\nPuis ce verset fut révélé, et ils reçurent l'ordre de garder le silence. Ce silence aide à être présent devant Allah.",
-     "source": "Sahih al-Bukhari (4534) et Sahih Muslim (539), d'après Zayd ibn Arqam"
+     "texte": "Zayd ibn Arqam raconte que des musulmans se parlaient pendant la prière. L'un disait à son voisin ce dont il avait besoin. Puis ce verset fut révélé, et ils reçurent l'ordre de garder le silence.\n\nLe mot « qânitîn » décrit la façon de se tenir devant Allah. Ibn Kathir l'explique par l'humilité et le calme, d'autres par l'obéissance.",
+     "source": "Sahih al-Bukhari (4534) et Sahih Muslim (539), d'après Zayd ibn Arqam ; Tafsir Ibn Kathir (2:238) ; Tafsir al-Baghawi (2:238)"
     }
    ],
    "noms": []
@@ -4367,8 +4412,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La prière s'adapte au danger",
-     "texte": "Ibn 'Umar explique qu'en cas de très grande peur, les croyants priaient debout, en marchant ou sur leur monture. Ils se tournaient vers la qibla (la direction de la prière) ou non, selon ce qui était possible.\n\nLe lien avec Allah n'est donc pas coupé dans les moments difficiles : c'est la forme qui devient plus facile.",
-     "source": "Sahih al-Bukhari (4535), d'après Ibn 'Umar ; Tafsir Ibn Kathir (2:239)"
+     "texte": "Ibn 'Umar explique qu'en cas de très grande peur, les croyants priaient debout ou sur leur monture. Ils se tournaient vers la qibla (la direction de la prière) ou non, selon ce qui était possible.\n\nAl-Baghawi cite d'autres dangers que la guerre : fuir une bête féroce ou une inondation. On se met à l'abri, et l'on prie comme on peut. Une fois en sécurité, on prie de nouveau normalement.",
+     "source": "Sahih al-Bukhari (4535), d'après Ibn 'Umar ; Tafsir Ibn Kathir (2:239) ; Tafsir al-Baghawi (2:239)"
     }
    ],
    "noms": []
@@ -4380,8 +4425,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un verset gardé à sa place",
-     "texte": "Pour la majorité des savants, la règle de ce verset a été remplacée par celle du verset 234, qui fixe quatre mois et dix jours. Ibn az-Zubayr demanda à 'Uthmân pourquoi on avait gardé ce verset dans le Coran. 'Uthmân répondit qu'il ne déplacerait rien. Cela montre le soin des Compagnons pour le texte.\n\nMujâhid comprend le verset autrement : la veuve peut rester un an dans la maison de son mari si elle le souhaite.\n\nLe remplacement d'une règle par une autre est expliqué à la sourate 16 (16:101).",
-     "source": "Sahih al-Bukhari (4530 ; 4531) ; Tafsir Ibn Kathir (2:240) ; Coran (2:234 ; 16:101)"
+     "texte": "Pour la majorité des savants, le verset 234 a remplacé la règle de ce verset : le délai est de quatre mois et dix jours. Les versets sur l'héritage donnent aussi une part à la veuve (4:12).\n\nIbn az-Zubayr demanda à 'Uthmân pourquoi on avait gardé ce verset dans le Coran. 'Uthmân répondit qu'il ne changerait rien de sa place. Cela montre le soin des Compagnons pour le texte. Le remplacement d'une règle par une autre est expliqué plus haut (2:106).",
+     "source": "Sahih al-Bukhari (4530), d'après Ibn az-Zubayr ; Tafsir Ibn Kathir (2:240) ; Coran (2:106 ; 2:234 ; 4:12)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un toit pour la veuve",
+     "texte": "Mujâhid comprend ce verset autrement. Le délai reste de quatre mois et dix jours. Mais la veuve a aussi le droit de rester un an entier dans la maison de son mari, si elle le souhaite. Elle peut partir avant : c'est elle qui choisit.\n\nIbn Kathir trouve que les mots du verset vont dans ce sens, et il cite Ibn Taymiyya parmi ceux qui ont retenu cet avis. On ne met donc pas une veuve dehors.",
+     "source": "Sahih al-Bukhari (4531), parole de Mujâhid ; Tafsir Ibn Kathir (2:240)"
     }
    ],
    "noms": [
@@ -4398,8 +4451,21 @@
      ],
      "fiabilite": "FAIBLE",
      "titre": "Un devoir, et non une faveur",
-     "texte": "Il est rapporté qu'après la révélation du verset 236, un homme dit qu'il donnerait quelque chose à la femme divorcée s'il en avait envie, et qu'il ne donnerait rien sinon.\n\nLe verset 241 fut alors révélé : il fait de ce don un devoir pour ceux qui craignent Allah. Ce récit vient de 'Abd ar-Rahmân ibn Zayd. Pour plusieurs savants anciens, comme Sa'îd ibn Jubayr, toute femme divorcée y a droit.",
-     "source": "Tafsir Ibn Kathir (2:241) ; Coran (2:236)"
+     "texte": "Il est rapporté qu'après la révélation du verset 236, un homme dit qu'il donnerait quelque chose à la femme divorcée s'il en avait envie, et qu'il ne donnerait rien sinon.\n\nLe verset 241 fut alors révélé : il fait de ce don un devoir pour ceux qui craignent Allah. Ce récit vient de 'Abd ar-Rahmân ibn Zayd. Pour plusieurs savants anciens, comme Sa'îd ibn Jubayr, toute femme divorcée y a droit. D'autres pensent que c'est seulement recommandé dans certains cas.",
+     "source": "Tafsir Ibn Kathir (2:241) ; Tafsir al-Baghawi (2:241) ; Coran (2:236)"
+    }
+   ],
+   "noms": []
+  },
+  "242": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des règles pour être comprises",
+     "texte": "Ce verset termine une longue série de règles sur le couple et la famille. Ibn Kathir explique qu'Allah les a rendues claires et détaillées, sans laisser les gens dans le flou quand ils en ont besoin.\n\nLe but est de comprendre et de réfléchir. Chercher à comprendre une règle fait donc partie de ce que ce verset demande.",
+     "source": "Tafsir Ibn Kathir (2:242)"
     }
    ],
    "noms": []
@@ -4411,8 +4477,8 @@
      "badges": [],
      "fiabilite": "ISRA",
      "titre": "Qui étaient ces gens ?",
-     "texte": "Il est rapporté que ces gens quittèrent leur ville pour fuir une épidémie de peste. Allah les fit mourir, puis un prophète passa et L'invoqua, et ils revinrent à la vie.\n\nCertains récits nomment ce prophète Hizqîl (Ézéchiel). Les récits donnent des nombres très différents, de quatre mille à quarante mille personnes. Le Coran dit seulement qu'ils étaient des milliers.",
-     "source": "Tafsir Ibn Kathir (2:243)"
+     "texte": "Il est rapporté que ces gens quittèrent leur ville pour fuir une épidémie de peste. Allah les fit mourir, puis un prophète passa et L'invoqua, et ils revinrent à la vie. D'autres récits disent qu'ils fuyaient un combat.\n\nCertains récits nomment ce prophète Hizqîl (Ézéchiel). Les récits donnent des nombres très différents, de trois mille à soixante-dix mille personnes. Le Coran dit seulement qu'ils étaient des milliers.",
+     "source": "Tafsir Ibn Kathir (2:243) ; Tafsir al-Baghawi (2:243)"
     },
     {
      "theme": "AKHIRA",
@@ -4429,14 +4495,23 @@
      ],
      "fiabilite": "AUTH",
      "titre": "'Umar fait demi-tour",
-     "texte": "Le calife 'Umar voyageait vers la Syrie. À Sargh, il apprit que la peste s'y était déclarée, et il décida de rentrer.\n\nUn compagnon lui demanda s'il fuyait le destin d'Allah. 'Umar répondit qu'il fuyait un destin d'Allah vers un autre destin d'Allah.\n\n'Abd ar-Rahmân ibn 'Awf rapporta ensuite une parole du Prophète ﷺ : ne pas entrer dans un pays touché par la peste, et ne pas en sortir pour la fuir. Croire au destin n'empêche donc pas d'être prudent.",
+     "texte": "Le calife 'Umar voyageait vers la Syrie. À Sargh, il apprit qu'une épidémie s'y était déclarée, et il décida de rentrer. Un compagnon lui demanda s'il fuyait le destin d'Allah. 'Umar répondit qu'il fuyait un destin d'Allah vers un autre destin d'Allah.\n\n'Abd ar-Rahmân ibn 'Awf rapporta ensuite une parole du Prophète ﷺ : ne pas entrer dans un pays touché, et ne pas en sortir pour fuir la maladie. Croire au destin n'empêche donc ni d'être prudent, ni de se soigner.",
      "source": "Sahih al-Bukhari (5729) et Sahih Muslim (2219), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:243)"
     }
    ],
    "noms": []
   },
   "244": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le lien avec le récit précédent",
+     "texte": "Pourquoi parler de combat après l'histoire de ces gens ? Ibn Kathir explique que la durée de chaque vie est fixée par Allah. La peur ne l'allonge pas, et le courage ne la raccourcit pas.\n\nCela ne demande pas de chercher la mort : un verset de cette sourate l'interdit (2:195). Les règles et les limites du combat sont expliquées plus haut (2:190).",
+     "source": "Tafsir Ibn Kathir (2:244) ; Coran (2:190 ; 2:195)"
+    }
+   ],
    "noms": [
     "as-sami",
     "al-alim"
@@ -4445,13 +4520,23 @@
   "245": {
    "interet": [
     {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah a-t-Il besoin d'un prêt ?",
+     "texte": "Allah n'a besoin de rien. Al-Baghawi explique que le mot « prêt » désigne ici une bonne action faite en espérant une récompense. Donner à un pauvre, c'est comme prêter à Allah : le don sera rendu, et multiplié.\n\nUn hadith le montre. Au Jour de la résurrection, Allah dira à un homme : Je t'ai demandé à manger et tu ne M'as pas nourri. L'homme s'étonnera. Allah répondra qu'un de Ses serviteurs avait faim, et qu'il ne l'a pas nourri.",
+     "source": "Tafsir al-Baghawi (2:245) ; Sahih Muslim (2569), d'après Abû Hurayra"
+    },
+    {
      "theme": "SIRA",
      "badges": [
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
      "titre": "Le jardin d'Abû ad-Dahdâh",
-     "texte": "Il est rapporté qu'à la révélation de ce verset, Abû ad-Dahdâh demanda au Prophète ﷺ si Allah voulait vraiment un prêt de leur part. Le Prophète ﷺ répondit que oui.\n\nAbû ad-Dahdâh donna alors son jardin de six cents palmiers. Sa famille s'y trouvait. Il appela sa femme et lui dit de sortir, car il avait prêté ce jardin à son Seigneur.\n\nAllah n'a besoin de rien. Le mot « prêt » rassure celui qui donne : son don lui sera rendu.",
+     "texte": "Il est rapporté qu'à la révélation de ce verset, Abû ad-Dahdâh demanda au Prophète ﷺ si Allah voulait vraiment un prêt de leur part. Le Prophète ﷺ répondit que oui.\n\nAbû ad-Dahdâh donna alors son jardin de six cents palmiers. Sa famille s'y trouvait. Il appela sa femme et lui dit de sortir, car il avait prêté ce jardin à son Seigneur.",
      "source": "Tafsir Ibn Kathir (2:245)"
     }
    ],
