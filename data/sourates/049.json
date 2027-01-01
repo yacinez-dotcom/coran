@@ -1,0 +1,460 @@
+{
+ "numero": 49,
+ "nom": "Al-Hujurât",
+ "sens": "Les Appartements",
+ "ordre": 106,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Hujurât est la cent sixième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Mujâdila. Elle compte 18 versets. Al-Qurtubi rapporte un accord des savants : elle est médinoise.\n\nSon nom vient du verset 4. Les « hujurât » sont les petites pièces où vivaient le Prophète ﷺ et ses épouses, à côté de la mosquée.\n\nAl-Qurtubi résume son sujet : le bon caractère et la politesse. Des Arabes de cette époque parlaient durement au Prophète ﷺ et donnaient des surnoms blessants.\n\nLa sourate apprend d'abord le respect dû au Prophète ﷺ (1 à 5). Elle demande de vérifier les nouvelles et de faire la paix (6 à 10). Elle interdit la moquerie, les soupçons et la médisance, puis rappelle que tous les hommes ont la même origine (11 à 13). La fin explique la différence entre dire que l'on croit et croire vraiment (14 à 18).",
+  "sources": "Tafsir al-Qurtubi (49:1) ; Tafsir Ibn Kathir (49:1-18) ; Coran (49:1-18)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Parler au Prophète ﷺ avec respect"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Vérifier avant de croire"
+  },
+  {
+   "debut": 9,
+   "fin": 10,
+   "titre": "Réconcilier des frères"
+  },
+  {
+   "debut": 11,
+   "fin": 12,
+   "titre": "Ce qui blesse les autres"
+  },
+  {
+   "debut": 13,
+   "fin": 13,
+   "titre": "Tous de la même famille"
+  },
+  {
+   "debut": 14,
+   "fin": 18,
+   "titre": "Dire que l'on croit, et croire"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas passer devant",
+     "texte": "Mot à mot, le verset dit de ne pas avancer « entre les mains » d'Allah et de Son Messager. En arabe, cela veut dire : devant eux. Ibn 'Abbas l'explique : ne dites rien qui contredise le Coran et la Sunna.\n\nQatâda raconte que des gens disaient : si seulement un verset descendait sur ceci ou cela. Le verset leur apprend à attendre, au lieu de décider à la place d'Allah.",
+     "source": "Tafsir Ibn Kathir (49:1) ; Tafsir al-Baghawi (49:1)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même Abû Bakr et 'Umar",
+     "texte": "Des cavaliers de la tribu de Tamîm vinrent voir le Prophète ﷺ. Abû Bakr proposa un homme pour les diriger, et 'Umar en proposa un autre. Ils discutèrent, et leurs voix montèrent devant le Prophète ﷺ. Ce verset fut révélé.\n\nAprès cela, 'Umar lui parlait si bas que le Prophète ﷺ devait lui demander de répéter. Les meilleurs Compagnons acceptaient donc d'être corrigés.",
+     "source": "Sahih al-Bukhari (4845), d'après Ibn Abî Mulayka"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une voix forte n'est pas une faute",
+     "texte": "Thâbit ibn Qays avait naturellement la voix forte. En entendant ce verset, il se crut perdu. Il resta chez lui, la tête basse.\n\nLe Prophète ﷺ remarqua son absence et demanda de ses nouvelles. Puis il lui fit dire : « Tu n'es pas des gens du Feu, tu es des gens du Paradis. » Le verset vise donc le manque de respect, et non la voix que l'on a reçue.",
+     "source": "Sahih al-Bukhari (4846), d'après Anas ibn Mâlik"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des cœurs passés au feu",
+     "texte": "Le verbe « imtahana » veut dire éprouver. Al-Baghawi donne une image : on chauffe l'or pour en retirer les impuretés, et il ne reste que le pur. Allah a fait de même avec ces cœurs.\n\nBaisser la voix semble un petit geste. Le verset y voit le signe d'un cœur pieux, et promet une immense récompense.",
+     "source": "Tafsir al-Baghawi (49:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Crier devant la maison",
+     "texte": "Qatâda raconte que des Bédouins de Tamîm vinrent crier devant les pièces où vivait le Prophète ﷺ, pour qu'il sorte. Un homme se leva et se vanta : mes louanges embellissent, et mes critiques salissent. Le Prophète ﷺ répondit : « Cela n'appartient qu'à Allah. »\n\nLe verset dit que « la plupart » d'entre eux ne réfléchissent pas. Il ne les met donc pas tous ensemble.",
+     "source": "Tafsir al-Baghawi (49:4) ; Sunan At-Tirmidhi (3267), d'après Al-Barâ' ibn 'Âzib, jugé authentique par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Attendre qu'il sorte",
+     "texte": "Le verset ne fait pas que reprocher : il dit ce qu'il fallait faire. Ils n'avaient qu'à patienter un peu. Il finit par le pardon, et Ibn Kathir y voit une invitation à se repentir.\n\nNe pas insister à la porte de quelqu'un est expliqué à la sourate 24 (24:28).",
+     "source": "Tafsir Ibn Kathir (49:5) ; Coran (24:28)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une armée envoyée pour rien ?",
+     "texte": "Il est rapporté qu'un envoyé du Prophète ﷺ partit chercher l'aumône d'une tribu, les Banû al-Mustaliq. Ils sortirent à sa rencontre pour l'honorer. Il prit peur, fit demi-tour et dit qu'ils avaient voulu le tuer.\n\nLe Prophète ﷺ envoya des hommes, en leur demandant de vérifier sans se presser. Ils entendirent l'appel à la prière dans cette tribu : elle était toujours fidèle. Plusieurs savants anciens rapportent cette histoire, avec des détails différents.",
+     "source": "Tafsir Ibn Kathir (49:6) ; Tafsir al-Baghawi (49:6)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Avant de partager une nouvelle",
+     "texte": "Le verbe « tabayyanû » veut dire : cherchez à voir clair. Ibn Kathir explique le danger : celui qui rapporte peut mentir ou se tromper, et on suivrait alors son erreur.\n\nLe verset donne la raison : pour ne pas faire du mal à des innocents, puis le regretter. Avant de transmettre un message, une vidéo ou une accusation, la même question se pose donc : est-ce vrai ?",
+     "source": "Tafsir Ibn Kathir (49:6) ; Coran (49:6)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "S'il avait dit oui à tout",
+     "texte": "Abû Sa'îd al-Khudrî récita ce verset après la mort du Prophète ﷺ. Il dit en substance : votre Prophète recevait la révélation, et ses Compagnons étaient vos meilleurs chefs. Pourtant, s'il leur avait obéi en beaucoup de choses, ils auraient souffert. Alors, qu'en est-il de vous aujourd'hui ?\n\nCe que l'on veut n'est donc pas toujours ce qui nous fait du bien.",
+     "source": "Sunan At-Tirmidhi (3269), d'après Abû Sa'îd al-Khudrî, chaîne jugée authentique par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Aimer la foi est un cadeau",
+     "texte": "Allah a rendu la foi belle dans les cœurs, et le mal détestable. Ibn Kathir voit un ordre dans les trois maux cités : le refus de croire, puis les grands péchés, puis toutes les désobéissances.\n\nÊtre gêné par une faute que l'on a commise est donc bon signe. Ce n'est pas une raison de désespérer.",
+     "source": "Tafsir Ibn Kathir (49:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une bagarre à coups de sandales",
+     "texte": "Le Prophète ﷺ alla voir 'Abd Allâh ibn Ubayy, sur un âne. Celui-ci dit que l'odeur de l'âne le dérangeait. Un homme de Médine lui répondit durement. Chacun avait ses amis, et l'on se frappa avec des branches de palmier, les mains et les sandales.\n\nAnas dit qu'on lui a rapporté que ce verset fut révélé à leur sujet. Une petite phrase avait suffi pour tout enflammer.",
+     "source": "Sahih al-Bukhari (2691), d'après Anas ibn Mâlik"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ils se battent, et ils restent croyants",
+     "texte": "Le verset appelle « croyants » les deux groupes qui se battent. Ibn Kathir en tire une règle : un péché, même grand, ne fait pas sortir quelqu'un de la foi.\n\nLe Prophète ﷺ annonça un jour que son petit-fils Al-Hasan réconcilierait peut-être deux grands groupes de musulmans. Cela arriva plus tard, après de longues guerres. Il les avait tous appelés musulmans.",
+     "source": "Tafsir Ibn Kathir (49:9) ; Sahih al-Bukhari (2704), d'après Abû Bakra"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui peut arrêter l'agresseur ?",
+     "texte": "Le verset commence et finit par la réconciliation. Entre les deux, il permet d'arrêter par la force le groupe qui refuse la paix et continue d'agresser. Al-Baghawi explique que cette décision revient au dirigeant juste. Il doit d'abord leur parler, et réparer les injustices dont ils se plaignent.\n\nUn particulier ou un groupe ne peut donc pas s'appuyer sur ce verset pour combattre d'autres musulmans. Le Prophète ﷺ a dit qu'aider un frère injuste, c'est l'empêcher d'être injuste.",
+     "source": "Tafsir al-Baghawi (49:9-10) ; Sahih al-Bukhari (2444), d'après Anas ibn Mâlik"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un seul corps",
+     "texte": "Le Prophète ﷺ a comparé les croyants à un corps : quand une partie souffre, tout le reste a de la fièvre et ne dort pas.\n\nIl a dit aussi : le musulman est le frère du musulman. Il ne l'opprime pas et ne le livre pas à un oppresseur. Celui qui aide son frère, Allah l'aide.",
+     "source": "Sahih al-Bukhari (6011), d'après An-Nu'mân ibn Bashîr ; Sahih al-Bukhari (2442), d'après Ibn 'Umar"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se réconcilier, est-ce tout accepter ?",
+     "texte": "Le verset 9 parle d'une paix « avec justice ». Al-Baghawi l'explique : chacun doit accepter ce qui est juste, même contre lui.\n\nRéconcilier ne veut donc pas dire demander à une victime de se taire. Une personne qui subit des violences a le droit d'être protégée d'abord.",
+     "source": "Tafsir al-Baghawi (49:9) ; Coran (49:9)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-être meilleur que toi",
+     "texte": "Pourquoi ne pas se moquer ? Le verset répond : celui dont on rit est peut-être meilleur. Ibn Kathir explique qu'Allah peut l'aimer davantage que le moqueur.\n\nLe verset s'adresse aux hommes, puis aux femmes, pour que chacun se sente visé. Le Prophète ﷺ a défini l'orgueil ainsi : refuser la vérité et mépriser les gens.",
+     "source": "Tafsir Ibn Kathir (49:11) ; Sahih Muslim (91), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Il n'aime pas ce nom »",
+     "texte": "Quand le Prophète ﷺ arriva à Médine, chaque homme du clan des Banû Salima avait deux ou trois noms. Il en appelait un par l'un de ses noms, et on lui disait : Messager d'Allah, ce nom le met en colère. Alors fut révélée l'interdiction de se donner des surnoms blessants.\n\nLa règle est simple : si la personne n'aime pas ce nom, on ne l'emploie pas, même pour rire.",
+     "source": "Sunan Abû Dâwûd (4962), d'après Abû Jabîra ibn ad-Dahhâk, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas rappeler le passé",
+     "texte": "Mot à mot, le verset dit : « ne vous critiquez pas vous-mêmes ». Ibn 'Abbas et Mujâhid comprennent : les uns les autres. Blesser un croyant, c'est se blesser soi-même.\n\nAl-Hasan donne un exemple : un juif ou un chrétien devenait musulman, et on continuait à l'appeler ainsi pour le blesser. Ibn 'Abbas en donne un autre : rappeler ses fautes à quelqu'un qui s'est repenti.",
+     "source": "Tafsir Ibn Kathir (49:11) ; Tafsir al-Baghawi (49:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Soupçonner, puis espionner, puis parler",
+     "texte": "Le verset suit un chemin : on soupçonne, on cherche à savoir, puis on en parle aux autres. Il ferme chaque porte. Le Prophète ﷺ a dit : « Méfiez-vous du soupçon, car c'est la parole la plus mensongère. »\n\nUne pensée qui traverse l'esprit est-elle un péché ? Sufyân ath-Thawrî répond : non, tant qu'on n'en parle pas.",
+     "source": "Sahih al-Bukhari (6064), d'après Abû Hurayra ; Tafsir al-Baghawi (49:12)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Et si ce que je dis est vrai ? »",
+     "texte": "Le Prophète ﷺ expliqua la médisance : dire de ton frère une chose qu'il n'aimerait pas entendre. On lui demanda : et si c'est vrai ? Il répondit : si c'est vrai, tu as médit de lui. Si c'est faux, tu l'as calomnié.\n\n« C'est la vérité » n'est donc pas une excuse.",
+     "source": "Sahih Muslim (2589), d'après Abû Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui salirait la mer",
+     "texte": "'Aïcha fit un jour une remarque sur Safiyya, une autre épouse du Prophète ﷺ : elle voulait dire qu'elle était petite. Le Prophète ﷺ lui répondit : « Tu as dit un mot qui changerait l'eau de la mer, si on l'y mélangeait. »\n\nSe moquer du corps de quelqu'un n'est donc pas une petite chose.",
+     "source": "Sunan Abû Dâwûd (4875), d'après 'Aïcha, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi une image si forte ?",
+     "texte": "Le verset compare la médisance au fait de manger la chair de son frère mort. Az-Zajjâj explique : un mort ne sent pas que l'on mange sa chair, et un absent ne sent pas le mal que l'on dit de lui.\n\nIbn Kathir ajoute : vous détestez cela par nature, alors détestez aussi la médisance. Le verset finit pourtant par deux noms d'Allah qui parlent de repentir et de miséricorde.",
+     "source": "Tafsir al-Baghawi (49:12) ; Tafsir Ibn Kathir (49:12)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand faut-il parler quand même ?",
+     "texte": "Ibn Kathir explique qu'il y a des exceptions, quand parler apporte un vrai bien : donner un conseil, par exemple avant un mariage, ou dire qu'un rapporteur de hadiths n'est pas fiable.\n\nUne victime qui raconte ce qu'elle a subi pour être aidée ne fait donc pas de médisance. Signaler un danger pour un enfant non plus.",
+     "source": "Tafsir Ibn Kathir (49:12)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comment réparer ?",
+     "texte": "Pour la plupart des savants, il faut arrêter, décider de ne pas recommencer et demander pardon à la personne. D'autres craignent de la blesser davantage en lui apprenant ce que l'on a dit. Ils conseillent alors de dire du bien d'elle, là où l'on en avait dit du mal.\n\nIbn Kathir rapporte les deux avis.",
+     "source": "Tafsir Ibn Kathir (49:12)"
+    }
+   ],
+   "noms": [
+    "at-tawwab",
+    "ar-rahim"
+   ]
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un discours le jour de la victoire",
+     "texte": "Le jour de la conquête de La Mecque, le Prophète ﷺ dit aux gens qu'Allah avait retiré d'eux l'orgueil d'avant l'islam et la fierté des ancêtres. « Les gens sont les enfants d'Âdam, et Allah a créé Âdam de poussière. » Puis il récita ce verset.\n\nCe jour-là, il aurait pu se vanter de sa tribu. Il rappela au contraire que tous ont la même origine.",
+     "source": "Sunan At-Tirmidhi (3270), d'après Ibn 'Umar, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Bilâl sur le toit de la Ka'ba",
+     "texte": "Il est rapporté que, ce même jour, Bilâl monta sur la Ka'ba et lança l'appel à la prière. Il était noir et avait été esclave. Des notables de La Mecque firent des remarques blessantes sur lui. Ce verset fut alors révélé.\n\nAl-Baghawi rapporte ce récit de Muqâtil. D'autres causes sont aussi citées.",
+     "source": "Tafsir al-Baghawi (49:13)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi sommes-nous différents ?",
+     "texte": "Le verset répond par un mot : « li-ta'ârafû », pour que vous vous connaissiez. Al-Baghawi ajoute : et non pour vous vanter. Un peuple, une langue ou une couleur de peau ne donne donc aucun rang.\n\nIbn Kathir explique que tous les humains sont égaux par leur origine. Seule la piété les distingue auprès d'Allah. Comme elle est dans le cœur, aucun homme ne peut se dire meilleur qu'un autre.",
+     "source": "Tafsir al-Baghawi (49:13) ; Tafsir Ibn Kathir (49:13)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qu'Allah regarde",
+     "texte": "Le Prophète ﷺ a dit : « Allah ne regarde ni vos corps ni votre apparence, mais Il regarde vos cœurs. »\n\nOn lui demanda un jour qui était le plus noble des hommes. Il répondit : le plus pieux.",
+     "source": "Sahih Muslim (2564), d'après Abû Hurayra ; Sahih al-Bukhari (3353), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-khabir"
+   ]
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Musulman ou croyant ?",
+     "texte": "Des Bédouins venaient d'entrer dans l'islam et disaient : nous croyons. Le verset leur répond : dites plutôt que vous vous êtes soumis. Ibn Kathir explique qu'ils n'étaient pas des hypocrites. Leur foi était encore jeune, et ils prétendaient à un rang qu'ils n'avaient pas atteint. Al-Bukhari pensait au contraire qu'ils étaient hypocrites.\n\nLe verset dit « pas encore ». La foi peut donc grandir. Un nouveau musulman n'a pas à tout réussir tout de suite.",
+     "source": "Tafsir Ibn Kathir (49:14)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Ou musulman »",
+     "texte": "Le Prophète ﷺ donna des biens à un groupe et laissa un homme de côté. Sa'd s'étonna : je le considère comme un croyant. Le Prophète ﷺ corrigea : « Ou un musulman. » Sa'd insista, et reçut la même réponse.\n\nLe Prophète ﷺ expliqua qu'il donnait parfois à quelqu'un alors qu'il en aimait davantage un autre. On ne connaît donc pas le cœur des gens, même quand on pense du bien d'eux.",
+     "source": "Sahih al-Bukhari (27), d'après Sa'd ibn Abî Waqqâs"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous les Bédouins ?",
+     "texte": "Non. Mujâhid pense à un groupe de la tribu des Banû Asad. La sourate 9 félicite d'autres Bédouins, sincères dans leur foi (9:99).\n\nLe verset ajoute que leurs bonnes actions ne perdront rien. Il corrige, et il encourage.",
+     "source": "Tafsir Ibn Kathir (49:14) ; Coran (9:99)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question n'est pas un doute installé",
+     "texte": "Ibn Kathir explique que le verset décrit les croyants complets : ils restent fermes et donnent de leurs biens et d'eux-mêmes pour Allah.\n\nUne pensée gênante qui passe ou une question que l'on se pose n'enlève pas la foi. Des Compagnons avouèrent au Prophète ﷺ des pensées qu'ils n'osaient même pas dire. Il leur répondit que cette gêne était la foi claire.",
+     "source": "Tafsir Ibn Kathir (49:15) ; Sahih Muslim (132), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Apprendre à Allah ce qu'Il sait ?",
+     "texte": "Al-Baghawi raconte que des Bédouins revinrent jurer qu'ils étaient sincères. Le verset répond par une question : allez-vous informer Allah de votre religion ?\n\nIl connaît déjà ce que chacun porte en lui. On n'a donc rien à Lui prouver par des paroles.",
+     "source": "Tafsir al-Baghawi (49:16)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "« Nous ne t'avons pas combattu »",
+     "texte": "Il est rapporté que des hommes des Banû Asad dirent au Prophète ﷺ : d'autres Arabes t'ont combattu, mais pas nous. Ils présentaient leur islam comme un service, et demandaient une aide en retour.\n\nLe verset renverse leur phrase : c'est Allah qui leur a fait une faveur, en les guidant.",
+     "source": "Tafsir al-Baghawi (49:14 ; 49:17) ; Tafsir Ibn Kathir (49:17)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "al-basir"
+   ]
+  }
+ }
+}
