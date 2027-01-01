@@ -1,0 +1,548 @@
+{
+ "numero": 59,
+ "nom": "Al-Hashr",
+ "sens": "L'Exode",
+ "ordre": 101,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Hashr est la cent unième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Bayyina. Elle compte 24 versets. Al-Qurtubi rapporte que tous les savants la disent médinoise.\n\nSon nom vient du verset 2. Le mot « hashr » veut dire rassembler des gens et les faire partir. Ibn 'Abbas préférait l'appeler « la sourate An-Nadîr ». Selon Ibn Hajar, il voulait éviter une confusion : on aurait pu croire que le titre parlait du Jour de la résurrection.\n\nLes Banû an-Nadîr étaient une tribu juive de Médine. Ils avaient un accord avec le Prophète ﷺ et l'ont rompu. Après un siège, ils ont quitté la ville. Les biographes placent cet événement après la bataille d'Uhud, un autre avis le place six mois après Badr. Il est raconté dans la page Sîra du site.\n\nLa sourate parle de ce départ (1 à 5), puis du partage des biens et de la générosité des habitants de Médine (6 à 10). Elle dénonce ensuite les fausses promesses des hypocrites (11 à 17). Elle finit par un appel à préparer l'au-delà et par de beaux noms d'Allah (18 à 24).",
+  "sources": "Sahih al-Bukhari (4882 ; 4883), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (59:1) ; Tafsir al-Âlûsî (introduction de la sourate 59) ; Tafsir Ibn Kathir (59:1-24) ; Coran (59:1-24)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 5,
+   "titre": "Un accord rompu"
+  },
+  {
+   "debut": 6,
+   "fin": 7,
+   "titre": "Un partage pour tous"
+  },
+  {
+   "debut": 8,
+   "fin": 10,
+   "titre": "Trois générations de croyants"
+  },
+  {
+   "debut": 11,
+   "fin": 17,
+   "titre": "Des promesses non tenues"
+  },
+  {
+   "debut": 18,
+   "fin": 20,
+   "titre": "Préparer demain"
+  },
+  {
+   "debut": 21,
+   "fin": 24,
+   "titre": "Le Coran et les noms d'Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Commencer et finir par la gloire d'Allah",
+     "texte": "La sourate commence par la glorification d'Allah, et elle finit de la même façon (59:24). Entre les deux, elle parle de guerre, d'argent et de trahison.\n\nLa glorification de toutes les créatures est expliquée à la sourate 17 (17:44).",
+     "source": "Coran (17:44 ; 59:24)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi sont-ils partis ?",
+     "texte": "Après Badr, Quraysh écrivit aux juifs de Médine et les menaça s'ils ne combattaient pas le Prophète ﷺ. Les Banû an-Nadîr décidèrent alors de le trahir.\n\nLe Prophète ﷺ leur demanda un nouvel engagement, et ils refusèrent. Il les assiégea. Le lendemain, une autre tribu juive, les Banû Qurayza, accepta de s'engager : il la laissa en paix.\n\nLes Banû an-Nadîr acceptèrent de partir. Ils emportèrent ce que leurs chameaux pouvaient porter. La cause directe de leur départ fut donc cette trahison. La sourate 5 présente un autre récit, moins sûr (5:11).",
+     "source": "Sunan Abû Dâwûd (3004), d'après un Compagnon, chaîne jugée authentique par Al-Albani ; Tafsir Ibn Kathir (59:2) ; Coran (5:11)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi « premier » ?",
+     "texte": "Le verset parle du « premier hashr », le premier rassemblement. Az-Zuhrî explique que cette tribu n'avait encore jamais connu l'exil. Qatâda pense à un second rassemblement, qui aura lieu vers la fin du monde.\n\nUne partie de la tribu partit vers la Syrie, et une autre vers Khaybar, une oasis au nord de Médine.",
+     "source": "Tafsir al-Baghawi (59:2) ; Tafsir Ibn Kathir (59:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Démolir sa propre maison",
+     "texte": "Ils avaient le droit d'emporter leurs affaires, mais pas leurs armes. Az-Zuhrî raconte qu'ils démontaient leurs maisons pour prendre le bois qui leur plaisait. Ibn Zayd ajoute une autre raison : ils ne voulaient rien laisser aux musulmans. Pendant le siège, ceux-ci avaient aussi abattu des murs pour avancer.\n\nLa leçon du verset est pour tous : ils croyaient leurs forteresses assez solides, et elles n'ont servi à rien.",
+     "source": "Tafsir al-Baghawi (59:2) ; Tafsir Ibn Kathir (59:2)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'exil à la place de la mort",
+     "texte": "Le mot « jalâ' » veut dire quitter son pays. 'Urwa explique que, sans cette décision, ils auraient connu une autre peine dans ce monde : la mort ou la captivité.\n\nIls ont perdu leurs terres, mais leur vie a été épargnée.",
+     "source": "Tafsir Ibn Kathir (59:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset donne la raison",
+     "texte": "Ce qui leur est reproché, ce sont des actes : s'être opposés à Allah et à Son Messager. Le Résumé de l'Exégèse précise : leur refus de croire et leurs engagements rompus.\n\nLe verset parle de cette tribu, et non de tous les juifs. Ibn Ishâq rapporte que deux hommes de la tribu, Yâmîn ibn 'Umayr et Abû Sa'd ibn Wahb, devinrent musulmans et gardèrent leurs biens.",
+     "source": "Résumé de l'Exégèse (59:4) ; Tafsir Ibn Kathir (59:2 ; 59:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les palmiers d'Al-Buwayra",
+     "texte": "Pendant le siège, le Prophète ﷺ fit couper et brûler des palmiers de la tribu, à Al-Buwayra. Ce verset fut révélé à ce sujet.\n\nIbn 'Abbas raconte que des musulmans étaient troublés. Auraient-ils une récompense pour les arbres coupés ? Un péché pour les arbres laissés debout ? Le verset répond que les deux ont été faits avec la permission d'Allah.",
+     "source": "Sahih al-Bukhari (4884) et Sahih Muslim (1746), d'après Ibn 'Umar ; Sunan At-Tirmidhi (3303), d'après Ibn 'Abbas, chaîne jugée authentique par Al-Albani"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on détruire des arbres ?",
+     "texte": "Les assiégés posèrent eux-mêmes la question : comment un homme qui interdit de semer le désordre peut-il faire couper des palmiers ? Le verset répond pour ce siège précis.\n\nAl-Qurtubi explique le but : les affaiblir et les pousser à partir. Les savants n'ont pas tous tiré la même règle de cet épisode. Il ne donne à personne le droit d'abîmer la nature ou le bien d'autrui.",
+     "source": "Tafsir Ibn Kathir (59:5) ; Tafsir al-Qurtubi (59:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des biens obtenus sans bataille",
+     "texte": "Ces biens s'appellent « fay' » : ils sont pris à l'ennemi sans combat. Leur règle est différente de celle du butin, expliquée à la sourate 8 (8:41).\n\n'Umar raconte ce que le Prophète ﷺ faisait de ces terres. Il gardait de quoi nourrir sa famille pendant un an. Le reste servait à acheter des chevaux et des armes.",
+     "source": "Sahih al-Bukhari (4885), d'après 'Umar ; Tafsir Ibn Kathir (59:6) ; Coran (8:41)"
+    }
+   ],
+   "noms": [
+    "al-qadir"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pas seulement entre les riches",
+     "texte": "Avant l'islam, le chef prenait le quart du butin, puis choisissait encore ce qui lui plaisait. Al-Baghawi explique que le verset met fin à cette habitude.\n\nIl donne aussi la raison du partage : l'argent ne doit pas tourner seulement entre les riches. Ibn Kathir précise que, sans cette règle, les plus riches en auraient fait ce qu'ils voulaient, sans rien donner aux pauvres.",
+     "source": "Tafsir al-Baghawi (59:7) ; Tafsir Ibn Kathir (59:7)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La question d'Umm Ya'qûb",
+     "texte": "Ibn Mas'ûd condamnait certaines pratiques, comme le tatouage. Une femme, Umm Ya'qûb, vint lui dire : j'ai lu tout le Coran, et je n'y ai pas trouvé cela. Il lui cita ce verset : ce que le Prophète ﷺ interdit, il faut s'en éloigner.\n\nElle ajouta que la femme d'Ibn Mas'ûd faisait peut-être ces choses. Il l'invita à aller voir. Elle y alla, et ne trouva rien.\n\nLe verset parle d'abord du partage des biens. Al-Baghawi explique que sa règle vaut aussi pour tout ce que le Prophète ﷺ a demandé ou interdit.",
+     "source": "Sahih al-Bukhari (4886), d'après 'Alqama ; Tafsir al-Baghawi (59:7)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faire ce que l'on peut",
+     "texte": "Le Prophète ﷺ a dit : quand je vous interdis une chose, éloignez-vous-en. Quand je vous donne un ordre, faites-en ce que vous pouvez.\n\nCelui qui est malade ou en difficulté fait donc selon ses forces.",
+     "source": "Sahih al-Bukhari (7288), d'après Abû Hurayra ; Tafsir Ibn Kathir (59:7)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui ont tout laissé",
+     "texte": "Les Muhâjirûn ont quitté La Mecque en laissant leurs maisons, leur argent et souvent leur famille. Le verset les appelle « les véridiques ». Ibn Kathir explique pourquoi : leurs actes ont confirmé leurs paroles.\n\nIl nomme aussi la raison de leur départ : ils cherchaient l'agrément d'Allah. Ils étaient devenus pauvres, et une part leur est donc donnée.",
+     "source": "Tafsir Ibn Kathir (59:8) ; Tafsir al-Baghawi (59:8)"
+    }
+   ],
+   "noms": [
+    "ar-rida"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le repas de l'invité",
+     "texte": "Un homme affamé vint voir le Prophète ﷺ, qui n'avait rien à lui donner. Un homme des Ansâr l'invita. Chez lui, il ne restait que le repas des enfants. Le couple coucha les enfants et éteignit la lampe. L'invité mangea, et eux firent semblant.\n\nLe lendemain, le Prophète ﷺ leur dit qu'Allah S'était émerveillé de leur geste, ou qu'Il en avait ri. Ce verset fut révélé. Une version nomme cet homme : Abû Talha.\n\nOn croit à ces paroles comme elles sont venues, sans comparer Allah aux créatures et sans dire comment.",
+     "source": "Sahih al-Bukhari (3798 ; 4889) et Sahih Muslim (2054), d'après Abû Hurayra"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Partager les dattes, pas les terres",
+     "texte": "Les Ansâr proposèrent de partager leurs palmiers avec leurs frères venus de La Mecque. Le Prophète ﷺ refusa. Ils trouvèrent alors une autre solution : les Muhâjirûn aideraient au travail, et ils partageraient les dattes.\n\nLes biens des Banû an-Nadîr furent ensuite donnés surtout aux Muhâjirûn. Al-Baghawi dit que les Ansâr l'acceptèrent de bon cœur. Al-Hasan explique le verset ainsi : ils n'étaient pas jaloux.",
+     "source": "Sahih al-Bukhari (2325), d'après Abû Hurayra ; Tafsir al-Baghawi (59:9) ; Tafsir Ibn Kathir (59:9)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Avare, ou pire ?",
+     "texte": "Un homme avait peur d'être perdu à cause de ce verset, car il avait du mal à donner. Ibn Mas'ûd le rassura. Le « shuhh » du Coran, c'est prendre injustement le bien de son frère. Ce que tu décris est l'avarice, et c'est déjà une mauvaise chose.\n\nLe Prophète ﷺ a mis en garde contre le shuhh : il a poussé des peuples d'avant à verser le sang.",
+     "source": "Tafsir Ibn Kathir (59:9) ; Tafsir al-Baghawi (59:9) ; Sahih Muslim (2578), d'après Jâbir"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme du Paradis",
+     "texte": "Il est rapporté que le Prophète ﷺ annonça trois jours de suite l'arrivée d'un homme du Paradis. C'était chaque fois le même homme des Ansâr. 'Abd Allâh ibn 'Amr dormit chez lui trois nuits pour découvrir son secret. Il ne vit rien de spécial.\n\nL'homme lui dit enfin : je n'ai de rancune contre aucun musulman, et je n'envie personne.\n\nIbn Kathir trouve la chaîne bonne en apparence, mais il signale qu'un intermédiaire inconnu se trouve dans une autre version.",
+     "source": "Tafsir Ibn Kathir (59:9), d'après Anas"
+    }
+   ],
+   "noms": [
+    "ad-dahik",
+    "al-ajab"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une prière pour ceux d'avant",
+     "texte": "Après les Muhâjirûn et les Ansâr, le verset parle de ceux qui viennent ensuite. Al-Baghawi explique qu'il s'agit de tous les croyants, jusqu'au Jour de la résurrection. Quand 'Umar lut ces versets, il dit qu'ils réunissaient tous les musulmans.\n\nChacun peut donc y trouver sa place, et faire cette prière.",
+     "source": "Tafsir al-Baghawi (59:7 ; 59:10) ; Tafsir Ibn Kathir (59:10)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un cœur sans rancune",
+     "texte": "Le mot « ghill » désigne la haine et la jalousie. 'Aïcha regrettait que des gens insultent les Compagnons, alors qu'on leur avait demandé de prier pour eux.\n\nLe verset apprend à parler avec respect des croyants d'avant, même quand ils ont eu des désaccords. Il demande aussi un cœur propre envers les croyants d'aujourd'hui.",
+     "source": "Sahih Muslim (3022), parole de 'Aïcha ; Tafsir Ibn Kathir (59:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "ar-rauf",
+    "ar-rahim"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Nous partirons avec vous »",
+     "texte": "Les hypocrites sont des gens de Médine qui se disaient musulmans sans croire. Leur chef était 'Abd Allâh ibn Ubayy. Ils promirent trois choses aux Banû an-Nadîr : partir avec eux, n'écouter personne contre eux, et les aider au combat.\n\nIbn Kathir propose deux explications à leur mensonge : ils n'avaient pas l'intention de tenir parole, ou ils n'allaient pas en être capables.",
+     "source": "Tafsir Ibn Kathir (59:11) ; Tafsir al-Baghawi (59:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et c'est ce qui arriva",
+     "texte": "Al-Baghawi constate que tout se passa ainsi. La tribu fut attaquée, et les hypocrites ne vinrent pas. Elle partit en exil, et ils restèrent chez eux.\n\nCroire à cette promesse avait poussé la tribu à résister, au lieu de chercher un accord.",
+     "source": "Tafsir al-Baghawi (59:12 ; 59:17)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Avoir plus peur des gens que d'Allah",
+     "texte": "Le verset décrit une peur mal placée : ils craignaient les croyants plus qu'Allah. Al-Baghawi explique la fin du verset : ils ne comprenaient pas la grandeur d'Allah.\n\nAvoir peur d'un danger est normal. Le reproche est d'oublier qu'Allah est plus grand que tous.",
+     "source": "Tafsir al-Baghawi (59:13) ; Tafsir Ibn Kathir (59:13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Unis de l'extérieur",
+     "texte": "Ils semblaient former un seul groupe, mais leurs cœurs étaient divisés. Ibrâhîm an-Nakha'î explique que le verset parle des hypocrites et de leurs alliés parmi les gens du Livre. Mujâhid précise qu'ils n'avaient pas la même religion.\n\nSeule leur hostilité les réunissait. Le verset décrit ces alliés-là, pendant ce siège. Il ne donne pas le caractère d'un peuple.",
+     "source": "Tafsir Ibn Kathir (59:14) ; Tafsir al-Baghawi (59:14)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont ceux d'avant ?",
+     "texte": "Pour Ibn 'Abbas, il s'agit des Banû Qaynuqâ', une autre tribu juive, exilée peu de temps avant. Ibn Kathir préfère cet avis. Pour Mujâhid, ce sont les Mecquois battus à Badr.\n\nAt-Tabari ne choisit pas : les deux événements étaient récents, et la comparaison vaut pour les deux.",
+     "source": "Tafsir Ibn Kathir (59:15) ; Tafsir at-Tabari (59:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le faux ami",
+     "texte": "Ibn Kathir explique la comparaison. Les hypocrites ont poussé la tribu à résister, puis ils l'ont abandonnée. Satan fait pareil : il pousse l'homme vers le mal, puis il dit qu'il n'a rien à voir avec lui.\n\nLe discours de Satan dans l'au-delà est expliqué à la sourate 14 (14:22).",
+     "source": "Tafsir Ibn Kathir (59:16) ; Coran (14:22)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Le moine trompé pas à pas",
+     "texte": "Il est rapporté qu'un moine avait adoré Allah pendant de longues années. Satan l'entraîna dans une première faute, puis dans un crime pour la cacher. Quand le moine fut arrêté, Satan lui promit de le sauver s'il se prosternait devant lui. Il le fit, et Satan l'abandonna.\n\nBeaucoup l'appellent Barsîsâ. Ibn Kathir précise que ce récit est un exemple : le verset ne parle pas seulement de cet homme.",
+     "source": "Tafsir Ibn Kathir (59:16) ; Tafsir al-Baghawi (59:16)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Celui qui pousse et celui qui suit",
+     "texte": "Les deux ont la même fin : celui qui a appelé au refus de croire, et celui qui l'a suivi. Ibn Kathir ajoute que c'est le sort de tout injuste.\n\nDire « on m'a influencé » ne suffit donc pas. Mais tant que l'on vit, on peut encore changer de chemin et demander pardon à Allah. Cette porte ouverte est expliquée à la sourate 39 (39:53).",
+     "source": "Tafsir Ibn Kathir (59:17) ; Coran (39:53)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'au-delà s'appelle « demain »",
+     "texte": "Mot à mot, le verset dit : « que chacun regarde ce qu'il a préparé pour demain ». Ce « demain », c'est le Jour de la résurrection. Ibn Kathir explique : faites vos comptes avant qu'on vous les demande.",
+     "source": "Tafsir Ibn Kathir (59:18) ; Tafsir al-Baghawi (59:18)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même une moitié de datte",
+     "texte": "Des gens très pauvres arrivèrent à Médine, et le visage du Prophète ﷺ changea en les voyant. Il récita ce verset devant les musulmans et les appela à donner, même une moitié de datte.\n\nUn homme apporta un sac si lourd qu'il le tenait à peine. Les autres suivirent, et le visage du Prophète ﷺ s'éclaira. Il dit alors que celui qui lance une bonne habitude a aussi la récompense de ceux qui la suivent.\n\nLe début de ce récit est présenté à la sourate 4 (4:1).",
+     "source": "Sahih Muslim (1017), d'après Jarîr ibn 'Abd Allâh ; Coran (4:1)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "S'oublier soi-même",
+     "texte": "Ibn Kathir explique le lien : celui qui oublie Allah finit par oublier ce qui lui est vraiment utile. Il ne fait plus rien pour son propre avenir dans l'au-delà.\n\nLe verset ne parle pas d'un trou de mémoire ou d'un moment de distraction. Al-Baghawi l'explique par le fait d'abandonner ce qu'Allah a demandé.",
+     "source": "Tafsir Ibn Kathir (59:19) ; Tafsir al-Baghawi (59:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux fins, pas une seule",
+     "texte": "Ibn Kathir rapproche ce verset d'un autre, qui pose la même idée sous forme de question (45:21). Celui qui fait le bien et celui qui fait le mal n'auront pas la même fin.\n\nC'est aussi une consolation : le bien que personne n'a vu n'est pas perdu.",
+     "source": "Tafsir Ibn Kathir (59:20) ; Coran (45:21)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus dur qu'une montagne ?",
+     "texte": "Le verset donne une comparaison. Ibn Kathir l'explique : si une montagne, si dure, comprenait le Coran, elle se fendrait par crainte d'Allah. Comment un cœur humain peut-il donc rester froid ?\n\nLa crainte des pierres est expliquée à la sourate 2 (2:74).",
+     "source": "Tafsir Ibn Kathir (59:21) ; Coran (2:74)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le palmier qui pleurait",
+     "texte": "Le Prophète ﷺ parlait aux gens près d'un tronc de palmier, le vendredi. On lui fabriqua une chaire. Quand il y monta, le tronc cria comme un enfant.\n\nLe Prophète ﷺ descendit et le serra contre lui, jusqu'à ce qu'il se calme. Il expliqua que ce tronc pleurait le rappel d'Allah qu'il entendait auparavant.\n\nIbn Kathir cite ce récit ici : un morceau de bois a été touché, et l'homme devrait l'être encore plus.",
+     "source": "Sahih al-Bukhari (3584), d'après Jâbir ; Tafsir Ibn Kathir (59:21)"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'on voit, et le reste",
+     "texte": "Le mot « ghayb » désigne ce que les hommes ne voient pas et ne savent pas. Le mot « shahâda » désigne ce qu'ils voient et connaissent. Allah connaît les deux de la même façon. Ibn Kathir donne un exemple : même une toute petite chose dans le noir.\n\nLe verset cite ensuite deux noms de miséricorde. Celui qui sait tout de nous est donc aussi Celui qui fait le plus miséricorde.",
+     "source": "Tafsir al-Baghawi (59:22) ; Tafsir Ibn Kathir (59:22)"
+    }
+   ],
+   "noms": [
+    "al-ilah",
+    "al-aalim",
+    "ar-rahman",
+    "ar-rahim"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des noms qui rassurent",
+     "texte": "Certains noms de ce verset parlent de paix. « As-Salâm » : Il n'a aucun défaut. « Al-Mu'min » : Ibn 'Abbas explique qu'Il protège Ses créatures de toute injustice de Sa part. « Al-Muhaymin » : Il est témoin de tout ce qu'elles font.\n\n« Al-Jabbâr » parle de Sa puissance. Ce nom a aussi un sens très doux : on l'emploie en arabe pour celui qui répare un os cassé. Al-Baghawi rapporte qu'Allah aide le pauvre et répare celui qui est brisé.",
+     "source": "Tafsir Ibn Kathir (59:23) ; Tafsir al-Baghawi (59:23)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un défaut chez l'homme, pas chez Allah",
+     "texte": "« Al-Mutakabbir » vient d'un mot qui veut dire la grandeur. Chez un homme, se croire grand est un défaut, car il dépend de tout. Chez Allah, c'est la vérité : Ibn Kathir explique que la grandeur ne convient qu'à Lui.\n\nQatâda donne un autre sens : Il est au-dessus de tout mal.",
+     "source": "Tafsir Ibn Kathir (59:23)"
+    }
+   ],
+   "noms": [
+    "al-ilah",
+    "al-malik",
+    "al-quddus",
+    "as-salam",
+    "al-mumin",
+    "al-muhaymin",
+    "al-aziz",
+    "al-jabbar",
+    "al-mutakabbir"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois mots pour la création",
+     "texte": "Ces trois noms semblent dire la même chose, mais Ibn Kathir les distingue. « Al-Khâliq » : Il décide et mesure ce qu'Il va créer. « Al-Bâri' » : Il le fait exister. « Al-Musawwir » : Il lui donne la forme qu'Il veut.\n\nUn homme peut faire un plan sans réussir à le réaliser. Allah, Lui, fait toujours exister ce qu'Il a décidé.\n\nLes quatre-vingt-dix-neuf noms sont présentés à la sourate 7 (7:180).",
+     "source": "Tafsir Ibn Kathir (59:24) ; Coran (7:180)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Réciter ces versets matin et soir",
+     "texte": "Il est rapporté que celui qui récite les trois derniers versets de cette sourate le matin, après avoir demandé la protection d'Allah, a des milliers d'anges qui prient pour lui jusqu'au soir.\n\nAl-Albani juge ce récit faible. Réciter ces versets reste une bonne chose, comme tout le Coran, mais on ne peut pas affirmer cette récompense.",
+     "source": "Sunan At-Tirmidhi (2922), d'après Ma'qil ibn Yasâr, jugé faible par Al-Albani ; Tafsir Ibn Kathir (59:24)"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "al-bari",
+    "al-musawwir",
+    "al-aziz",
+    "al-hakim"
+   ]
+  }
+ }
+}
