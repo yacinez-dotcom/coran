@@ -6,7 +6,7 @@
  "type": "MEC",
  "intro": {
   "texte": "La sourate Al-A'râf occupe la trente-neuvième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Al-Qurtubi la classe comme mecquoise, sauf huit versets à partir du verset 163. C'est la première très longue sourate dans l'ordre de révélation. Elle porte le nom d'Al-A'râf, un lieu élevé entre le Paradis et l'Enfer, cité aux versets 46 à 48.\n\nAvant l'islam, des Arabes tournaient nus autour de la Ka'ba. Ibn 'Abbas rapporte que le verset 31, qui demande de bien se vêtir dans les lieux de prière, fut révélé à ce sujet.\n\nLa sourate demande d'abord de suivre la révélation et annonce la pesée des œuvres. Elle raconte l'histoire d'Âdam, de son épouse et d'Iblîs, puis s'adresse aux fils d'Âdam. Elle décrit les gens du Paradis, de l'Enfer et d'Al-A'râf.\n\nViennent ensuite les récits de Nûh, Hûd, Sâlih, Lût et Shu'ayb, puis le long récit de Mûsâ, avec Pharaon et avec les fils d'Israël. Des peuples ont rejeté leurs messagers, et leur fin sert d'avertissement aux Mecquois.\n\nLa sourate parle enfin de l'engagement pris par les descendants d'Âdam, des noms d'Allah et de l'impuissance des idoles. Elle demande d'écouter le Coran et de se rappeler Allah. Son dernier verset (206) est un verset de prosternation.\n\n'Aïcha rapporte que le Prophète ﷺ récita cette sourate à la prière du maghrib, en la partageant entre deux rak'as (unités de prière).",
-  "sources": "Tafsir al-Qurtubi (7:1) ; Sahih Muslim (3028), d'après Ibn 'Abbas ; Sunan an-Nasa'i, d'après 'Aïcha, cité par Al-Qurtubi (7:1)"
+  "sources": "Tafsir al-Qurtubi (7:1) ; Sahih Muslim (3028), d'après Ibn 'Abbas ; Sunan An-Nasâ'î (991), d'après 'Aïcha (jugé authentique par Al-Albani)"
  },
  "passages": [
   {
@@ -105,6 +105,49 @@
   }
  ],
  "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne sois pas à l'étroit",
+     "texte": "Le mot « haraj » veut dire « une gêne ». Abû al-'Âliya l'explique ainsi : que ta poitrine ne se serre pas au moment de transmettre ce message. Beaucoup de gens allaient en effet le refuser.\n\nPour Mujâhid et Qatâda, il s'agit du doute. Al-Baghawi précise que le verset s'adresse au Prophète ﷺ, mais qu'il vise sa communauté.",
+     "source": "Tafsir al-Baghawi (7:2) ; Tafsir Ibn Kathir (7:2)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Au moment où l'on se repose",
+     "texte": "Pourquoi la nuit et le milieu de la journée ? Ibn Kathir répond que ce sont deux moments de repos, où l'on ne s'attend à rien. Le mot arabe du verset désigne la sieste.\n\nAu verset 5, ces peuples reconnaissent leur faute. Al-Baghawi remarque que cet aveu arrive trop tard pour leur servir. Mieux vaut reconnaître ses erreurs quand on peut encore les réparer.",
+     "source": "Tafsir Ibn Kathir (7:4-5) ; Tafsir al-Baghawi (7:4-5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question pour chacun",
+     "texte": "Ibn 'Abbas explique qu'il y aura deux questions. Allah demandera aux gens ce qu'ils ont répondu aux messagers, et aux messagers s'ils ont bien transmis.\n\nAllah connaît déjà la réponse : le verset 7 le dit.\n\nLe Prophète ﷺ a rappelé que chacun aura une question sur ce qui lui a été confié : le dirigeant sur son peuple, l'homme et la femme sur leur foyer.",
+     "source": "Tafsir Ibn Kathir (7:6-7) ; Tafsir al-Baghawi (7:6) ; Sahih al-Bukhari (7138), d'après Ibn 'Umar"
+    }
+   ],
+   "noms": []
+  },
   "8": {
    "interet": [
     {
@@ -112,16 +155,83 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Que met-on dans la Balance ?",
-     "texte": "Ibn Kathir rapporte trois avis : on pèse les œuvres elles-mêmes, ou le registre où elles sont écrites, ou la personne qui les a faites. Il explique que ces avis peuvent se réunir : tantôt l'un, tantôt l'autre.\n\nLa sourate 101 parle déjà de la Balance et de ce qui y pèse lourd (101:6).",
-     "source": "Tafsir Ibn Kathir (7:8)"
+     "texte": "Ibn Kathir rapporte trois avis. On pèse les œuvres elles-mêmes, ou le registre où elles sont écrites, ou la personne qui les a faites. Il ajoute que ces avis peuvent se réunir : tantôt l'un, tantôt l'autre.\n\nLa Balance est une réalité. Elle est présentée à la sourate 101 (101:6).",
+     "source": "Tafsir Ibn Kathir (7:8) ; Coran (101:6)"
     },
     {
      "theme": "AKHIRA",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La carte plus lourde que les registres",
-     "texte": "Le Prophète ﷺ raconte qu'au Jour de la résurrection, un homme verra devant lui quatre-vingt-dix-neuf registres de ses péchés, chacun s'étendant à perte de vue. Il ne niera rien et n'aura pas d'excuse.\n\nOn lui dira qu'il ne sera pas lésé. On sortira alors une petite carte où est écrite l'attestation de foi : il n'y a de divinité qu'Allah, et Muhammad est Son serviteur et Son messager. Les registres seront posés sur un plateau et la carte sur l'autre. La carte pèsera plus lourd.\n\nCe hadith montre la valeur de cette parole. Il n'invite pas à négliger ses actes.",
-     "source": "Sunan at-Tirmidhi (2639), d'après 'Abdullâh ibn 'Amr, authentifié par Al-Albani"
+     "texte": "Le Prophète ﷺ raconte qu'au Jour de la résurrection, un homme verra quatre-vingt-dix-neuf registres de ses péchés, chacun s'étendant à perte de vue. Il ne niera rien et n'aura pas d'excuse.\n\nOn sortira alors une petite carte où est écrite son attestation de foi : il n'y a de dieu qu'Allah, et Muhammad est Son serviteur et Son messager. Les registres iront sur un plateau, et la carte sur l'autre. La carte sera la plus lourde.\n\nCe hadith montre la valeur de cette parole. Il n'invite pas à négliger ses actes.",
+     "source": "Sunan At-Tirmidhi (2639), d'après 'Abd Allâh ibn 'Amr (jugé authentique par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Le conseil d'Abû Bakr avant sa mort",
+     "texte": "Il est rapporté qu'Abû Bakr, avant de mourir, parla de la Balance à 'Umar. Il lui dit : certaines balances seront lourdes, car ces gens ont suivi la vérité, même quand elle leur pesait.\n\nD'autres seront légères, car ces gens ont suivi le faux, et le faux leur semblait léger. Al-Baghawi cite cette parole sans donner sa chaîne.",
+     "source": "Tafsir al-Baghawi (7:9)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des bienfaits qu'on ne remarque plus",
+     "texte": "Ibn Kathir énumère ce que contient ce verset : une terre stable, des montagnes, des rivières, des maisons, la pluie qui fait pousser la nourriture, et des moyens de gagner sa vie.\n\nIl remarque que la plupart des gens remercient peu pour tout cela. On remarque surtout ce qui manque.",
+     "source": "Tafsir Ibn Kathir (7:10)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le texte dit « vous » ?",
+     "texte": "Le texte arabe dit mot à mot : « Nous vous avons créés, puis Nous vous avons formés ». Pourtant, la suite parle d'Âdam.\n\nIbn Kathir l'explique : Âdam est le père des hommes. Ce qu'Allah lui a donné est aussi un bienfait pour ses enfants. La traduction du site suit cette explication.\n\nLa prosternation des anges est expliquée à la sourate 2 (2:34).",
+     "source": "Tafsir Ibn Kathir (7:11) ; Coran (2:34)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Je suis supérieur à lui »",
+     "texte": "Le Prophète ﷺ a dit que les anges ont été créés de lumière, les djinns de feu, et Âdam de ce que le Coran décrit : l'argile.\n\nIblîs compare les matières et se croit meilleur. Ibn Kathir montre son erreur. Il avait reçu un ordre clair, et il a préféré son propre raisonnement. Il a aussi oublié ce qui fait l'honneur d'Âdam : Allah l'a créé de Sa main.\n\nPersonne n'est donc supérieur à un autre par son origine.",
+     "source": "Sahih Muslim (2996), d'après 'Aïcha ; Tafsir Ibn Kathir (7:12)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Assis sur le chemin",
+     "texte": "Le Prophète ﷺ a dit que Satan s'assoit sur tous les chemins de l'homme. Quand quelqu'un veut devenir musulman, il lui souffle : vas-tu quitter la religion de tes ancêtres ? Quand il veut émigrer pour Allah, il lui dit : vas-tu quitter ta terre ?\n\nSatan ne force donc personne. Il fait peur et il fait hésiter. Dans ce hadith, l'homme refuse de l'écouter et il avance.",
+     "source": "Sunan An-Nasâ'î (3134), d'après Sabra ibn Abî Fâkih (jugé authentique par Al-Albani) ; Tafsir Ibn Kathir (7:16)"
     }
    ],
    "noms": []
@@ -135,8 +245,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "De tous les côtés, sauf d'en haut",
-     "texte": "At-Tabari comprend ces quatre directions ainsi : Iblîs se place sur tous les chemins du bien et du mal, pour détourner du premier et pousser vers le second.\n\nIbn 'Abbas remarque que le verset ne dit pas « d'en haut », car la miséricorde d'Allah descend d'en haut. L'homme peut donc toujours se tourner vers Allah.",
-     "source": "Tafsir Ibn Kathir (7:17)"
+     "texte": "Le texte arabe cite quatre directions : devant, derrière, à droite et à gauche. At-Tabari les comprend ainsi : Iblîs se place sur tous les chemins du bien et du mal, pour détourner du premier et pousser vers le second.\n\nIbn 'Abbas remarque que le verset ne dit pas « d'en haut », car la miséricorde d'Allah descend d'en haut.\n\nMatin et soir, le Prophète ﷺ demandait à Allah de le protéger de tous ces côtés.",
+     "source": "Tafsir Ibn Kathir (7:17) ; Sunan Abî Dâwûd (5074), d'après Ibn 'Umar (jugé authentique par Al-Albani)"
     }
    ],
    "noms": []
@@ -147,9 +257,22 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Quel était cet arbre ?",
-     "texte": "Le Coran ne donne pas son nom. Des avis anciens parlent du blé ou d'autres plantes, mais aucun n'est établi par le Coran.\n\nL'important est ailleurs. Allah avait permis à Âdam et à son épouse tout le reste, et n'avait interdit qu'un seul arbre. C'était une épreuve d'obéissance.",
-     "source": "Coran (7:19) ; Tafsir Ibn Kathir (7:22)"
+     "titre": "Un seul arbre interdit",
+     "texte": "Allah permet à Âdam et à son épouse tous les fruits du Paradis. Il n'interdit qu'un seul arbre. C'était une épreuve d'obéissance.\n\nLe Coran ne dit pas le nom de cet arbre. Les avis des savants sont présentés à la sourate 2 (2:35).",
+     "source": "Tafsir Ibn Kathir (7:19) ; Coran (2:35)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trompés par un faux serment",
+     "texte": "Satan ne dit pas : désobéissez. Il se présente comme un ami et il jure par Allah qu'il veut leur bien. Qatâda explique que c'est ainsi qu'il les trompa : il prétendait être là avant eux et en savoir plus.\n\nAl-Baghawi ajoute qu'Âdam ne pensait pas que l'on puisse jurer par Allah en mentant. Parler de religion ou jurer ne suffit donc pas pour être cru.",
+     "source": "Tafsir Ibn Kathir (7:20-21) ; Tafsir al-Baghawi (7:20-21)"
     }
    ],
    "noms": []
@@ -161,8 +284,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Qui a commis la faute ?",
-     "texte": "Dans ces versets, Iblîs s'adresse à Âdam et à son épouse. Il les trompe tous les deux, et tous les deux mangent de l'arbre (7:20-22). Un autre passage cite même Âdam en premier (20:120-121).\n\nLe Coran n'accuse donc pas l'épouse d'Âdam d'avoir entraîné son mari. Des récits qui la chargent seule existent, mais ils ne viennent pas du Coran.",
-     "source": "Coran (7:20-22 ; 20:120-121)"
+     "texte": "Iblîs parle à Âdam et à son épouse. Il les trompe tous les deux, et tous les deux mangent de l'arbre. La sourate 20 cite même Âdam seul quand Satan lui parle (20:120-121).\n\nDes récits accusent surtout l'épouse d'Âdam, et disent que les femmes souffrent à cause d'elle. Ils ne viennent pas du Coran. Dans ce passage, Allah fait le même reproche aux deux, et tous les deux demandent pardon.",
+     "source": "Coran (7:20-23 ; 20:120-121) ; Tafsir Ibn Kathir (7:22)"
     }
    ],
    "noms": [
@@ -176,13 +299,28 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Deux fautes, deux réactions",
-     "texte": "Ad-Dahhâk explique que cette invocation correspond aux paroles qu'Âdam reçut de son Seigneur (2:37). Allah accepta son repentir.\n\nQatâda remarque qu'Iblîs, lui, n'a pas demandé pardon : il a demandé un délai (7:14). Âdam et son épouse reconnaissent leur faute, alors qu'Iblîs se justifie (7:12). Le croyant a ici un modèle de repentir.",
-     "source": "Tafsir Ibn Kathir (7:22-23) ; Coran (2:37 ; 7:12-14)"
+     "texte": "Ad-Dahhâk explique que cette invocation correspond aux paroles qu'Âdam reçut de son Seigneur (2:37). Allah accepta son repentir.\n\nQatâda compare Âdam et Iblîs. Âdam demanda pardon. Iblîs, lui, ne demanda pas pardon : il demanda un délai (7:14). Chacun reçut ce qu'il avait demandé.\n\nLe croyant a ici un modèle : reconnaître sa faute, sans accuser quelqu'un d'autre.",
+     "source": "Tafsir Ibn Kathir (7:22-23) ; Coran (2:37 ; 7:14)"
     }
    ],
    "noms": [
     "ar-rabb"
    ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où sont-ils descendus ?",
+     "texte": "Des récits nomment les pays où Âdam, son épouse et Iblîs seraient arrivés. Ibn Kathir répond qu'ils viennent des récits des Enfants d'Israël, et qu'Allah seul sait s'ils sont vrais.\n\nIl ajoute une règle utile : si ce détail avait servi à notre religion ou à notre vie, Allah ou Son messager nous l'auraient dit.",
+     "source": "Tafsir Ibn Kathir (7:24)"
+    }
+   ],
+   "noms": []
   },
   "26": {
    "interet": [
@@ -193,8 +331,21 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Le vêtement de la piété",
-     "texte": "Le verset cite trois choses : le vêtement qui couvre, la parure, et le vêtement de la piété. Pour Qatâda et As-Suddî, ce dernier est la foi. Dans une version rapportée d'Ibn 'Abbas, ce sont les bonnes œuvres. Pour 'Urwa ibn az-Zubayr, c'est la crainte d'Allah.\n\nIbn Kathir dit que ces sens sont proches.",
-     "source": "Tafsir Ibn Kathir (7:26)"
+     "texte": "Le verset cite trois vêtements : celui qui couvre le corps, celui qui embellit, et celui de la piété. Pour Qatâda et As-Suddî, ce dernier est la foi. Pour Al-Hasan, c'est la pudeur. Pour 'Urwa ibn az-Zubayr, c'est la crainte d'Allah.\n\nIbn Kathir dit que ces sens sont proches.\n\nLe verset ne rejette pas les beaux habits. Il rappelle que le cœur a besoin, lui aussi, d'être habillé.",
+     "source": "Tafsir Ibn Kathir (7:26) ; Tafsir al-Baghawi (7:26)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un ennemi que l'on ne voit pas",
+     "texte": "Satan voit les hommes, et les hommes ne le voient pas. Mâlik ibn Dînâr, un savant ancien, disait qu'un tel ennemi est difficile à combattre, sauf pour celui qu'Allah protège.\n\nLe verset ne cherche pas à faire peur. Il rappelle l'histoire d'Âdam pour que ses enfants ne tombent pas dans le même piège. Sa fin le précise : les démons sont les alliés de ceux qui ne croient pas.",
+     "source": "Tafsir al-Baghawi (7:27) ; Tafsir Ibn Kathir (7:27)"
     }
    ],
    "noms": []
@@ -208,8 +359,44 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Une coutume autour de la Ka'ba",
-     "texte": "Ibn Kathir explique que des Arabes refusaient de tourner autour de la Ka'ba dans les vêtements où ils avaient péché. Quraysh tournait habillée. Les autres devaient avoir un vêtement neuf ou en emprunter un à Quraysh ; sinon, ils tournaient nus.\n\nIls disaient suivre leurs ancêtres et croyaient que cela venait d'Allah. Le verset rejette cette idée.",
-     "source": "Tafsir Ibn Kathir (7:28)"
+     "texte": "Ibn Kathir explique que des Arabes refusaient de tourner autour de la Ka'ba dans les vêtements où ils avaient péché. Quraysh tournait habillée. Les autres devaient avoir un vêtement neuf, ou en emprunter un à Quraysh. Sinon, ils tournaient nus.\n\nIls donnaient deux raisons : nos ancêtres le faisaient, et Allah l'a ordonné. Le verset répond qu'Allah n'ordonne jamais une chose honteuse.",
+     "source": "Tafsir Ibn Kathir (7:28) ; Sahih al-Bukhari (1665), parole de 'Urwa"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux conditions pour une bonne action",
+     "texte": "Le verset demande d'invoquer Allah avec sincérité. Ibn Kathir en tire deux conditions pour qu'une adoration soit acceptée : elle doit suivre ce que le messager a enseigné, et elle doit être faite pour Allah seul.\n\nLes gens du verset 28 n'avaient pas rempli la première : ils avaient inventé eux-mêmes leur façon d'adorer.",
+     "source": "Tafsir Ibn Kathir (7:28-29)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Comme au premier jour",
+     "texte": "Plusieurs explications existent pour la fin du verset. Pour Mujâhid et Al-Hasan, Allah ramènera les hommes à la vie comme Il les a créés la première fois.\n\nCe sens est proche d'un hadith : le Prophète ﷺ a dit que les gens seront rassemblés pieds nus, nus et non circoncis. Il récita alors un verset de la sourate 21 (21:104).",
+     "source": "Tafsir Ibn Kathir (7:29) ; Sahih al-Bukhari (4625), d'après Ibn 'Abbas ; Coran (21:104)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être sûr de soi ne suffit pas",
+     "texte": "Ces gens se trompent, et ils sont certains d'avoir raison. At-Tabari tire une leçon de ce verset : la certitude n'est pas une preuve. Il faut encore chercher si le chemin que l'on suit est le bon.\n\nLe verset donne la cause de leur erreur : ils ont choisi d'obéir aux démons.\n\nLe cas de ceux qui n'ont jamais reçu le message est différent. Il est présenté à la sourate 17 (17:15).",
+     "source": "Tafsir Ibn Kathir (7:30) ; Coran (17:15)"
     }
    ],
    "noms": []
@@ -224,16 +411,61 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Pourquoi ce verset fut-il révélé ?",
-     "texte": "Avant l'islam, il arrivait qu'une femme tourne nue autour de la Ka'ba, faute de vêtement prêté. Ibn 'Abbas rapporte que ce verset fut révélé à ce sujet.\n\nIl demande de se couvrir et de bien se vêtir dans les lieux de prière.",
-     "source": "Sahih Muslim (3028), d'après Ibn 'Abbas"
+     "texte": "Avant l'islam, il arrivait qu'une femme tourne nue autour de la Ka'ba, si personne ne lui prêtait un vêtement. Ibn 'Abbas rapporte que ce verset fut révélé à ce sujet.\n\nLe verset vaut pour tous les lieux de prière. Ibn Kathir en déduit qu'il est bien de soigner sa tenue pour prier, surtout le vendredi et les jours de fête.",
+     "source": "Sahih Muslim (3028), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (7:31)"
     },
     {
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Manger et boire sans excès",
-     "texte": "Ibn 'Abbas résume la règle : mange et porte ce que tu veux, tant que tu évites deux choses, l'excès et l'orgueil.\n\nLe Prophète ﷺ a dit que le fils d'Âdam ne remplit pas de récipient pire que son ventre. S'il doit le remplir, qu'il garde un tiers pour la nourriture, un tiers pour la boisson et un tiers pour respirer.",
-     "source": "Tafsir Ibn Kathir (7:31) ; Sunan at-Tirmidhi, d'après Al-Miqdâm ibn Ma'dîkarib, jugé hasan par At-Tirmidhi"
+     "texte": "Ibn 'Abbas résume la règle : mange et porte ce que tu veux, tant que tu évites deux choses, l'excès et l'orgueil.\n\nLe Prophète ﷺ a dit de manger, de boire, de donner l'aumône et de s'habiller, sans excès ni vanité.\n\nL'excès existe aussi dans l'autre sens. As-Suddî rappelle que ces Arabes se privaient de certains aliments pendant le pèlerinage. Interdire ce qu'Allah a permis est donc aussi un excès.",
+     "source": "Tafsir Ibn Kathir (7:31) ; Sunan Ibn Mâjah (3605), d'après 'Abd Allâh ibn 'Amr (jugé bon par Al-Albani)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a le droit d'interdire ?",
+     "texte": "Ibn Kathir explique que ce verset répond à ceux qui interdisaient un aliment ou un vêtement de leur propre avis, sans une loi d'Allah.\n\nLes belles choses de ce monde sont donc permises. Les croyants les partagent ici avec les autres. Dans l'au-delà, elles seront pour eux seuls.\n\nDes hommes voulurent un jour se priver par piété. La réponse du Prophète ﷺ est racontée à la sourate 5 (5:87).",
+     "source": "Tafsir Ibn Kathir (7:32) ; Tafsir al-Baghawi (7:32) ; Coran (5:87)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le mal que l'on se fait, le mal que l'on fait",
+     "texte": "Le verset emploie deux mots proches : « ithm » et « baghy ». Ibn Kathir les distingue. Le premier est le péché qui touche celui qui le commet. Le second est l'injustice envers les autres.\n\nLa liste se termine par une faute que l'on oublie souvent : parler au nom d'Allah sans savoir. Al-Baghawi dit qu'elle concerne toute parole sur la religion dont on n'est pas sûr. Dire « je ne sais pas » est donc une bonne réponse.",
+     "source": "Tafsir Ibn Kathir (7:33) ; Tafsir al-Baghawi (7:33)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un moment fixé d'avance",
+     "texte": "Le mot « umma » désigne ici un peuple ou une génération, selon Ibn Kathir. Chacun a un temps fixé.\n\nAl-Baghawi cite Ibn 'Abbas : il s'agit du moment de leur châtiment. Des gens le réclamaient, et ce verset leur répond. Personne ne peut ni l'avancer, ni le retarder. Ce délai est aussi un temps pour changer.",
+     "source": "Tafsir Ibn Kathir (7:34) ; Tafsir al-Baghawi (7:34)"
     }
    ],
    "noms": []
@@ -468,7 +700,7 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Qui était Lût ?",
-     "texte": "Ibn Kathir explique que Lût était le neveu d'Ibrâhîm. Il crut en lui et émigra avec lui vers le Shâm (la région de la Syrie et de la Palestine).\n\nAllah l'envoya ensuite aux habitants de Sodome et des villages voisins, pour les appeler à Lui et leur interdire ce qu'ils avaient inventé. La destruction de ces cités est évoquée à la sourate 53 (53:53-54).",
+     "texte": "Ibn Kathir explique que Lût était le neveu d'Ibrâhîm. Il crut en lui et émigra avec lui vers le Shâm (la région de la Syrie et de la Palestine).\n\nAllah l'envoya ensuite aux habitants de Sodome et des villages voisins, pour les appeler à Lui et leur interdire ce qu'ils avaient inventé. La destruction de ces cités est expliquée à la sourate 53 (53:53-54).",
      "source": "Tafsir Ibn Kathir (7:80) ; Coran (29:26)"
     }
    ],
@@ -989,7 +1221,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ce verset parle-t-il d'Âdam ?",
-     "texte": "Le verset 189 évoque la création d'Âdam et de son épouse. Le verset 190 parle ensuite de parents qui associent d'autres divinités à Allah.\n\nAl-Hasan al-Basrî explique qu'il ne s'agit pas d'Âdam et de son épouse, mais de polythéistes parmi leurs descendants. Ibn Kathir retient cet avis et dit que ses chaînes de transmission sont authentiques. Un récit accuse Âdam et son épouse, mais Ibn Kathir le rejette.",
+     "texte": "Le verset 189 raconte la création d'Âdam et de son épouse. Le verset 190 parle ensuite de parents qui associent d'autres divinités à Allah.\n\nAl-Hasan al-Basrî explique qu'il ne s'agit pas d'Âdam et de son épouse, mais de polythéistes parmi leurs descendants. Ibn Kathir retient cet avis et dit que ses chaînes de transmission sont authentiques. Un récit accuse Âdam et son épouse, mais Ibn Kathir le rejette.",
      "source": "Tafsir Ibn Kathir (7:190)"
     }
    ],
@@ -1063,18 +1295,6 @@
    ]
   },
   "20": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "29": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "33": {
    "interet": [],
    "noms": [
     "ar-rabb"
