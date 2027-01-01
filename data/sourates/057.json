@@ -1,0 +1,452 @@
+{
+ "numero": 57,
+ "nom": "Al-Hadîd",
+ "sens": "Le Fer",
+ "ordre": 94,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Hadîd est la quatre-vingt-quatorzième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Az-Zalzala. Elle compte 29 versets.\n\nAl-Qurtubi dit que tous les savants la classent comme médinoise. Al-Âlûsî précise que c'est l'avis de la plupart, et que certains pensent que son début date de La Mecque.\n\nSon nom veut dire « Le fer ». Ce mot se trouve au verset 25. Ce verset parle aussi des messagers, du Livre et de la justice.\n\nDans le Mushaf, elle vient après la sourate Al-Wâqi'a (56). Al-Âlûsî explique un lien entre elles : la sourate 56 se termine en demandant de glorifier Allah, et la sourate 57 commence en disant que tout Le glorifie.\n\nLa sourate commence par des noms d'Allah et par Sa science (1 à 6). Elle demande ensuite de croire et de donner pour Sa cause (7 à 11). Elle montre la lumière des croyants au Jour de la résurrection, et les hypocrites qui la réclament (12 à 15).\n\nElle appelle les cœurs à s'adoucir (16 à 19). Elle compare la vie à une plante qui pousse puis sèche (20 et 21), et elle parle du malheur et de la joie (22 à 24). La fin parle des messagers, de 'Îsâ (Jésus) et de ceux qui l'ont suivi, puis de la grâce d'Allah (25 à 29).",
+  "sources": "Tafsir al-Qurtubi (57:1) ; Tafsir al-Âlûsî (introduction de la sourate 57) ; Tafsir Ibn Kathir (57:1-29) ; Coran (57:1-29)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Le Premier et le Dernier"
+  },
+  {
+   "debut": 7,
+   "fin": 11,
+   "titre": "Croire et donner"
+  },
+  {
+   "debut": 12,
+   "fin": 15,
+   "titre": "Une lumière devant eux"
+  },
+  {
+   "debut": 16,
+   "fin": 19,
+   "titre": "Des cœurs qui s'adoucissent"
+  },
+  {
+   "debut": 20,
+   "fin": 21,
+   "titre": "Une plante qui sèche"
+  },
+  {
+   "debut": 22,
+   "fin": 24,
+   "titre": "Le malheur et la joie"
+  },
+  {
+   "debut": 25,
+   "fin": 27,
+   "titre": "Des messagers pour la justice"
+  },
+  {
+   "debut": 28,
+   "fin": 29,
+   "titre": "Une grâce que personne ne contrôle"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Les sourates récitées avant de dormir",
+     "texte": "Il est rapporté que le Prophète ﷺ récitait, avant de dormir, les sourates qui commencent par la glorification d'Allah. Al-Hadîd en fait partie. Il disait qu'elles contiennent un verset meilleur que mille autres. Ibn Kathir pense au verset 3.\n\nCe récit est discuté : il est jugé bon dans un recueil et faible dans un autre.\n\nLa glorification de toutes les créatures est expliquée à la sourate 17 (17:44).",
+     "source": "Sunan At-Tirmidhi (2921) et Sunan Abû Dâwûd (5057), d'après Al-'Irbâd ibn Sâriya ; Tafsir Ibn Kathir (57:1-3) ; Coran (17:44)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "2": {
+   "interet": [],
+   "noms": [
+    "al-qadir",
+    "al-ihya-wal-imata"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quatre noms expliqués par le Prophète ﷺ",
+     "texte": "Les savants ont beaucoup parlé de ces quatre noms. Le Prophète ﷺ les explique lui-même dans une invocation à dire avant de dormir.\n\nAllah est le Premier : il n'y a rien avant Lui. Il est le Dernier : il n'y a rien après Lui. Il est l'Apparent : il n'y a rien au-dessus de Lui. Il est le Caché : il n'y a rien en dessous de Lui.\n\nLe Résumé de l'Exégèse ajoute que rien ne Lui échappe. La traduction emploie le mot « Occulte » pour le quatrième nom.",
+     "source": "Sahih Muslim (2713), d'après Abû Hurayra ; Résumé de l'Exégèse (57:3) ; Tafsir Ibn Kathir (57:3)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand un doute traverse le cœur",
+     "texte": "Abû Zumayl dit à Ibn 'Abbas qu'il sentait dans son cœur une chose dont il n'osait pas parler. Ibn 'Abbas lui demanda si c'était un doute, et il rit. Il dit que personne n'y échappe.\n\nIl lui conseilla de réciter ce verset quand cela arrive. Il ne lui fit donc aucun reproche pour une pensée venue toute seule.",
+     "source": "Sunan Abû Dâwûd (5110), d'après Ibn 'Abbas, chaîne jugée bonne par Al-Albani"
+    }
+   ],
+   "noms": [
+    "al-awwal",
+    "al-akhir",
+    "az-zahir",
+    "al-batin",
+    "al-alim"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Au-dessus du Trône, et avec nous",
+     "texte": "Ce verset dit deux choses : Allah S'est élevé au-dessus du Trône, et Il est avec nous où que nous soyons. At-Tabari explique qu'elles vont ensemble. Allah est au-dessus de Son Trône, au-dessus des cieux, et Il connaît nos actes et nos déplacements.\n\n« Avec vous » veut dire ici qu'Il nous connaît, nous voit et nous entend. Cela ne veut pas dire qu'Il Se trouve dans les lieux où nous sommes.\n\nOn croit à ces paroles sans dire comment et sans comparer. Ce point est expliqué à la sourate 7 (7:54).",
+     "source": "Tafsir at-Tabari (57:4) ; Tafsir Ibn Kathir (57:4) ; Résumé de l'Exégèse (57:4) ; Coran (7:54)"
+    }
+   ],
+   "noms": [
+    "al-istiwa",
+    "al-maiyya",
+    "al-basir"
+   ]
+  },
+  "6": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un argent qui passe de main en main",
+     "texte": "Le texte arabe dit qu'Allah a fait des hommes les « successeurs » dans ces biens. Ibn Kathir l'explique : cet argent était à d'autres avant nous, et il ira à d'autres après nous.\n\nNous le gardons donc pour un temps. Ce que l'on possède vraiment est expliqué à la sourate 102 (102:1).",
+     "source": "Tafsir Ibn Kathir (57:7) ; Coran (102:1)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quel engagement parle-t-on ?",
+     "texte": "Ibn Kathir pense à l'engagement que les croyants avaient pris devant le Prophète ﷺ. Mujâhid et At-Tabari pensent à celui que tous les hommes ont pris avant leur vie sur terre.\n\nLa note de la traduction retient ce second avis. Cet engagement est expliqué à la sourate 7 (7:172).",
+     "source": "Tafsir Ibn Kathir (57:8) ; note de la traduction (57:8) ; Coran (7:172)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "9": {
+   "interet": [],
+   "noms": [
+    "ar-rauf",
+    "ar-rahim"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Avant ou après la victoire",
+     "texte": "Pour la plupart des savants, cette victoire est la conquête de La Mecque. Ash-Sha'bî et At-Tabari pensent plutôt au traité d'Al-Hudaybiya.\n\nIbn Kathir explique la différence de rang. Au début, les musulmans étaient peu nombreux et vivaient des moments difficiles. Donner demandait alors plus d'efforts.\n\nLe verset n'oublie pourtant pas les derniers arrivés : il promet à tous la plus belle récompense.",
+     "source": "Tafsir Ibn Kathir (57:10) ; Tafsir at-Tabari (57:10)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une montagne d'or et une poignée",
+     "texte": "Le Prophète ﷺ a demandé de ne pas insulter ses Compagnons. Même si quelqu'un donnait autant d'or que la montagne d'Uhud, cela n'égalerait pas la petite mesure que l'un d'eux a donnée, ni même sa moitié.\n\nLa valeur d'un don ne dépend donc pas seulement de la somme. Le moment et la sincérité comptent aussi.",
+     "source": "Sahih al-Bukhari (3673), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (57:10)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Prêter à Celui qui possède tout",
+     "texte": "'Umar explique que ce prêt est l'argent donné pour la cause d'Allah. Ibn Kathir trouve le sens plus large : il comprend tout don fait avec une bonne intention.\n\nLe verset 18 reprend la même image pour les hommes et les femmes qui font l'aumône.\n\nUne histoire sur ce prêt, celle d'un jardin de palmiers, est racontée à la sourate 2 (2:245).",
+     "source": "Tafsir Ibn Kathir (57:11) ; Coran (2:245 ; 57:18)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une lumière selon les actes",
+     "texte": "Ibn Mas'ûd explique que les croyants traverseront le Sirât, le Pont au-dessus de l'Enfer, selon leurs actes. Certains auront une lumière grande comme une montagne, d'autres comme un palmier. La plus petite sera sur un doigt : elle s'allumera et s'éteindra.\n\nAd-Dahhâk ajoute que les croyants auront leur registre dans la main droite.\n\nLe passage sur le Pont est expliqué à la sourate 19 (19:71).",
+     "source": "Tafsir Ibn Kathir (57:12) ; Coran (19:71)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Attendez-nous ! »",
+     "texte": "Ibn 'Abbas explique que les gens seront dans le noir, et qu'Allah enverra une lumière. Les croyants la suivront, et les hypocrites marcheront derrière eux. Puis la lumière s'éteindra pour les hypocrites.\n\nLa muraille du verset sépare alors les deux groupes. Mujâhid et Ibn Zayd pensent que c'est la barrière présentée à la sourate 7 (7:46).",
+     "source": "Tafsir Ibn Kathir (57:13) ; Coran (7:46)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« N'étions-nous pas avec vous ? »",
+     "texte": "Ibn Kathir explique cette question : ces hommes priaient avec les croyants et vivaient avec eux. Les croyants répondent oui, puis ils disent ce qui manquait : une foi sincère.\n\nLe verset fait parler les gens au Jour de la résurrection, quand tout sera connu. Ici-bas, personne ne peut voir dans le cœur d'un autre. Ce point est expliqué à la sourate 2 (2:10).",
+     "source": "Tafsir Ibn Kathir (57:14) ; Coran (2:10)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un reproche aux premiers musulmans",
+     "texte": "Ibn Mas'ûd fut l'un des premiers musulmans. Il raconte qu'il ne s'était passé que quatre ans entre leur conversion et ce verset, par lequel Allah leur fit un reproche.\n\nMême des croyants sincères peuvent donc s'habituer, et leur cœur peut se fermer un peu. Le verset pose une question plus qu'il ne condamne : le moment n'est-il pas venu ?",
+     "source": "Sahih Muslim (3027), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que fait le temps qui passe",
+     "texte": "Le verset donne l'exemple de gens qui avaient reçu le Livre avant l'islam. Le Résumé de l'Exégèse explique la cause : beaucoup de temps avait passé depuis leurs prophètes.\n\nLe verset dit « bon nombre d'entre eux », et non tous. Il ne se moque pas d'eux : il prévient les musulmans que la même chose peut leur arriver.\n\nCet avertissement est aussi cité à la sourate 2 (2:74).",
+     "source": "Résumé de l'Exégèse (57:16) ; Tafsir Ibn Kathir (57:16) ; Coran (2:74)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une terre sèche peut revivre",
+     "texte": "Juste après les cœurs durs, le verset parle de la pluie. Ibn Kathir explique le lien : Allah rend la vie à une terre morte, et Il peut aussi adoucir un cœur devenu dur.\n\nCe verset donne donc de l'espoir à celui qui se sent loin d'Allah.",
+     "source": "Tafsir Ibn Kathir (57:17)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Où la phrase s'arrête-t-elle ?",
+     "texte": "Pour Ibn 'Abbas et Masrûq, on s'arrête après « sincères dans leur foi ». Une nouvelle phrase parle ensuite des martyrs. La traduction suit cet avis.\n\nMujâhid lit tout ensemble : ceux qui croient en Allah et en Ses messagers sont à la fois les sincères et les témoins. Le mot arabe « shuhadâ' » veut dire martyrs ou témoins.\n\nUn hadith sur les demeures élevées du Paradis est raconté à la sourate 17 (17:21).",
+     "source": "Tafsir Ibn Kathir (57:19) ; Coran (17:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Verte, jaune, puis en morceaux",
+     "texte": "Ibn Kathir compare les étapes de la plante à celles de la vie : la jeunesse, l'âge mûr, puis la vieillesse. Ces étapes sont expliquées à la sourate 30 (30:54).\n\nLe texte arabe emploie ici le mot « kuffâr » pour les cultivateurs, ceux qui couvrent les graines de terre. Ailleurs, ce mot désigne ceux qui refusent la foi.\n\nLe verset décrit une vie tournée seulement vers ces plaisirs. Sa'îd ibn Jubayr précise que, pour celui qui cherche l'au-delà, cette vie est un moyen d'arriver à mieux.",
+     "source": "Tafsir Ibn Kathir (57:20) ; Tafsir al-Qurtubi (57:20) ; Tafsir al-Baghawi (57:20) ; Coran (30:54)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La course des pauvres",
+     "texte": "Des émigrés pauvres dirent au Prophète ﷺ que les riches gagnaient les meilleurs rangs : ils priaient comme eux, et ils pouvaient en plus donner de l'argent.\n\nLe Prophète ﷺ leur apprit à glorifier Allah, à Le louer et à proclamer Sa grandeur après chaque prière. Les riches l'apprirent et firent de même. Il dit alors que c'est la faveur d'Allah, qu'Il donne à qui Il veut. Ces mots sont aussi dans ce verset.\n\nLa largeur du Paradis est expliquée à la sourate 3 (3:133).",
+     "source": "Sahih Muslim (595), d'après Abû Hurayra ; Tafsir Ibn Kathir (57:21) ; Coran (3:133)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Écrit avant d'arriver",
+     "texte": "Qatâda donne des exemples : sur la terre, la sécheresse ; dans les personnes, la douleur et la maladie. Tout cela est écrit dans la Table gardée, présentée à la sourate 85 (85:22).\n\nL'homme garde un vrai choix, comme l'explique la sourate 54 (54:49). Ce verset n'empêche donc pas de se soigner ou de se protéger. Le Prophète ﷺ a conseillé de chercher ce qui est utile et de ne pas baisser les bras.\n\nCe verset ne dit pas non plus que la personne touchée est coupable.",
+     "source": "Tafsir Ibn Kathir (57:22) ; Sahih Muslim (2664), d'après Abû Hurayra ; Coran (54:49 ; 85:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "A-t-on le droit d'être triste ?",
+     "texte": "'Ikrima répond que tout le monde connaît la joie et la tristesse. Il conseille de vivre la joie avec reconnaissance, et la tristesse avec patience.\n\nLe Prophète ﷺ pleura lui-même quand son fils Ibrâhîm mourut. Il dit que les yeux pleurent et que le cœur est triste. Le verset vise une autre attitude : se vanter de ce que l'on a reçu et mépriser les autres.\n\nLes regrets après un décès sont expliqués à la sourate 3 (3:156).",
+     "source": "Tafsir Ibn Kathir (57:23) ; Sahih al-Bukhari (1303), d'après Anas ; Coran (3:156)"
+    }
+   ],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "24": {
+   "interet": [],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Livre et la balance",
+     "texte": "Mot à mot, Allah a fait descendre « la balance » avec le Livre. Mujâhid et Qatâda expliquent qu'il s'agit de la justice. Ce mot est aussi expliqué à la sourate 42 (42:17).\n\nLe verset donne le but : que les hommes soient justes entre eux.",
+     "source": "Tafsir Ibn Kathir (57:25) ; Coran (42:17)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le fer, pour l'arme et pour l'outil",
+     "texte": "Le texte arabe dit qu'Allah a « fait descendre » le fer. Al-Baghawi rapporte une explication : Il l'a créé, et Il a appris aux hommes à le tirer des mines et à le travailler.\n\nLa « force terrible » est celle des armes. Ibn Kathir la relie aux combats du Prophète ﷺ, permis après treize ans d'appel à La Mecque sans combattre. Le verset parle d'abord de justice : cette force n'est pas donnée pour être injuste.\n\nLes « avantages » sont les outils, comme la hache, la scie ou la pelle.",
+     "source": "Tafsir al-Baghawi (57:25) ; Tafsir Ibn Kathir (57:25)"
+    }
+   ],
+   "noms": [
+    "al-qawi",
+    "al-aziz"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une famille de prophètes",
+     "texte": "Ibn Kathir explique que tous les prophètes venus après Nûh (Noé) sont de sa descendance, et que tous ceux venus après Ibrâhîm (Abraham) descendent de lui. Ce point est aussi expliqué à la sourate 29 (29:27).\n\nLe verset ajoute que beaucoup de leurs descendants se sont écartés de la vérité. Avoir un prophète parmi ses ancêtres ne suffit donc pas.",
+     "source": "Tafsir Ibn Kathir (57:26) ; Coran (29:27)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un éloge et un reproche",
+     "texte": "Le verset félicite d'abord ceux qui ont suivi 'Îsâ (Jésus) : Allah a mis dans leur cœur la compassion et la miséricorde.\n\nIl parle ensuite de la vie monastique : quitter le monde et le mariage pour adorer Allah. Sa'îd ibn Jubayr et Qatâda expliquent qu'ils voulaient plaire à Allah. Ibn Kathir voit deux reproches : avoir ajouté à la religion ce qu'Allah n'avait pas demandé, puis ne pas l'avoir respecté.\n\nLa réponse du Prophète ﷺ à des Compagnons qui voulaient renoncer au mariage est racontée à la sourate 5 (5:87).",
+     "source": "Tafsir Ibn Kathir (57:27) ; Tafsir al-Baghawi (57:27) ; Coran (5:87)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des croyants qui fuyaient un roi",
+     "texte": "Ibn 'Abbas raconte qu'après 'Îsâ, des rois changèrent la Torah et l'Évangile. Des croyants continuaient à lire les vrais textes, et on les menaça de mort.\n\nCertains demandèrent à vivre en haut d'une tour. D'autres partirent sur les routes, ou bâtirent des maisons dans le désert. Plus tard, d'autres les imitèrent sans avoir leur foi.\n\nQuand le Prophète ﷺ fut envoyé, il restait quelques-uns de ces croyants, et ils crurent en lui.",
+     "source": "Sunan An-Nasâ'î (5400), parole d'Ibn 'Abbas, chaîne jugée authentique par Al-Albani ; Tafsir Ibn Kathir (57:27)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui parle ce verset ?",
+     "texte": "Pour Ibn 'Abbas, Ad-Dahhâk et At-Tabari, il s'adresse aux juifs et aux chrétiens qui croient : ils auront une double récompense, pour avoir cru en leur prophète, puis en Muhammad. Ce hadith est présenté à la sourate 28 (28:54).\n\nPour Sa'îd ibn Jubayr, il s'adresse aux musulmans : Allah leur donne aussi deux parts, avec une lumière et le pardon.",
+     "source": "Tafsir Ibn Kathir (57:28) ; Tafsir at-Tabari (57:28) ; Coran (28:54)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois équipes d'ouvriers",
+     "texte": "Le Prophète ﷺ donne une comparaison. Un homme engage des ouvriers jusqu'à midi, puis d'autres jusqu'à l'après-midi, chacun pour un salaire fixé. Une dernière équipe travaille jusqu'au soir et reçoit le double. Les premiers ouvriers sont les juifs et les chrétiens, et les derniers sont les musulmans.\n\nLes premiers se plaignent. L'homme leur demande s'il a pris quelque chose sur leur dû. Ils répondent que non. Il dit alors que le reste est sa faveur, et qu'il la donne à qui il veut.\n\nPersonne n'est donc privé de son droit. Cette faveur n'est pas non plus un mérite dont on peut se vanter.",
+     "source": "Sahih al-Bukhari (2268), d'après Ibn 'Umar ; Tafsir Ibn Kathir (57:28-29)"
+    }
+   ],
+   "noms": []
+  }
+ }
+}
