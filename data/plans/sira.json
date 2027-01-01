@@ -1,0 +1,3197 @@
+{
+ "bataille-uhud": {
+  "id": "bataille-uhud",
+  "titre": "Comprendre la bataille pas à pas",
+  "intro": "Six étapes pour voir comment la situation s'est retournée. Gardez une image en tête : un mur, une porte et un verrou.",
+  "description": "Plan simplifié du champ de bataille, le nord en haut. Le mont Uhud est au nord, la colline des archers au sud-est du camp musulman, Médine au sud.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "largeur": 360,
+  "hauteur": 424,
+  "unites": [
+   {
+    "id": "quraysh",
+    "camp": "OPP",
+    "forme": "carre",
+    "nombre": 28,
+    "colonnes": 10,
+    "nom": "Quraysh",
+    "nomY": 38
+   },
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 7,
+    "colonnes": 7,
+    "nom": "Musulmans",
+    "nomY": -13
+   },
+   {
+    "id": "ikrima",
+    "camp": "OPP",
+    "forme": "triangle",
+    "nombre": 1,
+    "colonnes": 1,
+    "nom": "'Ikrima",
+    "nomY": 24
+   },
+   {
+    "id": "khalid",
+    "camp": "OPP",
+    "forme": "triangle",
+    "nombre": 1,
+    "colonnes": 1,
+    "nom": "Khâlid",
+    "nomY": 24
+   },
+   {
+    "id": "archers-partis",
+    "camp": "SIRA",
+    "forme": "rond",
+    "nombre": 8,
+    "colonnes": 4
+   },
+   {
+    "id": "archers-restes",
+    "camp": "SIRA",
+    "forme": "rond",
+    "nombre": 2,
+    "colonnes": 1
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Le terrain",
+    "titre": "Le mur, la porte et le verrou",
+    "passage": "libre",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Le mont Uhud protège l'arrière et la droite de l'armée musulmane : c'est le mur. Il reste une seule ouverture, par où des cavaliers pourraient arriver dans son dos : c'est la porte. Une petite colline se trouve juste à côté : c'est l'endroit du verrou.",
+      "source": "Le Nectar cacheté, « Le plan de défense » (l'image du mur, de la porte et du verrou est une aide ajoutée par le site)"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'ordre",
+    "titre": "Chacun à son poste",
+    "passage": "garde",
+    "places": {
+     "musulmans": [
+      160,
+      162
+     ],
+     "quraysh": [
+      155,
+      300
+     ],
+     "khalid": [
+      296,
+      300
+     ],
+     "ikrima": [
+      40,
+      300
+     ],
+     "archers-partis": [
+      257,
+      226
+     ],
+     "archers-restes": [
+      284,
+      226
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Environ sept cents musulmans font face à trois mille hommes. Khâlid ibn Al-Walîd et 'Ikrima, qui ne sont pas encore musulmans, sont sur les deux côtés de l'armée de Quraysh.",
+      "source": "Le Nectar cacheté, « Le plan de défense » et « Préparatifs de l'armée mecquoise »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ place cinquante archers et leur donne un ordre clair : ne pas quitter leur poste, que les musulmans gagnent ou perdent, tant qu'il ne les a pas fait appeler.",
+      "source": "Sahih al-Bukhari (3039 et 4043), d'après Al-Barâ' ibn 'Âzib"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 121,
+      "fin": 121,
+      "texte": "Le matin où le Prophète ﷺ place les croyants."
+     }
+    ]
+   },
+   {
+    "court": "L'avantage",
+    "titre": "Le verrou tient",
+    "passage": "garde",
+    "places": {
+     "musulmans": [
+      155,
+      226
+     ],
+     "quraysh": [
+      150,
+      346
+     ],
+     "khalid": [
+      314,
+      290
+     ],
+     "ikrima": [
+      40,
+      346
+     ],
+     "archers-partis": [
+      257,
+      226
+     ],
+     "archers-restes": [
+      284,
+      226
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M155 246V312"
+     },
+     {
+      "camp": "OPP",
+      "d": "M316 276C324 232 318 196 296 176",
+      "bloquee": [
+       290,
+       170
+      ]
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Quraysh est repoussé et prend la fuite.",
+      "source": "Sahih al-Bukhari (3039 et 4043), d'après Al-Barâ' ibn 'Âzib"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté que les cavaliers de Khâlid essaient trois fois de passer par le côté. Trois fois, les flèches des archers les arrêtent.",
+      "source": "Le Nectar cacheté, « Rôle des archers dans la bataille »"
+     }
+    ],
+    "question": "Avant de continuer, regardez le passage à droite. Que peut-il arriver si les archers descendent ?",
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 152,
+      "fin": 152,
+      "texte": "Le début du verset : Allah a tenu Sa promesse."
+     }
+    ]
+   },
+   {
+    "court": "Le poste quitté",
+    "titre": "La porte reste ouverte",
+    "passage": "ouvert",
+    "places": {
+     "musulmans": [
+      155,
+      226
+     ],
+     "quraysh": [
+      150,
+      352
+     ],
+     "khalid": [
+      314,
+      290
+     ],
+     "ikrima": [
+      40,
+      352
+     ],
+     "archers-partis": [
+      170,
+      264
+     ],
+     "archers-restes": [
+      270,
+      226
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M232 236Q216 250 198 260"
+     }
+    ],
+    "reperes": [
+     {
+      "x": 126,
+      "y": 269,
+      "texte": "Butin"
+     }
+    ],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les archers voient le butin et croient le combat fini. Leur chef, 'Abdullâh ibn Jubayr, leur rappelle l'ordre du Prophète ﷺ. La plupart descendent quand même.",
+      "source": "Sahih al-Bukhari (3039 et 4043), d'après Al-Barâ' ibn 'Âzib"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Selon les biographes, quarante archers partent et une dizaine seulement restent avec leur chef.",
+      "source": "Le Nectar cacheté, sur la faute des archers"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 152,
+      "fin": 152,
+      "texte": "La suite du verset : la désobéissance, après avoir vu la victoire."
+     }
+    ]
+   },
+   {
+    "court": "L'encerclement",
+    "titre": "Pris entre deux côtés",
+    "passage": "force",
+    "places": {
+     "musulmans": [
+      150,
+      212
+     ],
+     "quraysh": [
+      150,
+      296
+     ],
+     "khalid": [
+      232,
+      146
+     ],
+     "ikrima": [
+      40,
+      290
+     ]
+    },
+    "via": {
+     "khalid": [
+      338,
+      190
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "OPP",
+      "d": "M318 284C352 226 336 158 254 148"
+     },
+     {
+      "camp": "OPP",
+      "d": "M150 268V232"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Khâlid voit le passage ouvert. Il contourne la colline, tue les derniers archers et arrive derrière les musulmans. Les hommes de Quraysh qui fuyaient font alors demi-tour.",
+      "source": "Le Nectar cacheté, sur le plan de Khâlid ibn Al-Walîd"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les rangs se mélangent, et des musulmans se battent même entre eux par erreur. Beaucoup reculent. Le Prophète ﷺ, derrière eux, les appelle à revenir. Soixante-dix musulmans sont tués.",
+      "source": "Sahih al-Bukhari (3039, 4043), d'après Al-Barâ' ibn 'Âzib, et (4065), d'après 'Aïcha"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 153,
+      "fin": 153,
+      "texte": "Le moment où le Messager ﷺ les appelle par-derrière."
+     }
+    ]
+   },
+   {
+    "court": "Le repli",
+    "titre": "Le mur protège de nouveau",
+    "passage": "force",
+    "places": {
+     "musulmans": [
+      165,
+      92
+     ],
+     "quraysh": [
+      144,
+      272
+     ],
+     "khalid": [
+      244,
+      172
+     ],
+     "ikrima": [
+      36,
+      276
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M165 214V114"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté que le Prophète ﷺ rejoint les siens et se replie avec eux vers la montagne. Les attaques suivantes échouent. Quraysh repart sans entrer à Médine.",
+      "source": "Le Nectar cacheté, « Le Messager d'Allah continue la lutte et sauve la situation » et la suite du récit"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Coran nomme la faute de ceux qui ont reculé, puis il annonce qu'Allah leur a pardonné.",
+      "source": "Coran (3:155)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 155,
+      "fin": 155,
+      "texte": "Le pardon d'Allah."
+     }
+    ],
+    "idee": "Ordre donné → butin en vue → poste quitté → passage ouvert → encerclement. Le Coran relie ce retournement à un ordre qui n'a pas été respecté (3:152). Une partie des archers a quitté son poste, et toute l'armée en a subi les effets."
+   }
+  ],
+  "fond": "        <path class=\"oued\" d=\"M0 252C60 240 120 196 190 200S300 190 360 172\"/><text class=\"lieu-nom doux\" x=\"8\" y=\"239\">Oued Qanât</text><path class=\"mont\" d=\"M0 0H360V74C336 86 316 70 288 82S246 96 218 88S168 102 136 92S98 106 82 130S62 176 42 192S14 204 0 202Z\"/><path class=\"crete\" d=\"M14 120L44 62L74 100L112 46L150 78L196 52L238 76L282 44L318 66L350 40\"/><text class=\"lieu-nom\" x=\"180\" y=\"30\" text-anchor=\"middle\">Mont Uhud</text><path class=\"colline\" d=\"M226 228C230 210 250 207 268 208S302 214 302 230S284 248 262 247S223 244 226 228Z\"/><text class=\"lieu-nom\" y=\"262\" text-anchor=\"middle\"><tspan x=\"270\">Colline</tspan><tspan x=\"270\" dy=\"14\">des archers</tspan></text><path class=\"passage\" d=\"M277 203L283 88\"/><text class=\"lieu-nom passage-nom\" x=\"294\" y=\"112\"></text><text class=\"lieu-nom doux\" x=\"180\" y=\"417\" text-anchor=\"middle\">↓ Vers Médine</text><g class=\"nord\"><path d=\"M340 372l7 20-7-5-7 5z\"/><text x=\"340\" y=\"407\" text-anchor=\"middle\">N</text></g>",
+  "masquer": true,
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "environ 100 musulmans"
+   },
+   {
+    "camp": "SIRA",
+    "forme": "rond",
+    "texte": "5 archers"
+   },
+   {
+    "camp": "OPP",
+    "forme": "carre",
+    "texte": "environ 100 hommes de Quraysh"
+   },
+   {
+    "camp": "OPP",
+    "forme": "triangle",
+    "texte": "cavaliers"
+   }
+  ]
+ },
+ "bataille-badr": {
+  "id": "bataille-badr",
+  "titre": "Comprendre la bataille pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : un rendez-vous que personne n'avait fixé.",
+  "description": "Plan simplifié de la vallée de Badr. Médine est vers le nord-est, La Mecque vers le sud, la mer Rouge à l'ouest.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 424,
+  "fond": "<path class=\"mer\" d=\"M0 0H34C44 90 26 190 38 280S30 380 36 424H0Z\"/><path class=\"mont\" d=\"M360 0H150C170 26 214 30 246 24S320 52 360 46Z\"/><path class=\"mont\" d=\"M360 424H210C226 404 262 408 288 396S336 388 360 372Z\"/><text class=\"lieu-nom doux vertical\" x=\"15\" y=\"210\" text-anchor=\"middle\">Mer Rouge</text><text class=\"lieu-nom\" x=\"298\" y=\"20\" text-anchor=\"middle\">Vers Médine ↗</text><text class=\"lieu-nom\" x=\"352\" y=\"412\" text-anchor=\"end\">Vers La Mecque ↓</text><text class=\"lieu-nom doux\" x=\"352\" y=\"76\" text-anchor=\"end\">Versant proche</text><text class=\"lieu-nom doux\" x=\"352\" y=\"268\" text-anchor=\"end\">Versant éloigné</text><circle class=\"puits\" cx=\"196\" cy=\"214\" r=\"5\"/><circle class=\"puits\" cx=\"226\" cy=\"222\" r=\"5\"/><circle class=\"puits\" cx=\"256\" cy=\"216\" r=\"5\"/><text class=\"lieu-nom\" x=\"226\" y=\"242\" text-anchor=\"middle\">Puits de Badr</text><g data-etapes=\"4\"><path class=\"pluie\" d=\"M168 104l-4 13\"/><path class=\"pluie\" d=\"M186 104l-4 13\"/><path class=\"pluie\" d=\"M204 104l-4 13\"/><path class=\"pluie\" d=\"M222 104l-4 13\"/><path class=\"pluie\" d=\"M240 104l-4 13\"/><path class=\"pluie\" d=\"M258 104l-4 13\"/><path class=\"pluie\" d=\"M276 104l-4 13\"/><path class=\"pluie\" d=\"M294 104l-4 13\"/><path class=\"pluie\" d=\"M168 130l-4 13\"/><path class=\"pluie\" d=\"M186 130l-4 13\"/><path class=\"pluie\" d=\"M204 130l-4 13\"/><path class=\"pluie\" d=\"M222 130l-4 13\"/><path class=\"pluie\" d=\"M240 130l-4 13\"/><path class=\"pluie\" d=\"M258 130l-4 13\"/><path class=\"pluie\" d=\"M276 130l-4 13\"/><path class=\"pluie\" d=\"M294 130l-4 13\"/></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "environ 20 musulmans"
+   },
+   {
+    "camp": "OPP",
+    "forme": "carre",
+    "texte": "environ 20 hommes de Quraysh"
+   },
+   {
+    "camp": "CROY",
+    "forme": "rond",
+    "texte": "la caravane"
+   }
+  ],
+  "unites": [
+   {
+    "id": "quraysh",
+    "camp": "OPP",
+    "forme": "carre",
+    "nombre": 50,
+    "colonnes": 10,
+    "nom": "Quraysh",
+    "nomY": 50
+   },
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 16,
+    "colonnes": 8,
+    "nom": "Musulmans",
+    "nomY": -20
+   },
+   {
+    "id": "caravane",
+    "camp": "CROY",
+    "forme": "rond",
+    "nombre": 12,
+    "colonnes": 3,
+    "nom": "Caravane",
+    "nomY": 32
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Trois groupes",
+    "titre": "Trois groupes, aucun rendez-vous",
+    "places": {
+     "musulmans": [
+      245,
+      128
+     ],
+     "quraysh": [
+      238,
+      318
+     ],
+     "caravane": [
+      84,
+      150
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Coran décrit la scène. Les croyants sont sur le versant le plus proche de Médine, l'armée ennemie sur le versant le plus éloigné, et la caravane plus bas. S'ils s'étaient donné rendez-vous, ils l'auraient manqué.",
+      "source": "Coran (8:42)"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ était sorti pour la caravane de Quraysh. Allah les a fait rencontrer l'ennemi sans rendez-vous.",
+      "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 8,
+      "debut": 42,
+      "fin": 42,
+      "texte": "La place des trois groupes."
+     }
+    ]
+   },
+   {
+    "court": "La caravane",
+    "titre": "La caravane s'échappe",
+    "places": {
+     "musulmans": [
+      245,
+      128
+     ],
+     "quraysh": [
+      238,
+      318
+     ],
+     "caravane": [
+      84,
+      360
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "CROY",
+      "d": "M84 190V322"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Abû Sufyân, qui conduit la caravane, apprend le danger. Il laisse Badr sur sa gauche et passe par la côte. Puis il prévient l'armée de La Mecque que la caravane est sauvée. Abû Jahl refuse pourtant de rentrer.",
+      "source": "Le Nectar cacheté, sur la fuite de la caravane et la marche de l'armée mecquoise"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les croyants espéraient rencontrer le groupe sans armes. Allah voulait autre chose.",
+      "source": "Coran (8:7)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 8,
+      "debut": 7,
+      "fin": 7,
+      "texte": "L'un des deux groupes promis."
+     }
+    ]
+   },
+   {
+    "court": "L'eau",
+    "titre": "Se placer près de l'eau",
+    "places": {
+     "musulmans": [
+      226,
+      184
+     ],
+     "quraysh": [
+      238,
+      318
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M290 128Q312 150 298 178"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Le compagnon Al-Hubâb demande au Prophète ﷺ si cette place est un ordre d'Allah ou un choix de guerre. C'est un choix de guerre. Il propose alors d'avancer jusqu'au point d'eau le plus proche de l'ennemi. Le Prophète ﷺ accepte son conseil.",
+      "source": "Le Nectar cacheté, sur l'arrivée à Badr"
+     }
+    ],
+    "versets": [],
+    "question": "Avant de continuer, comparez les deux armées. Sur quoi les croyants peuvent-ils compter ?"
+   },
+   {
+    "court": "L'aide",
+    "titre": "La pluie, l'invocation et les anges",
+    "places": {
+     "musulmans": [
+      226,
+      184
+     ],
+     "quraysh": [
+      238,
+      318
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Allah fait tomber la pluie, qui purifie les croyants et affermit leurs pas.",
+      "source": "Coran (8:11)"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Ils sont trois cent dix-neuf face à mille hommes. Le Prophète ﷺ lève les mains et invoque Allah longuement. Allah répond et envoie des anges pour les aider.",
+      "source": "Coran (8:9) ; Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 8,
+      "debut": 9,
+      "fin": 11,
+      "texte": "La réponse d'Allah, puis la pluie."
+     }
+    ]
+   },
+   {
+    "court": "La victoire",
+    "titre": "Le petit groupe l'emporte",
+    "places": {
+     "musulmans": [
+      226,
+      184
+     ],
+     "quraysh": [
+      226,
+      344
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M226 250V296"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Quraysh est vaincu. Soixante-dix de ses hommes sont tués et soixante-dix sont faits prisonniers.",
+      "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 123,
+      "fin": 123,
+      "texte": "Une victoire donnée à un groupe faible."
+     }
+    ],
+    "idee": "Caravane recherchée → caravane perdue → armée rencontrée → aide d'Allah → victoire. Rien ne s'est passé comme prévu, et la sourate 8 attribue la victoire à Allah, pas au nombre."
+   }
+  ]
+ },
+ "bataille-tranchee": {
+  "id": "bataille-tranchee",
+  "titre": "Comprendre le siège pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : une maison fermée de trois côtés, à qui il manque une porte.",
+  "description": "Plan simplifié de Médine, le nord en haut. Des terrains de lave ferment l'est et l'ouest, des palmiers et des maisons le sud. Le nord est ouvert.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 424,
+  "fond": "<path class=\"lave\" d=\"M0 150L30 142L52 168L46 206L64 240L52 286L66 330L44 372L0 380Z\"/><path class=\"lave\" d=\"M360 150L322 146L304 172L314 214L298 250L312 292L300 334L322 376L360 384Z\"/><path class=\"mont\" d=\"M250 0H360V34C336 40 318 30 296 34S262 22 250 0Z\"/><path class=\"colline\" d=\"M132 222C136 206 156 200 178 201S216 206 218 222S196 236 172 235S130 236 132 222Z\"/><text class=\"lieu-nom\" x=\"352\" y=\"20\" text-anchor=\"end\">Mont Uhud</text><text class=\"lieu-nom\" x=\"175\" y=\"223\" text-anchor=\"middle\">Mont Sal'</text><rect class=\"maison\" x=\"150\" y=\"268\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"170\" y=\"262\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"190\" y=\"270\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"160\" y=\"288\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"182\" y=\"290\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"203\" y=\"285\" width=\"13\" height=\"11\"/><rect class=\"maison\" x=\"174\" y=\"308\" width=\"13\" height=\"11\"/><text class=\"lieu-nom\" x=\"180\" y=\"334\" text-anchor=\"middle\">Médine</text><path class=\"palmier\" d=\"M84 378v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M112 388v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M140 376v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M168 388v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M196 378v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M224 388v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><text class=\"lieu-nom doux\" x=\"25\" y=\"262\" text-anchor=\"middle\">Lave</text><text class=\"lieu-nom doux\" x=\"336\" y=\"262\" text-anchor=\"middle\">Lave</text><text class=\"lieu-nom doux\" x=\"182\" y=\"406\" text-anchor=\"middle\">Palmiers et maisons</text><g data-etapes=\"1\"><path class=\"fleche-fond\" d=\"M180 92V160\"/><text class=\"lieu-nom\" x=\"180\" y=\"78\" text-anchor=\"middle\">Seul côté ouvert</text></g><g data-etapes=\"2 3 4 5\"><path class=\"tranchee\" d=\"M40 150C80 126 130 134 180 136S284 120 322 148\"/><text class=\"lieu-nom accent\" x=\"180\" y=\"158\" text-anchor=\"middle\">Tranchée</text></g><g data-etapes=\"4\"><text class=\"lieu-nom\" x=\"250\" y=\"358\" text-anchor=\"middle\">Banû Qurayza</text></g><g data-etapes=\"5\"><path class=\"souffle\" d=\"M20 50c30-14 44 12 74 0s44 10 70-2\"/><path class=\"souffle\" d=\"M176 66c30-14 44 12 74 0s44 10 70-2\"/><path class=\"souffle\" d=\"M60 88c30-14 44 12 74 0s44 10 70-2\"/><path class=\"souffle\" d=\"M190 104c30-14 44 12 74 0s44 10 70-2\"/><path class=\"souffle\" d=\"M30 118c30-14 44 12 74 0s44 10 70-2\"/></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "environ 200 musulmans"
+   },
+   {
+    "camp": "OPP",
+    "forme": "carre",
+    "texte": "environ 200 hommes de Quraysh"
+   },
+   {
+    "camp": "REGLE",
+    "forme": "carre",
+    "texte": "environ 200 hommes de Ghatafân et alliés"
+   }
+  ],
+  "unites": [
+   {
+    "id": "quraysh",
+    "camp": "OPP",
+    "forme": "carre",
+    "nombre": 20,
+    "colonnes": 7,
+    "nom": "Quraysh",
+    "nomY": 38
+   },
+   {
+    "id": "ghatafan",
+    "camp": "REGLE",
+    "forme": "carre",
+    "nombre": 30,
+    "colonnes": 10,
+    "nom": "Ghatafân et alliés",
+    "nomY": 38
+   },
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 15,
+    "colonnes": 15,
+    "nom": "",
+    "nomY": 0
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Le terrain",
+    "titre": "Trois côtés fermés, un côté ouvert",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Médine est protégée par des plateaux, des montagnes et des palmiers. Seul le nord est ouvert : une grande armée ne peut venir que de là.",
+      "source": "Le Nectar cacheté, « L'expédition Ghazwa contre Al Ahzab (les coalisés) »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "La tranchée",
+    "titre": "Fermer la porte qui manque",
+    "places": {
+     "musulmans": [
+      180,
+      180
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Salmân, un compagnon venu de Perse, propose de creuser une tranchée. Les Arabes ne connaissent pas cette défense.",
+      "source": "Le Nectar cacheté, sur la préparation de la tranchée"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ creuse avec ses compagnons. Ils n'ont rien mangé depuis trois jours, et il porte une pierre attachée sur le ventre.",
+      "source": "Sahih al-Bukhari (4101), d'après Jâbir"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Les Coalisés",
+    "titre": "Dix mille hommes arrivent",
+    "places": {
+     "musulmans": [
+      180,
+      180
+     ],
+     "quraysh": [
+      84,
+      66
+     ],
+     "ghatafan": [
+      258,
+      66
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Quraysh vient avec environ quatre mille hommes, Ghatafân et ses alliés avec environ six mille. Les musulmans sont trois mille, le dos au mont Sal'. Les cavaliers s'arrêtent devant la tranchée.",
+      "source": "Le Nectar cacheté, sur l'arrivée des Coalisés"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "En voyant les Coalisés, les croyants disent que c'est la promesse d'Allah et de Son messager. Leur foi grandit.",
+      "source": "Coran (33:22)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 33,
+      "debut": 22,
+      "fin": 22,
+      "texte": "Les croyants devant les Coalisés."
+     }
+    ]
+   },
+   {
+    "court": "Le danger",
+    "titre": "La menace vient aussi de derrière",
+    "places": {
+     "musulmans": [
+      180,
+      180
+     ],
+     "quraysh": [
+      84,
+      66
+     ],
+     "ghatafan": [
+      258,
+      66
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "OPP",
+      "d": "M262 340C272 314 250 300 226 300"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le danger arrive d'en haut et d'en bas. Les regards se troublent et les cœurs remontent jusqu'aux gorges.",
+      "source": "Coran (33:10)"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Les Banû Qurayza, qui vivent près de la ville, rompent leur accord et rejoignent les Coalisés. Les familles sont de ce côté-là, presque sans défense.",
+      "source": "Le Nectar cacheté, sur la rupture de l'accord"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 33,
+      "debut": 10,
+      "fin": 11,
+      "texte": "L'épreuve des croyants."
+     }
+    ],
+    "question": "La tranchée protège le nord. Qu'est-ce qui peut encore sauver la ville ?"
+   },
+   {
+    "court": "Le vent",
+    "titre": "Le vent disperse l'alliance",
+    "places": {
+     "musulmans": [
+      180,
+      180
+     ],
+     "quraysh": [
+      60,
+      -70
+     ],
+     "ghatafan": [
+      290,
+      -70
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Allah envoie un vent violent et des armées invisibles. Par une nuit glaciale, le Prophète ﷺ charge Hudhayfa d'aller observer l'ennemi.",
+      "source": "Coran (33:9) ; Sahih Muslim (1788), d'après Hudhayfa"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les Coalisés repartent sans avoir rien obtenu. Le Prophète ﷺ annonce que désormais, ils ne viendront plus les attaquer.",
+      "source": "Coran (33:25) ; Sahih al-Bukhari (4110), d'après Sulaymân ibn Surad"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 33,
+      "debut": 9,
+      "fin": 9,
+      "texte": "Le vent et les armées invisibles."
+     },
+     {
+      "sourate": 33,
+      "debut": 25,
+      "fin": 25,
+      "texte": "Le départ des Coalisés."
+     }
+    ],
+    "idee": "Un côté ouvert → une tranchée → un siège → un danger dans le dos → le vent. Les croyants ont fait tout ce qu'ils pouvaient, puis l'aide est venue d'Allah."
+   }
+  ]
+ },
+ "conquete-mecque": {
+  "id": "conquete-mecque",
+  "titre": "Comprendre l'entrée pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : plusieurs chemins, un seul but, la Ka'ba.",
+  "description": "Plan simplifié de La Mecque, le nord en haut. Les montagnes entourent la vallée et la Ka'ba est au centre.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 424,
+  "fond": "<path class=\"mont\" d=\"M0 110L26 120L58 168L70 214L60 262L74 312L50 366L62 424H0Z\"/><path class=\"mont\" d=\"M360 60L328 74L296 110L288 160L302 206L290 252L306 300L286 348L304 424H360Z\"/><path class=\"vallee\" d=\"M150 0C176 60 214 92 206 150S176 200 180 236S196 330 176 424\"/><rect class=\"kaaba\" x=\"167\" y=\"216\" width=\"26\" height=\"26\"/><path class=\"kaaba-bande\" d=\"M167 224h26\"/><text class=\"lieu-nom\" x=\"160\" y=\"233\" text-anchor=\"end\">Ka'ba</text><circle class=\"puits\" cx=\"222\" cy=\"250\" r=\"4\"/><text class=\"lieu-nom doux\" x=\"230\" y=\"255\" text-anchor=\"start\">As-Safâ</text><text class=\"lieu-nom doux\" x=\"216\" y=\"112\" text-anchor=\"start\">Haut de la ville</text><text class=\"lieu-nom doux\" x=\"176\" y=\"408\" text-anchor=\"middle\">Bas de la ville</text><text class=\"lieu-nom doux\" x=\"356\" y=\"226\" text-anchor=\"end\">Al-Khandama</text><text class=\"lieu-nom\" x=\"8\" y=\"20\" text-anchor=\"start\">↑ Vers Médine</text><g class=\"nord\"><path d=\"M338 8l7 20-7-5-7 5z\"/><text x=\"338\" y=\"43\" text-anchor=\"middle\">N</text></g><g data-etapes=\"2\"><rect class=\"maison sure\" x=\"106\" y=\"182\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"126\" y=\"272\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"212\" y=\"190\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"232\" y=\"284\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"150\" y=\"306\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"206\" y=\"316\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"92\" y=\"226\" width=\"17\" height=\"14\"/><rect class=\"maison sure\" x=\"262\" y=\"196\" width=\"17\" height=\"14\"/></g>",
+  "legende": [
+   {
+    "camp": "PROPH",
+    "forme": "carre",
+    "texte": "troupe de Khâlid"
+   },
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "troupe d'Az-Zubayr"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "carre",
+    "texte": "troupe d'Abû 'Ubayda"
+   },
+   {
+    "camp": "MORT",
+    "forme": "carre",
+    "texte": "maisons"
+   }
+  ],
+  "unites": [
+   {
+    "id": "khalid",
+    "camp": "PROPH",
+    "forme": "carre",
+    "nombre": 6,
+    "colonnes": 3,
+    "nom": "Khâlid",
+    "nomY": 28
+   },
+   {
+    "id": "zubayr",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 6,
+    "colonnes": 3,
+    "nom": "Az-Zubayr",
+    "nomY": 28
+   },
+   {
+    "id": "obayda",
+    "camp": "AKHIRA",
+    "forme": "carre",
+    "nombre": 6,
+    "colonnes": 3,
+    "nom": "Abû 'Ubayda",
+    "nomY": 28
+   }
+  ],
+  "etapes": [
+   {
+    "court": "L'arrivée",
+    "titre": "Dix mille feux dans la nuit",
+    "places": {
+     "khalid": [
+      46,
+      62
+     ],
+     "zubayr": [
+      212,
+      62
+     ],
+     "obayda": [
+      128,
+      62
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "La trêve a été rompue. Le Prophète ﷺ part avec dix mille hommes et campe près de La Mecque.",
+      "source": "Le Nectar cacheté, « L'expédition Ghazwa de conquête de la Mecque »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "La nuit, des chefs de Quraysh, dont Abû Sufyân, voient d'innombrables feux. Abû Sufyân est conduit au Prophète ﷺ et embrasse l'islam.",
+      "source": "Sahih al-Bukhari (4280), d'après 'Urwa"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "La sécurité",
+    "titre": "Des portes qui protègent",
+    "places": {
+     "khalid": [
+      46,
+      62
+     ],
+     "zubayr": [
+      212,
+      62
+     ],
+     "obayda": [
+      128,
+      62
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ annonce que celui qui entre chez Abû Sufyân, dépose ses armes ou ferme sa porte est en sécurité.",
+      "source": "Sahih Muslim (1780), d'après Abû Hurayra"
+     }
+    ],
+    "versets": [],
+    "question": "Dix mille hommes vont entrer. Pourquoi annoncer d'abord comment être en sécurité ?"
+   },
+   {
+    "court": "Les chemins",
+    "titre": "Plusieurs entrées à la fois",
+    "places": {
+     "khalid": [
+      120,
+      356
+     ],
+     "zubayr": [
+      252,
+      150
+     ],
+     "obayda": [
+      162,
+      140
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M52 96C96 150 74 250 100 322"
+     },
+     {
+      "camp": "SIRA",
+      "d": "M240 66C292 74 300 104 272 126"
+     },
+     {
+      "camp": "AKHIRA",
+      "d": "M130 98L152 118"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ confie les deux ailes à Khâlid et à Az-Zubayr, et les hommes sans armure à Abû 'Ubayda, par le fond de la vallée. Le rendez-vous est à As-Safâ. Lui-même entre par le haut de la ville.",
+      "source": "Sahih Muslim (1780), d'après Abû Hurayra ; Sahih al-Bukhari (4290), d'après 'Aïcha"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Khâlid doit entrer par le bas de la ville, et Az-Zubayr par le haut. Les troupes arrivent ainsi de plusieurs côtés.",
+      "source": "Le Nectar cacheté, « L'armée musulmane à Thi-Touwa »"
+     }
+    ],
+    "versets": [],
+    "via": {
+     "khalid": [
+      92,
+      210
+     ]
+    }
+   },
+   {
+    "court": "Le combat",
+    "titre": "Presque pas de combat",
+    "places": {
+     "khalid": [
+      214,
+      300
+     ],
+     "zubayr": [
+      252,
+      150
+     ],
+     "obayda": [
+      162,
+      164
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M150 350Q186 344 204 330"
+     }
+    ],
+    "reperes": [
+     {
+      "x": 262,
+      "y": 284,
+      "texte": "Combat"
+     }
+    ],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Un petit groupe de Quraysh résiste à Al-Khandama. Khâlid le disperse rapidement. Ailleurs, les troupes avancent sans bataille.",
+      "source": "Le Nectar cacheté, « L'armée islamique entre à la Mecque »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "La Ka'ba",
+    "titre": "La Ka'ba sans idoles",
+    "places": {
+     "khalid": [
+      178,
+      290
+     ],
+     "zubayr": [
+      252,
+      178
+     ],
+     "obayda": [
+      162,
+      164
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Trois cent soixante idoles entourent la Ka'ba. Le Prophète ﷺ les frappe avec un bâton et récite que la vérité est venue et que le faux a disparu.",
+      "source": "Sahih al-Bukhari (4287), d'après Ibn Mas'ûd"
+     },
+     {
+      "fiabilite": "",
+      "texte": "La majorité des Mecquois sont pardonnés. Les récits du pardon sont dans la suite de la fiche.",
+      "source": "Le Nectar cacheté, « Pas de récrimination contre vous aujourd'hui »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 17,
+      "debut": 81,
+      "fin": 81,
+      "texte": "La vérité est venue."
+     },
+     {
+      "sourate": 110,
+      "debut": 1,
+      "fin": 3,
+      "texte": "Le secours d'Allah et la victoire."
+     }
+    ],
+    "idee": "Sécurité annoncée → plusieurs chemins → presque pas de combat → idoles retirées → pardon. La force était immense, et elle a surtout servi à éviter la bataille."
+   }
+  ]
+ },
+ "bataille-hunayn": {
+  "id": "bataille-hunayn",
+  "titre": "Comprendre la bataille pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : un entonnoir, large à l'entrée, étroit au milieu.",
+  "description": "Plan simplifié de la vallée de Hunayn : large en haut, resserrée au milieu entre deux pentes. L'orientation n'est pas précisée.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 424,
+  "fond": "<path class=\"mont\" d=\"M0 0H26C46 70 92 120 112 176S116 250 92 306S62 380 66 424H0Z\"/><path class=\"mont\" d=\"M360 0H334C314 70 268 120 248 176S244 250 268 306S298 380 294 424H360Z\"/><path class=\"crete\" d=\"M20 90L44 130L36 180L72 214L54 268L40 330M340 90L316 130L324 180L288 214L306 268L320 330\"/><text class=\"lieu-nom doux\" x=\"180\" y=\"18\" text-anchor=\"middle\">Entrée de la vallée</text><text class=\"lieu-nom doux\" x=\"180\" y=\"412\" text-anchor=\"middle\">Camp de Hawâzin</text><g data-etapes=\"1 2\"><text class=\"lieu-nom accent\" x=\"180\" y=\"218\" text-anchor=\"middle\">Passage étroit</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "environ 500 musulmans"
+   },
+   {
+    "camp": "OPP",
+    "forme": "rond",
+    "texte": "archers de Hawâzin (nombre inconnu)"
+   },
+   {
+    "camp": "CROY",
+    "forme": "carre",
+    "texte": "familles et troupeaux"
+   }
+  ],
+  "unites": [
+   {
+    "id": "gauche",
+    "camp": "OPP",
+    "forme": "rond",
+    "nombre": 14,
+    "colonnes": 2,
+    "nom": "",
+    "nomY": 0
+   },
+   {
+    "id": "droite",
+    "camp": "OPP",
+    "forme": "rond",
+    "nombre": 14,
+    "colonnes": 2,
+    "nom": "",
+    "nomY": 0
+   },
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 24,
+    "colonnes": 6,
+    "nom": "Musulmans",
+    "nomY": -36
+   },
+   {
+    "id": "camp",
+    "camp": "CROY",
+    "forme": "carre",
+    "nombre": 6,
+    "colonnes": 6,
+    "nom": "Familles et troupeaux",
+    "nomY": 26
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Le piège",
+    "titre": "Des archers cachés sur les pentes",
+    "places": {
+     "gauche": [
+      86,
+      214
+     ],
+     "droite": [
+      274,
+      214
+     ],
+     "camp": [
+      180,
+      356
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Mâlik ibn 'Awf arrive le premier dans la vallée, pendant la nuit. Il cache ses hommes dans les passages étroits et leur ordonne de tirer tous ensemble. Il a fait venir les familles et les troupeaux, pour que personne ne fuie.",
+      "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Hounayn »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'entrée",
+    "titre": "Le grand nombre donne confiance",
+    "places": {
+     "gauche": [
+      86,
+      214
+     ],
+     "droite": [
+      274,
+      214
+     ],
+     "camp": [
+      180,
+      356
+     ],
+     "musulmans": [
+      180,
+      130
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Les musulmans sont douze mille. Ils descendent dans la vallée à l'aube, sans savoir que l'ennemi les attend.",
+      "source": "Le Nectar cacheté, sur l'effectif et la descente"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Leur grand nombre leur plaît, mais il ne leur sert à rien.",
+      "source": "Coran (9:25)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 25,
+      "fin": 25,
+      "texte": "Le jour de Hunayn."
+     }
+    ],
+    "question": "Dans un passage étroit, à quoi servent douze mille hommes ?"
+   },
+   {
+    "court": "Les flèches",
+    "titre": "La terre devient étroite",
+    "places": {
+     "gauche": [
+      86,
+      214
+     ],
+     "droite": [
+      274,
+      214
+     ],
+     "camp": [
+      180,
+      356
+     ],
+     "musulmans": [
+      180,
+      84
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "OPP",
+      "d": "M108 196L150 168"
+     },
+     {
+      "camp": "OPP",
+      "d": "M110 226L152 196"
+     },
+     {
+      "camp": "OPP",
+      "d": "M252 196L210 168"
+     },
+     {
+      "camp": "OPP",
+      "d": "M250 226L208 196"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les archers de Hawâzin tirent, et beaucoup de musulmans reculent. Le Prophète ﷺ, lui, ne recule pas.",
+      "source": "Sahih al-Bukhari (4315 et 4317) et Sahih Muslim (1776), d'après Al-Barâ' ibn 'Âzib"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 25,
+      "fin": 25,
+      "texte": "La terre, pourtant si vaste, paraît étroite."
+     }
+    ]
+   },
+   {
+    "court": "L'appel",
+    "titre": "Un appel, et ils reviennent",
+    "places": {
+     "gauche": [
+      86,
+      214
+     ],
+     "droite": [
+      274,
+      214
+     ],
+     "camp": [
+      180,
+      356
+     ],
+     "musulmans": [
+      180,
+      150
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M180 192V238"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ avance vers l'ennemi en disant qu'il est le Prophète, sans mensonge. À sa demande, Al-'Abbâs, qui a la voix forte, appelle ceux qui avaient prêté serment sous l'arbre. Ils reviennent aussitôt.",
+      "source": "Sahih Muslim (1775), d'après Al-'Abbâs ; Sahih al-Bukhari (4315), d'après Al-Barâ'"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 26,
+      "fin": 26,
+      "texte": "La sérénité et les armées invisibles."
+     }
+    ]
+   },
+   {
+    "court": "La victoire",
+    "titre": "La situation se retourne",
+    "places": {
+     "gauche": [
+      110,
+      480
+     ],
+     "droite": [
+      250,
+      480
+     ],
+     "camp": [
+      180,
+      356
+     ],
+     "musulmans": [
+      180,
+      262
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M180 304V330"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Allah fait descendre Sa sérénité sur Son messager et sur les croyants, et des armées invisibles. L'ennemi est vaincu.",
+      "source": "Coran (9:26) ; Sahih Muslim (1775), d'après Al-'Abbâs"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Les vaincus fuient vers At-Tâ'if, Nakhla et Awtâs. Ils laissent derrière eux leurs familles et leurs troupeaux.",
+      "source": "Le Nectar cacheté, « L'opération de poursuite » et « Le butin »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 26,
+      "fin": 26,
+      "texte": "L'aide d'Allah."
+     }
+    ],
+    "idee": "Grand nombre → confiance → surprise → recul → appel → retour. À Badr, ils étaient peu et ont gagné ; à Hunayn, ils étaient nombreux et ont d'abord reculé."
+   }
+  ]
+ },
+ "carte-puissances": {
+  "id": "carte-puissances",
+  "titre": "Voir la carte de l'époque",
+  "intro": "Quatre étapes. Gardez une image en tête : deux géants au nord, un pays disputé au sud, et une ville libre entre les deux.",
+  "description": "Carte de l'Arabie au VIe siècle, avec la Syrie byzantine et l'Irak perse au nord, le Yémen et l'Abyssinie au sud, et La Mecque au centre.",
+  "note": "Côtes réelles (Natural Earth). Les zones colorées donnent une idée des lieux d'influence : ce ne sont pas des frontières.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 524,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"524\"/><path class=\"terre\" d=\"M160.5 436.3L163.4 438.9L155.2 438.2L154.7 436.4L157 436.8L154.5 435.4L155.7 433.6L154.8 432.3L157.6 433.4L159.2 437.5L160.5 436.3ZM197.9 414.9L197.7 417.8L196 415.7L192.6 415.4L190.2 411.9L191.8 410.9L191.9 408.6L193.6 410L193.6 414L195.9 414.8L195.8 412.8L197.9 414.9ZM375.2 171.7L370.9 159.1L366.7 154.8L367.3 151.9L363.4 150.1L362.9 144.3L353.6 133.6L351.7 127.7L341.6 131.3L331.4 124.9L331.8 123.5L335.6 123.2L333.3 121.1L330.8 121.2L331.5 122.4L329.2 123.5L329.2 129.4L327.5 131.2L320.2 133.3L314.1 131.1L311 131.7L314.1 141.1L310.8 140.1L306 144.4L312.4 145.7L314.9 153.7L327.1 176.7L326.9 180.4L335.4 185.3L334.2 186.5L338.7 192L341.3 192.6L353.2 203L350.4 202.7L350.8 205.9L354.4 210.5L353.3 215L350.9 214.7L351.8 217.9L354.9 225.1L359.1 229.3L361.1 236.5L365.9 242.9L366.7 240.8L365 229.9L369.8 217.5L374.8 213.8L379.5 218.5L379.5 242.2L378.1 245.4L374.9 246.7L377.9 248.4L375.8 252.4L379.5 253.3L379.5 444.9L337.6 458.9L331.7 462.8L324.4 471.4L316.8 472.6L311.2 471.5L299.8 479.7L287.8 483.9L265.8 486.6L260.6 492.4L256.2 493.8L253.7 497.7L248.2 498.8L245.5 497.7L240.5 500.8L233.6 502.2L226.4 499.2L223.5 500.2L218.6 488.1L219.5 479.1L215.8 472.3L212.8 452.5L211.2 448.4L207.4 446.3L208.2 444.3L209.9 445.6L210.1 444.3L208.6 437.3L210.9 429.3L210 420.3L208.2 414.3L202.1 406.1L200.3 399.4L187.9 387.2L179.6 372.9L177.4 364.3L170.4 350L157.2 339.1L150.4 336.5L141.6 324.1L138 316.9L139.1 312.5L136 304.8L138.1 293.9L137.4 289.6L125.8 265.8L115.2 255.7L107.9 253.5L100.8 242.2L102.5 239.2L100.2 232.2L95.8 224.7L92.7 222.4L91 216.3L87.9 214.9L82.7 204.4L61.9 173.8L53 171.8L51.1 173.2L54.1 163.7L57.9 141.4L53.2 147.5L46.7 174.2L43.2 179.5L34.3 173.5L24.3 162.4L22 153.7L14 142.1L11 132.5L9.2 133.6L7 139.8L11.7 146.4L12.8 154.8L23.4 170.1L30.1 176.7L30.2 182.9L36 191.9L38.1 203.3L49.9 223.7L62.2 249.6L73.6 261L68.9 261.4L68.2 264.4L68.6 271.5L72 282.1L76.2 286.5L82.3 288.9L94.8 301.9L95.9 311L102.3 321.2L102.3 322.7L100.2 321.3L100 323.9L101.7 333L101.1 342.2L102.1 353.7L106.5 369.9L115.2 375.5L120.7 382.1L122.3 381.3L127.9 385.8L136.9 406.8L142 431.6L151.5 448.6L153 441.2L156.5 444.1L159.6 450.9L166.3 452.6L171.2 456.7L178.6 459.3L187.9 472.9L199.4 481.3L202.4 489.3L204.8 489.1L210.1 496.7L213.5 497.9L214 495.9L215.7 497.5L220.9 507.3L221.5 513.1L215 518.7L210.1 520.6L207 524.4L204.7 524.2L205.1 525.6L217.2 524.3L235.3 544.9L-19.5 544.9L-19.5 100.8L-17.8 97.8L-9.3 100.9L-2.2 99.2L2.6 103.4L-2.1 100.4L-4.5 104.5L0.2 106L2 108.7L5.5 106.4L4.9 104.4L11.7 109.2L22 107.1L23.2 108.9L37 106.8L46.5 100.4L52.1 91.6L60.5 66.3L70.3 46.1L71 41.5L77.4 35.2L75.7 26.6L75.9 16.6L73.3 13.4L77 4.3L74.2 -2.3L81.5 -9.8L81.3 -12.9L78.8 -15.1L66 -8L52.6 -13.1L33 0.4L15.5 3.5L7.4 0.3L0.4 -7.1L-12.6 -12.8L-19.5 -13.7L-19.5 -21.3L356.2 -21.3L368.3 -13L379.5 -9.9L379.5 176.1L375.2 171.7ZM37.1 21.2L39.9 25.8L33.1 26.2L27.5 30.8L20.7 32.5L19.6 34.7L8.7 31.3L5.9 23.8L17.1 21.7L18.3 17.2L31.3 18L49.7 11.4L37.8 19.3L37.1 21.2ZM268.9 539.9L283.4 541.8L299.8 532.7L305.8 534L322.5 529.5L332 530.6L352.4 525.1L359.3 520.9L362.6 516.3L365.7 515.4L374.7 518.7L371.4 529.2L372.3 544.9L257.8 544.9L268.9 539.9ZM313.6 135.2L314.9 132.4L318.1 136.6L316.7 140L314.8 140.2L313.6 135.2Z\"/><text class=\"lieu-nom doux eau\" x=\"101.2\" y=\"310.8\" text-anchor=\"middle\"><tspan x=\"101.2\" dy=\"0\">Mer</tspan><tspan x=\"101.2\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-PROPH\" cx=\"83.7\" cy=\"42.6\" rx=\"62\" ry=\"44\" transform=\"rotate(-20 83.7 42.6)\"/><text class=\"lieu-nom\" x=\"75.7\" y=\"28.6\" text-anchor=\"middle\">Byzance</text><text class=\"lieu-nom doux\" x=\"75.7\" y=\"45.6\" text-anchor=\"middle\">(Syrie)</text><ellipse class=\"zone c-RECIT\" cx=\"264.6\" cy=\"76.6\" rx=\"66\" ry=\"46\" transform=\"rotate(30 264.6 76.6)\"/><text class=\"lieu-nom\" x=\"268.6\" y=\"64.6\" text-anchor=\"middle\">Perse</text><text class=\"lieu-nom doux\" x=\"268.6\" y=\"81.6\" text-anchor=\"middle\">(Irak)</text><g data-etapes=\"2 3 4\"><ellipse class=\"zone c-PROPH\" cx=\"101.2\" cy=\"106.4\" rx=\"34\" ry=\"15\" transform=\"rotate(0 101.2 106.4)\"/><text class=\"lieu-nom\" x=\"101.2\" y=\"111.4\" text-anchor=\"middle\">Ghassanides</text><ellipse class=\"zone c-RECIT\" cx=\"225.7\" cy=\"124.7\" rx=\"33\" ry=\"15\" transform=\"rotate(0 225.7 124.7)\"/><text class=\"lieu-nom\" x=\"225.7\" y=\"129.7\" text-anchor=\"middle\">Lakhmides</text></g><g data-etapes=\"3 4\"><ellipse class=\"zone c-CROY\" cx=\"256.9\" cy=\"447.0\" rx=\"52\" ry=\"32\" transform=\"rotate(0 256.9 447.0)\"/><text class=\"lieu-nom\" x=\"256.9\" y=\"449.0\" text-anchor=\"middle\">Yémen</text><ellipse class=\"zone c-AKHIRA\" cx=\"109.0\" cy=\"481.0\" rx=\"42\" ry=\"30\" transform=\"rotate(0 109.0 481.0)\"/><text class=\"lieu-nom\" x=\"109.0\" y=\"485.0\" text-anchor=\"middle\">Abyssinie</text></g><g data-etapes=\"4\"><ellipse class=\"zone c-SIRA\" cx=\"167.7\" cy=\"285.5\" rx=\"27\" ry=\"56\" transform=\"rotate(-22 167.7 285.5)\"/><text class=\"lieu-nom doux\" x=\"159.7\" y=\"261.5\" text-anchor=\"middle\">Hijâz</text></g><g><circle class=\"ville \" cx=\"152.4\" cy=\"314.6\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"160.4\" y=\"318.6\" text-anchor=\"start\">La Mecque</text></g>",
+  "legende": [
+   {
+    "camp": "PROPH",
+    "forme": "zone",
+    "texte": "Byzance et alliés"
+   },
+   {
+    "camp": "RECIT",
+    "forme": "zone",
+    "texte": "Perse et alliés"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "zone",
+    "texte": "Abyssinie"
+   },
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "Hijâz"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Deux géants",
+    "titre": "Deux empires au nord",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M141.7 50.6L186.60000000000002 62.599999999999994"
+     },
+     {
+      "camp": "RECIT",
+      "d": "M194.60000000000002 80.6L145.7 66.6"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Les Byzantins, chrétiens, tiennent la Syrie. Les Perses sassanides tiennent l'Irak. Ils se font souvent la guerre. Le Coran parle de ces Byzantins sous le nom de « Romains ».",
+      "source": "Le Nectar cacheté, « La situation politique »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 30,
+      "debut": 2,
+      "fin": 4,
+      "texte": "Les Byzantins vaincus, puis vainqueurs."
+     }
+    ]
+   },
+   {
+    "court": "Les gardes",
+    "titre": "Des royaumes arabes à la frontière",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Chaque empire s'appuie sur un royaume arabe qui garde le désert : les Ghassanides pour Byzance, les Lakhmides pour la Perse. Des Arabes se combattent donc pour des maîtres étrangers.",
+      "source": "Le Nectar cacheté, « La monarchie de Hîra » et « La monarchie de la Syrie »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le sud",
+    "titre": "Le Yémen passe de main en main",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "AKHIRA",
+      "d": "M153.0 475.0Q182.95 447.0 200.89999999999998 445.0"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Au sud, l'Abyssinie traverse la mer et occupe le Yémen. Son gouverneur Abraha marchera contre la Ka'ba. Vers 575, les Yéménites chassent les Abyssiniens avec l'aide des Perses.",
+      "source": "Le Nectar cacheté, « La monarchie du Yémen »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 105,
+      "debut": 1,
+      "fin": 5,
+      "texte": "L'armée de l'Éléphant."
+     }
+    ]
+   },
+   {
+    "court": "La Mecque",
+    "titre": "Au milieu, une ville libre",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Le Hijâz est aride et loin des empires : aucun ne le gouverne. La Mecque garde la Ka'ba et peut commercer avec tous.",
+      "source": "Le Nectar cacheté, « Le pouvoir au Hijâz »"
+     }
+    ],
+    "versets": [],
+    "idee": "Deux empires au nord, un pays disputé au sud, et au milieu une région sans maître étranger. C'est là que le Coran est révélé."
+   }
+  ]
+ },
+ "carte-caravanes": {
+  "id": "carte-caravanes",
+  "titre": "Voir les routes du commerce",
+  "intro": "Quatre étapes. Gardez une image en tête : une balance, avec La Mecque au centre, un plateau au sud l'hiver et un plateau au nord l'été.",
+  "description": "Carte de l'Arabie avec La Mecque au centre, la route d'hiver vers le Yémen et la route d'été vers la Syrie.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 524,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"524\"/><path class=\"terre\" d=\"M160.5 436.3L163.4 438.9L155.2 438.2L154.7 436.4L157 436.8L154.5 435.4L155.7 433.6L154.8 432.3L157.6 433.4L159.2 437.5L160.5 436.3ZM197.9 414.9L197.7 417.8L196 415.7L192.6 415.4L190.2 411.9L191.8 410.9L191.9 408.6L193.6 410L193.6 414L195.9 414.8L195.8 412.8L197.9 414.9ZM375.2 171.7L370.9 159.1L366.7 154.8L367.3 151.9L363.4 150.1L362.9 144.3L353.6 133.6L351.7 127.7L341.6 131.3L331.4 124.9L331.8 123.5L335.6 123.2L333.3 121.1L330.8 121.2L331.5 122.4L329.2 123.5L329.2 129.4L327.5 131.2L320.2 133.3L314.1 131.1L311 131.7L314.1 141.1L310.8 140.1L306 144.4L312.4 145.7L314.9 153.7L327.1 176.7L326.9 180.4L335.4 185.3L334.2 186.5L338.7 192L341.3 192.6L353.2 203L350.4 202.7L350.8 205.9L354.4 210.5L353.3 215L350.9 214.7L351.8 217.9L354.9 225.1L359.1 229.3L361.1 236.5L365.9 242.9L366.7 240.8L365 229.9L369.8 217.5L374.8 213.8L379.5 218.5L379.5 242.2L378.1 245.4L374.9 246.7L377.9 248.4L375.8 252.4L379.5 253.3L379.5 444.9L337.6 458.9L331.7 462.8L324.4 471.4L316.8 472.6L311.2 471.5L299.8 479.7L287.8 483.9L265.8 486.6L260.6 492.4L256.2 493.8L253.7 497.7L248.2 498.8L245.5 497.7L240.5 500.8L233.6 502.2L226.4 499.2L223.5 500.2L218.6 488.1L219.5 479.1L215.8 472.3L212.8 452.5L211.2 448.4L207.4 446.3L208.2 444.3L209.9 445.6L210.1 444.3L208.6 437.3L210.9 429.3L210 420.3L208.2 414.3L202.1 406.1L200.3 399.4L187.9 387.2L179.6 372.9L177.4 364.3L170.4 350L157.2 339.1L150.4 336.5L141.6 324.1L138 316.9L139.1 312.5L136 304.8L138.1 293.9L137.4 289.6L125.8 265.8L115.2 255.7L107.9 253.5L100.8 242.2L102.5 239.2L100.2 232.2L95.8 224.7L92.7 222.4L91 216.3L87.9 214.9L82.7 204.4L61.9 173.8L53 171.8L51.1 173.2L54.1 163.7L57.9 141.4L53.2 147.5L46.7 174.2L43.2 179.5L34.3 173.5L24.3 162.4L22 153.7L14 142.1L11 132.5L9.2 133.6L7 139.8L11.7 146.4L12.8 154.8L23.4 170.1L30.1 176.7L30.2 182.9L36 191.9L38.1 203.3L49.9 223.7L62.2 249.6L73.6 261L68.9 261.4L68.2 264.4L68.6 271.5L72 282.1L76.2 286.5L82.3 288.9L94.8 301.9L95.9 311L102.3 321.2L102.3 322.7L100.2 321.3L100 323.9L101.7 333L101.1 342.2L102.1 353.7L106.5 369.9L115.2 375.5L120.7 382.1L122.3 381.3L127.9 385.8L136.9 406.8L142 431.6L151.5 448.6L153 441.2L156.5 444.1L159.6 450.9L166.3 452.6L171.2 456.7L178.6 459.3L187.9 472.9L199.4 481.3L202.4 489.3L204.8 489.1L210.1 496.7L213.5 497.9L214 495.9L215.7 497.5L220.9 507.3L221.5 513.1L215 518.7L210.1 520.6L207 524.4L204.7 524.2L205.1 525.6L217.2 524.3L235.3 544.9L-19.5 544.9L-19.5 100.8L-17.8 97.8L-9.3 100.9L-2.2 99.2L2.6 103.4L-2.1 100.4L-4.5 104.5L0.2 106L2 108.7L5.5 106.4L4.9 104.4L11.7 109.2L22 107.1L23.2 108.9L37 106.8L46.5 100.4L52.1 91.6L60.5 66.3L70.3 46.1L71 41.5L77.4 35.2L75.7 26.6L75.9 16.6L73.3 13.4L77 4.3L74.2 -2.3L81.5 -9.8L81.3 -12.9L78.8 -15.1L66 -8L52.6 -13.1L33 0.4L15.5 3.5L7.4 0.3L0.4 -7.1L-12.6 -12.8L-19.5 -13.7L-19.5 -21.3L356.2 -21.3L368.3 -13L379.5 -9.9L379.5 176.1L375.2 171.7ZM37.1 21.2L39.9 25.8L33.1 26.2L27.5 30.8L20.7 32.5L19.6 34.7L8.7 31.3L5.9 23.8L17.1 21.7L18.3 17.2L31.3 18L49.7 11.4L37.8 19.3L37.1 21.2ZM268.9 539.9L283.4 541.8L299.8 532.7L305.8 534L322.5 529.5L332 530.6L352.4 525.1L359.3 520.9L362.6 516.3L365.7 515.4L374.7 518.7L371.4 529.2L372.3 544.9L257.8 544.9L268.9 539.9ZM313.6 135.2L314.9 132.4L318.1 136.6L316.7 140L314.8 140.2L313.6 135.2Z\"/><text class=\"lieu-nom doux eau\" x=\"101.2\" y=\"310.8\" text-anchor=\"middle\"><tspan x=\"101.2\" dy=\"0\">Mer</tspan><tspan x=\"101.2\" dy=\"15\">Rouge</tspan></text><path class=\"trace c-PROPH\" data-etapes=\"3 4\" d=\"M152.4 314.6C154.9 319.6 159.1 332.7 167.4 344.8C175.7 356.9 192.0 375.3 202.4 387.4C212.8 399.5 223.8 407.8 229.6 417.2C235.4 426.6 236.1 439.4 237.4 443.8\"/><path class=\"trace c-AKHIRA\" data-etapes=\"4\" d=\"M152.4 314.6C150.0 308.3 143.5 290.8 138.2 276.7C132.9 262.6 127.7 246.9 120.6 229.9C113.5 212.9 102.5 192.9 95.4 174.5C88.3 156.1 79.8 138.7 77.8 119.2C75.8 99.7 82.5 67.6 83.5 57.3\"/><g data-etapes=\"2 3 4\"><ellipse class=\"zone c-PROPH\" cx=\"244.89999999999998\" cy=\"447.0\" rx=\"46\" ry=\"28\" transform=\"rotate(0 244.89999999999998 447.0)\"/><text class=\"lieu-nom\" x=\"260.9\" y=\"467.0\" text-anchor=\"middle\">Yémen</text></g><g data-etapes=\"3 4\"><ellipse class=\"zone c-AKHIRA\" cx=\"83.7\" cy=\"50.6\" rx=\"46\" ry=\"34\" transform=\"rotate(0 83.7 50.6)\"/><text class=\"lieu-nom\" x=\"79.7\" y=\"34.6\" text-anchor=\"middle\">Syrie</text></g><g><circle class=\"ville \" cx=\"152.4\" cy=\"314.6\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"160.4\" y=\"318.6\" text-anchor=\"start\">La Mecque</text></g>",
+  "legende": [
+   {
+    "camp": "PROPH",
+    "forme": "zone",
+    "texte": "voyage d'hiver"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "zone",
+    "texte": "voyage d'été"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Le centre",
+    "titre": "Une vallée sans culture",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "La vallée de La Mecque est aride : on n'y cultive presque rien. Quraysh vit donc du commerce.",
+      "source": "Le Nectar cacheté, « La situation économique »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'hiver",
+    "titre": "L'hiver, vers le sud",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M152.4 314.6C154.9 319.6 159.1 332.7 167.4 344.8C175.7 356.9 192.0 375.3 202.4 387.4C212.8 399.5 223.8 407.8 229.6 417.2C235.4 426.6 236.1 439.4 237.4 443.8"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "L'hiver, la grande caravane part vers le Yémen.",
+      "source": "Tafsir Ibn Kathir (106:1-2)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 106,
+      "debut": 1,
+      "fin": 2,
+      "texte": "Les deux voyages de Quraysh."
+     }
+    ]
+   },
+   {
+    "court": "L'été",
+    "titre": "L'été, vers le nord",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "AKHIRA",
+      "d": "M152.4 314.6C150.0 308.3 143.5 290.8 138.2 276.7C132.9 262.6 127.7 246.9 120.6 229.9C113.5 212.9 102.5 192.9 95.4 174.5C88.3 156.1 79.8 138.7 77.8 119.2C75.8 99.7 82.5 67.6 83.5 57.3"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "L'été, elle part vers la Syrie. Les marchandises passent ainsi d'un bout à l'autre de l'Arabie, et La Mecque est l'étape du milieu.",
+      "source": "Tafsir Ibn Kathir (106:1-2)"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "La sécurité",
+    "titre": "Pourquoi la route est sûre",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Les autres voyageurs craignent les attaques. Les gens de La Mecque, eux, sont respectés, car ils habitent près de la maison d'Allah.",
+      "source": "Tafsir Ibn Kathir (106:1-2)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 106,
+      "debut": 3,
+      "fin": 4,
+      "texte": "Adorer le Seigneur de cette maison."
+     }
+    ],
+    "idee": "La Ka'ba donne le respect → le respect donne la sécurité → la sécurité permet le commerce → le commerce donne à manger. La sourate 106 remonte toute la chaîne : il faut donc adorer le Seigneur de cette maison."
+   }
+  ]
+ },
+ "carte-abyssinie": {
+  "id": "carte-abyssinie",
+  "titre": "Voir le voyage des premiers émigrés",
+  "intro": "Quatre étapes. Gardez une image en tête : une mer entre eux et le danger.",
+  "description": "Carte de la mer Rouge, avec La Mecque et Médine à l'est, et l'Abyssinie à l'ouest.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. Axoum est la capitale du royaume à l'époque antique ; les sources musulmanes ne nomment pas toujours la ville du Négus.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 468,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"468\"/><path class=\"terre\" d=\"M183.4 353.5L183.1 355.1L169.7 354L168.9 351.2L172.8 351.9L168.6 349.6L170.5 346.8L169.2 344.8L173.6 346.5L176.3 353L178.4 351L183.4 353.5ZM235.6 314.2L239.1 317.4L238.7 322L236 318.6L230.4 318.2L226.6 312.8L229.2 311.2L229.3 307.6L232 309.8L232 316L235.7 317.3L234.5 315.7L235.6 314.2ZM-20.2 -15L-8.5 5.9L-1.1 17L18.8 57.7L27.7 68.4L37.4 75.6L29.7 76.2L28.6 80.9L29.1 92.2L34.7 108.8L41.5 115.7L51.5 119.4L57.3 127.3L70.4 137.2L71.7 139.9L73.5 154.3L84 170.3L83.9 172.6L80.5 170.4L80.2 174.5L83 188.7L81.9 203.3L84.1 214.3L83.6 221.3L90.7 246.8L104.9 255.6L113.7 265.9L116.3 264.6L125.5 271.8L136.2 293.4L140 304.8L148.4 343.7L152.3 348.2L154.9 356.7L157.2 357L158.9 359.4L163.8 370.3L164.8 367.8L163.9 363.9L166.2 358.8L171.8 363.3L173.2 369.4L177 374L187.8 376.7L195.8 383.1L207.7 387.2L222.9 408.5L241.4 421.7L246.3 434.3L250.2 434L256.9 440.8L258.8 445.9L264.3 447.8L265.2 444.8L267.9 447.3L269.4 452.7L276.4 462.6L278.2 468.5L277.3 471.8L266.8 480.5L258.9 483.5L253.9 489.5L250.2 489.1L250.7 491.4L262.5 488.7L270.4 489.3L279.2 496.7L282 501.6L-31.6 501.6L-31.6 -33.4L-24 -33.4L-20.2 -15ZM375.9 427.5L366.4 427.2L349.2 430.1L340.8 439.2L333.6 441.5L329.6 447.6L320.7 449.3L316.4 447.5L308.2 452.5L297 454.5L285.3 449.9L280.7 451.5L280.3 446.8L272.6 432.5L274.2 418.2L272.7 412.7L268.1 407.6L268.2 401.1L262.8 380.6L263.3 376.6L260.7 370.1L254.5 366.7L255.7 363.6L258.6 365.6L258.9 362.1L256.3 352.6L260.2 340L258.6 326L255.8 316.4L245.8 303.5L243 293.1L222.9 273.9L215.7 259.1L209.4 251.5L205.8 238L194.5 215.5L190 213.3L185.8 207.5L173.1 198.4L166.9 197.5L161.9 194.3L147.7 174.8L141.9 163.5L143.6 156.5L138.6 144.4L142 127.3L139.2 114.7L135.2 110.9L137.1 111L132.5 105.4L129.7 96.8L122 83.2L116.5 76.5L104.8 67.4L92.9 63.8L81.5 46.1L84.2 41.5L80.5 30.4L73.3 18.7L68.3 15L65.5 5.4L60.6 3.2L52.1 -13.2L37.6 -33.4L391.6 -33.4L391.6 422.9L375.9 427.5ZM61 20L61.1 17.1L74.4 26.3L71.8 27.3L67 22.3L61 20Z\"/><text class=\"lieu-nom doux eau\" x=\"88.4\" y=\"153.8\" text-anchor=\"middle\"><tspan x=\"88.4\" dy=\"0\">Mer</tspan><tspan x=\"88.4\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-AKHIRA\" cx=\"116.8\" cy=\"418.0\" rx=\"62\" ry=\"38\" transform=\"rotate(0 116.8 418.0)\"/><text class=\"lieu-nom\" x=\"116.8\" y=\"442.0\" text-anchor=\"middle\">Abyssinie</text><path class=\"trace c-SIRA\" data-etapes=\"3\" d=\"M165.2 159.8C164.8 161.6 164.6 166.8 162.6 170.5C160.6 174.2 154.8 180.2 153.2 182.2\"/><path class=\"trace c-SIRA\" data-etapes=\"3\" d=\"M153.2 182.2C151.3 188.6 141.3 203.1 142.1 220.7C142.9 238.3 154.5 269.2 157.9 287.6C161.3 306.0 163.7 320.1 162.6 331C161.5 341.9 157.0 340.7 151.6 352.8C146.2 364.9 133.7 395.1 130.1 403.6\"/><g><circle class=\"ville \" cx=\"165.2\" cy=\"159.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"173.2\" y=\"163.8\" text-anchor=\"start\">La Mecque</text></g><g data-etapes=\"2 3\"><circle class=\"ville \" cx=\"153.2\" cy=\"182.2\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"162.2\" y=\"192.2\" text-anchor=\"start\">Ash-Shu'ayba</text></g><g data-etapes=\"4\"><circle class=\"ville \" cx=\"158.2\" cy=\"57.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"166.2\" y=\"61.8\" text-anchor=\"start\">Médine</text></g><g data-etapes=\"3 4\"><circle class=\"ville \" cx=\"130.1\" cy=\"403.6\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"122.1\" y=\"407.6\" text-anchor=\"end\">Axoum</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "trajet des émigrés"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "zone",
+    "texte": "royaume du Négus"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Partir",
+    "titre": "Pourquoi quitter La Mecque ?",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "Les musulmans les plus faibles sont persécutés. De l'autre côté de la mer règne un roi chrétien connu pour sa justice, le Négus. Le Prophète ﷺ leur permet d'aller chez lui.",
+      "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 16,
+      "debut": 41,
+      "fin": 42,
+      "texte": "Ceux qui émigrent pour Allah."
+     }
+    ]
+   },
+   {
+    "court": "La traversée",
+    "titre": "La mer les sépare du danger",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M165.2 159.8C164.8 161.6 164.6 166.8 162.6 170.5C160.6 174.2 156.6 173.8 153.2 182.2C149.8 190.6 141.3 203.1 142.1 220.7C142.9 238.3 154.5 269.2 157.9 287.6C161.3 306.0 163.7 320.1 162.6 331C161.5 341.9 157.0 340.7 151.6 352.8C146.2 364.9 133.7 395.1 130.1 403.6"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté qu'ils rejoignirent de nuit le port d'Ash-Shu'ayba. Deux navires marchands allaient partir. Quand les poursuivants de Quraysh arrivèrent sur la côte, ils étaient déjà en mer.",
+      "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+     },
+     {
+      "fiabilite": "",
+      "texte": "Le tracé en mer est une hypothèse : les sources ne décrivent pas la traversée.",
+      "source": "Note du site"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le Négus",
+    "titre": "Un roi qui écoute avant de juger",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Quraysh envoie deux hommes avec des cadeaux pour qu'on lui livre les musulmans. Le Négus veut d'abord les entendre. Ja'far lui récite le début de la sourate Maryam. Le Négus pleure et refuse de les livrer.",
+      "source": "Musnad Ahmad (1740), d'après Umm Salama ; hadith jugé bon"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 19,
+      "debut": 16,
+      "fin": 21,
+      "texte": "Maryam, dans la sourate récitée."
+     }
+    ]
+   },
+   {
+    "court": "Le retour",
+    "titre": "Des années plus tard, Médine",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M151.6 352.8C150.6 340.8 151.1 308.5 145.3 280.9C139.5 253.3 125.2 216.3 116.8 187.3C108.4 158.3 94.7 126.0 94.7 107C94.7 88.0 106.2 81.8 116.8 73.6C127.4 65.4 151.3 60.4 158.2 57.8"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Ja'far et ceux qui étaient restés avec lui reviennent par bateau. Ils rejoignent le Prophète ﷺ au moment de la conquête de Khaybar. Il leur dit qu'ils ont la récompense de deux émigrations.",
+      "source": "Sahih al-Bukhari (3876 et 4230), d'après Abû Mûsâ"
+     }
+    ],
+    "versets": [],
+    "idee": "Persécution → mer traversée → roi juste → sécurité → retour à Médine. Émigrer ne veut pas dire abandonner : c'est mettre sa foi à l'abri."
+   }
+  ]
+ },
+ "carte-hegire": {
+  "id": "carte-hegire",
+  "titre": "Voir la route de l'Hégire",
+  "intro": "Quatre étapes. Gardez une image en tête : pour aller au nord, partir d'abord vers le sud.",
+  "description": "Carte du Hijâz. Médine est au nord, La Mecque au sud, la mer Rouge à l'ouest. Un cercle agrandit les environs de La Mecque.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 419,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"419\"/><path class=\"terre\" d=\"M-85.3 254.9L-84.3 261.5L-73.5 267.2L-60.3 279.4L-57.3 280.1L-56.5 278.6L-54.2 279.8L-51.1 285.1L-44.3 289.2L-44 293.8L-45.6 297.3L-49.2 298.7L-46.2 301.6L-46.2 313.1L-44.2 326.2L-45 328.8L-36.5 346.4L-25.1 364.3L-17.7 371.5L-7.6 385.3L-8.4 388.8L-13 390.2L-18.5 381.5L-16.7 381.4L-13.2 385.6L-11.2 385.6L-14.9 378.6L-19.7 375.9L-21.1 376.7L-22.1 370L-24.5 369.4L-25.9 371L-24.8 382.6L-27.5 386.9L-22.2 396.4L-20.3 415L-15.1 432.3L-15.6 441.5L-19.1 442L-19.4 443.2L-19.7 452.8L-15.4 474.7L-18.5 484.9L-12.3 503.2L-12.2 514.7L-87.8 514.7L-87.7 252.7L-85.3 254.9ZM-55.2 -38.8L-59.8 -43.4L-63.1 -43.2L-62.2 -44.5L-59.2 -44.3L-46.1 -34.6L-45.7 -32.7L-55.2 -38.8ZM-64.3 -42.9L-73.1 -47.5L-76.4 -47.1L-79.2 -49.9L-79.1 -53.6L-75.2 -57.5L-76.9 -52.7L-69.4 -46.9L-67.5 -46.9L-66.9 -45.2L-62.9 -45L-64.3 -42.9ZM-71.7 -72.2L-74.2 -66.4L-70.4 -62.8L-71.4 -59.1L-69.3 -58.1L-70.6 -56.9L-74.5 -59.1L-75.5 -63L-75.3 -66.9L-71.7 -72.2ZM-11.3 413.1L-12.8 414.6L-13.7 412.5L-11.8 404.6L-10.2 406.7L-11.3 413.1ZM285.7 505.7L285.9 509L277.9 497L274.6 494.7L275.8 491.5L274.2 488.7L267.4 485.2L262.8 480L255.8 477.5L248.7 470.5L249.3 469.1L242.8 467L235.7 459.5L232.3 458.8L227.6 460.7L219.8 456.7L223.1 461.4L207.2 452.7L205.9 449.8L197.3 442.1L190.3 432L192.7 430L188.2 427.1L186.7 422.2L183.8 418.8L184.9 415L180.7 413.7L182.4 415.7L180.7 415.1L177.6 412.6L177.7 408.5L180.7 410.4L179.9 407.3L176.6 405.4L176.5 407.2L172.1 403.9L170.3 401.5L170.4 399.4L172.1 400.6L171.5 398.4L169.3 397.3L166.6 398L161.4 384.8L155.8 380.4L154.2 374.8L155.4 372.6L147.6 360.8L155.5 352.3L155 346.5L153.6 345L154.4 342.4L153 339.2L151 341.5L148.6 335.8L147.3 324.9L150.1 319.5L149.4 318.4L148.2 321.2L146.3 321.7L136.1 302.9L134.5 294.9L134.6 293.1L136.9 292.2L139.3 295.3L141 295.3L144.4 283L144.6 281.1L142.8 284.3L142.2 282.9L144 273L153 257L150.6 255.6L148.8 260.2L146.7 260.6L147.6 243.4L139.2 226.4L141.6 222.4L135.7 216.3L137.9 224.3L131.9 215.1L127.4 205.6L130 207L132.8 213.3L136.2 214.3L137.4 212.5L131.2 203.5L124.2 201.8L122.9 200.3L121.1 196.2L123.3 192.6L122.8 185.9L121 186.9L113.4 174.1L105.4 146L101.8 146.6L101.9 148.1L105 150.5L100.1 148.4L100 143.8L96.1 138.7L91.1 123.7L87.8 122.6L84.8 117.2L80.7 115.7L75.4 110.1L69 107.1L59.6 98.1L56.7 98.4L47 91.6L51.2 89.1L47.4 89.5L48.1 85.1L45 86.6L45.5 90.6L40.9 90.6L24.2 77.1L19.8 78L20.1 81.2L16.3 81.3L12.8 78.7L10.8 79.3L2.6 69.8L1.6 66.6L2.4 64.7L4.8 66.1L5 62.8L-15.1 34.5L-15.2 28.6L-19.4 28.7L-22.1 23.7L-15.9 24.2L-12.6 21.8L-12.5 17L-10.5 13L-13 4.5L-12.5 -1.1L-13.9 -7.2L-25.9 -21.2L-29.9 -30.5L-28.3 -31.6L-33.5 -37.6L-40.7 -52.1L-45.5 -54.6L-51.2 -62.7L-53.1 -62.9L-52.3 -59.7L-53.4 -59.2L-59.3 -62.3L-61.8 -65.7L-64.8 -74.3L-61 -80.4L-61.8 -87.9L-66.7 -91.5L-75.8 -93.6L-77.1 -95.3L447.8 -95.3L447.8 514.7L298.1 514.7L293.7 507.4L285.7 505.7ZM-38.8 -30.4L-43.9 -24.9L-45.8 -26.1L-52.8 -33.1L-54.7 -37.8L-50.6 -34.3L-42.5 -31.1L-44 -30.4L-43.5 -28L-38.8 -30.4ZM-32.7 -29.5L-32.4 -28.5L-34.8 -29.7L-35.1 -31.4L-37 -31.2L-38.1 -33.3L-39.8 -32.6L-39.4 -35L-36.2 -35.8L-34.3 -33.3L-33.6 -34.1L-31.4 -29.3L-32.7 -29.5Z\"/><text class=\"lieu-nom doux eau\" x=\"70.2\" y=\"305.0\" text-anchor=\"middle\"><tspan x=\"70.2\" dy=\"0\">Mer</tspan><tspan x=\"70.2\" dy=\"15\">Rouge</tspan></text><path class=\"trace c-SIRA\" data-etapes=\"4\" d=\"M212.5 356.5C208.6 359.0 197.9 374.7 188.8 371.7C179.7 368.7 161.7 350.3 158 338.4C154.3 326.5 166.8 316.1 166.8 300.2C166.8 284.3 159.5 252.6 158 243.1\"/><g><circle class=\"ville \" cx=\"213.4\" cy=\"350.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"222.4\" y=\"364.8\" text-anchor=\"start\">La Mecque</text></g><g><circle class=\"ville \" cx=\"194.0\" cy=\"60.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"188.0\" y=\"49.0\" text-anchor=\"middle\">Médine (Yathrib)</text></g><g data-etapes=\"3 4\"><circle class=\"ville petite\" cx=\"172.1\" cy=\"303.1\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"181.1\" y=\"303.1\" text-anchor=\"start\">'Usfân</text></g><g data-etapes=\"4\"><circle class=\"ville petite\" cx=\"194.7\" cy=\"63.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"203.7\" y=\"75.0\" text-anchor=\"start\">Qubâ'</text></g><g data-etapes=\"2\"><path class=\"loupe-lien\" d=\"M213.4 350.8L250 284\"/><circle class=\"loupe\" cx=\"290\" cy=\"232\" r=\"64\"/><circle class=\"ville\" cx=\"282\" cy=\"208\" r=\"5\"/><text class=\"lieu-nom\" x=\"290\" y=\"196\" text-anchor=\"middle\">La Mecque</text><path class=\"colline\" d=\"M268 270l16-22 9 10 7-8 16 20z\"/><text class=\"lieu-nom\" x=\"290\" y=\"285\" text-anchor=\"middle\">Mont Thawr</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "route du Prophète ﷺ et d'Abû Bakr"
+   },
+   {
+    "camp": "OPP",
+    "forme": "zone",
+    "texte": "recherches de Quraysh"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Le but",
+    "titre": "Deux villes, plusieurs centaines de kilomètres",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "La plupart des compagnons sont déjà partis à Médine. Le Prophète ﷺ reçoit à son tour la permission d'émigrer, et Abû Bakr l'accompagne.",
+      "source": "Sahih al-Bukhari (3905), d'après 'Aïcha"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 8,
+      "debut": 30,
+      "fin": 30,
+      "texte": "Le complot de Quraysh."
+     }
+    ],
+    "question": "La route directe de Médine part vers le nord. Où vous cacheriez-vous ?"
+   },
+   {
+    "court": "La grotte",
+    "titre": "Partir dans l'autre sens",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M282 216L285 240"
+     },
+     {
+      "camp": "OPP",
+      "d": "M213.4 338.8L211.4 280.8"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Ils se cachent trois nuits dans une grotte du mont Thawr. Les poursuivants arrivent tout près. Le Prophète ﷺ rassure Abû Bakr : que penses-tu de deux personnes dont Allah est le troisième ?",
+      "source": "Sahih al-Bukhari (3905), d'après 'Aïcha, et (3653), d'après Abû Bakr"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Le mont Thawr est au sud de La Mecque, du côté du Yémen : le sens opposé à Médine.",
+      "source": "Le Nectar cacheté, sur le départ du Prophète ﷺ"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 40,
+      "fin": 40,
+      "texte": "Les deux hommes dans la grotte."
+     }
+    ]
+   },
+   {
+    "court": "La côte",
+    "titre": "Une route peu utilisée",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M212.5 356.5C208.6 359.0 197.9 374.7 188.8 371.7C179.7 368.7 161.7 350.3 158 338.4C154.3 326.5 166.8 316.1 166.8 300.2C166.8 284.3 159.5 252.6 158 243.1"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Un guide les mène par la côte. Surâqa les rattrape à cheval, mais les pattes de son cheval s'enfoncent dans le sol. Il renonce et demande une promesse écrite de sécurité.",
+      "source": "Sahih al-Bukhari (3905 et 3906), d'après 'Aïcha et Surâqa"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Le guide va d'abord vers le sud, puis vers la mer, et remonte par un chemin que presque personne n'utilise. Il passe près de 'Usfân.",
+      "source": "Le Nectar cacheté, sur la route suivie, d'après Ibn Ishâq"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'arrivée",
+    "titre": "Qubâ', puis Médine",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M158 243.1C156.8 234.3 150.3 208.9 151 190.6C151.7 172.3 156.8 150.9 162.4 133.4C168.0 115.9 179.0 97.5 184.4 85.8C189.8 74.0 193.2 66.7 194.9 62.9"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Médine, les musulmans sortent chaque matin pour guetter leur arrivée. Le Prophète ﷺ s'arrête d'abord à Qubâ'. L'année de cette arrivée devient le début du calendrier.",
+      "source": "Sahih al-Bukhari (3906), d'après 'Urwa, et (3934), d'après Sahl ibn Sa'd"
+     }
+    ],
+    "versets": [],
+    "idee": "Permission → grotte au sud → attente → route de la côte → Qubâ'. Le Prophète ﷺ prépare tout avec soin, et il s'en remet entièrement à Allah."
+   }
+  ]
+ },
+ "carte-tabouk": {
+  "id": "carte-tabouk",
+  "titre": "Voir la longue marche",
+  "intro": "Cinq étapes. Gardez une image en tête : un tamis. Il n'y a pas de bataille, mais la route trie les cœurs.",
+  "description": "Carte du nord-ouest de l'Arabie. Médine est au sud, Al-Hijr au milieu, Tabûk au nord, et la Syrie byzantine plus au nord.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 403,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"403\"/><path class=\"terre\" d=\"M-35.8 170.2L-25.7 185.9L-22.2 188.5L-22 190L-18.1 191.6L-13.7 196.9L-12.2 201.6L-16.3 199.2L-16.9 200.2L-14.9 203.4L-13.5 203L-14.4 205.4L-12.2 208.1L-13.5 206.6L-16 208.1L-13.3 211.5L-13.5 213L-10.6 214.9L-8.2 221.7L-2.4 226.2L-2.5 231.6L3.8 241.7L3.8 244.3L1.9 244.6L1.6 252.5L4.5 254.4L17.4 281.7L25.6 294L30.9 307.3L43.1 330.7L43.6 334.7L46 337L49.9 345.5L49.2 348.8L59 358.5L63.1 366.3L63.5 364.9L66.8 367.8L67.5 370.4L72.7 371.9L74.9 375.6L73.2 374.2L70.6 375.2L67.2 374.4L63.8 372.2L62.7 374.9L62.3 380.2L63.7 382.1L62.9 393.7L65.2 398.3L66.3 406.4L69.4 412.6L70.2 417.4L73.7 421.7L72.1 419L73.4 419.4L74.6 423.4L78.6 427.7L92 432.2L94.6 435.2L95.5 438.7L100 441.6L100.5 444.7L105.1 447.2L-39.6 447.2L-39.6 167L-35.8 170.2ZM-39.6 53.7L-37.9 53.6L-39 53.4L-37.8 53.3L-37.1 55.2L-35.2 55.6L-33.1 52.1L-34.4 53.6L-37.4 53.4L-31.3 49.4L-29.4 52.9L-30.9 53.4L-30.3 56.1L-26.8 55.5L-27.9 54.9L-25.2 53.6L-23.6 54.6L-23 53.6L-24.6 53.4L-20.3 53L-19.5 51.2L-12.2 53L-1.8 50.8L12.8 43.5L17.7 38.6L24.3 30.1L32.1 15.6L37.1 0.9L41.4 -23L46 -25L47.5 -35.8L50.4 -38.9L52 -44.7L399.6 -44.7L399.6 447.2L204.9 447.2L207.4 442.6L206.3 441.9L204.5 444.3L205 436.2L201.2 428.2L202.3 426.3L199.6 423.5L200.6 427.2L197.9 422.9L195.9 418.5L198.3 422.1L200.4 421.7L197.6 417.5L193.8 416L193 414.1L193.8 409.2L193 409.7L189.6 403.7L185.9 390.5L184.3 390.8L185.8 392.6L183.6 391.6L179.5 380L165.3 368L159.6 365L161.5 363.8L159.8 364L160.1 361.9L158.7 362.6L159 364.5L156.9 364.5L149.4 358.2L147.4 358.6L147.5 360.1L143.3 359.2L139.6 354.8L139.2 353.3L140.6 353L140.7 351.5L131.7 338.2L131.6 335.4L129.7 335.4L128.5 333.1L132.8 332.2L133.7 328.1L132.2 318.6L126.8 312.1L125.7 307.2L120.1 297.6L115.4 292.6L114.4 294.2L110.9 291.6L109.3 287.2L111 284.3L110.6 280.8L103.4 276.8L95.3 259.5L92.2 253.8L86.9 248L84.3 241.2L79.6 237L75.3 230.7L74.5 226.5L65.7 216.7L63.3 209.3L56.3 197.8L50 191.9L52.5 190.8L52.1 189.9L45.6 187L37.4 189.1L38.2 187.3L37.1 187.1L35.8 189.1L36.4 187.3L34.4 188.1L32 186L29.6 187.9L30.4 189.1L28.2 191L27.9 188L26.7 188.1L28.8 184.4L30 184.7L30.6 179.9L35.8 168.7L34.8 162.6L37.1 155.3L37.7 145.6L39.9 137.3L41.2 136.4L43.4 123.7L41.8 122.6L33.1 133.7L32.8 138.7L30.6 142.8L31.1 148.1L29.3 149.9L28.7 159.4L20.1 178.5L22 184.5L21.2 193.4L17.1 196.1L14.2 201.2L12.4 201.6L14.1 202.6L14.1 204.4L11.5 201.8L6.1 200.6L-5.4 191.2L-13.3 179L-18.4 175.9L-25.5 168L-25.2 166.5L-26.2 167L-25.5 167.6L-26.6 166.8L-27.9 162.1L-26.6 158.1L-28.7 154.9L-28.6 148L-39.6 137.3L-39.6 53.7Z\"/><text class=\"lieu-nom doux eau\" x=\"55.4\" y=\"277.3\" text-anchor=\"middle\"><tspan x=\"55.4\" dy=\"0\">Mer</tspan><tspan x=\"55.4\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-PROPH\" cx=\"106.8\" cy=\"40.3\" rx=\"84\" ry=\"34\" transform=\"rotate(0 106.8 40.3)\"/><text class=\"lieu-nom\" x=\"112.8\" y=\"42.3\" text-anchor=\"middle\">Syrie byzantine</text><g data-etapes=\"2\"><circle class=\"soleil-rond\" cx=\"308\" cy=\"150\" r=\"17\"/><path class=\"soleil-trait\" d=\"M331.0 150.0L339.0 150.0\"/><path class=\"soleil-trait\" d=\"M324.3 166.3L329.9 171.9\"/><path class=\"soleil-trait\" d=\"M308.0 173.0L308.0 181.0\"/><path class=\"soleil-trait\" d=\"M291.7 166.3L286.1 171.9\"/><path class=\"soleil-trait\" d=\"M285.0 150.0L277.0 150.0\"/><path class=\"soleil-trait\" d=\"M291.7 133.7L286.1 128.1\"/><path class=\"soleil-trait\" d=\"M308.0 127.0L308.0 119.0\"/><path class=\"soleil-trait\" d=\"M324.3 133.7L329.9 128.1\"/></g><path class=\"trace c-SIRA\" data-etapes=\"4 5\" d=\"M225.9 350.2C221.9 342.5 212.8 321.5 201.8 304.1C190.9 286.7 167.1 255.7 160.2 246\"/><path class=\"trace c-SIRA\" data-etapes=\"5\" d=\"M160.2 246C154.6 239.3 135.7 217.5 126.6 205.7C117.5 193.8 109.1 180.0 105.6 174.9\"/><g><circle class=\"ville \" cx=\"225.9\" cy=\"350.2\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"233.9\" y=\"354.2\" text-anchor=\"start\">Médine</text></g><g><circle class=\"ville \" cx=\"105.6\" cy=\"174.9\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"113.6\" y=\"178.9\" text-anchor=\"start\">Tabûk</text></g><g data-etapes=\"3 4 5\"><circle class=\"ville \" cx=\"160.2\" cy=\"246.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"168.2\" y=\"250.0\" text-anchor=\"start\">Al-Hijr</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "marche des musulmans"
+   },
+   {
+    "camp": "PROPH",
+    "forme": "zone",
+    "texte": "domaine byzantin"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "La menace",
+    "titre": "Une armée au nord ?",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M110.8 78.3L118.8 116.3"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Des nouvelles arrivent à Médine : les Byzantins et leurs alliés arabes prépareraient une attaque.",
+      "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "D'habitude, le Prophète ﷺ cache sa destination. Cette fois, il l'annonce clairement, pour que chacun se prépare.",
+      "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le choix",
+    "titre": "La chaleur, les fruits mûrs, la distance",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "La chaleur est forte, la route est longue, et c'est la saison des fruits et de l'ombre agréable. Partir coûte beaucoup.",
+      "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 42,
+      "fin": 42,
+      "texte": "Si le voyage avait été facile…"
+     }
+    ],
+    "question": "Qui part, qui reste, et pour quelle raison ?"
+   },
+   {
+    "court": "Al-Hijr",
+    "titre": "Traverser une terre punie",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M225.9 350.2C221.9 342.5 212.8 321.5 201.8 304.1C190.9 286.7 167.1 255.7 160.2 246"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "En passant par Al-Hijr, le pays des Thamûd, le Prophète ﷺ dit de n'y entrer qu'en pleurant. Il se couvre la tête et presse le pas.",
+      "source": "Sahih al-Bukhari (4419), d'après Ibn 'Umar"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 15,
+      "debut": 80,
+      "fin": 84,
+      "texte": "Les gens d'Al-Hijr."
+     }
+    ]
+   },
+   {
+    "court": "Tabûk",
+    "titre": "Personne en face",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M160.2 246C154.6 239.3 135.7 217.5 126.6 205.7C117.5 193.8 109.1 180.0 105.6 174.9"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ reste vingt jours à Tabûk.",
+      "source": "Sunan Abî Dâwûd (1235), d'après Jâbir ; authentifié par Al-Albani"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Aucune armée byzantine ne se présente. Des chefs de la région concluent la paix avec lui.",
+      "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le retour",
+    "titre": "Le tamis a fait son travail",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M105.6 174.9C109.1 180.0 117.5 193.8 126.6 205.7C135.7 217.5 147.7 229.6 160.2 246C172.7 262.4 190.9 286.7 201.8 304.1C212.8 321.5 221.9 342.5 225.9 350.2"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Au retour, plus de quatre-vingts hommes présentent des excuses. Ka'b ibn Mâlik et deux autres disent la vérité : ils n'avaient aucune excuse. Après cinquante nuits d'épreuve, Allah accepte leur repentir.",
+      "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 9,
+      "debut": 117,
+      "fin": 118,
+      "texte": "Le repentir accepté."
+     }
+    ],
+    "idee": "Menace → appel → route difficile → aucun combat → vérité ou excuses. La bataille n'a pas eu lieu, mais chacun a montré ce qu'il y avait dans son cœur."
+   }
+  ]
+ },
+ "carte-taif": {
+  "id": "carte-taif",
+  "titre": "Voir le voyage à Tâ'if",
+  "intro": "Quatre étapes. Gardez une image en tête : une porte se ferme sur terre, et l'aide vient du ciel.",
+  "description": "Carte de la région de La Mecque. La mer Rouge est à l'ouest, Tâ'if au sud-est de La Mecque.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. La place de Qarn ath-Tha'âlib et de Nakhla est approximative.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 335,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"335\"/><path class=\"terre\" d=\"M332.5 528.1L332.6 514.1L331.4 509.9L323.1 497.7L319.6 495.4L306.7 494.4L305.1 496.2L307.2 501.1L304.5 498.8L300.5 489.2L297.9 487.6L290.6 476.7L283.9 471.9L286.3 465.4L285.2 462L269.2 452.7L267.5 450.1L264.3 448.6L259.8 442.2L249.1 439.2L245.4 437L237.2 430.3L230.8 422.9L232 420.1L228.9 418L218.7 415.8L211.7 407.1L201.2 399.2L192.7 400L187.6 403L171.6 395L172.8 398.8L179.5 403.9L178.3 404.5L175.2 403.6L155 390.5L145.8 386.7L143 380.9L125.4 365.3L114.7 347.8L111.1 344.8L111.1 343.3L114.4 343.2L116.1 340.7L111 338.9L106.8 334.8L103.7 324.8L97.7 318L97.2 314.8L100.1 310.2L91.4 307.7L92.6 310.3L95 311.6L91.5 310.5L85.2 305.3L86.4 302.3L84 300.3L85.2 297.1L87.4 299.7L91.4 300.9L89.8 294.6L86.4 294.3L83 290.8L82.7 294.3L73.7 287.7L70 282.9L70.3 278.5L73.7 281.1L73.5 277.5L72.5 276.6L68 274.3L62.5 275.9L56.2 264.4L55.6 256.5L52.6 253.1L51.8 249L40.4 240.1L37.2 228.7L39.6 224.1L31.6 210.8L29.2 209.3L23.5 200.2L37.8 187.7L39.8 183L40 176.8L38.7 171.2L35.9 168.3L37.9 165.5L37.6 162.9L34.7 156.5L32.4 160.6L30.6 161.2L27.2 155.1L28.6 153.9L25.6 149.6L24.9 132.6L22.9 127.4L23.3 124.5L27.6 122.1L28.6 116.5L27.2 114.1L24.9 119.8L21 120.9L19.9 116.8L16.3 112.8L14.9 106.2L12.5 104.9L5.1 94.4L-0.1 82.8L-3.4 66.5L-3.1 62.8L1.6 61L6.5 67.3L10 67.3L11.2 57.2L14.9 53.7L17 42.4L17.4 38.5L16.3 38.5L13.7 45.1L12.5 42.3L14.9 35.2L14.9 27.3L16.3 22.1L22.2 15.3L24 7.1L34.7 -7.9L34.7 -10.3L32 -13.8L29.7 -13.3L26.1 -3.9L21.6 -3.1L21.5 -8.6L23.8 -16.7L22.4 -27.3L23.7 -38.1L22.3 -43.4L15.9 -52.8L6.4 -72.4L6.9 -74.7L11.6 -79.1L11.3 -80.6L-0.8 -93.1L-2.4 -92.1L2.6 -86L5.1 -78.1L3.8 -76.8L-3.6 -90L-8.5 -95.4L-17.8 -112.1L-17.8 -114.8L-12.5 -111.9L-6.7 -99L0.2 -97.1L2.6 -100.7L-2.3 -108.7L-6.9 -111.9L-10.1 -119L-20.8 -123.1L-24.4 -122.4L-27.1 -125.5L-30.8 -133.7L-26.2 -141.1L-27.3 -154.7L-29.4 -155.6L-31 -152.7L-42.9 -171.3L-48.6 -184.5L-50.1 -193.4L540 -193.4L540 528.1L332.5 528.1Z\"/><text class=\"lieu-nom doux eau\" x=\"34.2\" y=\"288.2\" text-anchor=\"middle\"><tspan x=\"34.2\" dy=\"0\">Mer</tspan><tspan x=\"34.2\" dy=\"15\">Rouge</tspan></text><path class=\"trace c-SIRA\" data-etapes=\"2 3 4\" d=\"M158.4 179.9C162.9 182.2 174.3 190.5 185.4 193.4C196.5 196.3 211.9 194.7 225 197.3C238.1 199.9 257.4 207.0 263.9 208.9\"/><path class=\"trace c-SIRA\" data-etapes=\"4\" d=\"M263.9 208.9C265.5 203.1 273.2 185.7 273.6 174.1C274.0 162.5 267.6 145.1 266.4 139.3\"/><g><circle class=\"ville \" cx=\"158.4\" cy=\"179.9\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"149.4\" y=\"184.9\" text-anchor=\"end\">La Mecque</text></g><g><circle class=\"ville \" cx=\"263.9\" cy=\"208.9\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"272.9\" y=\"218.9\" text-anchor=\"start\">Tâ'if</text></g><g data-etapes=\"3 4\"><circle class=\"ville petite\" cx=\"266.4\" cy=\"139.3\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"275.4\" y=\"135.3\" text-anchor=\"start\"><tspan x=\"275.4\" dy=\"0\">Qarn</tspan><tspan x=\"275.4\" dy=\"15\">ath-Tha'âlib</tspan></text></g><g data-etapes=\"4\"><circle class=\"ville petite\" cx=\"212.4\" cy=\"133.5\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"210.4\" y=\"123.5\" text-anchor=\"middle\">Nakhla</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "trajet du Prophète ﷺ"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Le départ",
+    "titre": "Chercher un soutien ailleurs",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M158.4 179.9C162.9 182.2 174.3 190.5 185.4 193.4C196.5 196.3 211.9 194.7 225 197.3C238.1 199.9 257.4 207.0 263.9 208.9"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Abû Tâlib est mort, et Quraysh est devenue plus agressive. Le Prophète ﷺ part à pied avec Zayd ibn Hâritha vers Tâ'if, à une centaine de kilomètres de route. Il appelle à l'islam les tribus du chemin.",
+      "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     },
+     {
+      "fiabilite": "",
+      "texte": "Après la perte de son oncle, il a besoin d'une ville qui protège son message.",
+      "source": "Le Nectar cacheté, « L'année noire »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le refus",
+    "titre": "La porte se ferme",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Il se présente à un chef, Ibn 'Abd Yâlîl, qui refuse de l'écouter. Il repart accablé.",
+      "source": "Sahih al-Bukhari (3231) et Sahih Muslim (1795), d'après 'Aïcha"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté qu'il resta dix jours. Puis on lança contre lui des enfants et des esclaves, qui lui jetèrent des pierres.",
+      "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     }
+    ],
+    "versets": [],
+    "question": "On lui propose alors de faire disparaître ceux qui l'ont rejeté. Que répond-il ?"
+   },
+   {
+    "court": "La réponse",
+    "titre": "L'ange des montagnes",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M263.9 208.9C265.5 203.1 273.2 185.7 273.6 174.1C274.0 162.5 267.6 145.1 266.4 139.3"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Qarn ath-Tha'âlib, Jibrîl l'appelle. L'ange des montagnes propose de refermer les deux montagnes sur son peuple. Le Prophète ﷺ refuse : il espère que leurs descendants adoreront Allah seul.",
+      "source": "Sahih al-Bukhari (3231) et Sahih Muslim (1795), d'après 'Aïcha"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 21,
+      "debut": 107,
+      "fin": 107,
+      "texte": "Une miséricorde pour tous."
+     }
+    ]
+   },
+   {
+    "court": "Le retour",
+    "titre": "D'autres écoutent",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M266.4 139.3C262.5 137.4 252.0 128.7 243 127.7C234.0 126.7 222.9 129.0 212.4 133.5C201.9 138.0 189.0 147.1 180 154.8C171.0 162.5 162.0 175.7 158.4 179.9"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Nakhla, des djinns entendent le Prophète ﷺ réciter le Coran à l'aube. Ils croient et vont avertir les leurs. Ce hadith place la scène sur la route du marché de 'Ukâz.",
+      "source": "Sahih al-Bukhari (773 et 4921), d'après Ibn 'Abbas"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Les biographes situent une écoute des djinns au retour de Tâ'if. Le Prophète ﷺ rentre ensuite à La Mecque sous la protection d'un notable, Al-Mut'im ibn 'Adî.",
+      "source": "Le Nectar cacheté, « Le Messager d'Allah ﷺ à Tâif »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 72,
+      "debut": 1,
+      "fin": 2,
+      "texte": "Les djinns qui ont cru."
+     },
+     {
+      "sourate": 46,
+      "debut": 29,
+      "fin": 29,
+      "texte": "Un groupe de djinns écoute."
+     }
+    ],
+    "idee": "Protection perdue → voyage → refus → offre de vengeance → pardon → de nouveaux croyants. Des hommes ont fermé leur porte ; le message a continué son chemin."
+   }
+  ]
+ },
+ "plan-hudaybiya": {
+  "id": "plan-hudaybiya",
+  "titre": "Comprendre le traité pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : un pas en arrière qui permet d'aller beaucoup plus loin.",
+  "description": "Plan simplifié des environs de La Mecque. Médine est vers le nord, Al-Hudaybiya à l'ouest de La Mecque.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 396,
+  "fond": "<path class=\"mont\" d=\"M360 60L324 82L300 130L316 176L296 214L312 262L330 290H360Z\"/><path class=\"mont\" data-etapes=\"1 2 3 4\" d=\"M112 96L134 84L158 102L176 134L168 176L142 190L120 170L104 132Z\"/><path class=\"chemin\" d=\"M222 0C232 60 236 120 240 180S252 280 262 318\"/><text class=\"lieu-nom\" x=\"206\" y=\"20\" text-anchor=\"end\">Vers Médine ↑</text><rect class=\"kaaba\" x=\"258\" y=\"326\" width=\"24\" height=\"24\"/><path class=\"kaaba-bande\" d=\"M258 334h24\"/><text class=\"lieu-nom\" x=\"270\" y=\"368\" text-anchor=\"middle\">La Mecque</text><circle class=\"puits\" cx=\"92\" cy=\"346\" r=\"5\"/><text class=\"lieu-nom\" x=\"92\" y=\"366\" text-anchor=\"middle\">Al-Hudaybiya</text><g data-etapes=\"3 4\"><path class=\"arbre\" d=\"M44 322v-22\"/><circle class=\"arbre-feuilles\" cx=\"44\" cy=\"290\" r=\"15\"/><text class=\"lieu-nom doux\" x=\"44\" y=\"268\" text-anchor=\"middle\">L'arbre</text></g><g data-etapes=\"4\"><path class=\"traite\" d=\"M178 318h52v44h-52z\"/><path class=\"traite-ligne\" d=\"M187 330h34M187 340h34M187 350h22\"/><text class=\"lieu-nom accent\" x=\"204\" y=\"308\" text-anchor=\"middle\">Traité</text></g><g data-etapes=\"5\"><text class=\"lieu-nom accent\" x=\"124\" y=\"60\" text-anchor=\"middle\">Deux ans plus tard</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "environ 100 musulmans"
+   },
+   {
+    "camp": "OPP",
+    "forme": "triangle",
+    "texte": "cavaliers de Quraysh"
+   }
+  ],
+  "unites": [
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 14,
+    "colonnes": 7,
+    "nom": "Pèlerins",
+    "nomY": -20
+   },
+   {
+    "id": "khalid",
+    "camp": "OPP",
+    "forme": "triangle",
+    "nombre": 2,
+    "colonnes": 2,
+    "nom": "Khâlid",
+    "nomY": 24
+   },
+   {
+    "id": "croissance",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 100,
+    "colonnes": 10,
+    "nom": "",
+    "nomY": 0
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Le départ",
+    "titre": "Des pèlerins, pas une armée",
+    "places": {
+     "musulmans": [
+      222,
+      62
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ part pour la 'umra, le petit pèlerinage, avec environ mille quatre cents compagnons. Ils emmènent des bêtes à sacrifier et ne viennent pas pour combattre.",
+      "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân ; Sahih Muslim (1856), d'après Jâbir"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le détour",
+    "titre": "Éviter le combat",
+    "places": {
+     "musulmans": [
+      92,
+      308
+     ],
+     "khalid": [
+      242,
+      176
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M190 70C60 62 36 180 78 276"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les cavaliers de Khâlid attendent sur la route. Le Prophète ﷺ fait prendre le chemin de droite. Khâlid ne voit que la poussière et court prévenir Quraysh.",
+      "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Sa chamelle s'agenouille ensuite et n'avance plus. Il dit que Celui qui a retenu l'éléphant l'a retenue, et qu'il acceptera tout accord qui respecte ce qu'Allah a rendu sacré.",
+      "source": "Sahih al-Bukhari (2731), d'après Al-Miswar et Marwân"
+     }
+    ],
+    "versets": [],
+    "via": {
+     "musulmans": [
+      66,
+      130
+     ]
+    }
+   },
+   {
+    "court": "Le serment",
+    "titre": "Sous l'arbre",
+    "places": {
+     "musulmans": [
+      112,
+      318
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté que 'Uthmân, envoyé à La Mecque, tarda à revenir, et qu'on le crut mort.",
+      "source": "Le Nectar cacheté, « La 'Oumra d'Al-Houdaybiyya »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Les compagnons prêtent serment au Prophète ﷺ sous l'arbre : ils ne fuiront pas. Allah dit qu'Il est satisfait d'eux.",
+      "source": "Coran (48:18) ; Sahih Muslim (1856), d'après Jâbir"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 48,
+      "debut": 18,
+      "fin": 18,
+      "texte": "Allah est satisfait des croyants."
+     }
+    ]
+   },
+   {
+    "court": "Le traité",
+    "titre": "Un recul, en apparence",
+    "places": {
+     "musulmans": [
+      112,
+      318
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "La guerre s'arrête pour dix ans. Les musulmans rentrent sans 'umra et reviendront l'année suivante. Un homme de La Mecque qui rejoint le Prophète ﷺ devra être rendu, même musulman. 'Umar ne comprend pas ces conditions.",
+      "source": "Sahih al-Bukhari (2731-2732), d'après Al-Miswar et Marwân ; Sunan Abî Dâwûd (2766), pour les dix ans"
+     }
+    ],
+    "versets": [],
+    "question": "Les conditions semblent injustes. Comment Allah peut-Il appeler cela une victoire ?"
+   },
+   {
+    "court": "La victoire",
+    "titre": "Ce que la paix rend possible",
+    "places": {
+     "musulmans": [
+      92,
+      308
+     ],
+     "croissance": [
+      124,
+      150
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M140 276V244"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Au retour, Allah révèle que c'est une victoire éclatante.",
+      "source": "Coran (48:1) ; Sahih al-Bukhari (4172), d'après Anas"
+     },
+     {
+      "fiabilite": "",
+      "texte": "La paix permet aux gens de se rencontrer et de se parler sans crainte. Ils étaient mille quatre cents à Al-Hudaybiya. Deux ans plus tard, ils sont dix mille à entrer à La Mecque.",
+      "source": "Le Nectar cacheté, « Conséquences du pacte de réconciliation »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 48,
+      "debut": 1,
+      "fin": 1,
+      "texte": "Une victoire éclatante."
+     },
+     {
+      "sourate": 48,
+      "debut": 27,
+      "fin": 27,
+      "texte": "L'entrée promise à la Mosquée sacrée."
+     }
+    ],
+    "idee": "Route barrée → combat évité → traité difficile → paix → dix mille croyants. Ce qui ressemblait à un recul a ouvert la ville sans grande bataille."
+   }
+  ]
+ },
+ "carte-lettres": {
+  "id": "carte-lettres",
+  "titre": "Voir le voyage des lettres",
+  "intro": "Cinq étapes. Gardez une image en tête : une petite ville au centre, qui écrit aux plus grands rois de son temps.",
+  "description": "Carte du Proche-Orient. Médine est au centre. Jérusalem est au nord, la Perse au nord-est, l'Égypte au nord-ouest, l'Abyssinie au sud.",
+  "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 422,
+  "fond": "<rect class=\"mer\" width=\"360\" height=\"422\"/><path class=\"terre\" d=\"M183.9 358.3L186.3 360.4L179.6 359.8L179.2 358.4L181.1 358.7L179.1 357.6L180 356.1L179.3 355.1L181.5 355.9L182.9 359.3L183.9 358.3ZM363 147.8L358.1 143.1L354.7 132.8L351.6 130.3L351.7 127L348.6 125.6L348.2 120.8L340.6 112.2L339 107.4L330.9 110.3L322.1 104.3L325.1 104.3L325.7 102.6L322.1 102L322.7 103L320.4 105.1L320.8 108.7L319.5 110.2L313.5 111.9L308.6 110.1L306 110.6L308.6 118.2L305.8 117.4L301.9 121.3L307.1 121.9L309.2 128.5L319.1 147.2L318.9 150.2L325.9 154.2L324.9 155.1L328.5 159.6L330.6 160.1L340.3 168.6L338 168.3L338.3 170.9L341.3 174.7L340.3 178.3L338.4 178.1L341.7 186.6L345.1 190L346.7 195.8L350.6 201L349.9 189.6L353.7 180.4L357.8 177.4L362.3 181.7L361.3 188.3L363.3 196.4L360.4 203.1L357.9 204.1L360.3 205.5L358.6 208.8L362.1 209.7L363.2 208.8L364.2 210.3L365.8 210.2L366.2 213.4L368 214.9L375.8 213.6L375.8 347L373.2 350.2L372.2 353.9L372.9 359.1L358.8 366.5L327.6 376.7L322.9 379.9L316.9 386.9L310.7 387.8L306.2 386.9L297 393.6L287.2 397L269.3 399.2L265.2 403.9L261.5 405.1L259.6 408.3L255.1 409.2L252.9 408.2L248.8 410.8L243.3 411.9L237.4 409.5L235.1 410.3L231 400.4L231.8 393.1L228.8 387.6L226.4 371.5L225.1 368.1L222 366.4L222.6 364.8L224 365.8L224.2 364.8L222.9 359.1L224.8 352.6L224.1 345.3L222.6 340.4L217.6 333.7L216.2 328.3L206.2 318.4L199.4 306.8L197.6 299.8L192 288.1L181.3 279.3L175.7 277.1L168.6 267L165.7 261.2L166.5 257.6L164 251.3L165.7 242.5L165.2 239L155.7 219.6L147.2 211.4L141.2 209.6L135.5 200.5L136.8 198L135 192.3L131.4 186.2L128.9 184.3L127.5 179.4L125 178.2L120.8 169.7L103.9 144.8L96.7 143.1L95.1 144.3L97.6 136.6L100.6 118.5L96.9 123.4L91.6 145.1L88.7 149.5L81.5 144.6L73.4 135.6L71.5 128.5L65.1 119.1L62.6 111.2L61.2 112.1L59.4 117.2L63.1 122.5L64.1 129.4L72.7 141.8L78.1 147.2L78.2 152.2L82.9 159.5L84.6 168.8L94.2 185.4L104.1 206.4L113.4 215.7L109.6 216L109 218.5L109.3 224.3L112.1 232.9L115.5 236.5L120.5 238.4L130.6 249L131.5 256.4L136.7 264.7L136.7 265.9L135 264.8L134.9 266.9L136.2 274.3L135.7 281.8L136.6 291.1L140.1 304.3L147.2 308.9L151.6 314.2L152.9 313.6L157.5 317.3L164.8 334.3L168.9 354.5L176.6 368.3L177.8 362.3L180.6 364.7L183.2 370.2L188.6 371.6L192.6 374.9L198.6 377L206.2 388.1L215.4 394.9L217.9 401.4L219.8 401.2L224.2 407.4L226.9 408.4L227.4 406.8L228.7 408.1L233 416L233.4 420.8L228.1 425.3L224.2 426.9L221.7 430L219.8 429.8L220.1 431L229.9 429.9L234.3 433.7L237.8 439.7L-15.8 439.7L-15.8 90.1L-1.3 92.6L7.5 96.4L13.1 94.7L21 89.5L25.6 89L28.3 85.6L36.7 83.7L31 86.3L37.9 85.5L39.2 83L46.2 85.5L51.9 84.1L55.8 87.6L52 85.1L50.1 88.4L53.8 89.7L55.3 91.9L58.1 90L57.1 88.4L63.2 92.3L71.5 90.6L72.5 92L80 91.2L88 88.2L96 78L102.8 57.4L110.7 41L111.3 37.2L116.5 32.1L115.1 25.1L115.3 17L113.1 14.3L116.2 7L113.9 1.6L119.8 -4.5L119.7 -7L117.6 -8.8L107.3 -3L96.4 -7.2L80.4 3.8L66.2 6.3L59.6 3.7L54 -2.3L43.5 -6.9L32.3 -8.1L29.1 2.3L25.8 1.6L17.2 4.2L9.8 1.3L5.8 -5.5L3.4 -4.8L-4.7 -7.1L-7.7 -4.3L-9.2 -4.1L-8.1 -6.1L-15.8 -4.8L-15.8 -6.5L-9.4 -7.5L-5.6 -10.9L-15.8 -10.6L-15.8 -17.3L340.1 -17.3L346.3 -10.6L355.6 -5.9L365.7 -3.7L375.8 -4.6L375.8 151.6L370 148.4L363 147.8ZM83.8 20.7L86.1 24.4L80.5 24.8L76 28.5L70.5 29.9L69.6 31.7L60.8 28.9L58.4 22.8L67.6 21.1L68.6 17.5L79.1 18.1L94 12.8L84.3 19.2L83.8 20.7ZM-13.9 4.5L-10.8 0.9L-5.8 -0.6L-8.1 5.8L-13.5 8.5L-13.9 4.5ZM306.6 437.3L315.4 434.1L323.1 435L339.6 430.5L345.3 427.1L347.9 423.4L350.4 422.7L357.7 425.3L355 433.9L355.7 439.7L291.8 439.7L296.9 436.7L306.6 437.3ZM214.3 340.9L214.1 343.3L212.7 341.5L210 341.3L208 338.5L209.3 337.7L209.4 335.8L210.8 336.9L210.7 340.2L212.6 340.8L212.5 339.2L214.3 340.9ZM308.1 113.4L309.2 111.2L311.8 114.6L310.7 117.3L309.2 117.5L308.1 113.4Z\"/><path class=\"trace c-PROPH\" data-etapes=\"3 4 5\" d=\"M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80\"/><path class=\"trace c-RECIT\" data-etapes=\"4 5\" d=\"M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3\"/><path class=\"trace c-MED\" data-etapes=\"5\" d=\"M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90\"/><path class=\"trace c-AKHIRA\" data-etapes=\"5\" d=\"M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5\"/><g><circle class=\"ville \" cx=\"173.8\" cy=\"206.5\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"182.8\" y=\"220.5\" text-anchor=\"start\">Médine</text></g><g><circle class=\"ville \" cx=\"104.7\" cy=\"80.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"113.7\" y=\"77.0\" text-anchor=\"start\">Jérusalem</text></g><g><circle class=\"ville \" cx=\"252.3\" cy=\"57.3\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"254.3\" y=\"46.3\" text-anchor=\"middle\">Perse</text></g><g><circle class=\"ville \" cx=\"20.5\" cy=\"90.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"26.5\" y=\"110.0\" text-anchor=\"middle\">Égypte</text></g><g><circle class=\"ville \" cx=\"159.8\" cy=\"385.5\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"153.8\" y=\"405.5\" text-anchor=\"middle\">Abyssinie</text></g><g data-etapes=\"3\"><circle class=\"ville petite\" cx=\"336.3\" cy=\"178.3\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"350.3\" y=\"200.3\" text-anchor=\"end\">Al-Bahrayn</text></g>",
+  "legende": [
+   {
+    "camp": "PROPH",
+    "forme": "zone",
+    "texte": "Héraclius"
+   },
+   {
+    "camp": "RECIT",
+    "forme": "zone",
+    "texte": "Kisrâ"
+   },
+   {
+    "camp": "MED",
+    "forme": "zone",
+    "texte": "Al-Muqawqis"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "zone",
+    "texte": "le Négus"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "Les lettres",
+    "titre": "Quatre directions, un seul message",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80"
+     },
+     {
+      "camp": "RECIT",
+      "d": "M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3"
+     },
+     {
+      "camp": "MED",
+      "d": "M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90"
+     },
+     {
+      "camp": "AKHIRA",
+      "d": "M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ écrit à Kisrâ, à César, au Négus et aux autres puissants, et les appelle à Allah. Comme les Byzantins ne lisent que les lettres scellées, il fait faire un sceau.",
+      "source": "Sahih Muslim (1774) et Sahih al-Bukhari (2938), d'après Anas"
+     },
+     {
+      "fiabilite": "",
+      "texte": "La trêve d'Al-Hudaybiya vient d'apporter la paix avec Quraysh. Le Prophète ﷺ peut se tourner vers les souverains.",
+      "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 3,
+      "debut": 64,
+      "fin": 64,
+      "texte": "L'invitation citée dans la lettre à Héraclius."
+     }
+    ]
+   },
+   {
+    "court": "Héraclius",
+    "titre": "Il reconnaît, mais ne suit pas",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "PROPH",
+      "d": "M173.8 206.5C169.6 199.2 156.3 178.1 148.4 162.7C140.5 147.3 133.6 128.1 126.3 114.3C119.0 100.5 108.3 85.7 104.7 80"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Jérusalem, Héraclius interroge Abû Sufyân, encore ennemi du Prophète ﷺ. Il reconnaît dans ses réponses les signes d'un prophète. Mais les grands de son empire refusent, et il garde sa religion.",
+      "source": "Sahih al-Bukhari (7) et Sahih Muslim (1773), d'après Ibn 'Abbas"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Kisrâ",
+    "titre": "Il déchire la lettre",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "RECIT",
+      "d": "M173.8 206.5C182.7 205.0 200.3 202.0 227.4 197.3C254.5 192.6 322.6 191.6 336.3 178.3C350.0 165.0 323.5 137.9 309.5 117.7C295.5 97.5 261.8 67.4 252.3 57.3"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "La lettre passe par le gouverneur d'Al-Bahrayn, qui la remet à Kisrâ. Le roi de Perse la déchire. Le Prophète ﷺ demande à Allah de les mettre en pièces à leur tour.",
+      "source": "Sahih al-Bukhari (4424), d'après Ibn 'Abbas et Ibn Al-Musayyab"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Égypte et Abyssinie",
+    "titre": "Un accueil respectueux",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "MED",
+      "d": "M173.8 206.5C165.4 197.5 138.0 168.2 123.2 152.3C108.5 136.4 102.4 121.2 85.3 110.8C68.2 100.4 31.3 93.5 20.5 90"
+     },
+     {
+      "camp": "AKHIRA",
+      "d": "M173.8 206.5C171.2 213.6 158.5 229.2 157.9 249.3C157.3 269.4 170.2 304.5 170.5 327.2C170.8 349.9 161.6 375.8 159.8 385.5"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Al-Muqawqis, le chef de l'Égypte, reçoit la lettre avec respect et envoie des cadeaux, sans devenir musulman.",
+      "source": "Le Nectar cacheté, « Correspondances adressées aux souverains et aux princes »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Une lettre part aussi vers le Négus. Anas précise qu'il ne s'agit pas de celui pour lequel le Prophète ﷺ a fait la prière funéraire.",
+      "source": "Sahih Muslim (1774), d'après Anas"
+     }
+    ],
+    "versets": [],
+    "question": "Ils ont reçu le même appel. Qu'est-ce qui fait la différence entre eux ?"
+   },
+   {
+    "court": "Le bilan",
+    "titre": "Le même appel, des réponses différentes",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "",
+      "texte": "L'un reconnaît sans suivre, un autre déchire, un autre répond avec politesse. Le message quitte l'Arabie, et chacun est responsable de sa réponse.",
+      "source": "Synthèse des étapes précédentes"
+     }
+    ],
+    "versets": [],
+    "idee": "Paix avec Quraysh → lettres scellées → quatre directions → quatre réponses. Six ans plus tôt, le Prophète ﷺ quittait La Mecque sous la menace ; il écrit maintenant aux rois."
+   }
+  ]
+ },
+ "bataille-khaybar": {
+  "id": "bataille-khaybar",
+  "titre": "Comprendre la campagne pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : une rangée de forteresses. Quand l'une tombe, on se réfugie dans la suivante.",
+  "description": "Plan simplifié de l'oasis de Khaybar : trois groupes de forteresses, entourés de palmiers.",
+  "note": "Schéma indicatif : les sources donnent les noms et les groupes de forteresses, pas un plan. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 396,
+  "fond": "<path class=\"palmier\" d=\"M22 48v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M340 46v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M26 196v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M52 226v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M334 208v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M306 234v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M20 384v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><path class=\"palmier\" d=\"M342 384v-9m0 0c-4-3-8-1-9 3m9-3c4-3 8-1 9 3m-9-3c-1-5-5-7-8-5m8 5c1-5 5-7 8-5\"/><g class=\"zones\"><ellipse class=\"zone c-CROY\" cx=\"180\" cy=\"88\" rx=\"142\" ry=\"52\" transform=\"rotate(0 180 88)\"/><ellipse class=\"zone c-CROY\" cx=\"180\" cy=\"216\" rx=\"96\" ry=\"42\" transform=\"rotate(0 180 216)\"/><ellipse class=\"zone c-CROY\" cx=\"180\" cy=\"330\" rx=\"138\" ry=\"50\" transform=\"rotate(0 180 330)\"/></g><text class=\"lieu-nom\" x=\"180\" y=\"54\" text-anchor=\"middle\">An-Natât</text><text class=\"lieu-nom\" x=\"180\" y=\"188\" text-anchor=\"middle\">Ash-Shiqq</text><text class=\"lieu-nom\" x=\"180\" y=\"297\" text-anchor=\"middle\">Al-Katîba</text><path class=\"fort c-OPP\" data-etapes=\"1 2\" d=\"M69 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"3 4 5\" d=\"M69 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"84\" y=\"120\" text-anchor=\"middle\">Nâ'im</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3\" d=\"M165 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"4 5\" d=\"M165 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"180\" y=\"120\" text-anchor=\"middle\">As-Sa'b</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3\" d=\"M261 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"4 5\" d=\"M261 104v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"276\" y=\"120\" text-anchor=\"middle\">Az-Zubayr</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3\" d=\"M125 232v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"4 5\" d=\"M125 232v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"140\" y=\"248\" text-anchor=\"middle\">Ubayy</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3\" d=\"M205 232v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"4 5\" d=\"M205 232v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"220\" y=\"248\" text-anchor=\"middle\">An-Nizâr</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3 4\" d=\"M77 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"5\" d=\"M77 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"92\" y=\"362\" text-anchor=\"middle\">Al-Qamûs</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3 4\" d=\"M165 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"5\" d=\"M165 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"180\" y=\"362\" text-anchor=\"middle\">Al-Watîh</text><path class=\"fort c-OPP\" data-etapes=\"1 2 3 4\" d=\"M253 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><path class=\"fort c-SIRA\" data-etapes=\"5\" d=\"M253 346v-26h6v5h6v-5h6v5h6v-5h6v26z\"/><text class=\"lieu-nom doux\" x=\"268\" y=\"362\" text-anchor=\"middle\">As-Sulâlim</text><g data-etapes=\"4\"><path class=\"source-eau\" d=\"M326 120c10 12 2 20 12 32\"/><text class=\"lieu-nom accent\" x=\"352\" y=\"168\" text-anchor=\"end\">Eau coupée</text></g>",
+  "legende": [
+   {
+    "camp": "OPP",
+    "forme": "carre",
+    "texte": "forteresse qui résiste"
+   },
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "forteresse prise, et armée musulmane"
+   }
+  ],
+  "unites": [
+   {
+    "id": "musulmans",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 7,
+    "colonnes": 7,
+    "nom": "",
+    "nomY": 0
+   }
+  ],
+  "etapes": [
+   {
+    "court": "L'oasis",
+    "titre": "Huit forteresses principales",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Khaybar est une grande oasis, habitée par des tribus juives. Ses forteresses forment deux parties : cinq d'abord, puis trois. Des chefs des Banû An-Nadîr y vivent. Ils avaient aidé à réunir les Coalisés contre Médine.",
+      "source": "Le Nectar cacheté, « Les châteaux de Khaybar »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'arrivée",
+    "titre": "Une arrivée à l'aube",
+    "places": {
+     "musulmans": [
+      84,
+      26
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Au matin, les habitants sortent avec leurs bêches pour aller aux champs. Ils découvrent l'armée et rentrent s'abriter.",
+      "source": "Sahih al-Bukhari (4198), d'après Anas"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Al-Hubâb fait remarquer que le camp est trop près des flèches. Le Prophète ﷺ accepte son conseil et le déplace, comme à Badr.",
+      "source": "Le Nectar cacheté, « Campement de l'armée musulmane »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'étendard",
+    "titre": "La première forteresse",
+    "places": {
+     "musulmans": [
+      84,
+      152
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M84 143V128"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ donne l'étendard à 'Alî et lui demande d'appeler d'abord ces gens à l'islam. Guider un seul homme vaut mieux que les chameaux les plus précieux. Allah donne la victoire par lui.",
+      "source": "Sahih al-Bukhari (4210) et Sahih Muslim (2406), d'après Sahl ibn Sa'd"
+     },
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "La première forteresse prise est celle de Nâ'im.",
+      "source": "Le Nectar cacheté, « Début de la bataille et conquête du château de Nâ'im »"
+     }
+    ],
+    "versets": [],
+    "question": "Les défenseurs passent dans la forteresse suivante. Comment venir à bout d'un lieu imprenable ?"
+   },
+   {
+    "court": "De l'une à l'autre",
+    "titre": "Couper l'eau plutôt que forcer les murs",
+    "places": {
+     "musulmans": [
+      180,
+      274
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M272 132C278 158 266 180 244 196"
+     },
+     {
+      "camp": "SIRA",
+      "d": "M122 236C96 244 84 262 86 290"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Les défenseurs reculent de forteresse en forteresse. Celle d'Az-Zubayr semble imprenable. Après trois jours de siège, on coupe son accès à l'eau. Les défenseurs sortent, et elle tombe. Les deux suivantes sont prises à leur tour.",
+      "source": "Le Nectar cacheté, sur la forteresse d'Az-Zubayr et les suivantes"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'accord",
+    "titre": "Un siège, puis un accord",
+    "places": {
+     "musulmans": [
+      180,
+      274
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Après quatorze jours de siège, les derniers défenseurs demandent à négocier.",
+      "source": "Le Nectar cacheté, « Conquête de la deuxième partie de Khaybar » et « La négociation »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "À leur demande, le Prophète ﷺ laisse les habitants cultiver les terres, en échange de la moitié des récoltes.",
+      "source": "Sahih al-Bukhari (2338), d'après Ibn 'Umar"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 48,
+      "debut": 18,
+      "fin": 20,
+      "texte": "La victoire proche et le butin promis."
+     }
+    ],
+    "idee": "Paix au sud → marche vers le nord → une forteresse après l'autre → l'eau coupée → un accord. La trêve d'Al-Hudaybiya avait retiré la menace de La Mecque."
+   }
+  ]
+ },
+ "bataille-muta": {
+  "id": "bataille-muta",
+  "titre": "Comprendre la bataille pas à pas",
+  "intro": "Cinq étapes. Gardez une image en tête : les mêmes hommes, placés dans un autre ordre.",
+  "description": "Plan simplifié de la bataille de Mu'ta. L'armée byzantine est en haut, les musulmans en bas, Médine vers le sud.",
+  "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+  "masquer": true,
+  "largeur": 360,
+  "hauteur": 424,
+  "fond": "<path class=\"crete\" d=\"M0 196C60 184 110 200 180 192S300 182 360 194\"/><text class=\"lieu-nom doux\" x=\"180\" y=\"412\" text-anchor=\"middle\">↓ Vers Médine et le désert</text><g data-etapes=\"3\"><text class=\"lieu-nom accent\" x=\"180\" y=\"216\" text-anchor=\"middle\">Zayd → Ja'far → Ibn Rawâha → Khâlid</text></g>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "carre",
+    "texte": "avant"
+   },
+   {
+    "camp": "PROPH",
+    "forme": "carre",
+    "texte": "arrière"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "carre",
+    "texte": "aile droite"
+   },
+   {
+    "camp": "RECIT",
+    "forme": "carre",
+    "texte": "aile gauche"
+   },
+   {
+    "camp": "OPP",
+    "forme": "carre",
+    "texte": "armée ennemie (nombre réel inconnu)"
+   }
+  ],
+  "unites": [
+   {
+    "id": "romains",
+    "camp": "OPP",
+    "forme": "carre",
+    "nombre": 76,
+    "colonnes": 19,
+    "nom": "Byzantins et alliés",
+    "nomY": 50
+   },
+   {
+    "id": "avant",
+    "camp": "SIRA",
+    "forme": "carre",
+    "nombre": 4,
+    "colonnes": 4,
+    "nom": "",
+    "nomY": 0
+   },
+   {
+    "id": "arriere",
+    "camp": "PROPH",
+    "forme": "carre",
+    "nombre": 4,
+    "colonnes": 4,
+    "nom": "",
+    "nomY": 0
+   },
+   {
+    "id": "droite",
+    "camp": "AKHIRA",
+    "forme": "carre",
+    "nombre": 4,
+    "colonnes": 2,
+    "nom": "",
+    "nomY": 0
+   },
+   {
+    "id": "gauche",
+    "camp": "RECIT",
+    "forme": "carre",
+    "nombre": 3,
+    "colonnes": 2,
+    "nom": "",
+    "nomY": 0
+   }
+  ],
+  "etapes": [
+   {
+    "court": "Le départ",
+    "titre": "Un messager tué",
+    "places": {
+     "avant": [
+      180,
+      290
+     ],
+     "arriere": [
+      180,
+      348
+     ],
+     "droite": [
+      262,
+      318
+     ],
+     "gauche": [
+      98,
+      318
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Un gouverneur allié de Byzance fait tuer un messager du Prophète ﷺ. Trois mille hommes partent, avec l'ordre de ne tuer ni enfants, ni femmes, ni vieillards, ni ermites.",
+      "source": "Le Nectar cacheté, « La bataille de Moatah »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ nomme Zayd ibn Hâritha. S'il est tué, ce sera Ja'far, puis 'Abdullâh ibn Rawâha.",
+      "source": "Sahih al-Bukhari (4261), d'après Ibn 'Umar"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le doute",
+    "titre": "Une armée immense en face",
+    "places": {
+     "romains": [
+      180,
+      76
+     ],
+     "avant": [
+      180,
+      290
+     ],
+     "arriere": [
+      180,
+      348
+     ],
+     "droite": [
+      262,
+      318
+     ],
+     "gauche": [
+      98,
+      318
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "L'ennemi est bien plus nombreux. Les biographes parlent de deux cent mille hommes, un chiffre impossible à vérifier. Les musulmans hésitent deux nuits à Ma'ân, puis avancent, encouragés par Ibn Rawâha.",
+      "source": "Le Nectar cacheté, sur la halte de Ma'ân"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "L'étendard",
+    "titre": "Trois chefs, puis un quatrième",
+    "places": {
+     "romains": [
+      180,
+      76
+     ],
+     "avant": [
+      180,
+      246
+     ],
+     "arriere": [
+      180,
+      304
+     ],
+     "droite": [
+      262,
+      274
+     ],
+     "gauche": [
+      98,
+      274
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Médine, avant l'arrivée de la nouvelle, le Prophète ﷺ annonce la mort de Zayd, de Ja'far, puis d'Ibn Rawâha. Ses yeux pleurent. Il dit ensuite qu'une épée parmi les épées d'Allah a pris l'étendard : c'est Khâlid ibn Al-Walîd.",
+      "source": "Sahih al-Bukhari (4262), d'après Anas"
+     }
+    ],
+    "versets": [],
+    "question": "Il faut rentrer sans être poursuivi. Comment faire, à trois mille contre une armée immense ?"
+   },
+   {
+    "court": "L'échange",
+    "titre": "Les mêmes hommes, un autre ordre",
+    "places": {
+     "romains": [
+      180,
+      76
+     ],
+     "avant": [
+      180,
+      304
+     ],
+     "arriere": [
+      180,
+      246
+     ],
+     "droite": [
+      98,
+      274
+     ],
+     "gauche": [
+      262,
+      274
+     ]
+    },
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "Il est rapporté que Khâlid change tout le lendemain : l'avant passe à l'arrière, et la droite à gauche. L'ennemi voit de nouveaux visages et croit que des renforts sont arrivés.",
+      "source": "Le Nectar cacheté, « La fin de la bataille »"
+     }
+    ],
+    "versets": []
+   },
+   {
+    "court": "Le retour",
+    "titre": "Rentrer sans être poursuivi",
+    "places": {
+     "romains": [
+      180,
+      76
+     ],
+     "avant": [
+      180,
+      378
+     ],
+     "arriere": [
+      180,
+      320
+     ],
+     "droite": [
+      98,
+      348
+     ],
+     "gauche": [
+      262,
+      348
+     ]
+    },
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M180 222V296"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "FAIBLE",
+      "texte": "L'armée recule peu à peu. L'ennemi craint un piège et ne la suit pas. Douze musulmans sont morts.",
+      "source": "Le Nectar cacheté, « La fin de la bataille » et « Les tués de part et d'autre »"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ dit qu'Allah leur a donné la victoire.",
+      "source": "Sahih al-Bukhari (4262), d'après Anas"
+     }
+    ],
+    "versets": [],
+    "idee": "Messager tué → départ → trois chefs tombés → Khâlid → ordre changé → retour. Sauver une armée peut aussi être une victoire."
+   }
+  ]
+ },
+ "carte-pelerinage": {
+  "id": "carte-pelerinage",
+  "titre": "Suivre le pèlerinage jour par jour",
+  "intro": "Cinq étapes. Gardez une image en tête : un aller-retour. On s'éloigne de la Ka'ba jusqu'à 'Arafa, puis on revient vers elle.",
+  "description": "Carte des lieux du pèlerinage, d'ouest en est : La Mecque, Minâ, Muzdalifa et 'Arafa.",
+  "note": "Les lieux sont placés selon leur position réelle ; la taille des zones est approximative et les chemins sont simplifiés.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 303,
+  "fond": "<ellipse class=\"zone c-MED\" cx=\"161.2\" cy=\"94.1\" rx=\"32\" ry=\"17\" transform=\"rotate(0 161.2 94.1)\"/><ellipse class=\"zone c-PROPH\" cx=\"228.5\" cy=\"136.2\" rx=\"30\" ry=\"18\" transform=\"rotate(0 228.5 136.2)\"/><ellipse class=\"zone c-AKHIRA\" cx=\"303.7\" cy=\"193.3\" rx=\"36\" ry=\"30\" transform=\"rotate(0 303.7 193.3)\"/><rect class=\"kaaba\" x=\"45.3\" y=\"68.8\" width=\"22\" height=\"22\"/><path class=\"kaaba-bande\" d=\"M45.3 75.8h22\"/><text class=\"lieu-nom\" x=\"56.3\" y=\"107.8\" text-anchor=\"middle\">La Mecque</text><text class=\"lieu-nom\" x=\"161.2\" y=\"70.1\" text-anchor=\"middle\">Minâ</text><text class=\"lieu-nom\" x=\"236.5\" y=\"112.19999999999999\" text-anchor=\"middle\">Muzdalifa</text><text class=\"lieu-nom\" x=\"303.7\" y=\"239.3\" text-anchor=\"middle\">'Arafa</text><path class=\"trace c-SIRA\" data-etapes=\"2 3\" d=\"M56.3 79.8C65.2 79.4 92.1 74.9 109.6 77.3C127.1 79.7 152.6 91.3 161.2 94.1\"/><path class=\"trace c-SIRA\" data-etapes=\"3\" d=\"M161.2 94.1C172.4 101.1 204.8 119.7 228.5 136.2C252.2 152.7 291.2 183.8 303.7 193.3\"/><g class=\"nord\"><path d=\"M20 12l7 20-7-5-7 5z\"/><text x=\"20\" y=\"47\" text-anchor=\"middle\">N</text></g><text class=\"lieu-nom accent\" x=\"161.2\" y=\"128.1\" text-anchor=\"middle\" data-etapes=\"1\">8</text><text class=\"lieu-nom accent\" x=\"309.7\" y=\"156.3\" text-anchor=\"middle\" data-etapes=\"2 3\">9</text><text class=\"lieu-nom accent\" x=\"222.5\" y=\"171.2\" text-anchor=\"middle\" data-etapes=\"4\">nuit</text><text class=\"lieu-nom accent\" x=\"161.2\" y=\"128.1\" text-anchor=\"middle\" data-etapes=\"5\">10</text>",
+  "legende": [
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "chemin du Prophète ﷺ et des pèlerins"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "8 du mois",
+    "titre": "De La Mecque à Minâ",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M56.3 79.8C65.2 79.4 92.1 74.9 109.6 77.3C127.1 79.7 152.6 91.3 161.2 94.1"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "En l'an 10, une foule immense vient accomplir le pèlerinage avec le Prophète ﷺ. Le 8 de Dhû al-Hijja, il va à Minâ. Il y prie et y passe la nuit.",
+      "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 2,
+      "debut": 125,
+      "fin": 125,
+      "texte": "Un lieu où les gens reviennent."
+     }
+    ]
+   },
+   {
+    "court": "9 du mois",
+    "titre": "Plus loin que Quraysh",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M161.2 94.1C172.4 101.1 204.8 119.7 228.5 136.2C252.2 152.7 291.2 183.8 303.7 193.3"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Après le lever du soleil, il repart. Quraysh pense qu'il s'arrêtera à Muzdalifa, comme elle le faisait avant l'islam. Il continue jusqu'à 'Arafa, avec tout le monde.",
+      "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 2,
+      "debut": 199,
+      "fin": 199,
+      "texte": "Partir du même lieu que les autres."
+     }
+    ],
+    "question": "Pourquoi est-ce important que Quraysh aille au même endroit que tous les autres ?"
+   },
+   {
+    "court": "Le discours",
+    "titre": "Ce qu'il faut transmettre",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À 'Arafa, le Prophète ﷺ parle à tous. Le sang et les biens de chacun sont sacrés. Les vengeances et l'usure d'avant l'islam sont abolies. Il faut craindre Allah au sujet des femmes et s'attacher à Son Livre.",
+      "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "C'est là qu'Allah révèle que la religion est complète.",
+      "source": "Sahih al-Bukhari (4407), d'après 'Umar"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 5,
+      "debut": 3,
+      "fin": 3,
+      "texte": "La religion complète."
+     }
+    ]
+   },
+   {
+    "court": "La nuit",
+    "titre": "Muzdalifa",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M303.7 193.3C297.9 190.2 281.7 184.3 269.2 174.8C256.7 165.3 235.3 142.6 228.5 136.2"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Au coucher du soleil, il quitte 'Arafa dans le calme. Il prie à Muzdalifa et y dort jusqu'à l'aube.",
+      "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 2,
+      "debut": 198,
+      "fin": 198,
+      "texte": "Après 'Arafa, se souvenir d'Allah."
+     }
+    ]
+   },
+   {
+    "court": "10 du mois",
+    "titre": "Le retour vers la Ka'ba",
+    "places": {},
+    "fleches": [
+     {
+      "camp": "SIRA",
+      "d": "M228.5 136.2C217.3 129.2 181.0 103.9 161.2 94.1C141.4 84.3 127.1 79.7 109.6 77.3C92.1 74.9 65.2 79.4 56.3 79.8"
+     }
+    ],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "À Minâ, il jette les sept cailloux et sacrifie. Puis il va à La Mecque et tourne autour de la Ka'ba.",
+      "source": "Sahih Muslim (1218), d'après Jâbir ibn 'Abdillâh"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Il demande aux gens d'apprendre de lui leurs rites, car il ne fera peut-être plus d'autre pèlerinage.",
+      "source": "Sahih Muslim (1297), d'après Jâbir"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 110,
+      "debut": 1,
+      "fin": 3,
+      "texte": "Une sourate liée à l'adieu."
+     }
+    ],
+    "idee": "La Mecque → Minâ → 'Arafa → Muzdalifa → Minâ → La Mecque. Les pèlerins suivent encore ce chemin. Le Prophète ﷺ meurt environ trois mois plus tard."
+   }
+  ]
+ }
+}

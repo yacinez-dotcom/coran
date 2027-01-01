@@ -1,5 +1,5 @@
-/* Plans de bataille et cartes : un schéma SVG en plusieurs étapes, affiché dans une fiche de la Sîra.
-   Données : data/plans/<id>.json (fond compris), fabriquées par outils/faire_plans.py.
+/* Plans de bataille et cartes : un schéma SVG en plusieurs étapes, affiché dans une fiche des pages Sîra et Prophètes.
+   Données : data/plans/sira.json et data/plans/prophetes.json, { id: schéma } (fond compris), fabriquées par outils/faire_plans.py.
    Une fiche demande son plan avec la ligne « plan: <id> ». Les couleurs viennent de variables.css. */
 Site.module('plan', {
   init() {
@@ -102,7 +102,7 @@ Site.module('plan', {
       for (const h of document.querySelectorAll('details[open] .plan:not([data-pret])')) {
         h.dataset.pret = '1';
         const zone = h.querySelector('.plan-contenu');
-        const d = await Site.donnees(`data/plans/${h.dataset.plan}.json`);
+        const d = (await Site.donnees(`data/plans/${document.getElementById('app').dataset.rendu}.json`))?.[h.dataset.plan];
         /* Un échec se voit toujours, avec sa cause : jamais de cadre vide. */
         try {
           if (!d) throw new Error('données du plan introuvables');
