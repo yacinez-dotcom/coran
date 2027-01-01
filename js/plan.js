@@ -117,14 +117,22 @@ Site.module('plan', {
     const charger = async () => {
       for (const h of document.querySelectorAll('details[open] .plan:not([data-pret])')) {
         h.dataset.pret = '1';
+        const zone = h.querySelector('.plan-contenu');
         const d = await Site.donnees(`data/plans/${h.dataset.plan}.json`);
-        if (d) monter(h.querySelector('.plan-contenu'), d); else h.hidden = true;
+        /* Un échec se voit toujours, avec sa cause : jamais de cadre vide. */
+        try {
+          if (!d) throw new Error('données du plan introuvables');
+          monter(zone, d);
+        } catch (err) {
+          console.error('[plan]', err);
+          zone.innerHTML = `<p class="plan-echec">Le plan n'a pas pu s'afficher (${e(err.message)}). <button type="button" onclick="location.reload()">Recharger la page</button></p>`;
+        }
       }
     };
     Site.part('plan', id => {
       setTimeout(charger);
       return `<section class="plan" data-plan="${e(id)}"><div class="plan-contenu"></div>
-        <p class="plan-masque">Le plan de la bataille s'appuie en partie sur les récits des biographes. Réactivez « Récits faibles et isra'iliyyat » pour l'afficher.</p></section>`;
+        <p class="plan-masque">Le plan de la bataille s'appuie en partie sur les récits des biographes. Il est masqué parce que les récits faibles sont désactivés. <button type="button" data-filtre="faibles">Afficher le plan</button></p></section>`;
     });
     document.addEventListener('toggle', ev => { if (ev.target.open) charger(); }, true);
   },

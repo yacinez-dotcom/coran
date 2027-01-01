@@ -21,6 +21,8 @@ Site.module('sira', {
       PERIODE: ['Même époque', 'La sourate date à peu près de cette période, sans lien direct.'],
     };
     const DOMAINES = { POLITIQUE: 'Politique', ECONOMIE: 'Économie', SOCIETE: 'Société' };
+    /* Module js/plan.js absent : en général, une ancienne page gardée par le navigateur. */
+    const PLAN_ABSENT = `<div class="erreur-module">Le plan animé n'a pas pu s'afficher, car votre navigateur a gardé une ancienne version de la page. <button type="button" onclick="location.reload()">Recharger la page</button></div>`;
     const paras = t => String(t || '').split(/\n{2,}/).map(p => `<p>${e(p)}</p>`).join('');
     const src = s => (s ? `<p class="src">Source : ${e(s)}</p>` : '');
 
@@ -64,7 +66,7 @@ Site.module('sira', {
             <summary class="tete">${tete}<span class="resume">${e(f.resume)}</span></summary>
             <div class="corps">
               ${f.lieu ? `<p class="lieu"><b>Lieu :</b> ${e(f.lieu)}</p>` : ''}
-              ${f.plan ? Site.rendre('plan', f.plan) : ''}
+              ${f.plan ? Site.rendre('plan', f.plan) || PLAN_ABSENT : ''}
               ${f.recits.map(recit).join('')}
               ${f.contextes.map(contexte).join('')}
               ${f.coran.length ? `<h4>Dans le Coran</h4><ul class="liens-coran">${f.coran.map(l => lien(l, noms)).join('')}</ul>` : ''}
