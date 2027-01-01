@@ -18,10 +18,9 @@
   /* Sourates */
   --MEC: light-dark(#b8924a, #d9b878);
   --MED: light-dark(#5f7024, #a9bd5c);
-  /* Encadrés de la liste des sourates : or sombre (mecquoise), olive sombre (médinoise) */
-  --MEC-carte: light-dark(#80620f, #64490a);
-  --MED-carte: light-dark(#4d5a1e, #39451a);
-  --carte-encre: #fbf7ea;
+  /* Cadres de la liste des sourates : or sombre (mecquoise), olive sombre (médinoise) */
+  --MEC-cadre: light-dark(#80620f, #b8924a);
+  --MED-cadre: light-dark(#4d5a1e, #84963f);
 
   /* Page Sîra : période « Arabie avant la révélation » (La Mecque et Médine reprennent MEC et MED) */
   --ARABIE: light-dark(#8a6fd6, #b7a2ff);

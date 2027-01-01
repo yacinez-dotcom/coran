@@ -1,0 +1,198 @@
+{
+ "numero": 98,
+ "nom": "Al-Bayyina",
+ "sens": "La Preuve",
+ "ordre": 100,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Bayyina est la centième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate At-Talâq. Elle compte 8 versets.\n\nLes savants ne sont pas d'accord sur le lieu de sa révélation. Al-Qurtubi la dit médinoise selon Ibn 'Abbas et la plupart des savants, et Ibn Kathir est de cet avis. Yahyâ ibn Sallâm et Al-Baghawi la disent mecquoise. Le site suit le Mushaf égyptien, qui la classe comme médinoise.\n\nSon nom vient du premier verset : « al-bayyina », la preuve claire. On l'appelle aussi « Lam yakun », ses premiers mots en arabe.\n\nLa sourate présente d'abord cette preuve : un Messager qui récite le Coran (1 à 3). Elle rappelle que l'ordre donné aux gens du Livre était simple : adorer Allah seul, prier et donner (4 et 5). Elle compare enfin le sort de ceux qui refusent et de ceux qui croient (6 à 8).",
+  "sources": "Tafsir al-Qurtubi (98:1) ; Tafsir al-Baghawi (98:1) ; Tafsir al-Âlûsî (introduction de la sourate 98) ; Tafsir Ibn Kathir (98:1-8) ; Coran (98:1-8)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Une preuve claire"
+  },
+  {
+   "debut": 4,
+   "fin": 5,
+   "titre": "Un message simple"
+  },
+  {
+   "debut": 6,
+   "fin": 8,
+   "titre": "Deux fins différentes"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ubayy se met à pleurer",
+     "texte": "Le Prophète ﷺ dit à Ubayy ibn Ka'b qu'Allah lui avait ordonné de lui réciter cette sourate. Ubayy demanda : « A-t-Il cité mon nom ? » Le Prophète ﷺ répondit oui. Alors Ubayy pleura.\n\nPourquoi lui réciter cette sourate ? Ibn Kathir y voit une façon de renforcer sa foi. Al-Qurtubi rapporte une autre leçon, l'humilité : même le plus savant peut réciter devant son élève.",
+     "source": "Sahih al-Bukhari (3809) et Sahih Muslim (799), d'après Anas ; Tafsir Ibn Kathir (98:1) ; Tafsir al-Qurtubi (98:1)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Le verset cite deux groupes. Les gens du Livre sont les juifs et les chrétiens, qui avaient reçu une révélation. Les polythéistes adoraient des idoles.\n\nIbn 'Abbas pense surtout à des gens de cette époque : les tribus juives de Médine, et les polythéistes de La Mecque et de Médine.",
+     "source": "Tafsir Ibn Kathir (98:1) ; Tafsir al-Qurtubi (98:1)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot qui a fait réfléchir les savants",
+     "texte": "Le mot « munfakkîn » vient d'un verbe qui veut dire se détacher. De quoi ? Mujâhid et Qatâda comprennent : ils n'allaient pas quitter ce qu'ils suivaient avant que la vérité leur soit montrée. Al-Baghawi ajoute que le verset parle alors de ceux qui ont cru ensuite.\n\nAt-Tabari comprend autrement : ils ne se sont divisés au sujet du Prophète ﷺ qu'après sa venue.",
+     "source": "Tafsir Ibn Kathir (98:1) ; Tafsir al-Baghawi (98:1) ; Tafsir at-Tabari (98:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La preuve est un homme qui récite",
+     "texte": "Le verset explique lui-même quelle est cette preuve : un Messager d'Allah, avec le Coran qu'il récite.\n\nLe texte parle de feuillets. Al-Baghawi précise que le Prophète ﷺ ne lisait pas un livre : il récitait par cœur. Les mots qu'il récitait étaient écrits dans ces feuillets. Ils sont « purifiés », c'est-à-dire sans mensonge.\n\nIbn Kathir rapproche ce verset d'un autre, sur les feuillets honorés auprès d'Allah. La sourate 80 en parle (80:13).",
+     "source": "Tafsir al-Baghawi (98:2) ; Tafsir Ibn Kathir (98:2) ; Coran (80:13)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des écrits bien droits",
+     "texte": "Le mot « qayyima » décrit une chose droite et juste. At-Tabari explique que ces écrits ne contiennent pas d'erreur, car ils viennent d'Allah.\n\nPour Al-Baghawi, les « écrits » cités ici sont les versets et les règles du Coran.",
+     "source": "Tafsir Ibn Kathir (98:3) ; Tafsir al-Baghawi (98:3)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Divisés après la preuve",
+     "texte": "Al-Baghawi rapporte l'explication des exégètes. Les gens du Livre étaient d'accord pour attendre un prophète. Quand il fut envoyé, certains crurent en lui et d'autres non.\n\nLe verset ne met donc pas tout le monde dans le même groupe. Des savants juifs de Médine sont devenus musulmans, comme 'Abd Allâh ibn Salâm. Il est cité à la sourate 3 (3:113).\n\nIbn Kathir y voit une leçon plus large : des peuples ont reçu des preuves claires, puis se sont divisés sur le sens de leurs livres. Un autre verset demande aux musulmans de ne pas faire pareil (3:105).",
+     "source": "Tafsir al-Baghawi (98:4) ; Tafsir Ibn Kathir (98:4) ; Coran (3:105 ; 3:113)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le même ordre dans la Torah et l'Évangile",
+     "texte": "Ibn 'Abbas explique que la Torah et l'Évangile demandaient la même chose : adorer Allah seul, avec sincérité. Le Résumé de l'Exégèse ajoute que le Coran ne demande rien d'autre sur ce point.\n\nLe mot « hunafâ' » est le pluriel de « hanîf ». Il désigne ceux qui quittent le polythéisme pour adorer Allah seul. Ce mot est expliqué à la sourate 6 (6:161).",
+     "source": "Tafsir al-Baghawi (98:5) ; Tafsir Ibn Kathir (98:5) ; Résumé de l'Exégèse (98:5) ; Coran (6:161)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'intention d'abord",
+     "texte": "Le verset demande la sincérité avant de citer la prière et l'aumône. Le Prophète ﷺ a dit que les actes valent par leurs intentions, et que chacun aura selon ce qu'il a voulu.\n\nIbn Kathir distingue ensuite deux actes : la prière, l'adoration la plus noble du corps, et l'aumône, qui fait du bien aux pauvres.",
+     "source": "Sahih al-Bukhari (54) et Sahih Muslim (1907), d'après 'Umar ; Tafsir Ibn Kathir (98:5)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Croire, est-ce aussi agir ?",
+     "texte": "Ibn Kathir rapporte que beaucoup de grands savants, comme Az-Zuhrî et Ash-Shâfi'î, se sont appuyés sur ce verset. Pour eux, les actes font partie de la foi.\n\nLeur raison est simple : le verset réunit la sincérité, la prière et l'aumône, puis il appelle tout cela « la religion droite ».",
+     "source": "Tafsir Ibn Kathir (98:5)"
+    }
+   ],
+   "noms": [
+    "al-ilah"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des mots très durs",
+     "texte": "Le mot « bariyya » veut dire « les créatures ». Ibn Kathir explique que le verset parle de ceux qui se sont opposés aux livres et aux prophètes d'Allah : leur châtiment n'aura pas de fin. Al-Qurtubi rapporte deux avis : ce jugement est général, ou il vise les gens de cette époque. Il remarque que d'autres, comme Pharaon, ont pu être pires.\n\nCe verset ne vise pas une origine ou un peuple : des juifs, des chrétiens et des polythéistes ont cru. Il parle de ceux qui refusent après la preuve. Le cas de ceux qui n'ont jamais reçu le message est expliqué à la sourate 17 (17:15).\n\nLe jugement de chaque personne appartient à Allah. Le musulman, lui, reste bon et juste avec ceux qui vivent en paix avec lui, comme l'explique la sourate 60 (60:8).",
+     "source": "Tafsir Ibn Kathir (98:6) ; Tafsir al-Qurtubi (98:6) ; Coran (17:15 ; 60:8)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Meilleurs que les anges ?",
+     "texte": "Abû Hurayra et d'autres savants se sont appuyés sur ce verset pour dire que les croyants ont un rang plus élevé que les anges. Une autre parole d'Abû Hurayra est plus prudente : le croyant est plus noble que certains anges.\n\nLe verset donne surtout deux conditions : croire, et bien agir. Ibn Kathir les relie au cœur et au corps.",
+     "source": "Tafsir Ibn Kathir (98:7) ; Tafsir al-Qurtubi (98:7)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Ô meilleure des créatures ! »",
+     "texte": "Un homme appela ainsi le Prophète ﷺ. Il répondit : « C'est Ibrâhîm. »\n\nCet homme employait les mêmes mots que le verset. Par sa réponse, le Prophète ﷺ laisse l'honneur à un autre prophète, Ibrâhîm (Abraham).",
+     "source": "Sahih Muslim (2369), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Plus grand que les jardins",
+     "texte": "Le verset cite les jardins, puis l'agrément d'Allah. Ibn Kathir explique que cet agrément est plus élevé que tous les délices. La sourate 9 raconte comment Allah l'annoncera aux gens du Paradis (9:72).\n\nL'agrément va dans les deux sens : ils seront heureux de ce qu'Allah leur a donné.",
+     "source": "Tafsir Ibn Kathir (98:8) ; Coran (9:72)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Craindre sans voir",
+     "texte": "La sourate finit par la clé de cette récompense : « khashya », la crainte d'Allah. Ibn Kathir la décrit ainsi : adorer Allah comme si on Le voyait, en sachant que Lui nous voit. Al-Baghawi ajoute un signe concret : s'éloigner du péché.\n\nAs-Suddî posait aussi une question : si tu n'es pas satisfait d'Allah, comment Lui demandes-tu d'être satisfait de toi ?",
+     "source": "Tafsir Ibn Kathir (98:8) ; Tafsir al-Baghawi (98:8)"
+    }
+   ],
+   "noms": [
+    "ar-rida",
+    "ar-rabb"
+   ]
+  }
+ }
+}

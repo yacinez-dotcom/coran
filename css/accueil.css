@@ -46,9 +46,8 @@ a.carte-s:hover { border-color: var(--ink-2); }
 .carte-s .ar { font-family: var(--f-ar); font-size: 22px; }
 .carte-s .pt { font-size: 13px; }
 
-/* Couleur de l'encadré selon le type de sourate */
-.carte-s[data-type=MEC] { --fond: var(--MEC-carte); --bord: var(--MEC); }
-.carte-s[data-type=MED] { --fond: var(--MED-carte); --bord: var(--MED); }
-.carte-s[data-type] { background: var(--fond); border-color: var(--bord); color: var(--carte-encre); }
-.carte-s[data-type] .ord, .carte-s[data-type] .sens { color: color-mix(in srgb, var(--carte-encre) 86%, transparent); }
-a.carte-s[data-type]:hover { border-color: var(--carte-encre); }
+/* Couleur du cadre selon le type de sourate (le fond ne change pas) */
+.carte-s[data-type] { border-width: 2px; }
+.carte-s[data-type=MEC] { border-color: var(--MEC-cadre); }
+.carte-s[data-type=MED] { border-color: var(--MED-cadre); }
+a.carte-s[data-type]:hover { border-color: var(--ink-2); }
