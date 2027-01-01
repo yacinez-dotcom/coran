@@ -1,4 +1,12 @@
 /* Plans animés des batailles (js/plan.js). */
+/* Repère sur la fiche fermée */
+.a-plan {
+  order: 1; justify-self: start; margin-top: 4px; padding: 4px 12px; border-radius: 99px; font-size: 14px; font-weight: 600;
+  background: var(--band); color: var(--band-ink);
+}
+.a-plan::before { content: "▶"; font-size: 10px; margin-inline-end: 7px; vertical-align: 1px; }
+.fiche details[open] .a-plan { display: none; }
+
 .plan { border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-2); padding: 14px; }
 .plan h4, .plan h5 { margin: 0; line-height: 1.25; }
 .plan h4 { font-size: 19px; }
