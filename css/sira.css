@@ -42,6 +42,9 @@
 .fiche .bloc { border: 1px solid var(--line); }
 .fiche.EVENEMENT .bloc:not(.contexte), .fiche.CONTEXTE .bloc { background: var(--bg); }
 
+.fiche.arbre { --p: var(--SIRA); max-width: 820px; padding: 24px 0 0; }
+.fiche.arbre::before, .fiche.arbre::after { display: none; }
+
 .liens-coran { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .liens-coran li { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 6px 14px; align-items: start; font-size: 15px; }
 .vers-coran {

@@ -76,6 +76,15 @@ Site.module('sira', {
         </li>`;
     };
 
+    /* En tête de la page Prophètes : l'ordre des prophètes, adresse #prophetes-frise. */
+    const arbre = ouvert => `
+      <div class="wrap"><div class="fiche arbre" id="f-frise">
+        <details${ouvert ? ' open' : ''}>
+          <summary class="tete"><span class="titre">Qui vient avant qui ?</span><span class="a-plan">L'arbre des prophètes</span><span class="resume">D'Âdam à Muhammad ﷺ, en un seul schéma. Touchez un nom pour ouvrir sa fiche.</span></summary>
+          <div class="corps">${Site.rendre('plan', 'plan-frise') || PLAN_ABSENT}</div>
+        </details>
+      </div></div>`;
+
     Site.on('route', async r => {
       const page = Object.hasOwn(PAGES, r.vue) && PAGES[r.vue];
       if (!page) return;
@@ -95,6 +104,7 @@ Site.module('sira', {
           <nav class="periodes" aria-label="Périodes">${d.periodes.map(p => `<button type="button" class="p-${e(p.code)}" data-periode="${e(p.code)}"><b>${e(p.titre)}</b><span>${e(p.dates)}</span></button>`).join('')}</nav>
         </div></section>
         <div class="barre"><div class="wrap">${Site.rendre('filtre-faibles')}</div></div>
+        ${r.vue === 'prophetes' ? arbre(r.fiche === 'frise') : ''}
         <div class="wrap">${d.periodes.map(p => `
           <section class="periode p-${e(p.code)}" id="p-${e(p.code)}">
             <h2>${e(p.titre)}</h2><p class="muted small">${e(p.dates)}</p>
@@ -110,7 +120,7 @@ Site.module('sira', {
       const p = ev.target.closest('[data-periode]');
       if (p) document.getElementById('p-' + p.dataset.periode)?.scrollIntoView();
       /* Le bouton « retour » du navigateur ramène à la fiche ouverte. */
-      const f = ev.target.closest('.vers-coran')?.closest('.fiche');
+      const f = ev.target.closest('.vers-coran, .noeud')?.closest('.fiche');
       if (f) try { history.replaceState(null, '', `#${document.getElementById('app').dataset.rendu}-${f.id.slice(2)}`); } catch { /* ignoré */ }
     });
   },

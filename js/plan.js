@@ -41,7 +41,7 @@ Site.module('plan', {
         <ol class="plan-etapes">${d.etapes.map((t, i) => `<li><button type="button" data-etape="${i}"><b>${i + 1}</b> <span>${e(t.court)}</span></button></li>`).join('')}</ol>
         <div class="plan-corps">
           <div class="plan-carte">
-            <svg viewBox="0 0 ${d.largeur} ${d.hauteur}" role="img" aria-label="${e(d.description)}">
+            <svg viewBox="0 0 ${d.largeur} ${d.hauteur}" role="${d.fond.includes('<a ') ? 'group' : 'img'}" aria-label="${e(d.description)}">
               ${d.fond}
               <g class="fleches"></g>${d.unites.map(unite).join('')}<g class="reperes"></g>
             </svg>

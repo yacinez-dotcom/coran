@@ -107,6 +107,13 @@
 .plan-carte .mur { fill: color-mix(in srgb, var(--CROY) 34%, var(--bg)); stroke: var(--CROY); stroke-width: 1.5; }
 .plan-carte .riviere { fill: none; stroke: color-mix(in srgb, var(--GHAYB) 48%, var(--bg)); stroke-width: 34; }
 .plan-carte .cadeau, .plan-carte .trone { fill: color-mix(in srgb, var(--AKHIRA) 55%, var(--bg)); stroke: color-mix(in srgb, var(--AKHIRA) 75%, var(--ink)); stroke-width: 1.8; stroke-linejoin: round; }
+.plan-carte .branche { fill: none; stroke: var(--line); stroke-width: 6; stroke-linecap: round; } .plan-carte .branche.vive { stroke: var(--SIRA); }
+.plan-carte .noeud { cursor: pointer; } .plan-carte .noeud-vif { pointer-events: none; }
+.plan-carte .noeud rect { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; } .plan-carte .noeud text { fill: var(--ink-2); }
+.plan-carte .noeud text, .plan-carte .noeud-vif text { font-size: 14px; font-weight: 600; stroke: none; } .plan-carte .grand text { font-size: 15.5px; }
+.plan-carte .noeud-vif rect { fill: color-mix(in srgb, var(--n) 22%, var(--bg)); stroke: var(--n); stroke-width: 2; } .plan-carte .noeud-vif text { fill: var(--ink); }
+.plan-carte .incertain rect { stroke-dasharray: 4 4; }
+.plan-carte .noeud:focus-visible { outline: none; } .plan-carte .noeud:focus-visible rect { stroke: var(--ink); stroke-width: 3.5; }
 .plan-carte .repere { font-style: italic; }
 
 .plan-legende { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }
@@ -114,6 +121,7 @@
 .plan-legende i { width: 11px; height: 11px; background: var(--c); border-radius: 2px; flex: none; }
 .plan-legende .rond { width: 7px; height: 7px; border-radius: 50%; }
 .plan-legende .zone { width: 14px; border-radius: 99px; }
+.plan-legende .pointille { width: 14px; background: none; border: 1.5px dashed var(--ink-2); border-radius: 99px; }
 .plan-legende .triangle { border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
 
 .plan-num { margin: 0; font-size: 13px; color: var(--ink-2); }

@@ -1931,5 +1931,244 @@
     "idee": "Nouvelle → lettre → cadeau → trône → foi. La reine observe, teste, puis change d'avis quand la vérité est claire. Personne n'a combattu."
    }
   ]
+ },
+ "plan-frise": {
+  "id": "plan-frise",
+  "titre": "L'arbre des prophètes",
+  "intro": "Six étapes. Gardez une image en tête : un tronc, puis deux branches. Touchez un nom pour ouvrir sa fiche.",
+  "description": "Arbre des prophètes, du haut vers le bas : d'Âdam à Ibrâhîm sur un seul tronc, puis deux branches, celle d'Ismâ'îl à gauche et celle d'Ishâq à droite. Muhammad est au bout de la branche d'Ismâ'îl.",
+  "note": "L'ordre suit le Coran, les hadiths et l'ouvrage d'Ibn Kathir. L'espace entre les noms ne représente pas une durée. Un contour en pointillé indique une place incertaine.",
+  "masquer": false,
+  "largeur": 360,
+  "hauteur": 700,
+  "fond": "<path class=\"branche\" d=\"M180 26V236M180 236C180 268 70 256 70 292V668M180 236C180 268 200 262 200 292V600M156 504H240M150 556H240M160 424H232\"/><path class=\"branche vive\" data-etapes=\"1 6\" d=\"M180 236C180 268 70 256 70 292V668\"/><a class=\"noeud\" href=\"#prophetes-adam-creation\"><rect x=\"155.0\" y=\"12.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"31\" text-anchor=\"middle\">Âdam</text></a><a class=\"noeud incertain\" href=\"#prophetes-idris\"><rect x=\"151.5\" y=\"52.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"71\" text-anchor=\"middle\">Idrîs</text></a><a class=\"noeud\" href=\"#prophetes-nuh-appel\"><rect x=\"159.0\" y=\"92.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"111\" text-anchor=\"middle\">Nûh</text></a><a class=\"noeud\" href=\"#prophetes-hud\"><rect x=\"159.0\" y=\"132.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"151\" text-anchor=\"middle\">Hûd</text></a><a class=\"noeud\" href=\"#prophetes-salih\"><rect x=\"151.5\" y=\"172.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\">Sâlih</text></a><a class=\"noeud grand\" href=\"#prophetes-ibrahim-idoles\"><rect x=\"140.5\" y=\"220.0\" width=\"79\" height=\"32\" rx=\"16.0\"/><text x=\"180\" y=\"241\" text-anchor=\"middle\">Ibrâhîm</text></a><a class=\"noeud\" href=\"#prophetes-lut\"><rect x=\"285.0\" y=\"222.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"241\" text-anchor=\"middle\">Lût</text></a><a class=\"noeud\" href=\"#prophetes-ibrahim-kaaba\"><rect x=\"34.0\" y=\"278.0\" width=\"72\" height=\"28\" rx=\"14.0\"/><text x=\"70\" y=\"297\" text-anchor=\"middle\">Ismâ'îl</text></a><a class=\"noeud\" href=\"#prophetes-ibrahim-anges\"><rect x=\"171.5\" y=\"278.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"297\" text-anchor=\"middle\">Ishâq</text></a><a class=\"noeud\" href=\"#prophetes-yusuf-retrouvailles\"><rect x=\"168.0\" y=\"318.0\" width=\"64\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"337\" text-anchor=\"middle\">Ya'qûb</text></a><a class=\"noeud\" href=\"#prophetes-yusuf-puits\"><rect x=\"171.5\" y=\"358.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"377\" text-anchor=\"middle\">Yûsuf</text></a><a class=\"noeud incertain\" href=\"#prophetes-shuayb\"><rect x=\"270.0\" y=\"278.0\" width=\"72\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"297\" text-anchor=\"middle\">Shu'ayb</text></a><a class=\"noeud incertain\" href=\"#prophetes-ayyub\"><rect x=\"277.5\" y=\"318.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"337\" text-anchor=\"middle\">Ayyûb</text></a><a class=\"noeud incertain\" href=\"#prophetes-ilyas-alyasa\"><rect x=\"262.5\" y=\"358.0\" width=\"87\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"377\" text-anchor=\"middle\">Dhul-Kifl</text></a><a class=\"noeud incertain\" href=\"#prophetes-yunus\"><rect x=\"277.5\" y=\"398.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"417\" text-anchor=\"middle\">Yûnus</text></a><a class=\"noeud\" href=\"#prophetes-musa-naissance\"><rect x=\"135.0\" y=\"410.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"160\" y=\"429\" text-anchor=\"middle\">Mûsâ</text></a><a class=\"noeud\" href=\"#prophetes-musa-pharaon\"><rect x=\"203.5\" y=\"410.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"232\" y=\"429\" text-anchor=\"middle\">Hârûn</text></a><a class=\"noeud incertain\" href=\"#prophetes-ilyas-alyasa\"><rect x=\"131.5\" y=\"450.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"160\" y=\"469\" text-anchor=\"middle\">Ilyâs</text></a><a class=\"noeud incertain\" href=\"#prophetes-ilyas-alyasa\"><rect x=\"196.5\" y=\"450.0\" width=\"79\" height=\"28\" rx=\"14.0\"/><text x=\"236\" y=\"469\" text-anchor=\"middle\">Al-Yasa'</text></a><a class=\"noeud\" href=\"#prophetes-dawud\"><rect x=\"127.5\" y=\"490.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"156\" y=\"509\" text-anchor=\"middle\">Dâwûd</text></a><a class=\"noeud\" href=\"#prophetes-sulayman-royaume\"><rect x=\"200.5\" y=\"490.0\" width=\"79\" height=\"28\" rx=\"14.0\"/><text x=\"240\" y=\"509\" text-anchor=\"middle\">Sulaymân</text></a><a class=\"noeud\" href=\"#prophetes-zakariya-yahya\"><rect x=\"106.5\" y=\"542.0\" width=\"87\" height=\"28\" rx=\"14.0\"/><text x=\"150\" y=\"561\" text-anchor=\"middle\">Zakariyyâ</text></a><a class=\"noeud\" href=\"#prophetes-zakariya-yahya\"><rect x=\"211.5\" y=\"542.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"240\" y=\"561\" text-anchor=\"middle\">Yahyâ</text></a><a class=\"noeud\" href=\"#prophetes-isa-naissance\"><rect x=\"175.0\" y=\"586.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"605\" text-anchor=\"middle\">'Îsâ</text></a><a class=\"noeud grand\" href=\"#sira\"><rect x=\"19.0\" y=\"652.0\" width=\"118\" height=\"32\" rx=\"16.0\"/><text x=\"78\" y=\"673\" text-anchor=\"middle\">Muhammad ﷺ</text></a><g class=\"noeud-vif\" style=\"--n:var(--GHAYB)\" data-etapes=\"1 2\"><rect x=\"155.0\" y=\"12.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"31\" text-anchor=\"middle\">Âdam</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--GHAYB)\" data-etapes=\"1 2\"><rect x=\"151.5\" y=\"52.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"71\" text-anchor=\"middle\">Idrîs</text></g><g class=\"noeud-vif\" style=\"--n:var(--GHAYB)\" data-etapes=\"1 2\"><rect x=\"159.0\" y=\"92.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"111\" text-anchor=\"middle\">Nûh</text></g><g class=\"noeud-vif\" style=\"--n:var(--GHAYB)\" data-etapes=\"1 2\"><rect x=\"159.0\" y=\"132.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"151\" text-anchor=\"middle\">Hûd</text></g><g class=\"noeud-vif\" style=\"--n:var(--GHAYB)\" data-etapes=\"1 2\"><rect x=\"151.5\" y=\"172.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\">Sâlih</text></g><g class=\"noeud-vif grand\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3 6\"><rect x=\"140.5\" y=\"220.0\" width=\"79\" height=\"32\" rx=\"16.0\"/><text x=\"180\" y=\"241\" text-anchor=\"middle\">Ibrâhîm</text></g><g class=\"noeud-vif\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"285.0\" y=\"222.0\" width=\"42\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"241\" text-anchor=\"middle\">Lût</text></g><g class=\"noeud-vif\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3 6\"><rect x=\"34.0\" y=\"278.0\" width=\"72\" height=\"28\" rx=\"14.0\"/><text x=\"70\" y=\"297\" text-anchor=\"middle\">Ismâ'îl</text></g><g class=\"noeud-vif\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"171.5\" y=\"278.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"297\" text-anchor=\"middle\">Ishâq</text></g><g class=\"noeud-vif\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"168.0\" y=\"318.0\" width=\"64\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"337\" text-anchor=\"middle\">Ya'qûb</text></g><g class=\"noeud-vif\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"171.5\" y=\"358.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"377\" text-anchor=\"middle\">Yûsuf</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"270.0\" y=\"278.0\" width=\"72\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"297\" text-anchor=\"middle\">Shu'ayb</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"277.5\" y=\"318.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"337\" text-anchor=\"middle\">Ayyûb</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"262.5\" y=\"358.0\" width=\"87\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"377\" text-anchor=\"middle\">Dhul-Kifl</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--AKHIRA)\" data-etapes=\"1 3\"><rect x=\"277.5\" y=\"398.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"306\" y=\"417\" text-anchor=\"middle\">Yûnus</text></g><g class=\"noeud-vif\" style=\"--n:var(--PROPH)\" data-etapes=\"1 4\"><rect x=\"135.0\" y=\"410.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"160\" y=\"429\" text-anchor=\"middle\">Mûsâ</text></g><g class=\"noeud-vif\" style=\"--n:var(--PROPH)\" data-etapes=\"1 4\"><rect x=\"203.5\" y=\"410.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"232\" y=\"429\" text-anchor=\"middle\">Hârûn</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--RECIT)\" data-etapes=\"1 4\"><rect x=\"131.5\" y=\"450.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"160\" y=\"469\" text-anchor=\"middle\">Ilyâs</text></g><g class=\"noeud-vif incertain\" style=\"--n:var(--RECIT)\" data-etapes=\"1 4\"><rect x=\"196.5\" y=\"450.0\" width=\"79\" height=\"28\" rx=\"14.0\"/><text x=\"236\" y=\"469\" text-anchor=\"middle\">Al-Yasa'</text></g><g class=\"noeud-vif\" style=\"--n:var(--RECIT)\" data-etapes=\"1 4\"><rect x=\"127.5\" y=\"490.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"156\" y=\"509\" text-anchor=\"middle\">Dâwûd</text></g><g class=\"noeud-vif\" style=\"--n:var(--RECIT)\" data-etapes=\"1 4\"><rect x=\"200.5\" y=\"490.0\" width=\"79\" height=\"28\" rx=\"14.0\"/><text x=\"240\" y=\"509\" text-anchor=\"middle\">Sulaymân</text></g><g class=\"noeud-vif\" style=\"--n:var(--REGLE)\" data-etapes=\"1 5\"><rect x=\"106.5\" y=\"542.0\" width=\"87\" height=\"28\" rx=\"14.0\"/><text x=\"150\" y=\"561\" text-anchor=\"middle\">Zakariyyâ</text></g><g class=\"noeud-vif\" style=\"--n:var(--REGLE)\" data-etapes=\"1 5\"><rect x=\"211.5\" y=\"542.0\" width=\"57\" height=\"28\" rx=\"14.0\"/><text x=\"240\" y=\"561\" text-anchor=\"middle\">Yahyâ</text></g><g class=\"noeud-vif\" style=\"--n:var(--REGLE)\" data-etapes=\"1 5\"><rect x=\"175.0\" y=\"586.0\" width=\"50\" height=\"28\" rx=\"14.0\"/><text x=\"200\" y=\"605\" text-anchor=\"middle\">'Îsâ</text></g><g class=\"noeud-vif grand\" style=\"--n:var(--SIRA)\" data-etapes=\"1 6\"><rect x=\"19.0\" y=\"652.0\" width=\"118\" height=\"32\" rx=\"16.0\"/><text x=\"78\" y=\"673\" text-anchor=\"middle\">Muhammad ﷺ</text></g><text class=\"lieu-nom doux\" x=\"306\" y=\"262\" text-anchor=\"middle\" data-etapes=\"1 3\">neveu d'Ibrâhîm</text><text class=\"lieu-nom doux\" x=\"82\" y=\"344\" text-anchor=\"start\" data-etapes=\"1 6\"><tspan x=\"82\" dy=\"0\">un seul</tspan><tspan x=\"82\" dy=\"15\">prophète</tspan><tspan x=\"82\" dy=\"15\">ensuite</tspan></text><text class=\"lieu-nom doux\" x=\"310\" y=\"490\" text-anchor=\"middle\" data-etapes=\"1 4\"><tspan x=\"310\" dy=\"0\">les fils</tspan><tspan x=\"310\" dy=\"15\">d'Israël</tspan></text><text class=\"lieu-nom doux\" x=\"214\" y=\"644\" text-anchor=\"middle\" data-etapes=\"1 6\">environ 600 ans</text>",
+  "legende": [
+   {
+    "camp": "GHAYB",
+    "forme": "zone",
+    "texte": "les origines"
+   },
+   {
+    "camp": "AKHIRA",
+    "forme": "zone",
+    "texte": "Ibrâhîm et les siens"
+   },
+   {
+    "camp": "PROPH",
+    "forme": "zone",
+    "texte": "Mûsâ"
+   },
+   {
+    "camp": "RECIT",
+    "forme": "zone",
+    "texte": "après Mûsâ"
+   },
+   {
+    "camp": "REGLE",
+    "forme": "zone",
+    "texte": "'Îsâ"
+   },
+   {
+    "camp": "SIRA",
+    "forme": "zone",
+    "texte": "le dernier"
+   },
+   {
+    "camp": "MORT",
+    "forme": "pointille",
+    "texte": "place incertaine"
+   }
+  ],
+  "unites": [],
+  "etapes": [
+   {
+    "court": "L'arbre",
+    "titre": "Un seul message, du premier au dernier",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Allah a envoyé un messager à chaque peuple, avec le même appel : L'adorer et fuir les fausses divinités. Il ne les a pas tous nommés au Prophète ﷺ.",
+      "source": "Coran (16:36 ; 4:164)"
+     },
+     {
+      "fiabilite": "",
+      "texte": "Le Coran nomme vingt-cinq prophètes, si l'on compte Dhul-Kifl, dont le statut est discuté.",
+      "source": "Tafsir Ibn Kathir (4:164)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 16,
+      "debut": 36,
+      "fin": 36,
+      "texte": "Un messager pour chaque peuple."
+     },
+     {
+      "sourate": 4,
+      "debut": 163,
+      "fin": 164,
+      "texte": "Ceux qui sont nommés, et les autres."
+     }
+    ]
+   },
+   {
+    "court": "Le tronc",
+    "titre": "D'Âdam à Sâlih",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Âdam est le premier homme. Nûh est le premier messager envoyé aux habitants de la terre. Les 'Âd, peuple de Hûd, viennent après le peuple de Nûh. Les Thamûd, peuple de Sâlih, viennent après les 'Âd.",
+      "source": "Coran (7:69 et 7:74) ; Sahih al-Bukhari (3340), d'après Abû Hurayra"
+     },
+     {
+      "fiabilite": "",
+      "texte": "La place d'Idrîs est discutée : avant Nûh pour les uns, parmi les fils d'Israël pour d'autres.",
+      "source": "Les Histoires des prophètes (Ibn Kathir), chapitre sur Idrîs"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 7,
+      "debut": 69,
+      "fin": 69,
+      "texte": "Après le peuple de Nûh."
+     },
+     {
+      "sourate": 7,
+      "debut": 74,
+      "fin": 74,
+      "texte": "Après les 'Âd."
+     }
+    ]
+   },
+   {
+    "court": "La fourche",
+    "titre": "Ibrâhîm, père de deux branches",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Allah donne à Ibrâhîm, déjà âgé, Ismâ'îl et Ishâq. Il place la prophétie et le Livre dans sa descendance.",
+      "source": "Coran (14:39 ; 29:27)"
+     },
+     {
+      "fiabilite": "",
+      "texte": "Après Ibrâhîm, tous les prophètes viennent de lui. L'ordre exact de Shu'ayb, d'Ayyûb, de Dhul-Kifl et de Yûnus n'est pas donné par le Coran.",
+      "source": "Tafsir Ibn Kathir (29:27)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 14,
+      "debut": 39,
+      "fin": 39,
+      "texte": "Ismâ'îl et Ishâq."
+     },
+     {
+      "sourate": 29,
+      "debut": 27,
+      "fin": 27,
+      "texte": "La prophétie dans sa descendance."
+     }
+    ],
+    "question": "Presque tous les prophètes suivants viennent d'Ishâq. D'où viendra le dernier ?"
+   },
+   {
+    "court": "Les fils d'Israël",
+    "titre": "Une longue suite de prophètes",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Mûsâ est envoyé avec son frère Hârûn. Après lui, Dâwûd reçoit la royauté, puis son fils Sulaymân lui succède.",
+      "source": "Coran (28:34-35 ; 2:246-251 ; 38:30)"
+     },
+     {
+      "fiabilite": "",
+      "texte": "Israël est l'autre nom de Ya'qûb, petit-fils d'Ibrâhîm. Ilyâs et Al-Yasa' sont placés ici selon l'avis courant.",
+      "source": "Les Histoires des prophètes (Ibn Kathir), chapitres sur Jacob et sur Élie"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 6,
+      "debut": 83,
+      "fin": 86,
+      "texte": "Dix-huit prophètes cités ensemble."
+     }
+    ]
+   },
+   {
+    "court": "'Îsâ",
+    "titre": "Le dernier de cette branche",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Zakariyyâ demande un fils et reçoit Yahyâ. 'Îsâ vit à la même époque : lui et Yahyâ sont cousins. Il annonce un messager après lui, nommé Ahmad.",
+      "source": "Coran (19:7 ; 61:6) ; Sahih al-Bukhari (3430), d'après Mâlik ibn Sa'sa'a"
+     },
+     {
+      "fiabilite": "",
+      "texte": "'Îsâ est le dernier des prophètes issus des fils d'Israël.",
+      "source": "Tafsir Ibn Kathir (29:27)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 61,
+      "debut": 6,
+      "fin": 6,
+      "texte": "L'annonce de 'Îsâ."
+     }
+    ]
+   },
+   {
+    "court": "Le dernier",
+    "titre": "Il vient de l'autre branche",
+    "places": {},
+    "fleches": [],
+    "reperes": [],
+    "textes": [
+     {
+      "fiabilite": "AUTH",
+      "texte": "Le Prophète ﷺ est de la descendance d'Ismâ'îl. Environ six cents ans le séparent de 'Îsâ.",
+      "source": "Sahih Muslim (2276), d'après Wâthila ibn al-Asqa' ; Sahih al-Bukhari (3948), d'après Salmân"
+     },
+     {
+      "fiabilite": "AUTH",
+      "texte": "Il se compare à la dernière brique d'une belle maison : il ne manquait qu'elle. Il est le sceau des prophètes.",
+      "source": "Sahih al-Bukhari (3535), d'après Abû Hurayra ; Coran (33:40)"
+     }
+    ],
+    "versets": [
+     {
+      "sourate": 2,
+      "debut": 129,
+      "fin": 129,
+      "texte": "L'invocation d'Ibrâhîm et d'Ismâ'îl."
+     },
+     {
+      "sourate": 33,
+      "debut": 40,
+      "fin": 40,
+      "texte": "Le sceau des prophètes."
+     }
+    ],
+    "idee": "Un tronc → deux branches → une longue suite chez les fils d'Israël → un seul prophète du côté d'Ismâ'îl, le dernier. C'est la réponse à l'invocation faite en bâtissant la Ka'ba : « Suscite l'un des leurs comme Messager »."
+   }
+  ]
  }
 }
