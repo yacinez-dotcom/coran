@@ -5,45 +5,45 @@
  "ordre": 3,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate Al-Muzzammil (« L'Enveloppé ») occupe le troisième rang dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Son début a été révélé à La Mecque, tout au début de la mission prophétique, peu après les premiers versets des sourates 96 et 68. À cette époque, le Prophète ﷺ est encore en train de prendre la mesure de la lourde responsabilité qui vient de lui être confiée. L'appel se fait encore dans la discrétion, face à une société mecquoise attachée à l'idolâtrie.\n\nLa sourate s'ouvre sur un ordre direct adressé au Prophète ﷺ, qui s'enveloppe dans ses vêtements pour dormir ou se reposer : Allah lui commande de se lever la nuit pour prier et réciter le Coran avec soin. Cette préparation spirituelle nocturne est indispensable pour fortifier son cœur, car il va bientôt recevoir une parole lourde de sens et de responsabilités. Les thèmes principaux s'articulent autour de la prière nocturne (qiyam al-layl), de la constance dans l'adoration, du rappel de l'unicité d'Allah et de l'endurance face aux moqueries et aux mensonges des opposants mecquois. Allah avertit aussi les incrédules en évoquant le sort de Pharaon qui a désobéi à Moussa, et Il annonce la terreur du Jour de la Résurrection.\n\nLa fin de la sourate (verset 20) comporte un allègement majeur de la prière nocturne, qui avait d'abord été rendue obligatoire pour le Prophète ﷺ et ses compagnons.",
-  "sources": "Le Nectar cacheté (chapitre sur l'avènement de la prophétie et de la mission) ; Tafsir Ibn Kathir (sourate 73) ; As-Sahih al-Musnad min Asbab an-Nuzul (Muqbil al-Wadi'i)"
+  "texte": "Al-Muzzammil est la troisième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), après les sourates 96 et 68. Elle compte 20 versets.\n\nIbn Kathir affirme qu'elle est entièrement mecquoise. D'autres avis placent à Médine les versets 10 et 11, ou le verset 20. Le Mushaf égyptien suit ces avis.\n\nAu début, le Prophète ﷺ est enveloppé dans ses vêtements. Allah lui demande de se lever pour prier une grande partie de la nuit. 'Aïcha raconte qu'il le fit avec ses compagnons pendant un an, au point que leurs pieds gonflaient. Puis le dernier verset rendit les choses plus faciles.\n\nEntre les deux, la sourate demande au Prophète ﷺ d'être patient face aux moqueries. Elle prévient aussi ceux qui le rejettent, en rappelant ce qui est arrivé à Pharaon. Son nom vient du premier verset.",
+  "sources": "Sahih Muslim (746), d'après 'Aïcha ; Tafsir Ibn Kathir (73:1 et 73:20) ; Tafsir al-Qurtubi (73:1)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 9,
-   "titre": "L'ordre de la prière nocturne et la préparation à une parole lourde"
+   "titre": "Lève-toi la nuit"
   },
   {
    "debut": 10,
    "fin": 14,
-   "titre": "L'endurance face aux opposants et la menace du châtiment"
+   "titre": "Patiente, et laisse-les-Moi"
   },
   {
    "debut": 15,
    "fin": 19,
-   "titre": "L'exemple de Pharaon et l'avertissement du Jour dernier"
+   "titre": "Un messager, comme pour Pharaon"
   },
   {
    "debut": 20,
    "fin": 20,
-   "titre": "L'allègement de la prière nocturne pour les croyants"
+   "titre": "La prière de nuit devient plus facile"
   }
  ],
  "decales": [
   {
    "debut": 10,
    "fin": 11,
-   "contexte": "Il est rapporté, d'après Ibn 'Abbas et Qatada, que ces deux versets auraient été révélés à Médine ; la majorité des savants les considère pourtant comme mecquois, comme le reste de la sourate.",
+   "contexte": "Ibn 'Abbas et Qatâda auraient dit que ces deux versets sont descendus à Médine, et le Mushaf égyptien suit cet avis. Pour Al-Hasan, 'Ikrima et d'autres, toute la sourate est mecquoise.",
    "fiabilite": "FAIBLE",
-   "source": "Tafsir Al-Mawardi (avis rapporté) ; Mawsu'at at-Tafsir (dorar.net), sourate 73"
+   "source": "en-tête du Mushaf égyptien ; Tafsir al-Qurtubi (73:1), d'après Al-Mâwardî"
   },
   {
    "debut": 20,
    "fin": 20,
-   "contexte": "D'après 'Aïsha, ce verset est descendu environ un an après le début de la sourate pour alléger l'obligation de la prière nocturne, devenue difficile pour les malades, les voyageurs et ceux qui gagnaient leur vie ou combattaient ; un autre avis le situe à Médine, car il mentionne le combat dans le sentier d'Allah.",
+   "contexte": "Ce verset est descendu un an après le début de la sourate, selon 'Aïcha et Ibn 'Abbas. Le Mushaf égyptien le place à Médine. Ibn Kathir pense qu'il est descendu à La Mecque.",
    "fiabilite": "AUTH",
-   "source": "Sahih Muslim (746), d'après Sa'd ibn Hisham rapportant les paroles de 'Aïsha ; Tafsir Ibn Kathir (73:20)"
+   "source": "Sahih Muslim (746), d'après 'Aïcha ; Sunan Abî Dâwûd (1305), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; en-tête du Mushaf égyptien ; Tafsir Ibn Kathir (73:20)"
   }
  ],
  "versets": {
@@ -55,9 +55,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi le Prophète ﷺ est-il appelé « l'enveloppé » ?",
-     "texte": "Le mot arabe al-muzzammil désigne une personne qui s'enveloppe dans ses vêtements, généralement pour dormir, se réchauffer ou trouver du réconfort. Ce verset interpelle directement le Prophète ﷺ alors qu'il se repose sous son manteau au tout début de la révélation. Il est rapporté que cet appel est une marque de douceur et d'affection de la part d'Allah envers Son messager, pour l'encourager à se lever malgré la fatigue. D'autres savants expliquent que ce terme peut aussi faire allusion à quelqu'un qui est « revêtu » de la lourde mission de la prophétie et qui doit s'y préparer.",
-     "source": "Tafsir Ibn Kathir (sourate 73:1) ; Al-Baghawi (sourate 73:1)."
+     "titre": "Pourquoi « enveloppé » ?",
+     "texte": "Qatâda et An-Nakha'î expliquent que le Prophète ﷺ était enveloppé dans ses vêtements, ou dans une couverture. Allah lui demande de quitter cette chaleur pour se lever et prier.\n\nIbn 'Abbas donne aussi un autre sens : tu es enveloppé du Coran, c'est-à-dire chargé de le porter. As-Suhaylî remarque que cette façon d'appeler est douce : chez les Arabes, on parle ainsi à celui que l'on veut ménager.",
+     "source": "Tafsir Ibn Kathir (73:1) ; Tafsir al-Qurtubi (73:1)"
     }
    ],
    "noms": []
@@ -70,9 +70,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de « tartîl » dans la récitation du Coran",
-     "texte": "Le terme arabe tartîl signifie réciter le Coran lentement, distinctement, en articulant chaque lettre et en prenant le temps de méditer sur le sens des versets. Il ne s'agit pas de lire rapidement sans réfléchir, mais de donner à chaque mot sa juste mesure. Cette manière de réciter aide le cœur à s'apaiser, à comprendre le message divin et à en ressentir l'impact, particulièrement dans le silence de la nuit.",
-     "source": "Tafsir Ibn Kathir (sourate 73:4) ; Sahih al-Bukhari (5046), d'après Anas ibn Malik sur la récitation posée du Prophète ﷺ."
+     "titre": "Réciter sans se presser",
+     "texte": "Le mot « tartîl » veut dire réciter lentement et clairement. Ibn Kathir explique que cela aide à comprendre et à réfléchir. Anas disait que le Prophète ﷺ allongeait les sons en récitant.\n\nUn homme se vanta devant Ibn Mas'ûd d'avoir récité de très nombreuses sourates en une nuit. Ibn Mas'ûd lui reprocha d'aller aussi vite que pour des vers de poésie.",
+     "source": "Tafsir Ibn Kathir (73:4) ; Sahih al-Bukhari (5046), d'après Anas ; Sahih al-Bukhari (5043), d'après Ibn Mas'ûd"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Récite et monte",
+     "texte": "Le Prophète ﷺ a dit qu'on dira à celui qui connaît le Coran : récite et monte, et récite posément comme tu le faisais dans le monde. Sa place au Paradis sera là où il récitera son dernier verset.",
+     "source": "Sunan at-Tirmidhi (2914), d'après 'Abdullâh ibn 'Amr, jugé bon et authentique par Al-Albani"
     }
    ],
    "noms": []
@@ -85,9 +93,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Qu'est-ce que cette « parole lourde » ?",
-     "texte": "La « parole lourde » (qawlan thaqîlan) désigne le Coran et l'ensemble des obligations religieuses qu'il contient. Le Coran est qualifié de « lourd » non pas parce qu'il est pénible ou mauvais, mais en raison de sa grandeur, de la profondeur de ses enseignements et de l'immense responsabilité qu'il implique pour celui qui le reçoit et le transmet. Le poids de la révélation était même ressenti physiquement par le Prophète ﷺ : d'après 'Aïsha, son front se couvrait de sueur même par temps très froid. Il est aussi rapporté que, lorsqu'elle descendait sur lui alors qu'il était sur sa chamelle, celle-ci s'agenouillait sous la charge.",
-     "source": "Sahih al-Bukhari (2), d'après 'Aïsha ; Musnad Ahmad, d'après 'Aïsha (récit de la chamelle) ; Tafsir Ibn Kathir (sourate 73:5)."
+     "titre": "Des paroles « lourdes »",
+     "texte": "Il s'agit du Coran. Pour Al-Hasan et Qatâda, il est « lourd » parce qu'il faut mettre en pratique ce qu'il demande. Ibn Zayd ajoute qu'il pèsera lourd aussi dans la balance, le Jour de la résurrection.\n\nRecevoir la révélation pesait même sur le corps du Prophète ﷺ. 'Aïcha le vit transpirer un jour de grand froid. Zayd ibn Thâbit avait la cuisse sous la sienne : elle devint si lourde qu'il craignit qu'elle ne se brise.",
+     "source": "Tafsir Ibn Kathir (73:5) ; Sahih al-Bukhari (2), d'après 'Aïcha ; Sahih al-Bukhari (4592), d'après Zayd ibn Thâbit"
     }
    ],
    "noms": []
@@ -100,12 +108,29 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi la prière de la nuit a-t-elle un effet particulier ?",
-     "texte": "L'expression nâshi'at al-layl désigne les heures de la nuit qui suivent le sommeil, ou l'acte de se lever la nuit pour prier. À ce moment-là, le bruit et les distractions du jour ont disparu. L'esprit est plus calme et disponible, ce qui crée un accord parfait entre le cœur, la langue et l'oreille. C'est pourquoi les paroles récitées durant la nuit pénètrent plus profondément dans le cœur et sont plus fermes dans la mémoire.",
-     "source": "Tafsir Ibn Kathir (sourate 73:6) ; At-Tabari (sourate 73:6)."
+     "titre": "Pourquoi la nuit ?",
+     "texte": "Ibn Kathir explique que, la nuit, le cœur et la langue s'accordent mieux. Le jour, il y a du bruit, des gens, du travail. La nuit, on comprend mieux ce que l'on récite.\n\nPour 'Aïcha, le verset parle de la prière faite après avoir dormi. D'autres savants pensent à toutes les heures de la nuit. Dans les deux cas, même un court moment de calme a sa valeur.",
+     "source": "Tafsir Ibn Kathir (73:6-7) ; Tafsir al-Baghawi (73:6)"
     }
    ],
    "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Se consacrer à Allah sans tout quitter",
+     "texte": "Le mot « tabattul » veut dire se détacher pour se consacrer à Allah. Ibn 'Abbas et Mujâhid l'expliquent par la sincérité : L'adorer pour Lui seul. Ibn Kathir précise : quand tu as fini tes occupations.\n\nIl ne s'agit donc pas de tout abandonner. 'Uthmân ibn Maz'ûn voulait renoncer au mariage pour se consacrer à l'adoration, et le Prophète ﷺ refusa.",
+     "source": "Tafsir Ibn Kathir (73:8) ; Sahih al-Bukhari (5073), d'après Sa'd ibn Abî Waqqâs"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
   },
   "9": {
    "interet": [],
@@ -117,12 +142,14 @@
   "10": {
    "interet": [
     {
-     "theme": "OPP",
-     "badges": [],
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
      "fiabilite": "AUTH",
-     "titre": "Comment le Prophète ﷺ devait-il se « séparer poliment » de ses opposants ?",
-     "texte": "Au tout début de la mission à La Mecque, Allah ordonne à Son Prophète ﷺ d'endurer les paroles blessantes et les moqueries des polythéistes (qui le traitaient de magicien, de poète ou de fou) et de les quitter « d'une belle manière » (hajran jamîlan). Cela signifie s'écarter d'eux avec dignité, sans répondre à l'insulte par l'insulte ni chercher la confrontation violente, car l'heure du combat n'était pas encore venue. Plus tard, lorsque l'État musulman s'est établi à Médine, la gestion de l'opposition a évolué vers d'autres règles, mais la patience et la retenue face aux provocations verbales restent une règle d'or du comportement du musulman.",
-     "source": "Tafsir Ibn Kathir (sourate 73:10) ; Al-Baghawi (sourate 73:10)."
+     "titre": "S'éloigner sans blesser",
+     "texte": "Des gens insultaient le Prophète ﷺ et se moquaient de lui. Allah lui demande de patienter et de s'éloigner d'eux « d'une belle manière ». Ibn Kathir explique : sans leur faire de reproches. As-Sa'di ajoute : sans leur faire de mal.\n\nQatâda précise que les musulmans n'avaient pas encore reçu la permission de combattre. Pour lui, cette règle a changé plus tard, avec les versets du combat.",
+     "source": "Tafsir Ibn Kathir (73:10) ; Tafsir As-Sa'di (73:10) ; Tafsir al-Qurtubi (73:10)"
     }
    ],
    "noms": []
@@ -133,9 +160,9 @@
      "theme": "OPP",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Qui sont ces « gens aisés » qui traitent le message de mensonge ?",
-     "texte": "Ce verset vise les chefs riches et influents de La Mecque (tels que les grands notables de Quraysh) qui jouissaient de tous les biens de ce monde mais refusaient obstinément d'écouter le Prophète ﷺ par orgueil et par attachement à leur statut. Allah demande à Son messager de Lui laisser le soin de s'occuper d'eux : cette formule est une menace sévère. Il Lui ordonne aussi de leur accorder un « bref répit », c'est-à-dire un peu de temps dans cette vie, avant que le châtiment ne les atteigne dans l'au-delà (et pour certains dès ce bas monde, comme lors de la bataille de Badr).",
-     "source": "Tafsir Ibn Kathir (sourate 73:11) ; At-Tabari (sourate 73:11)."
+     "titre": "Des riches qui se moquaient",
+     "texte": "Al-Baghawi explique que ce verset parle des chefs de Quraysh qui se moquaient du Prophète ﷺ. Ils vivaient dans le confort. Peu de temps après, plusieurs furent tués à Badr.\n\nLeur richesse n'est pas le problème. Ibn Kathir note qu'ils avaient plus de moyens que les autres pour faire le bien, et donc plus de devoirs.",
+     "source": "Tafsir al-Baghawi (73:11) ; Tafsir Ibn Kathir (73:11)"
     }
    ],
    "noms": []
@@ -148,24 +175,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens des « chaînes lourdes » et de la « fournaise »",
-     "texte": "Le mot arabe ankâlan désigne des entraves ou des chaînes très lourdes qui immobilisent complètement les prisonniers en Enfer, les empêchant de fuir ou de bouger. Le terme jahîm désigne quant à lui un feu extrêmement ardent, profond et dévorant. Ce verset décrit de manière concrète la dureté du châtiment réservé aux orgueilleux qui ont rejeté la vérité.",
-     "source": "Tafsir Ibn Kathir (sourate 73:12) ; As-Sa'di (sourate 73:12)."
-    }
-   ],
-   "noms": []
-  },
-  "13": {
-   "interet": [
-    {
-     "theme": "AKHIRA",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Quelle est cette nourriture qui « reste coincée dans la gorge » ?",
-     "texte": "L'expression ta'âman dhâ ghussa désigne une nourriture si amère, brûlante ou pleine d'épines qu'elle s'étouffe dans la gorge sans pouvoir ni descendre dans l'estomac ni ressortir. Les exégètes expliquent qu'il s'agit des plantes épineuses et infectes de l'Enfer (comme le darî' ou le zaqqûm), destinées à ceux qui vivaient dans le luxe et l'opulence sur terre tout en opprimant ou en méprisant les croyants.",
-     "source": "Tafsir Ibn Kathir (sourate 73:13) ; At-Tabari (sourate 73:13)."
+     "titre": "Des chaînes et une nourriture qui étouffe",
+     "texte": "Le mot « ankâl » désigne des chaînes lourdes. Ash-Sha'bî précise qu'elles ne servent pas à empêcher les gens du Feu de fuir : elles les font retomber quand ils veulent remonter.\n\nAu verset 13, Ibn 'Abbas parle d'une nourriture qui reste coincée dans la gorge, sans descendre ni ressortir. Al-Baghawi cite le Zaqqoum et le darî', expliqués aux sourates 56 (56:52) et 88 (88:6).",
+     "source": "Tafsir al-Qurtubi (73:12-13) ; Tafsir Ibn Kathir (73:12-13) ; Tafsir al-Baghawi (73:13) ; Coran (56:52 ; 88:6)"
     }
    ],
    "noms": []
@@ -178,9 +190,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'image des montagnes transformées en « dune de sable »",
-     "texte": "Ce verset décrit le bouleversement de l'univers au Jour de la Résurrection. Les montagnes, qui sont les éléments les plus lourds, les plus hauts et les plus stables sur terre, seront violemment secouées puis réduites en poussière jusqu'à devenir comme du sable fluide (kathîban mahîlan) : une dune dont les grains s'écoulent et s'effondrent dès qu'on en retire la base. Cette image saisissante montre aux incroyants la fragilité absolue de ce monde face à la puissance d'Allah.",
-     "source": "Tafsir Ibn Kathir (sourate 73:14) ; At-Tabari (sourate 73:14)."
+     "titre": "Des montagnes devenues du sable",
+     "texte": "Ce Jour-là, la terre et les montagnes trembleront. Al-Kalbî décrit le sable dont parle le verset : quand on en prend un peu, le reste s'écoule.\n\nIbn Kathir explique la suite : les montagnes, qui étaient de la roche dure, seront ensuite dispersées. La terre sera toute plate. La sourate 20 le raconte aussi (20:105-107).",
+     "source": "Tafsir Ibn Kathir (73:14) ; Tafsir al-Baghawi (73:14) ; Coran (20:105-107)"
     }
    ],
    "noms": []
@@ -191,22 +203,9 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi Allah compare-t-Il la mission du Prophète ﷺ à celle de Moussa ?",
-     "texte": "En s'adressant aux chefs de La Mecque qui rejettent son message, Allah établit un parallèle direct entre le Prophète Muhammad ﷺ et le prophète Moussa (Moïse), envoyé avant lui à Pharaon. Les deux messagers ont été chargés d'appeler des tyrans orgueilleux et leurs notables à l'adoration d'Allah Seul. Comme Pharaon a rejeté Moussa en le traitant de magicien et de menteur, les chefs de Quraysh rejettent Muhammad ﷺ. Ce parallèle sert à la fois d'avertissement solennel aux opposants mecquois et de réconfort pour le Prophète ﷺ, en lui rappelant que son sort suivra la règle divine : le triomphe final de la vérité et la perte des orgueilleux.",
-     "source": "Tafsir Ibn Kathir (sourate 73:15) ; L'Histoire des prophètes (Ibn Kathir, chapitre sur Moïse)."
-    }
-   ],
-   "noms": []
-  },
-  "16": {
-   "interet": [
-    {
-     "theme": "PROPH",
-     "badges": [],
-     "fiabilite": "AUTH",
-     "titre": "Quelle a été la « prise sévère » infligée à Pharaon ?",
-     "texte": "Pharaon a refusé obstinément de croire malgré les nombreux signes clairs apportés par Moussa et Aaron. Il a même fini par prétendre être la seule divinité et a poursuivi les Enfants d'Israël avec son armée pour les détruire. Allah l'a alors saisi d'une « prise sévère » : Il a fendu la mer pour sauver Moussa et son peuple, puis Il a refermé les eaux sur Pharaon et ses soldats qui ont tous péri noyés. Cette punition exemplaire dans ce bas monde n'était que le prélude au châtiment éternel de l'Enfer dans l'au-delà.",
-     "source": "L'Histoire des prophètes (Ibn Kathir, chapitre sur la mort de Pharaon et de ses soldats) ; Tafsir Ibn Kathir (sourate 73:16)."
+     "titre": "Pourquoi parler de Mûsâ et de Pharaon ?",
+     "texte": "Muqâtil voit un point commun. Des Mecquois méprisaient le Prophète ﷺ parce qu'il était né parmi eux. Pharaon avait méprisé Mûsâ (Moïse) parce qu'il l'avait vu grandir chez lui.\n\nIbn Kathir y lit un avertissement : si vous le rejetez, craignez ce qui est arrivé à Pharaon. Il fut noyé avec son armée. Cette histoire est racontée sur la page Prophètes du site.",
+     "source": "Tafsir al-Qurtubi (73:15) ; Tafsir Ibn Kathir (73:15-16) ; Résumé de l'Exégèse (73:16)"
     }
    ],
    "noms": []
@@ -215,13 +214,11 @@
    "interet": [
     {
      "theme": "AKHIRA",
-     "badges": [
-      "LANGUE"
-     ],
+     "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi les cheveux des enfants blanchissent-ils ce Jour-là ?",
-     "texte": "L'expression « un jour qui fera blanchir les cheveux des enfants » est une image frappante pour décrire la terreur extrême du Jour de la Résurrection. Dans la vie d'ici-bas, les cheveux blanchissent avec l'âge ou sous le coup d'un chagrin et d'une angoisse insoutenables. Au Jour dernier, l'épouvante sera si intense et le châtiment si proche que même un enfant en bas âge, qui n'a pourtant commis aucun péché, en verrait ses cheveux blanchir instantanément. Cette formule interpelle directement les incroyants : comment pourraient-ils se protéger d'un tel jour s'ils persistent dans le refus de la foi ?",
-     "source": "Tafsir Ibn Kathir (sourate 73:17) ; At-Tabari (sourate 73:17)."
+     "titre": "Le moment où les enfants auront des cheveux blancs",
+     "texte": "Le Prophète ﷺ a raconté ce moment : Allah demandera à Âdam de faire sortir ceux qui iront au Feu, et ils seront très nombreux. La peur sera si forte que les cheveux des enfants blanchiront.\n\nLes compagnons furent bouleversés. Il les rassura aussitôt, et dit son espoir qu'ils forment la moitié des gens du Paradis. Ce hadith est présenté à la sourate 22 (22:2).",
+     "source": "Sahih al-Bukhari (3348 et 4741), d'après Abû Sa'îd al-Khudrî ; Tafsir Ibn Kathir (73:17) ; Coran (22:2)"
     }
    ],
    "noms": []
@@ -234,9 +231,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens du ciel qui « se fendra »",
-     "texte": "Ce verset poursuit la description des bouleversements cosmiques qui accompagneront la fin des temps. Le ciel, pourtant si immense et solidement bâti au-dessus de nous, va se fissurer et se déchirer (munfatir) sous l'effet de la grandeur et de la terreur de ce Jour, afin que les anges en descendent. La promesse divine de la résurrection et du jugement est certaine et se réalisera inévitablement.",
-     "source": "Tafsir Ibn Kathir (sourate 73:18) ; As-Sa'di (sourate 73:18)."
+     "titre": "Pourquoi le ciel va-t-il se fendre ?",
+     "texte": "Pour Al-Hasan et Qatâda, le ciel se fendra parce que ce Jour sera terrible. Al-Baghawi parle aussi des anges, qui descendront à ce moment-là.\n\nLa fin du verset rappelle que cette promesse est certaine.",
+     "source": "Tafsir Ibn Kathir (73:18) ; Tafsir al-Baghawi (73:18)"
     }
    ],
    "noms": []
@@ -249,21 +246,31 @@
       "SABAB"
      ],
      "fiabilite": "AUTH",
-     "titre": "Comment la prière de la nuit est-elle passée d'une obligation à une recommandation ?",
-     "texte": "Au début de la sourate, Allah avait ordonné au Prophète ﷺ et à ses compagnons de se lever une grande partie de la nuit pour prier. Les musulmans ont appliqué cet ordre avec tant de zèle qu'ils restaient debout jusqu'à ce que leurs pieds enflent, ne sachant pas toujours calculer avec précision le tiers ou la moitié de la nuit. Au bout d'un an environ, Allah a révélé ce verset pour les soulager. Il reconnaît leur faiblesse humaine, la maladie de certains, les voyages pour le commerce et l'effort de ceux qui combattent sur le sentier d'Allah. Désormais, la prière nocturne n'est plus obligatoire pour l'ensemble des croyants, mais elle reste une adoration surérogatoire fortement recommandée, accomplie selon les capacités de chacun.",
-     "source": "Sahih Muslim (746), d'après Sa'd ibn Hisham rapportant les paroles de 'Aïsha ; Tafsir Ibn Kathir (sourate 73:20)."
+     "titre": "D'une obligation à un choix",
+     "texte": "'Aïcha raconte que la prière de nuit était d'abord obligatoire. Le Prophète ﷺ et ses compagnons la firent pendant un an, et leurs pieds gonflaient. Al-Baghawi ajoute que certains priaient jusqu'au matin, de peur de se tromper sur la durée.\n\nPuis ce verset descendit, et elle devint volontaire. Chacun fait ce qu'il peut. Le Prophète ﷺ a dit que les actes qu'Allah aime le plus sont les plus réguliers, même s'ils sont petits.",
+     "source": "Sahih Muslim (746), d'après 'Aïcha ; Tafsir al-Baghawi (73:1-2) ; Sahih al-Bukhari (6465), d'après 'Aïcha"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Malades, voyageurs et combattants",
+     "texte": "Le verset cite trois raisons de prier moins la nuit : la maladie, les voyages pour gagner sa vie, et le combat. Al-Qurtubi remarque que celui qui travaille honnêtement pour nourrir sa famille est cité juste à côté du combattant.\n\nPour Ibn Kathir, ce verset est mecquois, et le combat n'était pas encore permis. Il annonçait donc une chose à venir, et c'est pour lui un signe de la vérité du Prophète ﷺ.",
+     "source": "Tafsir al-Qurtubi (73:20) ; Tafsir Ibn Kathir (73:20)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'argent qui est vraiment à nous",
+     "texte": "Le verset dit que le bien fait dans cette vie se retrouve auprès d'Allah. Le Prophète ﷺ demanda un jour : qui préfère l'argent de ses héritiers au sien ? Tous répondirent qu'ils préféraient le leur.\n\nIl expliqua alors : ton argent, c'est ce que tu as donné. Ce que tu laisses derrière toi est à tes héritiers.",
+     "source": "Sahih al-Bukhari (6442), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (73:20)"
     }
    ],
    "noms": [
     "ar-rabb",
     "al-ghafur",
     "ar-rahim"
-   ]
-  },
-  "8": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
    ]
   },
   "19": {
