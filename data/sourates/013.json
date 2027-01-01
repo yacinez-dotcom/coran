@@ -1,0 +1,649 @@
+{
+ "numero": 13,
+ "nom": "Ar-Ra'd",
+ "sens": "Le Tonnerre",
+ "ordre": 96,
+ "type": "MED",
+ "intro": {
+  "texte": "Ar-Ra'd est la quatre-vingt-seizième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Muhammad. Elle compte 43 versets.\n\nLes savants ne sont pas d'accord sur le lieu de sa révélation. Al-Qurtubi rapporte qu'elle est mecquoise pour Al-Hasan, 'Ikrima et 'Atâ', et médinoise pour Ibn 'Abbas et Qatâda, sauf deux versets. Al-Âlûsî rapporte une explication qui réunit ces avis : elle serait mecquoise, avec quelques versets de Médine. Le site suit le Mushaf égyptien, qui la classe comme médinoise.\n\nSon nom vient du verset 13 : le tonnerre y célèbre les louanges d'Allah.\n\nDans le Mushaf, elle vient après la sourate Yûsuf (12). Al-Âlûsî explique un lien entre elles : la fin de la sourate 12 parle des nombreux signes des cieux et de la terre, et la sourate 13 les détaille.\n\nLa sourate montre d'abord ces signes et répond à ceux qui refusent la résurrection (1 à 7). Elle parle de la science d'Allah, des anges, de l'orage et de Son unicité (8 à 16). Elle compare ensuite le vrai et le faux, puis deux groupes de personnes (17 à 26).\n\nLa suite parle des cœurs qui trouvent la paix et de ceux qui réclament des miracles (27 à 35). La fin rassure le Prophète ﷺ : il doit transmettre, et le jugement appartient à Allah (36 à 43).",
+  "sources": "Tafsir al-Qurtubi (13:1) ; Tafsir al-Âlûsî (introduction de la sourate 13) ; Tafsir Ibn Kathir (13:1-43) ; Coran (13:1-43)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 4,
+   "titre": "Des signes dans le ciel et sur la terre"
+  },
+  {
+   "debut": 5,
+   "fin": 7,
+   "titre": "Ceux qui refusent la résurrection"
+  },
+  {
+   "debut": 8,
+   "fin": 11,
+   "titre": "Rien ne Lui échappe"
+  },
+  {
+   "debut": 12,
+   "fin": 16,
+   "titre": "L'orage et l'unicité d'Allah"
+  },
+  {
+   "debut": 17,
+   "fin": 18,
+   "titre": "L'écume et l'eau"
+  },
+  {
+   "debut": 19,
+   "fin": 24,
+   "titre": "Ceux qui tiennent parole"
+  },
+  {
+   "debut": 25,
+   "fin": 26,
+   "titre": "Ceux qui rompent les liens"
+  },
+  {
+   "debut": 27,
+   "fin": 29,
+   "titre": "Des cœurs en paix"
+  },
+  {
+   "debut": 30,
+   "fin": 35,
+   "titre": "Ceux qui réclament des miracles"
+  },
+  {
+   "debut": 36,
+   "fin": 39,
+   "titre": "Un livre en arabe"
+  },
+  {
+   "debut": 40,
+   "fin": 43,
+   "titre": "Transmettre, et laisser juger Allah"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "2": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un ciel sans piliers, et le Trône",
+     "texte": "« Sans piliers que vous puissiez observer » : il n'y en a pas, ou on ne les voit pas ? Les deux avis sont expliqués à la sourate 31 (31:10). Ibn Kathir préfère ici le premier : il n'y en a pas, et cela montre mieux la puissance d'Allah.\n\nLe verset dit ensuite qu'Allah S'est établi au-dessus du Trône. On accepte ces mots comme ils sont venus, sans dire comment et sans comparer. Ce point est expliqué à la sourate 7 (7:54).",
+     "source": "Tafsir Ibn Kathir (13:2) ; Coran (7:54 ; 31:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-istiwa",
+    "at-tadbir"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Regarder, puis réfléchir",
+     "texte": "Les montagnes, les rivières, les fruits, la nuit et le jour : ce verset cite ce que chacun peut voir. Il s'adresse à ceux qui « méditent ».\n\nIbn Kathir explique que le verset 2 parlait du monde d'en haut, et que celui-ci passe à la terre. Le but est le même : reconnaître Celui qui a créé tout cela.",
+     "source": "Tafsir Ibn Kathir (13:3) ; Coran (13:2)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La même eau, mais pas le même goût",
+     "texte": "Des terres voisines reçoivent la même eau. Pourtant, l'une est fertile et l'autre ne donne rien. Le Prophète ﷺ a cité des exemples pour ce verset : différentes sortes de dattes, le doux et l'amer.\n\nIbn Kathir y voit la preuve d'un choix : Allah donne à chaque plante sa forme, sa couleur et son goût.",
+     "source": "Sunan At-Tirmidhi (3118), d'après Abû Hurayra, jugé bon (hasan) par Al-Albani ; Tafsir Ibn Kathir (13:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui est vraiment étonnant",
+     "texte": "Des Mecquois trouvaient la résurrection impossible. Ibn Kathir explique pourquoi leur réponse est étonnante : ils reconnaissaient qu'Allah avait tout créé la première fois. Recommencer n'est pas plus difficile que commencer.",
+     "source": "Tafsir Ibn Kathir (13:5)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le pardon d'abord",
+     "texte": "Ces hommes demandaient, pour se moquer, que le châtiment arrive vite. Le verset répond d'abord par le pardon d'Allah envers les hommes, malgré leurs injustices. Il parle ensuite de Sa sévérité.\n\nIbn Kathir explique que les deux sont réunis pour que l'on garde l'espoir et la crainte.",
+     "source": "Tafsir Ibn Kathir (13:6)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un messager, pas un magicien",
+     "texte": "Les Mecquois voulaient un miracle précis. Le verset rappelle la mission du Prophète ﷺ : avertir. Les miracles ne dépendent pas de lui.\n\nUne de leurs demandes, changer une colline en or, est racontée à la sourate 17 (17:59).",
+     "source": "Tafsir Ibn Kathir (13:7) ; Coran (17:59)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une grossesse qui s'arrête",
+     "texte": "Ibn 'Abbas explique que ce verset parle aussi des grossesses qui s'arrêtent avant leur terme. Allah les connaît toutes, même celles dont personne n'a parlé. Le verset ne dit pas que la mère est responsable.\n\nUne fille du Prophète ﷺ avait un enfant mourant. Il lui fit dire que ce qu'Allah prend et ce qu'Il donne est à Lui, et que toute chose a un terme fixé. Puis il alla la voir, et il pleura. Il dit que ces larmes étaient une miséricorde.",
+     "source": "Tafsir Ibn Kathir (13:8) ; Sahih al-Bukhari (1284), d'après Usâma ibn Zayd"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que l'on voit et ce que l'on ne voit pas",
+     "texte": "Ibn Kathir explique qu'Allah connaît ce que les hommes peuvent voir et ce qui leur est caché. Les cinq clés de l'invisible sont expliquées à la sourate 72 (72:26).",
+     "source": "Tafsir Ibn Kathir (13:9) ; Coran (72:26)"
+    }
+   ],
+   "noms": [
+    "al-aalim",
+    "al-kabir",
+    "al-mutaali"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des anges qui se relaient",
+     "texte": "Le mot « mu'aqqibât » désigne ceux qui viennent l'un après l'autre. Le Prophète ﷺ a dit que des anges se relaient la nuit et le jour, et qu'ils se retrouvent à la prière de l'aube et à celle de l'après-midi. Allah leur demande comment ils ont laissé Ses serviteurs, alors qu'Il le sait mieux qu'eux.\n\nIbn Kathir explique que certains protègent la personne et que d'autres notent ses actes. Ils sont aussi présentés à la sourate 6 (6:61).",
+     "source": "Sahih al-Bukhari (555), d'après Abû Hurayra ; Tafsir Ibn Kathir (13:11) ; Coran (6:61)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase célèbre, souvent mal comprise",
+     "texte": "« Allah ne change pas l'état d'un peuple tant qu'il ne change pas ce qui est en lui. » At-Tabari explique cette phrase : Allah ne retire pas un bienfait à un peuple tant que ses membres ne deviennent pas injustes les uns envers les autres.\n\nLe verset parle d'un peuple, et non d'une personne. Al-Qurtubi précise qu'un malheur peut aussi toucher quelqu'un sans faute de sa part. On ne peut donc pas dire à une personne malade ou pauvre qu'il lui suffisait de changer.",
+     "source": "Tafsir at-Tabari (13:11) ; Tafsir al-Qurtubi (13:11)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peur pour l'un, espoir pour l'autre",
+     "texte": "Qatâda donne un exemple : le voyageur craint l'orage, et celui qui est chez lui espère la pluie. Le même éclair fait donc naître deux sentiments.\n\nCette idée est aussi expliquée à la sourate 30 (30:24).",
+     "source": "Tafsir Ibn Kathir (13:12) ; Coran (30:24)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le tonnerre célèbre Allah",
+     "texte": "Des juifs demandèrent au Prophète ﷺ ce qu'est le tonnerre. Il répondit que c'est un ange chargé des nuages, et que le bruit entendu vient de lui quand il les pousse. Al-Baghawi dit que la plupart des commentateurs suivent ce sens.\n\nOn croit à ce qui nous est dit de ce monde invisible. Ce verset n'est pas une leçon sur la formation des orages : il dit qui le tonnerre célèbre.\n\n'Abd Allâh ibn az-Zubayr cessait de parler quand il l'entendait, et glorifiait Allah avec les mots de ce verset.",
+     "source": "Sunan At-Tirmidhi (3117), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Tafsir al-Baghawi (13:13) ; Tafsir Ibn Kathir (13:13)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Le complot d'Arbad",
+     "texte": "Il est rapporté que deux hommes, 'Âmir ibn at-Tufayl et Arbad ibn Qays, vinrent voir le Prophète ﷺ à Médine. Après un désaccord, ils décidèrent de le tuer. 'Âmir devait lui parler pendant qu'Arbad le frapperait. Arbad ne put pas sortir son épée. Sur le chemin du retour, la foudre le tua.\n\nCe récit parle d'un cas précis. Il ne permet pas de dire qu'une personne touchée par la foudre est punie.",
+     "source": "Tafsir Ibn Kathir (13:13), d'après Ibn 'Abbas"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Des mains tendues vers l'eau",
+     "texte": "'Ali explique l'image : un homme tend la main au bord d'un puits profond, et l'eau reste trop loin. Mujâhid pense à un homme qui appelle l'eau et la montre du doigt.\n\nDans les deux cas, l'eau ne vient pas. Ibn Kathir explique que les idoles ne peuvent pas répondre non plus.",
+     "source": "Tafsir Ibn Kathir (13:14)"
+    }
+   ],
+   "noms": []
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Même les ombres se prosternent",
+     "texte": "On se prosterne en récitant ce verset. Ibn Kathir explique que le croyant se prosterne parce qu'il le veut. Les autres sont soumis à Allah même s'ils le refusent.\n\nLeurs ombres s'allongent et se déplacent matin et soir, selon les lois qu'Allah a fixées. La note de la traduction rapproche ce mouvement d'une prosternation.",
+     "source": "Tafsir Ibn Kathir (13:15) ; note de la traduction (13:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une question, et sa réponse",
+     "texte": "Le verset pose une question aux Mecquois : qui est le Seigneur des cieux et de la terre ? Ibn Kathir explique qu'ils reconnaissaient déjà la réponse. Ils disaient eux-mêmes que leurs divinités appartenaient à Allah.\n\nLe verset leur demande alors pourquoi ils adorent ce qui ne peut ni aider ni nuire.",
+     "source": "Tafsir Ibn Kathir (13:16)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-khaliq",
+    "al-wahid",
+    "al-qahhar"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'écume fait du bruit, l'eau reste",
+     "texte": "Le verset donne deux images du vrai et du faux. Dans une vallée, l'écume flotte au-dessus de l'eau. Dans le feu, des impuretés montent à la surface du métal. Elles sont très visibles, puis elles disparaissent. L'eau et le métal restent, et ils servent aux hommes.\n\nChaque vallée prend l'eau selon sa taille. Ibn Kathir y voit une image des cœurs : chacun reçoit la science selon ce qu'il peut porter.\n\nUn hadith qui compare aussi la science à la pluie est présenté à la sourate 7 (7:58).",
+     "source": "Tafsir Ibn Kathir (13:17) ; Coran (7:58)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De quel aveugle parle-t-on ?",
+     "texte": "Le mot « aveugle » est une image. Ibn Kathir explique qu'il désigne celui qui ne voit pas où est son bien et ne suit pas la vérité. Il ne parle donc pas des personnes qui ont perdu la vue. Le Coran prend la défense de l'une d'elles à la sourate 80 (80:1).",
+     "source": "Tafsir Ibn Kathir (13:19) ; Coran (80:1)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quels liens faut-il garder ?",
+     "texte": "Ibn Kathir cite la famille, et aussi les pauvres et ceux qui sont dans le besoin.\n\nLe Prophète ﷺ a dit que celui qui souhaite plus de ressources et une vie plus longue doit garder ses liens de parenté. Ce que l'on fait quand ses proches ne font pas d'effort est expliqué à la sourate 47 (47:22).",
+     "source": "Tafsir Ibn Kathir (13:21) ; Sahih al-Bukhari (5986) et Sahih Muslim (2557), d'après Anas ; Coran (47:22)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Répondre au mal par le bien",
+     "texte": "Ibn Kathir explique que ces croyants répondent à celui qui leur fait du tort par la patience et le pardon. La note de la traduction donne un autre sens : ils effacent leurs propres fautes par de bonnes actions.\n\nPardonner n'oblige pas à accepter que le mal continue. On peut se protéger et demander justice.\n\nL'effet de cette conduite sur un ennemi est expliqué à la sourate 41 (41:34).",
+     "source": "Tafsir Ibn Kathir (13:22) ; note de la traduction (13:22) ; Coran (41:34)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-wajh"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Retrouver les siens",
+     "texte": "Ibn Kathir explique qu'Allah réunira les croyants avec leurs parents, leurs époux et leurs enfants croyants, pour qu'ils soient heureux de les voir. Celui qui a un rang plus bas est élevé, et personne ne perd rien.\n\nCe bienfait est aussi expliqué à la sourate 52 (52:21).",
+     "source": "Tafsir Ibn Kathir (13:23) ; Coran (52:21)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Félicités pour leur patience",
+     "texte": "Les anges entrent par toutes les portes et saluent les croyants par la paix. Ils citent une seule qualité : leur patience.\n\nIbn Kathir explique que les anges les félicitent d'être arrivés. Le salut d'Allah Lui-même est expliqué à la sourate 36 (36:58).",
+     "source": "Tafsir Ibn Kathir (13:24) ; Coran (36:58)"
+    }
+   ],
+   "noms": []
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le portrait inverse",
+     "texte": "Ibn Kathir remarque que ce verset décrit le contraire des versets 20 à 22 : ne pas tenir parole, rompre les liens et faire du mal autour de soi.\n\nLes liens cités ici sont aussi expliqués à la sourate 2 (2:27).",
+     "source": "Tafsir Ibn Kathir (13:25) ; Coran (2:27 ; 13:20-22)"
+    }
+   ],
+   "noms": []
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Riche ou pauvre, est-ce un signe ?",
+     "texte": "Allah donne plus à certains et moins à d'autres. Ibn Kathir explique que cette richesse peut être une épreuve. Elle ne prouve donc pas que l'on plaît à Allah, et la pauvreté n'est pas une punition.\n\nCette erreur est aussi expliquée à la sourate 89 (89:15). Le hadith du doigt trempé dans la mer, sur la petite taille de ce monde, est présenté à la sourate 28 (28:60).",
+     "source": "Tafsir Ibn Kathir (13:26) ; Coran (28:60 ; 89:15)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui Allah guide-t-Il ?",
+     "texte": "Le verset dit qu'Allah laisse s'égarer qui Il veut, et qu'Il guide ceux qui reviennent à Lui. Ibn Kathir explique ce retour : se repentir, demander Son aide et Le prier. La porte est donc ouverte à celui qui cherche.\n\nLe choix de l'homme et la volonté d'Allah sont expliqués à la sourate 54 (54:49).",
+     "source": "Tafsir Ibn Kathir (13:27) ; Coran (54:49)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-hidayah"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La paix du cœur",
+     "texte": "Le verbe « tatma'inn » veut dire se calmer, être en paix. Ibn Kathir explique que le cœur du croyant se calme quand il se souvient d'Allah et se satisfait de L'avoir comme soutien.\n\nUne personne croyante peut pourtant être angoissée ou déprimée. Ce n'est pas la preuve que sa foi est mauvaise. Le souvenir d'Allah n'empêche pas de parler à un proche ou de consulter un médecin.",
+     "source": "Tafsir Ibn Kathir (13:28)"
+    }
+   ],
+   "noms": []
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire « Tûbâ » ?",
+     "texte": "Pour Ibn 'Abbas, « tûbâ » veut dire la joie et le bonheur. D'autres savants anciens donnent des sens proches. La traduction parle de la plus grande félicité.\n\nDes récits disent que c'est aussi le nom d'un arbre du Paradis. Le Prophète ﷺ a parlé d'un arbre si grand qu'un cavalier marcherait cent ans à son ombre sans en voir le bout. Ce hadith ne donne pas son nom.",
+     "source": "Tafsir Ibn Kathir (13:29) ; Sahih al-Bukhari (3251), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le nom qu'ils ne voulaient pas écrire",
+     "texte": "Qatâda explique que des hommes de Quraysh refusaient le nom « Ar-Rahmân », le Tout Miséricordieux. Le jour d'Al-Hudaybiya, leur envoyé refusa qu'on l'écrive en tête du traité.\n\nCe refus est aussi expliqué à la sourate 25 (25:60).",
+     "source": "Tafsir Ibn Kathir (13:30) ; Sahih al-Bukhari (2731-2732), d'après Al-Miswar ibn Makhrama et Marwân ; Coran (25:60)"
+    }
+   ],
+   "noms": [
+    "ar-rahman",
+    "ar-rabb",
+    "al-ilah"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase laissée ouverte",
+     "texte": "Mot à mot, le verset dit : « si un Coran pouvait déplacer les montagnes, fendre la terre ou faire parler les morts… ». La phrase arabe s'arrête là. Ibn Kathir la complète : ce serait bien celui-ci.\n\nLe verset rappelle ensuite que, si Allah le voulait, Il guiderait tous les hommes. Personne ne peut donc forcer quelqu'un à croire. Ce point est expliqué à la sourate 10 (10:99).",
+     "source": "Tafsir Ibn Kathir (13:31) ; Coran (10:99)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les malheurs annoncés à La Mecque",
+     "texte": "Ibn Kathir explique que ce passage avertit ceux qui combattaient le message à cette époque. La promesse finale est la conquête de La Mecque pour plusieurs savants anciens, et le Jour de la résurrection pour Al-Hasan.\n\nCe verset ne permet pas de dire, devant une catastrophe d'aujourd'hui, que ses victimes sont punies.",
+     "source": "Tafsir Ibn Kathir (13:31)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "D'autres avant lui",
+     "texte": "Ibn Kathir explique que ce verset console le Prophète ﷺ : d'autres messagers ont connu les moqueries avant lui.\n\nIl cite un hadith : Allah laisse du temps à celui qui est injuste, puis Il le saisit sans le lâcher. Un délai n'est donc pas une approbation.",
+     "source": "Tafsir Ibn Kathir (13:32) ; Sahih al-Bukhari (4686), d'après Abû Mûsâ"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Nommez-les ! »",
+     "texte": "Le verset demande aux polythéistes de nommer leurs divinités. Ibn Kathir explique cette demande : si elles existaient vraiment, Allah les connaîtrait, car rien ne Lui échappe. Il ne reste donc que des noms.",
+     "source": "Tafsir Ibn Kathir (13:33)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une grappe du Paradis",
+     "texte": "Pendant une prière, des Compagnons virent le Prophète ﷺ tendre la main, puis reculer. Il leur expliqua qu'il avait vu le Paradis et qu'il avait voulu prendre une grappe. S'il l'avait prise, ils en auraient mangé tant que ce monde existe.\n\nIbn Kathir cite ce hadith pour expliquer les fruits « éternels » du verset.",
+     "source": "Sahih al-Bukhari (1052), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (13:35)"
+    }
+   ],
+   "noms": []
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui se réjouissent",
+     "texte": "Ibn Kathir explique que des juifs et des chrétiens fidèles à leur Livre se réjouissaient du Coran, car ils y reconnaissaient ce qui leur avait été annoncé. Pour Mujâhid, ceux qui en rejettent une partie sont d'autres juifs et chrétiens.\n\nLe verset les distingue donc : il ne met pas tous les gens du Livre dans le même groupe.",
+     "source": "Tafsir Ibn Kathir (13:36)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des prophètes avec une famille",
+     "texte": "Ibn Kathir explique que les messagers étaient des hommes : ils mangeaient, se mariaient et avaient des enfants. Avoir une famille n'empêche donc pas d'être proche d'Allah.\n\nLa réponse du Prophète ﷺ à des Compagnons qui voulaient renoncer au mariage est racontée à la sourate 5 (5:87).",
+     "source": "Tafsir Ibn Kathir (13:38) ; Coran (5:87)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui est écrit peut-il changer ?",
+     "texte": "Les savants expliquent ce verset de plusieurs façons. Pour Mujâhid, Allah avance ou retarde des événements, mais la vie et la mort, le bonheur et le malheur éternels ne changent pas. 'Umar, lui, demandait à Allah de l'écrire parmi les gens heureux s'il ne l'était pas.\n\nLe Prophète ﷺ a dit que l'invocation repousse le décret, et que la bonté allonge la vie. Demander à Allah n'est donc jamais inutile.\n\nLe Résumé de l'Exégèse précise que ces changements sont déjà écrits dans la Table gardée, présentée à la sourate 85 (85:22).",
+     "source": "Tafsir Ibn Kathir (13:39) ; Tafsir al-Qurtubi (13:39) ; Sunan Ibn Majah (4022), d'après Thawbân, jugé bon (hasan) par Al-Albani ; Résumé de l'Exégèse (13:39) ; Coran (85:22)"
+    }
+   ],
+   "noms": []
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il ne verra peut-être pas la fin",
+     "texte": "Le verset dit au Prophète ﷺ qu'il pourrait mourir avant de voir ce qui arrivera à ses adversaires. Ibn Kathir explique que sa mission est de transmettre. Le jugement appartient à Allah.\n\nBien faire son travail suffit, même si l'on n'en voit pas le résultat.",
+     "source": "Tafsir Ibn Kathir (13:40)"
+    }
+   ],
+   "noms": []
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une terre réduite sur ses bords",
+     "texte": "Pour At-Tabari et la plupart des commentateurs, ce verset parle des territoires que les adversaires du Prophète ﷺ perdaient peu à peu. Il leur parle de ce qu'ils voyaient à leur époque. Ce n'est pas un appel à prendre les terres des autres.\n\n'Atâ' et Mujâhid donnent un sens différent : la terre se vide de ses savants et de ses gens de bien.\n\nUne phrase semblable est expliquée à la sourate 21 (21:44).",
+     "source": "Tafsir at-Tabari (13:41) ; Tafsir al-Qurtubi (13:41) ; note de la traduction (13:41) ; Coran (21:44)"
+    }
+   ],
+   "noms": []
+  },
+  "42": {
+   "interet": [],
+   "noms": [
+    "al-makr"
+   ]
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui a la science du Livre ?",
+     "texte": "Mujâhid pense à 'Abd Allâh ibn Salâm, un savant juif de Médine devenu musulman. Ibn Kathir n'est pas d'accord, car il considère que ce verset fut révélé à La Mecque, avant sa conversion.\n\nPour lui, le verset parle des savants des juifs et des chrétiens, qui trouvaient dans leurs Livres l'annonce du Prophète ﷺ. La sourate se termine donc en prenant des gens du Livre comme témoins.",
+     "source": "Tafsir Ibn Kathir (13:43)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "1": {
+   "interet": [],
+   "noms": [
+    "ar-rabb"
+   ]
+  }
+ }
+}
