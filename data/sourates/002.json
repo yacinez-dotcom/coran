@@ -3162,8 +3162,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "La retraite à la mosquée",
-     "texte": "La fin du verset parle de la retraite, en arabe « i'tikâf » : rester à la mosquée pour se consacrer à l'adoration. Des hommes en sortaient pour rejoindre leur épouse, puis revenaient. Le verset l'interdit pendant toute la retraite, le jour et la nuit.\n\n'Â'isha raconte que le Prophète ﷺ faisait cette retraite les dix derniers jours de Ramadan, jusqu'à sa mort. Ses épouses la firent après lui.",
-     "source": "Tafsir Ibn Kathir (2:187) ; Tafsir al-Baghawi (2:187) ; Sahih al-Bukhari (2026) et Sahih Muslim (1172), d'après 'Â'isha"
+     "texte": "La fin du verset parle de la retraite, en arabe « i'tikâf » : rester à la mosquée pour se consacrer à l'adoration. Des hommes en sortaient pour rejoindre leur épouse, puis revenaient. Le verset l'interdit pendant toute la retraite, le jour et la nuit.\n\n'Aïcha raconte que le Prophète ﷺ faisait cette retraite les dix derniers jours de Ramadan, jusqu'à sa mort. Ses épouses la firent après lui.",
+     "source": "Tafsir Ibn Kathir (2:187) ; Tafsir al-Baghawi (2:187) ; Sahih al-Bukhari (2026) et Sahih Muslim (1172), d'après 'Aïcha"
     }
    ],
    "noms": []
@@ -3175,8 +3175,16 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Gagner un procès ne suffit pas",
-     "texte": "Ibn 'Abbas donne l'exemple d'un homme qui doit de l'argent. Il n'y a pas de preuve contre lui. Il nie sa dette devant le juge, alors qu'il sait qu'il a tort.\n\nLe Prophète ﷺ a prévenu : il était un être humain et jugeait d'après ce qu'il entendait. Si quelqu'un gagne injustement le bien d'un autre, ce bien lui reste interdit.\n\nQatâda le résume ainsi : la décision d'un juge ne rend pas permis ce qui est interdit.",
+     "texte": "Ibn 'Abbas donne l'exemple d'un homme qui doit de l'argent. Il n'y a pas de preuve contre lui. Il nie sa dette devant le juge, alors qu'il sait qu'il a tort.\n\nLe Prophète ﷺ a prévenu : il était un être humain et jugeait d'après ce qu'il entendait. Si quelqu'un gagne ainsi le bien d'un autre, qu'il ne le prenne pas : c'est un morceau de feu.\n\nQatâda le résume : la décision d'un juge ne rend pas permis ce qui est interdit.",
      "source": "Tafsir Ibn Kathir (2:188) ; Sahih al-Bukhari (7169) et Sahih Muslim (1713), d'après Umm Salama"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Toutes les façons de prendre sans droit",
+     "texte": "Al-Baghawi donne des exemples : le vol par la force, les jeux d'argent, l'argent donné pour corrompre et la trahison de la confiance. Un bien peut donc être mal gagné même sans violence.\n\nPour les pots-de-vin, le reproche vise les deux côtés. Le Prophète ﷺ a maudit celui qui les donne et celui qui les reçoit.",
+     "source": "Tafsir al-Baghawi (2:188) ; Sunan Abî Dâwûd (3580), d'après 'Abdullâh ibn 'Amr (jugé authentique par Al-Albani)"
     }
    ],
    "noms": []
@@ -3188,7 +3196,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "À quoi sert la nouvelle lune ?",
-     "texte": "La nouvelle lune marque le début de chaque mois du calendrier musulman. Ibn 'Abbas explique qu'elle sert à fixer les dates : le remboursement des dettes, les délais après un divorce ou un deuil, et le pèlerinage. Abû al-'Âliya ajoute le début et la fin du jeûne.\n\nLes étapes de la lune sont présentées à la sourate 10 (10:5).",
+     "texte": "La nouvelle lune marque le début de chaque mois du calendrier musulman. Ibn 'Abbas explique qu'elle sert à fixer les dates : le remboursement des dettes, le délai que la femme attend après un divorce ou un deuil, et le pèlerinage. Abû al-'Âliya ajoute le début et la fin du jeûne.\n\nLes étapes de la lune sont présentées à la sourate 10 (10:5).",
      "source": "Tafsir Ibn Kathir (2:189) ; Coran (10:5)"
     },
     {
@@ -3211,16 +3219,26 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Dans quel contexte ?",
-     "texte": "À La Mecque, les musulmans avaient été persécutés et chassés de leurs maisons, sans avoir la permission de combattre.\n\nAbû al-'Âliya dit que ce verset est le premier révélé à Médine sur le combat : le Prophète ﷺ combattait ceux qui le combattaient et laissait les autres. D'autres savants pensent que le premier est un verset de la sourate 22 (22:39). Ibn Kathir indique que ce second avis est le plus connu.",
-     "source": "Tafsir Ibn Kathir (2:190-191) ; Coran (22:39)"
+     "texte": "À La Mecque, les musulmans avaient été persécutés et chassés de leurs maisons. Ils n'avaient pas encore la permission de combattre.\n\nAbû al-'Âliya dit que ce verset est le premier révélé à Médine sur le combat : le Prophète ﷺ combattait ceux qui le combattaient et laissait les autres. D'autres savants pensent que le premier est un verset de la sourate 22 (22:39). Ibn Kathir indique que ce second avis est le plus connu.",
+     "source": "Tafsir Ibn Kathir (2:190) ; Tafsir al-Baghawi (2:190) ; Coran (22:39)"
     },
     {
      "theme": "REGLE",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ce qui reste interdit",
-     "texte": "Al-Hasan al-Basrî explique ce que veut dire ne pas transgresser. Il est interdit de mutiler les corps, de tuer les femmes, les enfants, les personnes âgées qui ne combattent pas et les moines, de brûler les arbres et de tuer des animaux sans besoin.\n\nIbn 'Umar raconte qu'une femme fut trouvée morte après un combat, et que le Prophète ﷺ interdit alors de tuer les femmes et les enfants.",
+     "texte": "Al-Hasan al-Basrî explique ce que veut dire ne pas transgresser. Il est interdit de mutiler les corps, de tuer les femmes, les enfants, les personnes âgées qui ne combattent pas et les moines, de brûler les arbres et de tuer des animaux sans besoin.\n\nIbn 'Umar raconte qu'une femme fut trouvée morte après un combat. Le Prophète ﷺ condamna alors le fait de tuer les femmes et les enfants.",
      "source": "Tafsir Ibn Kathir (2:190) ; Sahih al-Bukhari (3014) et Sahih Muslim (1744), d'après Ibn 'Umar"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset a-t-il été remplacé ?",
+     "texte": "Les savants ne sont pas d'accord. Certains, comme Ibn Zayd, disent qu'un verset de la sourate 9 l'a remplacé (9:5). D'autres disent qu'il s'applique toujours. Al-Baghawi rapporte ce second avis d'Ibn 'Abbas et de Mujâhid, et Ibn Kathir trouve le premier discutable.\n\nDans tous les cas, tuer des femmes, des enfants ou des moines reste interdit. Une guerre est décidée par ceux qui dirigent, jamais par une personne seule. Le verset de la sourate 9 est expliqué à sa place.",
+     "source": "Tafsir Ibn Kathir (2:190) ; Tafsir al-Baghawi (2:190) ; Coran (9:5)"
     }
    ],
    "noms": []
@@ -3234,14 +3252,33 @@
      ],
      "fiabilite": "AUTH",
      "titre": "De qui parle « tuez-les » ?",
-     "texte": "Le mot « les » renvoie au verset précédent : ceux qui combattent les musulmans. Le verset parle des polythéistes de La Mecque, qui avaient chassé les croyants de chez eux.\n\nLe mot « fitna » désigne ici, selon Mujâhid, Al-Hasan et Qatâda, l'idolâtrie et le fait d'éloigner les gens de la foi. La traduction du site parle de persécutions.\n\nLe verset suivant ajoute qu'Allah pardonne à ceux qui s'arrêtent. Le verset 191 ne permet donc pas de s'en prendre à des gens parce qu'ils ont une autre religion.",
-     "source": "Tafsir Ibn Kathir (2:191) ; Coran (2:190 ; 2:192)"
+     "texte": "Le mot « les » renvoie au verset précédent : ceux qui combattent les musulmans. Il s'agit des polythéistes de La Mecque, qui avaient chassé les croyants de chez eux.\n\nLe mot « fitna » désigne ici, selon Mujâhid, Al-Hasan et Qatâda, le fait d'adorer autre chose qu'Allah. La traduction du site parle de persécutions.\n\nCe verset parle d'une guerre de cette époque. Il ne permet pas de s'en prendre à des gens parce qu'ils ont une autre religion. La bonté envers ceux qui ne combattent pas est expliquée à la sourate 60 (60:8).",
+     "source": "Tafsir Ibn Kathir (2:191) ; Tafsir al-Baghawi (2:191) ; Coran (2:190 ; 60:8)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une ville où l'on ne se bat pas",
+     "texte": "Le jour de la conquête de La Mecque, le Prophète ﷺ dit qu'Allah a rendu cette ville sacrée depuis la création des cieux et de la terre, et jusqu'au Jour de la résurrection. Le combat n'y fut permis qu'à lui, pendant un court moment de cette journée.\n\nLe verset fait une exception : se défendre quand on y est attaqué. Pour Mujâhid, cette règle est toujours valable.",
+     "source": "Sahih al-Bukhari (1834) et Sahih Muslim (1353), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:191) ; Tafsir al-Baghawi (2:191)"
     }
    ],
    "noms": []
   },
   "192": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Même après avoir tué des musulmans",
+     "texte": "Ibn Kathir explique la force de ce verset. Si ces ennemis arrêtent le combat, se repentent et acceptent l'islam, Allah leur pardonne, même s'ils ont tué des musulmans dans ce lieu sacré. Aucun péché n'est trop grand pour Son pardon.\n\nJuste après des paroles sur la guerre, Allah rappelle donc deux de Ses noms : Il pardonne et Il fait miséricorde.",
+     "source": "Tafsir Ibn Kathir (2:192)"
+    }
+   ],
    "noms": [
     "al-ghafur",
     "ar-rahim"
@@ -3250,11 +3287,21 @@
   "193": {
    "interet": [
     {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Jusqu'à quand ?",
+     "texte": "Le texte arabe dit : jusqu'à ce qu'il n'y ait plus de « fitna ». Ibn 'Abbas et plusieurs savants l'expliquent par l'idolâtrie, celle des polythéistes en guerre contre le Prophète ﷺ. Ibn 'Umar parle de la persécution : les musulmans étaient peu nombreux, et un homme pouvait être tué ou torturé à cause de sa foi.\n\nLe verset dit aussi quand s'arrêter. Mujâhid le résume : on ne combat que celui qui combat. Personne n'est forcé à croire (2:256).",
+     "source": "Tafsir Ibn Kathir (2:193) ; Sahih al-Bukhari (4514), d'après Ibn 'Umar ; Coran (2:256)"
+    },
+    {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ibn 'Umar refuse de se battre",
-     "texte": "Des années après la mort du Prophète ﷺ, des musulmans se battirent entre eux. Deux hommes demandèrent à Ibn 'Umar pourquoi il ne participait pas, et ils lui citèrent ce verset.\n\nIbn 'Umar répondit qu'Allah avait interdit de verser le sang de son frère. Il ajouta que les Compagnons avaient déjà combattu pour que cesse la persécution, alors que ces hommes voulaient combattre et créer du désordre.\n\nCiter un verset hors de son contexte peut donc mener à une erreur grave.",
+     "texte": "Des années après la mort du Prophète ﷺ, des musulmans se battirent entre eux. Deux hommes demandèrent à Ibn 'Umar pourquoi il ne participait pas, et ils lui citèrent ce verset.\n\nIbn 'Umar répondit qu'Allah avait interdit de verser le sang de son frère. Il ajouta que les Compagnons avaient déjà combattu pour que cesse la « fitna », alors que ces hommes voulaient combattre et la faire revenir.\n\nCiter un verset hors de son contexte peut donc mener à une erreur grave.",
      "source": "Sahih al-Bukhari (4513), d'après Ibn 'Umar ; Tafsir Ibn Kathir (2:193)"
     }
    ],
@@ -3268,9 +3315,17 @@
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "Un pèlerinage retardé d'un an",
-     "texte": "Il est rapporté que ce verset parle de la visite de La Mecque. En l'an 6 de l'Hégire, pendant un mois sacré, les Mecquois empêchèrent le Prophète ﷺ et ses Compagnons d'entrer.\n\nUn accord fut signé à Al-Hudaybiya. L'année suivante, pendant le même mois sacré, les musulmans purent entrer. Ibn 'Abbas et d'autres rapportent ce lien.",
-     "source": "Tafsir Ibn Kathir (2:194)"
+     "titre": "Une visite retardée d'un an",
+     "texte": "Il est rapporté que ce verset parle de la visite de La Mecque. En l'an 6 de l'Hégire, pendant un mois sacré, les Mecquois empêchèrent le Prophète ﷺ et ses Compagnons d'entrer.\n\nUn accord fut conclu à Al-Hudaybiya. L'année suivante, pendant le même mois sacré, les musulmans purent entrer. Ibn 'Abbas et d'autres rapportent ce lien.",
+     "source": "Tafsir Ibn Kathir (2:194) ; Tafsir al-Baghawi (2:194)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Répondre, mais sans dépasser",
+     "texte": "Jâbir raconte que le Prophète ﷺ ne combattait pas pendant un mois sacré, sauf si on l'attaquait. Les noms de ces quatre mois sont donnés à la sourate 9 (9:36).\n\nIbn Kathir voit dans la suite du verset un ordre d'être juste, même avec des polythéistes : la réponse ne dépasse pas le tort subi. Ailleurs, le Coran permet aussi cette réponse, puis dit que la patience est meilleure (16:126).",
+     "source": "Musnad Ahmad (14583), d'après Jâbir (chaîne jugée authentique par Al-Arna'ût) ; Tafsir Ibn Kathir (2:194) ; Coran (9:36 ; 16:126)"
     }
    ],
    "noms": [
@@ -3281,19 +3336,29 @@
    "interet": [
     {
      "theme": "SIRA",
-     "badges": [],
+     "badges": [
+      "SABAB"
+     ],
      "fiabilite": "AUTH",
      "titre": "De quelle perte parle le verset ?",
-     "texte": "Hudhayfa dit que ce verset fut révélé au sujet du don. La perte, c'est alors de garder son argent quand la communauté en a besoin.\n\nIbn Kathir élargit ce sens à toutes les bonnes causes. Le verset se termine par l'« ihsân » : faire le bien du mieux que l'on peut.",
-     "source": "Sahih al-Bukhari (4516), d'après Hudhayfa ; Tafsir Ibn Kathir (2:195)"
+     "texte": "Hudhayfa dit que ce verset fut révélé au sujet du don. La perte, c'est alors de garder son argent quand la communauté en a besoin.\n\nAbû Ayyûb raconte que des Ansâr, les musulmans de Médine, voulaient laisser l'effort commun, combat compris, pour s'occuper de leurs biens. Le verset leur répondit. Ibn Kathir élargit l'ordre de donner à toutes les bonnes causes.",
+     "source": "Sahih al-Bukhari (4516), d'après Hudhayfa ; Sunan At-Tirmidhi (2972), d'après Abû Ayyûb (jugé authentique par Al-Albani) ; Tafsir Ibn Kathir (2:195)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas mettre sa vie en danger",
+     "texte": "Zayd ibn Aslam donne un autre exemple. Des hommes partaient en expédition sans rien emporter. Ils risquaient de mourir de faim, de soif ou de fatigue. Le verset leur demanda de prévoir le nécessaire.\n\nLa foi ne demande donc pas de négliger sa santé ou sa sécurité. Protéger sa vie fait partie de ce qu'Allah ordonne.",
+     "source": "Tafsir Ibn Kathir (2:195) ; Tafsir al-Baghawi (2:195)"
     },
     {
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ne jamais désespérer du pardon",
-     "texte": "Al-Barâ' ibn 'Âzib et An-Nu'mân ibn Bashîr donnent un autre exemple de perte. Une personne commet un péché, puis elle se dit qu'Allah ne lui pardonnera pas, et elle abandonne tout. Pour eux, le danger n'est pas seulement le péché : c'est de ne plus croire au pardon.\n\nLa sourate 39 rappelle qu'Allah pardonne tous les péchés à celui qui revient vers Lui (39:53).",
-     "source": "Tafsir Ibn Kathir (2:195) ; Coran (39:53)"
+     "texte": "An-Nu'mân ibn Bashîr donne un autre exemple de perte. Une personne commet un péché, puis elle se dit qu'Allah ne lui pardonnera pas. Elle abandonne alors tout et continue à pécher. Le danger n'est pas seulement le péché : c'est de ne plus croire au pardon.\n\nLa sourate 39 rappelle qu'Allah pardonne tous les péchés à celui qui revient vers Lui (39:53).",
+     "source": "Tafsir Ibn Kathir (2:195) ; Tafsir al-Baghawi (2:195) ; Coran (39:53)"
     }
    ],
    "noms": [
@@ -3305,12 +3370,41 @@
     {
      "theme": "SIRA",
      "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le conseil d'Umm Salama",
+     "texte": "En l'an 6, les Mecquois empêchèrent les musulmans d'aller jusqu'à la Ka'ba. À Al-Hudaybiya, le Prophète ﷺ demanda à ses Compagnons de sacrifier leurs bêtes et de se raser. Personne ne se leva. Ibn Kathir explique qu'ils attendaient un nouvel ordre.\n\nSa femme Umm Salama lui donna un conseil : sortir sans parler à personne, et le faire lui-même. Il le fit, et tous le suivirent. Ibn Kathir et Al-Baghawi relient à cet événement la règle du pèlerin empêché.",
+     "source": "Sahih al-Bukhari (2731), d'après Al-Miswar ibn Makhrama et Marwân ; Tafsir Ibn Kathir (2:196) ; Tafsir al-Baghawi (2:196)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Partir quand on est malade",
+     "texte": "Dubâ'a, une cousine du Prophète ﷺ, hésitait à faire le pèlerinage, car elle était malade. Il lui conseilla de partir, en disant à Allah qu'elle s'arrêterait là où Il la retiendrait.\n\nLa maladie compte-t-elle comme un empêchement, au même titre qu'un ennemi ? Les savants ne sont pas d'accord. Une personne fragile peut donc poser cette condition au départ, et demander l'avis d'un médecin.",
+     "source": "Sahih al-Bukhari (5089) et Sahih Muslim (1207), d'après 'Aïcha ; Tafsir Ibn Kathir (2:196)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
       "SABAB"
      ],
      "fiabilite": "AUTH",
      "titre": "L'homme qui souffrait de la tête",
-     "texte": "Ka'b ibn 'Ujra était en état de pèlerinage et ne pouvait donc pas se raser. Mais il avait tant de poux qu'ils tombaient sur son visage. Le Prophète ﷺ le vit et eut de la peine pour lui.\n\nIl lui permit de se raser, puis de choisir une compensation : jeûner trois jours, nourrir six pauvres ou sacrifier une bête. Ka'b disait que ce verset fut révélé pour lui, mais qu'il vaut pour tous.",
-     "source": "Sahih al-Bukhari (4517) et Sahih Muslim (1201), d'après Ka'b ibn 'Ujra"
+     "texte": "Ka'b ibn 'Ujra était en état de pèlerinage et ne pouvait donc pas se raser. Mais il avait tant de poux qu'ils tombaient sur son visage. Le Prophète ﷺ fut surpris de le voir souffrir à ce point.\n\nIl lui permit de se raser, puis de choisir une compensation : jeûner trois jours, nourrir six pauvres ou sacrifier une bête. Ka'b disait que ce verset fut révélé pour lui, mais qu'il vaut pour tous.",
+     "source": "Sahih al-Bukhari (4517) et Sahih Muslim (1201), d'après Ka'b ibn 'Ujra ; Tafsir Ibn Kathir (2:196)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chacun selon ses moyens",
+     "texte": "Le petit pèlerinage s'appelle « 'umra », et le grand « hajj ». Le verset parle de celui qui fait les deux dans le même voyage, avec un repos entre les deux. Il offre une bête. Pour la grande majorité des savants, un mouton suffit.\n\nCelui qui n'en a pas les moyens jeûne dix jours : trois pendant le pèlerinage et sept au retour. La pauvreté n'empêche donc pas d'accomplir ce rite en entier.",
+     "source": "Tafsir Ibn Kathir (2:196)"
     }
    ],
    "noms": []
@@ -3318,22 +3412,24 @@
   "197": {
    "interet": [
     {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Revenir comme au premier jour",
+     "texte": "Le verset cite trois choses à laisser. « Rafath » : les rapports intimes et les paroles qui y mènent. « Fusûq » : tous les péchés, pour Ibn Kathir. « Jidâl » : se disputer avec son compagnon jusqu'à le mettre en colère, selon Ibn 'Abbas.\n\nLe Prophète ﷺ a dit que celui qui fait le pèlerinage sans parole indécente et sans désobéir à Allah revient comme au jour où sa mère l'a mis au monde.",
+     "source": "Sahih al-Bukhari (1521) et Sahih Muslim (1350), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:197)"
+    },
+    {
      "theme": "SIRA",
      "badges": [
       "SABAB"
      ],
      "fiabilite": "AUTH",
      "titre": "Partir sans provisions",
-     "texte": "Ibn 'Abbas raconte que des gens du Yémen partaient en pèlerinage sans rien emporter. Ils disaient qu'ils comptaient sur Allah. Arrivés à La Mecque, ils demandaient à manger aux gens.\n\nLe verset leur ordonna de prendre des provisions. Faire confiance à Allah n'empêche donc pas de se préparer. Le verset ajoute une autre provision, la meilleure : la piété.",
+     "texte": "Ibn 'Abbas raconte que des gens du Yémen partaient en pèlerinage sans rien emporter. Ils disaient qu'ils comptaient sur Allah. Une fois arrivés, ils demandaient à manger aux gens.\n\nLe verset leur ordonna de prendre des provisions. Faire confiance à Allah n'empêche donc pas de se préparer. Le verset ajoute une autre provision, la meilleure : la piété, qui sert pour le voyage vers l'au-delà.",
      "source": "Sahih al-Bukhari (1523), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:197)"
-    },
-    {
-     "theme": null,
-     "badges": [],
-     "fiabilite": "AUTH",
-     "titre": "Revenir comme au premier jour",
-     "texte": "Le Prophète ﷺ a dit que celui qui fait le pèlerinage sans parole indécente et sans désobéir à Allah revient comme au jour où sa mère l'a mis au monde.\n\nIbn Kathir cite ce hadith pour ce verset. Pour Ibn 'Abbas, les disputes interdites ici sont celles qui mettent son compagnon en colère.",
-     "source": "Sahih al-Bukhari (1521) et Sahih Muslim (1350), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:197)"
     }
    ],
    "noms": []
@@ -3348,8 +3444,18 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Peut-on travailler pendant le pèlerinage ?",
-     "texte": "Avant l'islam, 'Ukâz, Majanna et Dhû al-Majâz étaient de grands marchés près de La Mecque. Ibn 'Abbas raconte que les musulmans craignaient de commettre un péché en y faisant du commerce pendant la saison du pèlerinage.\n\nCe verset les rassura. La « faveur » dont il parle désigne le gain honnête.",
-     "source": "Sahih al-Bukhari (4519), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:198)"
+     "texte": "Avant l'islam, 'Ukâz, Majanna et Dhû al-Majâz étaient des marchés de la région de La Mecque. Ibn 'Abbas raconte que les musulmans craignaient de commettre un péché en y faisant du commerce pendant la saison du pèlerinage. Ce verset les rassura.\n\nPlus tard, un homme qui louait des montures aux pèlerins dit à Ibn 'Umar que, selon les gens, son pèlerinage ne comptait pas. Ibn 'Umar lui répondit que si, et cita ce verset.",
+     "source": "Sahih al-Bukhari (4519), d'après Ibn 'Abbas ; Sunan Abî Dâwûd (1733), d'après Ibn 'Umar (jugé authentique par Al-Albani)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "'Arafât, le cœur du pèlerinage",
+     "texte": "'Arafât est une plaine hors du territoire sacré de La Mecque. Les pèlerins s'y tiennent pour invoquer Allah. Le Prophète ﷺ a dit : « Le pèlerinage, c'est 'Arafât. » Celui qui n'y est pas passé à temps n'a pas fait son pèlerinage.\n\nAprès le coucher du soleil, les pèlerins partent vers Muzdalifa, le lieu sacré cité par le verset. Le Prophète ﷺ demandait alors le calme : se presser n'est pas une preuve de piété.",
+     "source": "Sunan At-Tirmidhi (889), d'après 'Abd ar-Rahmân ibn Ya'mar (jugé authentique par Al-Albani) ; Sahih al-Bukhari (1671), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:198)"
     }
    ],
    "noms": [
@@ -3366,8 +3472,16 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un même lieu pour tous",
-     "texte": "'Aïcha raconte que les gens de Quraysh ne se rendaient pas à 'Arafât comme les autres pèlerins. Ils s'arrêtaient à Muzdalifa, plus près de La Mecque, et se donnaient un nom à part : les Hums.\n\nAvec l'islam, Allah ordonna au Prophète ﷺ d'aller à 'Arafât et d'en repartir avec tout le monde. Le privilège d'une tribu disparut : riches ou pauvres, tous les pèlerins se tiennent au même endroit.",
-     "source": "Sahih al-Bukhari (4520) et Sahih Muslim (1219), d'après 'Aïcha"
+     "texte": "'Aïcha raconte que les gens de Quraysh ne se rendaient pas à 'Arafât comme les autres pèlerins. Ils s'arrêtaient à Muzdalifa, et se donnaient un nom à part : les Hums. Ils se disaient « les gens d'Allah ».\n\nAvec l'islam, Allah ordonna au Prophète ﷺ d'aller à 'Arafât et d'en repartir avec tout le monde. Le privilège d'une tribu disparut : tous les pèlerins se tiennent au même endroit.",
+     "source": "Sahih al-Bukhari (4520) et Sahih Muslim (1219), d'après 'Aïcha ; Tafsir Ibn Kathir (2:199)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander pardon après une bonne action",
+     "texte": "Pourquoi demander pardon juste après un si grand moment d'adoration ? Ibn Kathir remarque qu'Allah ordonne souvent de L'invoquer à la fin d'une adoration. Le Prophète ﷺ faisait ainsi après la prière : il demandait pardon à Allah trois fois.\n\nLe croyant ne se croit donc pas parfait après avoir bien agi. Il demande à Allah de pardonner ce qui a manqué.",
+     "source": "Tafsir Ibn Kathir (2:199) ; Sahih Muslim (591), d'après Thawbân"
     }
    ],
    "noms": [
@@ -3379,10 +3493,20 @@
    "interet": [
     {
      "theme": "CROY",
-     "badges": [],
+     "badges": [
+      "SABAB"
+     ],
      "fiabilite": "AUTH",
      "titre": "Parler d'Allah plutôt que de ses ancêtres",
-     "texte": "Ibn 'Abbas explique qu'avant l'islam, des gens se réunissaient après les rites pour vanter leurs ancêtres : l'un avait nourri les gens, l'autre avait payé des dettes à la place d'autres personnes. Le verset leur apprit à citer plutôt le nom d'Allah.\n\n'Atâ' donne une autre image : un petit enfant répète sans cesse « papa » et « maman ». Le croyant se tourne vers Allah encore plus souvent.",
+     "texte": "Ibn 'Abbas explique qu'avant l'islam, des gens se réunissaient pendant le pèlerinage pour vanter leurs pères : l'un avait nourri les gens, l'autre avait payé des dettes à la place d'autres personnes. Le verset leur apprit à citer plutôt le nom d'Allah.\n\n'Atâ' donne une autre image : un petit enfant répète sans cesse « papa » et « maman ». Le croyant se tourne vers Allah encore plus souvent.",
+     "source": "Tafsir Ibn Kathir (2:200)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne demander que la pluie",
+     "texte": "Ibn 'Abbas parle de bédouins qui venaient au lieu du pèlerinage. Ils demandaient une année de pluie, de bonnes récoltes et des naissances. Ils ne disaient rien de l'au-delà.\n\nCes demandes ne sont pas interdites. Ibn Kathir explique que le reproche vise celui qui ne pense qu'à ce monde et se détourne de l'autre.",
      "source": "Tafsir Ibn Kathir (2:200)"
     }
    ],
@@ -3397,23 +3521,58 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "L'invocation la plus répétée",
-     "texte": "Anas raconte que le Prophète ﷺ disait cette invocation plus que toute autre. Elle demande le bien de ce monde et celui de l'au-delà.\n\nIbn Kathir donne des exemples du premier : la santé, une bonne maison, un bon conjoint, un savoir utile. Demander une vie heureuse est donc permis. Le verset 200 reproche seulement de ne penser qu'à ce monde.",
-     "source": "Sahih al-Bukhari (4522) et Sahih Muslim (2690), d'après Anas ; Tafsir Ibn Kathir (2:201)"
+     "texte": "Anas raconte que le Prophète ﷺ disait cette invocation plus que toute autre. Elle demande le bien de ce monde et celui de l'au-delà.\n\nIbn Kathir donne des exemples du premier : la santé, une grande maison, une bonne épouse, un savoir utile. Le bien de l'au-delà, c'est surtout l'entrée au Paradis. Demander une vie heureuse est donc permis.",
+     "source": "Sahih al-Bukhari (6389) et Sahih Muslim (2690), d'après Anas ; Tafsir Ibn Kathir (2:201)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le malade qui demandait à souffrir",
+     "texte": "Le Prophète ﷺ rendit visite à un musulman très affaibli. L'homme demandait à Allah de lui donner dans ce monde la punition qu'il aurait dans l'au-delà.\n\nLe Prophète ﷺ lui dit qu'il ne pourrait pas la supporter, et lui apprit à réciter plutôt cette invocation. Il pria pour lui, et l'homme guérit. On ne demande donc pas à Allah de souffrir : on Lui demande le bien et la protection.",
+     "source": "Sahih Muslim (2688), d'après Anas"
     }
    ],
    "noms": [
     "ar-rabb"
    ]
   },
+  "202": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un compte rapide et juste",
+     "texte": "Les hommes comptent sur leurs doigts et réfléchissent longtemps. Al-Baghawi explique que le compte d'Allah n'a besoin de rien de cela : il est rapide. Un autre sens est possible : le Jour du compte est proche.\n\nLe mot arabe « nasîb » veut dire une part. Chacun reçoit la sienne, selon ce qu'il a fait et demandé. Aucun effort n'est oublié.",
+     "source": "Tafsir al-Baghawi (2:202)"
+    }
+   ],
+   "noms": []
+  },
   "203": {
    "interet": [
     {
      "theme": "REGLE",
-     "badges": [],
+     "badges": [
+      "LIEU"
+     ],
      "fiabilite": "AUTH",
      "titre": "Des jours de repas et d'invocation",
-     "texte": "Ces jours sont les trois qui suivent la fête du sacrifice. Les pèlerins les passent à Minâ, près de La Mecque.\n\nLe Prophète ﷺ a dit que ce sont des jours où l'on mange, où l'on boit et où l'on invoque Allah. La joie a donc sa place dans l'adoration.",
+     "texte": "Ces jours sont les trois qui suivent la fête du sacrifice. Les pèlerins les passent à Minâ, près de La Mecque. Ils peuvent partir après deux jours ou en rester trois : les deux choix sont permis.\n\nLe Prophète ﷺ a dit que ce sont des jours où l'on mange, où l'on boit et où l'on invoque Allah. La joie a donc sa place dans l'adoration.",
      "source": "Sahih Muslim (1141), d'après Nubaysha al-Hudhalî ; Tafsir Ibn Kathir (2:203)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce que le Prophète ﷺ dit à Minâ",
+     "texte": "Pendant son pèlerinage, le Prophète ﷺ demanda aux gens quels étaient ce jour, cette ville et ce mois. Tous étaient sacrés. Il dit alors que leur vie, leurs biens et leur honneur étaient sacrés de la même façon.\n\nLe verset se termine par un rappel : vous serez rassemblés devant Allah. Ibn Kathir fait le lien : les pèlerins se séparent après s'être réunis, puis ils seront réunis de nouveau au Jour de la résurrection.",
+     "source": "Sahih al-Bukhari (1742), d'après Ibn 'Umar ; Tafsir Ibn Kathir (2:203)"
     }
    ],
    "noms": []
