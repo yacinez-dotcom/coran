@@ -12,6 +12,7 @@
      "date": "VIe siècle (avant 610)",
      "lieu": "Péninsule arabique et régions voisines",
      "titre": "Les grandes puissances autour de l'Arabie",
+     "plan": "carte-puissances",
      "resume": "L'Arabie est entourée par Byzance, la Perse et l'Abyssinie, tandis que La Mecque reste indépendante.",
      "recits": [],
      "contextes": [
@@ -106,6 +107,7 @@
      "date": "VIe siècle (avant 610)",
      "lieu": "La Mecque (Hijâz)",
      "titre": "Le commerce caravanier et l'économie mecquoise",
+     "plan": "carte-caravanes",
      "resume": "Sans agriculture, La Mecque vit du commerce entre le Yémen et la Syrie, protégé par le respect dû à la Ka'ba et par des alliances.",
      "recits": [],
      "contextes": [
@@ -672,6 +674,7 @@
      "date": "an 5 de la prophétie (vers 615)",
      "lieu": "La Mecque et l'Abyssinie (l'actuelle Éthiopie)",
      "titre": "Les deux migrations vers l'Abyssinie",
+     "plan": "carte-abyssinie",
      "resume": "Des musulmans persécutés se réfugient chez le Négus, un roi chrétien juste, qui refuse de les livrer.",
      "recits": [
       {
@@ -1050,6 +1053,7 @@
      "date": "septembre 622, début de l'an 1 de l'Hégire",
      "lieu": "De La Mecque à Qubâ', près de Médine",
      "titre": "L'Hégire vers Médine",
+     "plan": "carte-hegire",
      "resume": "Menacé de mort, le Prophète ﷺ quitte La Mecque avec Abû Bakr et rejoint Médine.",
      "recits": [
       {
@@ -1323,6 +1327,7 @@
      "date": "17 Ramadan de l'an 2 de l'Hégire (624)",
      "lieu": "Badr, au sud-ouest de Médine",
      "titre": "La bataille de Badr",
+     "plan": "bataille-badr",
      "resume": "Environ trois cents musulmans, sortis pour une caravane, affrontent mille hommes de Quraysh et remportent la victoire.",
      "recits": [
       {
@@ -1624,6 +1629,7 @@
      "date": "an 5 de l'Hégire (627)",
      "lieu": "Médine",
      "titre": "La bataille de la Tranchée (les Coalisés)",
+     "plan": "bataille-tranchee",
      "resume": "Une grande alliance encercle Médine. Une tranchée l'arrête, puis un vent violent la disperse.",
      "recits": [
       {
@@ -1997,6 +2003,7 @@
      "date": "Ramadan de l'an 8 de l'Hégire (janvier 630)",
      "lieu": "La Mecque",
      "titre": "La conquête de La Mecque",
+     "plan": "conquete-mecque",
      "resume": "La trêve est rompue. Le Prophète ﷺ entre à La Mecque presque sans combat, retire les idoles et pardonne aux habitants.",
      "recits": [
       {
@@ -2066,6 +2073,7 @@
      "date": "Shawwâl de l'an 8 de l'Hégire (630)",
      "lieu": "La vallée de Hunayn, puis Al-Ji'râna, près de La Mecque",
      "titre": "La bataille de Hunayn",
+     "plan": "bataille-hunayn",
      "resume": "Fiers de leur nombre, les musulmans sont surpris et reculent. Le Prophète ﷺ reste ferme, et la situation se retourne.",
      "recits": [
       {
@@ -2107,6 +2115,7 @@
      "date": "Rajab de l'an 9 de l'Hégire (630)",
      "lieu": "Tabûk, au nord de l'Arabie",
      "titre": "L'expédition de Tabûk",
+     "plan": "carte-tabouk",
      "resume": "En pleine chaleur, une longue marche vers le nord montre qui est sincère. Il n'y a pas de bataille.",
      "recits": [
       {

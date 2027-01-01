@@ -18,8 +18,9 @@
   display: block; margin-top: 8px; min-height: 44px; padding: 8px 16px; cursor: pointer; font-weight: 600;
   border: 0; border-radius: 8px; background: var(--band); color: var(--band-ink);
 }
-.masquer-faibles .plan-contenu { display: none; }
-.masquer-faibles .plan-masque { display: block; }
+.masquer-faibles .plan:not(.libre) .plan-contenu { display: none; }
+.masquer-faibles .plan:not(.libre) .plan-masque { display: block; }
+.masquer-faibles .plan-texte[data-fiabilite=FAIBLE] { display: none; }
 
 .plan-etapes { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
 .plan-etapes button, .plan-nav button {
@@ -51,12 +52,38 @@
 .plan-carte .fleche .croix { stroke-dasharray: none; stroke-width: 4; animation: none; }
 .plan-carte marker path { fill: var(--c); }
 @keyframes plan-avance { to { stroke-dashoffset: -13; } }
+/* Cartes et décors */
+.plan-carte .cache { display: none; }
+.plan-carte .mer { fill: color-mix(in srgb, var(--GHAYB) 20%, var(--bg)); }
+.plan-carte .terre { fill: color-mix(in srgb, var(--MEC) 14%, var(--bg)); stroke: color-mix(in srgb, var(--MEC) 55%, var(--bg)); stroke-width: 1; }
+.plan-carte .eau { stroke: none; font-style: italic; }
+.plan-carte .vertical { writing-mode: vertical-rl; stroke: none; }
+.plan-carte .zone { fill: color-mix(in srgb, var(--c) 30%, transparent); stroke: var(--c); stroke-width: 1; stroke-dasharray: 3 4; }
+.plan-carte .ville { fill: var(--ink); stroke: var(--bg); stroke-width: 1.5; }
+.plan-carte .petite { fill: var(--ink-2); }
+.plan-carte .trace { fill: none; stroke: var(--c); stroke-width: 3; opacity: .55; stroke-linecap: round; }
+.plan-carte .loupe { fill: var(--bg); stroke: var(--ink-2); stroke-width: 2; }
+.plan-carte .loupe-lien { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 2 4; fill: none; }
+.plan-carte .soleil-rond { fill: var(--AKHIRA); } .plan-carte .soleil-trait { stroke: var(--AKHIRA); stroke-width: 3; stroke-linecap: round; }
+.plan-carte .puits { fill: var(--PROPH); stroke: var(--bg); stroke-width: 2; }
+.plan-carte .pluie { stroke: var(--PROPH); stroke-width: 2; stroke-linecap: round; }
+.plan-carte .lave { fill: color-mix(in srgb, var(--MORT) 42%, var(--bg)); stroke: var(--MORT); }
+.plan-carte .maison { fill: color-mix(in srgb, var(--MORT) 45%, var(--bg)); stroke: var(--MORT); }
+.plan-carte .sure { stroke: var(--SIRA); stroke-width: 2.5; }
+.plan-carte .palmier { fill: none; stroke: var(--MED); stroke-width: 2; stroke-linecap: round; }
+.plan-carte .tranchee { fill: none; stroke: color-mix(in srgb, var(--CROY) 80%, var(--ink)); stroke-width: 9; stroke-linecap: round; }
+.plan-carte .accent { fill: color-mix(in srgb, var(--accent) 75%, var(--ink)); }
+.plan-carte .fleche-fond { stroke: var(--accent); stroke-width: 4; stroke-dasharray: 2 8; stroke-linecap: round; }
+.plan-carte .souffle { fill: none; stroke: var(--GHAYB); stroke-width: 3; stroke-linecap: round; }
+.plan-carte .vallee { fill: none; stroke: color-mix(in srgb, var(--MEC) 30%, var(--bg)); stroke-width: 26; }
+.plan-carte .kaaba { fill: #1b1b1b; stroke: var(--bg); stroke-width: 1.5; } .plan-carte .kaaba-bande { stroke: #d9b04a; stroke-width: 3; }
 .plan-carte .repere { font-style: italic; }
 
 .plan-legende { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }
 .plan-legende li { display: inline-flex; align-items: center; gap: 6px; }
 .plan-legende i { width: 11px; height: 11px; background: var(--c); border-radius: 2px; flex: none; }
 .plan-legende .rond { width: 7px; height: 7px; border-radius: 50%; }
+.plan-legende .zone { width: 14px; border-radius: 99px; }
 .plan-legende .triangle { border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
 
 .plan-num { margin: 0; font-size: 13px; color: var(--ink-2); }

@@ -1,0 +1,154 @@
+{
+ "id": "carte-tabouk",
+ "titre": "Voir la longue marche",
+ "intro": "Cinq étapes. Gardez une image en tête : un tamis. Il n'y a pas de bataille, mais la route trie les cœurs.",
+ "description": "Carte du nord-ouest de l'Arabie. Médine est au sud, Al-Hijr au milieu, Tabûk au nord, et la Syrie byzantine plus au nord.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 403,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"403\"/><path class=\"terre\" d=\"M-35.8 170.2L-25.7 185.9L-22.2 188.5L-22 190L-18.1 191.6L-13.7 196.9L-12.2 201.6L-16.3 199.2L-16.9 200.2L-14.9 203.4L-13.5 203L-14.4 205.4L-12.2 208.1L-13.5 206.6L-16 208.1L-13.3 211.5L-13.5 213L-10.6 214.9L-8.2 221.7L-2.4 226.2L-2.5 231.6L3.8 241.7L3.8 244.3L1.9 244.6L1.6 252.5L4.5 254.4L17.4 281.7L25.6 294L30.9 307.3L43.1 330.7L43.6 334.7L46 337L49.9 345.5L49.2 348.8L59 358.5L63.1 366.3L63.5 364.9L66.8 367.8L67.5 370.4L72.7 371.9L74.9 375.6L73.2 374.2L70.6 375.2L67.2 374.4L63.8 372.2L62.7 374.9L62.3 380.2L63.7 382.1L62.9 393.7L65.2 398.3L66.3 406.4L69.4 412.6L70.2 417.4L73.7 421.7L72.1 419L73.4 419.4L74.6 423.4L78.6 427.7L92 432.2L94.6 435.2L95.5 438.7L100 441.6L100.5 444.7L105.1 447.2L-39.6 447.2L-39.6 167L-35.8 170.2ZM-39.6 53.7L-37.9 53.6L-39 53.4L-37.8 53.3L-37.1 55.2L-35.2 55.6L-33.1 52.1L-34.4 53.6L-37.4 53.4L-31.3 49.4L-29.4 52.9L-30.9 53.4L-30.3 56.1L-26.8 55.5L-27.9 54.9L-25.2 53.6L-23.6 54.6L-23 53.6L-24.6 53.4L-20.3 53L-19.5 51.2L-12.2 53L-1.8 50.8L12.8 43.5L17.7 38.6L24.3 30.1L32.1 15.6L37.1 0.9L41.4 -23L46 -25L47.5 -35.8L50.4 -38.9L52 -44.7L399.6 -44.7L399.6 447.2L204.9 447.2L207.4 442.6L206.3 441.9L204.5 444.3L205 436.2L201.2 428.2L202.3 426.3L199.6 423.5L200.6 427.2L197.9 422.9L195.9 418.5L198.3 422.1L200.4 421.7L197.6 417.5L193.8 416L193 414.1L193.8 409.2L193 409.7L189.6 403.7L185.9 390.5L184.3 390.8L185.8 392.6L183.6 391.6L179.5 380L165.3 368L159.6 365L161.5 363.8L159.8 364L160.1 361.9L158.7 362.6L159 364.5L156.9 364.5L149.4 358.2L147.4 358.6L147.5 360.1L143.3 359.2L139.6 354.8L139.2 353.3L140.6 353L140.7 351.5L131.7 338.2L131.6 335.4L129.7 335.4L128.5 333.1L132.8 332.2L133.7 328.1L132.2 318.6L126.8 312.1L125.7 307.2L120.1 297.6L115.4 292.6L114.4 294.2L110.9 291.6L109.3 287.2L111 284.3L110.6 280.8L103.4 276.8L95.3 259.5L92.2 253.8L86.9 248L84.3 241.2L79.6 237L75.3 230.7L74.5 226.5L65.7 216.7L63.3 209.3L56.3 197.8L50 191.9L52.5 190.8L52.1 189.9L45.6 187L37.4 189.1L38.2 187.3L37.1 187.1L35.8 189.1L36.4 187.3L34.4 188.1L32 186L29.6 187.9L30.4 189.1L28.2 191L27.9 188L26.7 188.1L28.8 184.4L30 184.7L30.6 179.9L35.8 168.7L34.8 162.6L37.1 155.3L37.7 145.6L39.9 137.3L41.2 136.4L43.4 123.7L41.8 122.6L33.1 133.7L32.8 138.7L30.6 142.8L31.1 148.1L29.3 149.9L28.7 159.4L20.1 178.5L22 184.5L21.2 193.4L17.1 196.1L14.2 201.2L12.4 201.6L14.1 202.6L14.1 204.4L11.5 201.8L6.1 200.6L-5.4 191.2L-13.3 179L-18.4 175.9L-25.5 168L-25.2 166.5L-26.2 167L-25.5 167.6L-26.6 166.8L-27.9 162.1L-26.6 158.1L-28.7 154.9L-28.6 148L-39.6 137.3L-39.6 53.7Z\"/><text class=\"lieu-nom doux eau\" x=\"55.4\" y=\"277.3\" text-anchor=\"middle\"><tspan x=\"55.4\" dy=\"0\">Mer</tspan><tspan x=\"55.4\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-PROPH\" cx=\"106.8\" cy=\"40.3\" rx=\"84\" ry=\"34\" transform=\"rotate(0 106.8 40.3)\"/><text class=\"lieu-nom\" x=\"112.8\" y=\"42.3\" text-anchor=\"middle\">Syrie byzantine</text><g data-etapes=\"2\"><circle class=\"soleil-rond\" cx=\"308\" cy=\"150\" r=\"17\"/><path class=\"soleil-trait\" d=\"M331.0 150.0L339.0 150.0\"/><path class=\"soleil-trait\" d=\"M324.3 166.3L329.9 171.9\"/><path class=\"soleil-trait\" d=\"M308.0 173.0L308.0 181.0\"/><path class=\"soleil-trait\" d=\"M291.7 166.3L286.1 171.9\"/><path class=\"soleil-trait\" d=\"M285.0 150.0L277.0 150.0\"/><path class=\"soleil-trait\" d=\"M291.7 133.7L286.1 128.1\"/><path class=\"soleil-trait\" d=\"M308.0 127.0L308.0 119.0\"/><path class=\"soleil-trait\" d=\"M324.3 133.7L329.9 128.1\"/></g><path class=\"trace c-SIRA\" data-etapes=\"4 5\" d=\"M225.9 350.2C221.9 342.5 212.8 321.5 201.8 304.1C190.9 286.7 167.1 255.7 160.2 246\"/><path class=\"trace c-SIRA\" data-etapes=\"5\" d=\"M160.2 246C154.6 239.3 135.7 217.5 126.6 205.7C117.5 193.8 109.1 180.0 105.6 174.9\"/><g><circle class=\"ville \" cx=\"225.9\" cy=\"350.2\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"233.9\" y=\"354.2\" text-anchor=\"start\">Médine</text></g><g><circle class=\"ville \" cx=\"105.6\" cy=\"174.9\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"113.6\" y=\"178.9\" text-anchor=\"start\">Tabûk</text></g><g data-etapes=\"3 4 5\"><circle class=\"ville \" cx=\"160.2\" cy=\"246.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"168.2\" y=\"250.0\" text-anchor=\"start\">Al-Hijr</text></g>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "zone",
+   "texte": "marche des musulmans"
+  },
+  {
+   "camp": "PROPH",
+   "forme": "zone",
+   "texte": "domaine byzantin"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "La menace",
+   "titre": "Une armée au nord ?",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M110.8 78.3L118.8 116.3"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Des nouvelles arrivent à Médine : les Byzantins et leurs alliés arabes prépareraient une attaque.",
+     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "D'habitude, le Prophète ﷺ cache sa destination. Cette fois, il l'annonce clairement, pour que chacun se prépare.",
+     "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Le choix",
+   "titre": "La chaleur, les fruits mûrs, la distance",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La chaleur est forte, la route est longue, et c'est la saison des fruits et de l'ombre agréable. Partir coûte beaucoup.",
+     "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 9,
+     "debut": 42,
+     "fin": 42,
+     "texte": "Si le voyage avait été facile…"
+    }
+   ],
+   "question": "Qui part, qui reste, et pour quelle raison ?"
+  },
+  {
+   "court": "Al-Hijr",
+   "titre": "Traverser une terre punie",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M225.9 350.2C221.9 342.5 212.8 321.5 201.8 304.1C190.9 286.7 167.1 255.7 160.2 246"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "En passant par Al-Hijr, le pays des Thamûd, le Prophète ﷺ dit de n'y entrer qu'en pleurant. Il se couvre la tête et presse le pas.",
+     "source": "Sahih al-Bukhari (4419), d'après Ibn 'Umar"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 15,
+     "debut": 80,
+     "fin": 84,
+     "texte": "Les gens d'Al-Hijr."
+    }
+   ]
+  },
+  {
+   "court": "Tabûk",
+   "titre": "Personne en face",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M160.2 246C154.6 239.3 135.7 217.5 126.6 205.7C117.5 193.8 109.1 180.0 105.6 174.9"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le Prophète ﷺ reste vingt jours à Tabûk.",
+     "source": "Sunan Abî Dâwûd (1235), d'après Jâbir ; authentifié par Al-Albani"
+    },
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Aucune armée byzantine ne se présente. Des chefs de la région concluent la paix avec lui.",
+     "source": "Le Nectar cacheté, « L'expédition-Ghazwa de Tabouk »"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Le retour",
+   "titre": "Le tamis a fait son travail",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M105.6 174.9C109.1 180.0 117.5 193.8 126.6 205.7C135.7 217.5 147.7 229.6 160.2 246C172.7 262.4 190.9 286.7 201.8 304.1C212.8 321.5 221.9 342.5 225.9 350.2"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Au retour, plus de quatre-vingts hommes présentent des excuses. Ka'b ibn Mâlik et deux autres disent la vérité : ils n'avaient aucune excuse. Après cinquante nuits d'épreuve, Allah accepte leur repentir.",
+     "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 9,
+     "debut": 117,
+     "fin": 118,
+     "texte": "Le repentir accepté."
+    }
+   ],
+   "idee": "Menace → appel → route difficile → aucun combat → vérité ou excuses. La bataille n'a pas eu lieu, mais chacun a montré ce qu'il y avait dans son cœur."
+  }
+ ]
+}

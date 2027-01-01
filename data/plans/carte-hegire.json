@@ -1,0 +1,131 @@
+{
+ "id": "carte-hegire",
+ "titre": "Voir la route de l'Hégire",
+ "intro": "Quatre étapes. Gardez une image en tête : pour aller au nord, partir d'abord vers le sud.",
+ "description": "Carte du Hijâz. Médine est au nord, La Mecque au sud, la mer Rouge à l'ouest. Un cercle agrandit les environs de La Mecque.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 419,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"419\"/><path class=\"terre\" d=\"M-85.3 254.9L-84.3 261.5L-73.5 267.2L-60.3 279.4L-57.3 280.1L-56.5 278.6L-54.2 279.8L-51.1 285.1L-44.3 289.2L-44 293.8L-45.6 297.3L-49.2 298.7L-46.2 301.6L-46.2 313.1L-44.2 326.2L-45 328.8L-36.5 346.4L-25.1 364.3L-17.7 371.5L-7.6 385.3L-8.4 388.8L-13 390.2L-18.5 381.5L-16.7 381.4L-13.2 385.6L-11.2 385.6L-14.9 378.6L-19.7 375.9L-21.1 376.7L-22.1 370L-24.5 369.4L-25.9 371L-24.8 382.6L-27.5 386.9L-22.2 396.4L-20.3 415L-15.1 432.3L-15.6 441.5L-19.1 442L-19.4 443.2L-19.7 452.8L-15.4 474.7L-18.5 484.9L-12.3 503.2L-12.2 514.7L-87.8 514.7L-87.7 252.7L-85.3 254.9ZM-55.2 -38.8L-59.8 -43.4L-63.1 -43.2L-62.2 -44.5L-59.2 -44.3L-46.1 -34.6L-45.7 -32.7L-55.2 -38.8ZM-64.3 -42.9L-73.1 -47.5L-76.4 -47.1L-79.2 -49.9L-79.1 -53.6L-75.2 -57.5L-76.9 -52.7L-69.4 -46.9L-67.5 -46.9L-66.9 -45.2L-62.9 -45L-64.3 -42.9ZM-71.7 -72.2L-74.2 -66.4L-70.4 -62.8L-71.4 -59.1L-69.3 -58.1L-70.6 -56.9L-74.5 -59.1L-75.5 -63L-75.3 -66.9L-71.7 -72.2ZM-11.3 413.1L-12.8 414.6L-13.7 412.5L-11.8 404.6L-10.2 406.7L-11.3 413.1ZM285.7 505.7L285.9 509L277.9 497L274.6 494.7L275.8 491.5L274.2 488.7L267.4 485.2L262.8 480L255.8 477.5L248.7 470.5L249.3 469.1L242.8 467L235.7 459.5L232.3 458.8L227.6 460.7L219.8 456.7L223.1 461.4L207.2 452.7L205.9 449.8L197.3 442.1L190.3 432L192.7 430L188.2 427.1L186.7 422.2L183.8 418.8L184.9 415L180.7 413.7L182.4 415.7L180.7 415.1L177.6 412.6L177.7 408.5L180.7 410.4L179.9 407.3L176.6 405.4L176.5 407.2L172.1 403.9L170.3 401.5L170.4 399.4L172.1 400.6L171.5 398.4L169.3 397.3L166.6 398L161.4 384.8L155.8 380.4L154.2 374.8L155.4 372.6L147.6 360.8L155.5 352.3L155 346.5L153.6 345L154.4 342.4L153 339.2L151 341.5L148.6 335.8L147.3 324.9L150.1 319.5L149.4 318.4L148.2 321.2L146.3 321.7L136.1 302.9L134.5 294.9L134.6 293.1L136.9 292.2L139.3 295.3L141 295.3L144.4 283L144.6 281.1L142.8 284.3L142.2 282.9L144 273L153 257L150.6 255.6L148.8 260.2L146.7 260.6L147.6 243.4L139.2 226.4L141.6 222.4L135.7 216.3L137.9 224.3L131.9 215.1L127.4 205.6L130 207L132.8 213.3L136.2 214.3L137.4 212.5L131.2 203.5L124.2 201.8L122.9 200.3L121.1 196.2L123.3 192.6L122.8 185.9L121 186.9L113.4 174.1L105.4 146L101.8 146.6L101.9 148.1L105 150.5L100.1 148.4L100 143.8L96.1 138.7L91.1 123.7L87.8 122.6L84.8 117.2L80.7 115.7L75.4 110.1L69 107.1L59.6 98.1L56.7 98.4L47 91.6L51.2 89.1L47.4 89.5L48.1 85.1L45 86.6L45.5 90.6L40.9 90.6L24.2 77.1L19.8 78L20.1 81.2L16.3 81.3L12.8 78.7L10.8 79.3L2.6 69.8L1.6 66.6L2.4 64.7L4.8 66.1L5 62.8L-15.1 34.5L-15.2 28.6L-19.4 28.7L-22.1 23.7L-15.9 24.2L-12.6 21.8L-12.5 17L-10.5 13L-13 4.5L-12.5 -1.1L-13.9 -7.2L-25.9 -21.2L-29.9 -30.5L-28.3 -31.6L-33.5 -37.6L-40.7 -52.1L-45.5 -54.6L-51.2 -62.7L-53.1 -62.9L-52.3 -59.7L-53.4 -59.2L-59.3 -62.3L-61.8 -65.7L-64.8 -74.3L-61 -80.4L-61.8 -87.9L-66.7 -91.5L-75.8 -93.6L-77.1 -95.3L447.8 -95.3L447.8 514.7L298.1 514.7L293.7 507.4L285.7 505.7ZM-38.8 -30.4L-43.9 -24.9L-45.8 -26.1L-52.8 -33.1L-54.7 -37.8L-50.6 -34.3L-42.5 -31.1L-44 -30.4L-43.5 -28L-38.8 -30.4ZM-32.7 -29.5L-32.4 -28.5L-34.8 -29.7L-35.1 -31.4L-37 -31.2L-38.1 -33.3L-39.8 -32.6L-39.4 -35L-36.2 -35.8L-34.3 -33.3L-33.6 -34.1L-31.4 -29.3L-32.7 -29.5Z\"/><text class=\"lieu-nom doux eau\" x=\"70.2\" y=\"305.0\" text-anchor=\"middle\"><tspan x=\"70.2\" dy=\"0\">Mer</tspan><tspan x=\"70.2\" dy=\"15\">Rouge</tspan></text><path class=\"trace c-SIRA\" data-etapes=\"4\" d=\"M212.5 356.5C208.6 359.0 197.9 374.7 188.8 371.7C179.7 368.7 161.7 350.3 158 338.4C154.3 326.5 166.8 316.1 166.8 300.2C166.8 284.3 159.5 252.6 158 243.1\"/><g><circle class=\"ville \" cx=\"213.4\" cy=\"350.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"222.4\" y=\"364.8\" text-anchor=\"start\">La Mecque</text></g><g><circle class=\"ville \" cx=\"194.0\" cy=\"60.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"188.0\" y=\"49.0\" text-anchor=\"middle\">Médine (Yathrib)</text></g><g data-etapes=\"3 4\"><circle class=\"ville petite\" cx=\"172.1\" cy=\"303.1\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"181.1\" y=\"303.1\" text-anchor=\"start\">'Usfân</text></g><g data-etapes=\"4\"><circle class=\"ville petite\" cx=\"194.7\" cy=\"63.0\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"203.7\" y=\"75.0\" text-anchor=\"start\">Qubâ'</text></g><g data-etapes=\"2\"><path class=\"loupe-lien\" d=\"M213.4 350.8L250 284\"/><circle class=\"loupe\" cx=\"290\" cy=\"232\" r=\"64\"/><circle class=\"ville\" cx=\"282\" cy=\"208\" r=\"5\"/><text class=\"lieu-nom\" x=\"290\" y=\"196\" text-anchor=\"middle\">La Mecque</text><path class=\"colline\" d=\"M268 270l16-22 9 10 7-8 16 20z\"/><text class=\"lieu-nom\" x=\"290\" y=\"285\" text-anchor=\"middle\">Mont Thawr</text></g>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "zone",
+   "texte": "route du Prophète ﷺ et d'Abû Bakr"
+  },
+  {
+   "camp": "OPP",
+   "forme": "zone",
+   "texte": "recherches de Quraysh"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "Le but",
+   "titre": "Deux villes, plusieurs centaines de kilomètres",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "La plupart des compagnons sont déjà partis à Médine. Le Prophète ﷺ reçoit à son tour la permission d'émigrer, et Abû Bakr l'accompagne.",
+     "source": "Sahih al-Bukhari (3905), d'après 'Aïcha"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 8,
+     "debut": 30,
+     "fin": 30,
+     "texte": "Le complot de Quraysh."
+    }
+   ],
+   "question": "La route directe de Médine part vers le nord. Où vous cacheriez-vous ?"
+  },
+  {
+   "court": "La grotte",
+   "titre": "Partir dans l'autre sens",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M282 216L285 240"
+    },
+    {
+     "camp": "OPP",
+     "d": "M213.4 338.8L211.4 280.8"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ils se cachent trois nuits dans une grotte du mont Thawr. Les poursuivants arrivent tout près. Le Prophète ﷺ rassure Abû Bakr : que penses-tu de deux personnes dont Allah est le troisième ?",
+     "source": "Sahih al-Bukhari (3905), d'après 'Aïcha, et (3653), d'après Abû Bakr"
+    },
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Le mont Thawr est au sud de La Mecque, du côté du Yémen : le sens opposé à Médine.",
+     "source": "Le Nectar cacheté, sur le départ du Prophète ﷺ"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 9,
+     "debut": 40,
+     "fin": 40,
+     "texte": "Les deux hommes dans la grotte."
+    }
+   ]
+  },
+  {
+   "court": "La côte",
+   "titre": "Une route peu utilisée",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M212.5 356.5C208.6 359.0 197.9 374.7 188.8 371.7C179.7 368.7 161.7 350.3 158 338.4C154.3 326.5 166.8 316.1 166.8 300.2C166.8 284.3 159.5 252.6 158 243.1"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Un guide les mène par la côte. Surâqa les rattrape à cheval, mais les pattes de son cheval s'enfoncent dans le sol. Il renonce et demande une promesse écrite de sécurité.",
+     "source": "Sahih al-Bukhari (3905 et 3906), d'après 'Aïcha et Surâqa"
+    },
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Le guide va d'abord vers le sud, puis vers la mer, et remonte par un chemin que presque personne n'utilise. Il passe près de 'Usfân.",
+     "source": "Le Nectar cacheté, sur la route suivie, d'après Ibn Ishâq"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "L'arrivée",
+   "titre": "Qubâ', puis Médine",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M158 243.1C156.8 234.3 150.3 208.9 151 190.6C151.7 172.3 156.8 150.9 162.4 133.4C168.0 115.9 179.0 97.5 184.4 85.8C189.8 74.0 193.2 66.7 194.9 62.9"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "À Médine, les musulmans sortent chaque matin pour guetter leur arrivée. Le Prophète ﷺ s'arrête d'abord à Qubâ'. L'année de cette arrivée devient le début du calendrier.",
+     "source": "Sahih al-Bukhari (3906), d'après 'Urwa, et (3934), d'après Sahl ibn Sa'd"
+    }
+   ],
+   "versets": [],
+   "idee": "Permission → grotte au sud → attente → route de la côte → Qubâ'. Le Prophète ﷺ prépare tout avec soin, et il s'en remet entièrement à Allah."
+  }
+ ]
+}

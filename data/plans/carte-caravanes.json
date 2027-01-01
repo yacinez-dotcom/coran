@@ -1,0 +1,111 @@
+{
+ "id": "carte-caravanes",
+ "titre": "Voir les routes du commerce",
+ "intro": "Quatre étapes. Gardez une image en tête : une balance, avec La Mecque au centre, un plateau au sud l'hiver et un plateau au nord l'été.",
+ "description": "Carte de l'Arabie avec La Mecque au centre, la route d'hiver vers le Yémen et la route d'été vers la Syrie.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 524,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"524\"/><path class=\"terre\" d=\"M160.5 436.3L163.4 438.9L155.2 438.2L154.7 436.4L157 436.8L154.5 435.4L155.7 433.6L154.8 432.3L157.6 433.4L159.2 437.5L160.5 436.3ZM197.9 414.9L197.7 417.8L196 415.7L192.6 415.4L190.2 411.9L191.8 410.9L191.9 408.6L193.6 410L193.6 414L195.9 414.8L195.8 412.8L197.9 414.9ZM375.2 171.7L370.9 159.1L366.7 154.8L367.3 151.9L363.4 150.1L362.9 144.3L353.6 133.6L351.7 127.7L341.6 131.3L331.4 124.9L331.8 123.5L335.6 123.2L333.3 121.1L330.8 121.2L331.5 122.4L329.2 123.5L329.2 129.4L327.5 131.2L320.2 133.3L314.1 131.1L311 131.7L314.1 141.1L310.8 140.1L306 144.4L312.4 145.7L314.9 153.7L327.1 176.7L326.9 180.4L335.4 185.3L334.2 186.5L338.7 192L341.3 192.6L353.2 203L350.4 202.7L350.8 205.9L354.4 210.5L353.3 215L350.9 214.7L351.8 217.9L354.9 225.1L359.1 229.3L361.1 236.5L365.9 242.9L366.7 240.8L365 229.9L369.8 217.5L374.8 213.8L379.5 218.5L379.5 242.2L378.1 245.4L374.9 246.7L377.9 248.4L375.8 252.4L379.5 253.3L379.5 444.9L337.6 458.9L331.7 462.8L324.4 471.4L316.8 472.6L311.2 471.5L299.8 479.7L287.8 483.9L265.8 486.6L260.6 492.4L256.2 493.8L253.7 497.7L248.2 498.8L245.5 497.7L240.5 500.8L233.6 502.2L226.4 499.2L223.5 500.2L218.6 488.1L219.5 479.1L215.8 472.3L212.8 452.5L211.2 448.4L207.4 446.3L208.2 444.3L209.9 445.6L210.1 444.3L208.6 437.3L210.9 429.3L210 420.3L208.2 414.3L202.1 406.1L200.3 399.4L187.9 387.2L179.6 372.9L177.4 364.3L170.4 350L157.2 339.1L150.4 336.5L141.6 324.1L138 316.9L139.1 312.5L136 304.8L138.1 293.9L137.4 289.6L125.8 265.8L115.2 255.7L107.9 253.5L100.8 242.2L102.5 239.2L100.2 232.2L95.8 224.7L92.7 222.4L91 216.3L87.9 214.9L82.7 204.4L61.9 173.8L53 171.8L51.1 173.2L54.1 163.7L57.9 141.4L53.2 147.5L46.7 174.2L43.2 179.5L34.3 173.5L24.3 162.4L22 153.7L14 142.1L11 132.5L9.2 133.6L7 139.8L11.7 146.4L12.8 154.8L23.4 170.1L30.1 176.7L30.2 182.9L36 191.9L38.1 203.3L49.9 223.7L62.2 249.6L73.6 261L68.9 261.4L68.2 264.4L68.6 271.5L72 282.1L76.2 286.5L82.3 288.9L94.8 301.9L95.9 311L102.3 321.2L102.3 322.7L100.2 321.3L100 323.9L101.7 333L101.1 342.2L102.1 353.7L106.5 369.9L115.2 375.5L120.7 382.1L122.3 381.3L127.9 385.8L136.9 406.8L142 431.6L151.5 448.6L153 441.2L156.5 444.1L159.6 450.9L166.3 452.6L171.2 456.7L178.6 459.3L187.9 472.9L199.4 481.3L202.4 489.3L204.8 489.1L210.1 496.7L213.5 497.9L214 495.9L215.7 497.5L220.9 507.3L221.5 513.1L215 518.7L210.1 520.6L207 524.4L204.7 524.2L205.1 525.6L217.2 524.3L235.3 544.9L-19.5 544.9L-19.5 100.8L-17.8 97.8L-9.3 100.9L-2.2 99.2L2.6 103.4L-2.1 100.4L-4.5 104.5L0.2 106L2 108.7L5.5 106.4L4.9 104.4L11.7 109.2L22 107.1L23.2 108.9L37 106.8L46.5 100.4L52.1 91.6L60.5 66.3L70.3 46.1L71 41.5L77.4 35.2L75.7 26.6L75.9 16.6L73.3 13.4L77 4.3L74.2 -2.3L81.5 -9.8L81.3 -12.9L78.8 -15.1L66 -8L52.6 -13.1L33 0.4L15.5 3.5L7.4 0.3L0.4 -7.1L-12.6 -12.8L-19.5 -13.7L-19.5 -21.3L356.2 -21.3L368.3 -13L379.5 -9.9L379.5 176.1L375.2 171.7ZM37.1 21.2L39.9 25.8L33.1 26.2L27.5 30.8L20.7 32.5L19.6 34.7L8.7 31.3L5.9 23.8L17.1 21.7L18.3 17.2L31.3 18L49.7 11.4L37.8 19.3L37.1 21.2ZM268.9 539.9L283.4 541.8L299.8 532.7L305.8 534L322.5 529.5L332 530.6L352.4 525.1L359.3 520.9L362.6 516.3L365.7 515.4L374.7 518.7L371.4 529.2L372.3 544.9L257.8 544.9L268.9 539.9ZM313.6 135.2L314.9 132.4L318.1 136.6L316.7 140L314.8 140.2L313.6 135.2Z\"/><text class=\"lieu-nom doux eau\" x=\"101.2\" y=\"310.8\" text-anchor=\"middle\"><tspan x=\"101.2\" dy=\"0\">Mer</tspan><tspan x=\"101.2\" dy=\"15\">Rouge</tspan></text><path class=\"trace c-PROPH\" data-etapes=\"3 4\" d=\"M152.4 314.6C154.9 319.6 159.1 332.7 167.4 344.8C175.7 356.9 192.0 375.3 202.4 387.4C212.8 399.5 223.8 407.8 229.6 417.2C235.4 426.6 236.1 439.4 237.4 443.8\"/><path class=\"trace c-AKHIRA\" data-etapes=\"4\" d=\"M152.4 314.6C150.0 308.3 143.5 290.8 138.2 276.7C132.9 262.6 127.7 246.9 120.6 229.9C113.5 212.9 102.5 192.9 95.4 174.5C88.3 156.1 79.8 138.7 77.8 119.2C75.8 99.7 82.5 67.6 83.5 57.3\"/><g data-etapes=\"2 3 4\"><ellipse class=\"zone c-PROPH\" cx=\"244.89999999999998\" cy=\"447.0\" rx=\"46\" ry=\"28\" transform=\"rotate(0 244.89999999999998 447.0)\"/><text class=\"lieu-nom\" x=\"260.9\" y=\"467.0\" text-anchor=\"middle\">Yémen</text></g><g data-etapes=\"3 4\"><ellipse class=\"zone c-AKHIRA\" cx=\"83.7\" cy=\"50.6\" rx=\"46\" ry=\"34\" transform=\"rotate(0 83.7 50.6)\"/><text class=\"lieu-nom\" x=\"79.7\" y=\"34.6\" text-anchor=\"middle\">Syrie</text></g><g><circle class=\"ville \" cx=\"152.4\" cy=\"314.6\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"160.4\" y=\"318.6\" text-anchor=\"start\">La Mecque</text></g>",
+ "legende": [
+  {
+   "camp": "PROPH",
+   "forme": "zone",
+   "texte": "voyage d'hiver"
+  },
+  {
+   "camp": "AKHIRA",
+   "forme": "zone",
+   "texte": "voyage d'été"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "Le centre",
+   "titre": "Une vallée sans culture",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "La vallée de La Mecque est aride : on n'y cultive presque rien. Quraysh vit donc du commerce.",
+     "source": "Le Nectar cacheté, « La situation économique »"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "L'hiver",
+   "titre": "L'hiver, vers le sud",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "PROPH",
+     "d": "M152.4 314.6C154.9 319.6 159.1 332.7 167.4 344.8C175.7 356.9 192.0 375.3 202.4 387.4C212.8 399.5 223.8 407.8 229.6 417.2C235.4 426.6 236.1 439.4 237.4 443.8"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "L'hiver, la grande caravane part vers le Yémen.",
+     "source": "Tafsir Ibn Kathir (106:1-2)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 106,
+     "debut": 1,
+     "fin": 2,
+     "texte": "Les deux voyages de Quraysh."
+    }
+   ]
+  },
+  {
+   "court": "L'été",
+   "titre": "L'été, vers le nord",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "AKHIRA",
+     "d": "M152.4 314.6C150.0 308.3 143.5 290.8 138.2 276.7C132.9 262.6 127.7 246.9 120.6 229.9C113.5 212.9 102.5 192.9 95.4 174.5C88.3 156.1 79.8 138.7 77.8 119.2C75.8 99.7 82.5 67.6 83.5 57.3"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "L'été, elle part vers la Syrie. Les marchandises passent ainsi d'un bout à l'autre de l'Arabie, et La Mecque est l'étape du milieu.",
+     "source": "Tafsir Ibn Kathir (106:1-2)"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "La sécurité",
+   "titre": "Pourquoi la route est sûre",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "Les autres voyageurs craignent les attaques. Les gens de La Mecque, eux, sont respectés, car ils habitent près de la maison d'Allah.",
+     "source": "Tafsir Ibn Kathir (106:1-2)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 106,
+     "debut": 3,
+     "fin": 4,
+     "texte": "Adorer le Seigneur de cette maison."
+    }
+   ],
+   "idee": "La Ka'ba donne le respect → le respect donne la sécurité → la sécurité permet le commerce → le commerce donne à manger. La sourate 106 remonte toute la chaîne : il faut donc adorer le Seigneur de cette maison."
+  }
+ ]
+}

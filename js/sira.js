@@ -58,7 +58,7 @@ Site.module('sira', {
         <span class="quand">${e(f.date)}</span>
         <span class="titre">${e(f.titre)}</span>
         ${f.type === 'CONTEXTE' ? '<span class="genre">Pour comprendre l\'époque</span>' : ''}
-        ${f.plan ? '<span class="a-plan">Plan animé de la bataille</span>' : ''}`;
+        ${f.plan ? `<span class="a-plan">${f.plan.startsWith('carte-') ? 'Carte animée' : f.plan.startsWith('bataille-') ? 'Plan animé de la bataille' : 'Plan animé'}</span>` : ''}`;
       if (f.avenir) return `<li class="fiche avenir ${e(f.type)}" id="f-${e(f.id)}"><div class="tete">${tete}<span class="resume">Fiche à venir</span>${f.coran?.length ? `<span class="liens-avenir">${f.coran.map(l => vers(l, noms)).join('')}</span>` : ''}</div></li>`;
       return `
         <li class="fiche ${e(f.type)}" id="f-${e(f.id)}">

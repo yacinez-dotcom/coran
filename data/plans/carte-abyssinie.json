@@ -1,0 +1,116 @@
+{
+ "id": "carte-abyssinie",
+ "titre": "Voir le voyage des premiers émigrés",
+ "intro": "Quatre étapes. Gardez une image en tête : une mer entre eux et le danger.",
+ "description": "Carte de la mer Rouge, avec La Mecque et Médine à l'est, et l'Abyssinie à l'ouest.",
+ "note": "Côtes réelles (Natural Earth). Les routes sont simplifiées : les sources citent des étapes, pas un tracé exact. Axoum est la capitale du royaume à l'époque antique ; les sources musulmanes ne nomment pas toujours la ville du Négus.",
+ "masquer": false,
+ "largeur": 360,
+ "hauteur": 468,
+ "fond": "<rect class=\"mer\" width=\"360\" height=\"468\"/><path class=\"terre\" d=\"M183.4 353.5L183.1 355.1L169.7 354L168.9 351.2L172.8 351.9L168.6 349.6L170.5 346.8L169.2 344.8L173.6 346.5L176.3 353L178.4 351L183.4 353.5ZM235.6 314.2L239.1 317.4L238.7 322L236 318.6L230.4 318.2L226.6 312.8L229.2 311.2L229.3 307.6L232 309.8L232 316L235.7 317.3L234.5 315.7L235.6 314.2ZM-20.2 -15L-8.5 5.9L-1.1 17L18.8 57.7L27.7 68.4L37.4 75.6L29.7 76.2L28.6 80.9L29.1 92.2L34.7 108.8L41.5 115.7L51.5 119.4L57.3 127.3L70.4 137.2L71.7 139.9L73.5 154.3L84 170.3L83.9 172.6L80.5 170.4L80.2 174.5L83 188.7L81.9 203.3L84.1 214.3L83.6 221.3L90.7 246.8L104.9 255.6L113.7 265.9L116.3 264.6L125.5 271.8L136.2 293.4L140 304.8L148.4 343.7L152.3 348.2L154.9 356.7L157.2 357L158.9 359.4L163.8 370.3L164.8 367.8L163.9 363.9L166.2 358.8L171.8 363.3L173.2 369.4L177 374L187.8 376.7L195.8 383.1L207.7 387.2L222.9 408.5L241.4 421.7L246.3 434.3L250.2 434L256.9 440.8L258.8 445.9L264.3 447.8L265.2 444.8L267.9 447.3L269.4 452.7L276.4 462.6L278.2 468.5L277.3 471.8L266.8 480.5L258.9 483.5L253.9 489.5L250.2 489.1L250.7 491.4L262.5 488.7L270.4 489.3L279.2 496.7L282 501.6L-31.6 501.6L-31.6 -33.4L-24 -33.4L-20.2 -15ZM375.9 427.5L366.4 427.2L349.2 430.1L340.8 439.2L333.6 441.5L329.6 447.6L320.7 449.3L316.4 447.5L308.2 452.5L297 454.5L285.3 449.9L280.7 451.5L280.3 446.8L272.6 432.5L274.2 418.2L272.7 412.7L268.1 407.6L268.2 401.1L262.8 380.6L263.3 376.6L260.7 370.1L254.5 366.7L255.7 363.6L258.6 365.6L258.9 362.1L256.3 352.6L260.2 340L258.6 326L255.8 316.4L245.8 303.5L243 293.1L222.9 273.9L215.7 259.1L209.4 251.5L205.8 238L194.5 215.5L190 213.3L185.8 207.5L173.1 198.4L166.9 197.5L161.9 194.3L147.7 174.8L141.9 163.5L143.6 156.5L138.6 144.4L142 127.3L139.2 114.7L135.2 110.9L137.1 111L132.5 105.4L129.7 96.8L122 83.2L116.5 76.5L104.8 67.4L92.9 63.8L81.5 46.1L84.2 41.5L80.5 30.4L73.3 18.7L68.3 15L65.5 5.4L60.6 3.2L52.1 -13.2L37.6 -33.4L391.6 -33.4L391.6 422.9L375.9 427.5ZM61 20L61.1 17.1L74.4 26.3L71.8 27.3L67 22.3L61 20Z\"/><text class=\"lieu-nom doux eau\" x=\"88.4\" y=\"153.8\" text-anchor=\"middle\"><tspan x=\"88.4\" dy=\"0\">Mer</tspan><tspan x=\"88.4\" dy=\"15\">Rouge</tspan></text><ellipse class=\"zone c-AKHIRA\" cx=\"116.8\" cy=\"418.0\" rx=\"62\" ry=\"38\" transform=\"rotate(0 116.8 418.0)\"/><text class=\"lieu-nom\" x=\"116.8\" y=\"442.0\" text-anchor=\"middle\">Abyssinie</text><path class=\"trace c-SIRA\" data-etapes=\"3\" d=\"M165.2 159.8C164.8 161.6 164.6 166.8 162.6 170.5C160.6 174.2 154.8 180.2 153.2 182.2\"/><path class=\"trace c-SIRA\" data-etapes=\"3\" d=\"M153.2 182.2C151.3 188.6 141.3 203.1 142.1 220.7C142.9 238.3 154.5 269.2 157.9 287.6C161.3 306.0 163.7 320.1 162.6 331C161.5 341.9 157.0 340.7 151.6 352.8C146.2 364.9 133.7 395.1 130.1 403.6\"/><g><circle class=\"ville \" cx=\"165.2\" cy=\"159.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"173.2\" y=\"163.8\" text-anchor=\"start\">La Mecque</text></g><g data-etapes=\"2 3\"><circle class=\"ville \" cx=\"153.2\" cy=\"182.2\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"162.2\" y=\"192.2\" text-anchor=\"start\">Ash-Shu'ayba</text></g><g data-etapes=\"4\"><circle class=\"ville \" cx=\"158.2\" cy=\"57.8\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"166.2\" y=\"61.8\" text-anchor=\"start\">Médine</text></g><g data-etapes=\"3 4\"><circle class=\"ville \" cx=\"130.1\" cy=\"403.6\" r=\"4.5\"/><text class=\"lieu-nom\" x=\"122.1\" y=\"407.6\" text-anchor=\"end\">Axoum</text></g>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "zone",
+   "texte": "trajet des émigrés"
+  },
+  {
+   "camp": "AKHIRA",
+   "forme": "zone",
+   "texte": "royaume du Négus"
+  }
+ ],
+ "unites": [],
+ "etapes": [
+  {
+   "court": "Partir",
+   "titre": "Pourquoi quitter La Mecque ?",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "",
+     "texte": "Les musulmans les plus faibles sont persécutés. De l'autre côté de la mer règne un roi chrétien connu pour sa justice, le Négus. Le Prophète ﷺ leur permet d'aller chez lui.",
+     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 16,
+     "debut": 41,
+     "fin": 42,
+     "texte": "Ceux qui émigrent pour Allah."
+    }
+   ]
+  },
+  {
+   "court": "La traversée",
+   "titre": "La mer les sépare du danger",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M165.2 159.8C164.8 161.6 164.6 166.8 162.6 170.5C160.6 174.2 156.6 173.8 153.2 182.2C149.8 190.6 141.3 203.1 142.1 220.7C142.9 238.3 154.5 269.2 157.9 287.6C161.3 306.0 163.7 320.1 162.6 331C161.5 341.9 157.0 340.7 151.6 352.8C146.2 364.9 133.7 395.1 130.1 403.6"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Il est rapporté qu'ils rejoignirent de nuit le port d'Ash-Shu'ayba. Deux navires marchands allaient partir. Quand les poursuivants de Quraysh arrivèrent sur la côte, ils étaient déjà en mer.",
+     "source": "Le Nectar cacheté, « La première émigration vers l'Abyssinie »"
+    },
+    {
+     "fiabilite": "",
+     "texte": "Le tracé en mer est une hypothèse : les sources ne décrivent pas la traversée.",
+     "source": "Note du site"
+    }
+   ],
+   "versets": []
+  },
+  {
+   "court": "Le Négus",
+   "titre": "Un roi qui écoute avant de juger",
+   "places": {},
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Quraysh envoie deux hommes avec des cadeaux pour qu'on lui livre les musulmans. Le Négus veut d'abord les entendre. Ja'far lui récite le début de la sourate Maryam. Le Négus pleure et refuse de les livrer.",
+     "source": "Musnad Ahmad (1740), d'après Umm Salama ; hadith jugé bon"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 19,
+     "debut": 16,
+     "fin": 21,
+     "texte": "Maryam, dans la sourate récitée."
+    }
+   ]
+  },
+  {
+   "court": "Le retour",
+   "titre": "Des années plus tard, Médine",
+   "places": {},
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M151.6 352.8C150.6 340.8 151.1 308.5 145.3 280.9C139.5 253.3 125.2 216.3 116.8 187.3C108.4 158.3 94.7 126.0 94.7 107C94.7 88.0 106.2 81.8 116.8 73.6C127.4 65.4 151.3 60.4 158.2 57.8"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ja'far et ceux qui étaient restés avec lui reviennent par bateau. Ils rejoignent le Prophète ﷺ au moment de la conquête de Khaybar. Il leur dit qu'ils ont la récompense de deux émigrations.",
+     "source": "Sahih al-Bukhari (3876 et 4230), d'après Abû Mûsâ"
+    }
+   ],
+   "versets": [],
+   "idee": "Persécution → mer traversée → roi juste → sécurité → retour à Médine. Émigrer ne veut pas dire abandonner : c'est mettre sa foi à l'abri."
+  }
+ ]
+}

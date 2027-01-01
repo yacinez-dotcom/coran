@@ -1,0 +1,247 @@
+{
+ "id": "bataille-badr",
+ "titre": "Comprendre la bataille pas à pas",
+ "intro": "Cinq étapes. Gardez une image en tête : un rendez-vous que personne n'avait fixé.",
+ "description": "Plan simplifié de la vallée de Badr. Médine est vers le nord-est, La Mecque vers le sud, la mer Rouge à l'ouest.",
+ "note": "Schéma indicatif, pas à l'échelle. Les sources décrivent les places et les mouvements, sans donner de mesures exactes : le dessin est une reconstitution. Aucune personne n'y est représentée.",
+ "masquer": true,
+ "largeur": 360,
+ "hauteur": 424,
+ "fond": "<path class=\"mer\" d=\"M0 0H34C44 90 26 190 38 280S30 380 36 424H0Z\"/><path class=\"mont\" d=\"M360 0H150C170 26 214 30 246 24S320 52 360 46Z\"/><path class=\"mont\" d=\"M360 424H210C226 404 262 408 288 396S336 388 360 372Z\"/><text class=\"lieu-nom doux vertical\" x=\"15\" y=\"210\" text-anchor=\"middle\">Mer Rouge</text><text class=\"lieu-nom\" x=\"298\" y=\"20\" text-anchor=\"middle\">Vers Médine ↗</text><text class=\"lieu-nom\" x=\"352\" y=\"412\" text-anchor=\"end\">Vers La Mecque ↓</text><text class=\"lieu-nom doux\" x=\"352\" y=\"76\" text-anchor=\"end\">Versant proche</text><text class=\"lieu-nom doux\" x=\"352\" y=\"268\" text-anchor=\"end\">Versant éloigné</text><circle class=\"puits\" cx=\"196\" cy=\"214\" r=\"5\"/><circle class=\"puits\" cx=\"226\" cy=\"222\" r=\"5\"/><circle class=\"puits\" cx=\"256\" cy=\"216\" r=\"5\"/><text class=\"lieu-nom\" x=\"226\" y=\"242\" text-anchor=\"middle\">Puits de Badr</text><g data-etapes=\"4\"><path class=\"pluie\" d=\"M168 104l-4 13\"/><path class=\"pluie\" d=\"M186 104l-4 13\"/><path class=\"pluie\" d=\"M204 104l-4 13\"/><path class=\"pluie\" d=\"M222 104l-4 13\"/><path class=\"pluie\" d=\"M240 104l-4 13\"/><path class=\"pluie\" d=\"M258 104l-4 13\"/><path class=\"pluie\" d=\"M276 104l-4 13\"/><path class=\"pluie\" d=\"M294 104l-4 13\"/><path class=\"pluie\" d=\"M168 130l-4 13\"/><path class=\"pluie\" d=\"M186 130l-4 13\"/><path class=\"pluie\" d=\"M204 130l-4 13\"/><path class=\"pluie\" d=\"M222 130l-4 13\"/><path class=\"pluie\" d=\"M240 130l-4 13\"/><path class=\"pluie\" d=\"M258 130l-4 13\"/><path class=\"pluie\" d=\"M276 130l-4 13\"/><path class=\"pluie\" d=\"M294 130l-4 13\"/></g>",
+ "legende": [
+  {
+   "camp": "SIRA",
+   "forme": "carre",
+   "texte": "environ 20 musulmans"
+  },
+  {
+   "camp": "OPP",
+   "forme": "carre",
+   "texte": "environ 20 hommes de Quraysh"
+  },
+  {
+   "camp": "CROY",
+   "forme": "rond",
+   "texte": "la caravane"
+  }
+ ],
+ "unites": [
+  {
+   "id": "quraysh",
+   "camp": "OPP",
+   "forme": "carre",
+   "nombre": 50,
+   "colonnes": 10,
+   "nom": "Quraysh",
+   "nomY": 50
+  },
+  {
+   "id": "musulmans",
+   "camp": "SIRA",
+   "forme": "carre",
+   "nombre": 16,
+   "colonnes": 8,
+   "nom": "Musulmans",
+   "nomY": -20
+  },
+  {
+   "id": "caravane",
+   "camp": "CROY",
+   "forme": "rond",
+   "nombre": 12,
+   "colonnes": 3,
+   "nom": "Caravane",
+   "nomY": 32
+  }
+ ],
+ "etapes": [
+  {
+   "court": "Trois groupes",
+   "titre": "Trois groupes, aucun rendez-vous",
+   "places": {
+    "musulmans": [
+     245,
+     128
+    ],
+    "quraysh": [
+     238,
+     318
+    ],
+    "caravane": [
+     84,
+     150
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le Coran décrit la scène. Les croyants sont sur le versant le plus proche de Médine, l'armée ennemie sur le versant le plus éloigné, et la caravane plus bas. S'ils s'étaient donné rendez-vous, ils l'auraient manqué.",
+     "source": "Coran (8:42)"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Le Prophète ﷺ était sorti pour la caravane de Quraysh. Allah les a fait rencontrer l'ennemi sans rendez-vous.",
+     "source": "Sahih al-Bukhari (4418), d'après Ka'b ibn Mâlik"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 8,
+     "debut": 42,
+     "fin": 42,
+     "texte": "La place des trois groupes."
+    }
+   ]
+  },
+  {
+   "court": "La caravane",
+   "titre": "La caravane s'échappe",
+   "places": {
+    "musulmans": [
+     245,
+     128
+    ],
+    "quraysh": [
+     238,
+     318
+    ],
+    "caravane": [
+     84,
+     360
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "CROY",
+     "d": "M84 190V322"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Abû Sufyân, qui conduit la caravane, apprend le danger. Il laisse Badr sur sa gauche et passe par la côte. Puis il prévient l'armée de La Mecque que la caravane est sauvée. Abû Jahl refuse pourtant de rentrer.",
+     "source": "Le Nectar cacheté, sur la fuite de la caravane et la marche de l'armée mecquoise"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Les croyants espéraient rencontrer le groupe sans armes. Allah voulait autre chose.",
+     "source": "Coran (8:7)"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 8,
+     "debut": 7,
+     "fin": 7,
+     "texte": "L'un des deux groupes promis."
+    }
+   ]
+  },
+  {
+   "court": "L'eau",
+   "titre": "Se placer près de l'eau",
+   "places": {
+    "musulmans": [
+     226,
+     184
+    ],
+    "quraysh": [
+     238,
+     318
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M290 128Q312 150 298 178"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "FAIBLE",
+     "texte": "Le compagnon Al-Hubâb demande au Prophète ﷺ si cette place est un ordre d'Allah ou un choix de guerre. C'est un choix de guerre. Il propose alors d'avancer jusqu'au point d'eau le plus proche de l'ennemi. Le Prophète ﷺ accepte son conseil.",
+     "source": "Le Nectar cacheté, sur l'arrivée à Badr"
+    }
+   ],
+   "versets": [],
+   "question": "Avant de continuer, comparez les deux armées. Sur quoi les croyants peuvent-ils compter ?"
+  },
+  {
+   "court": "L'aide",
+   "titre": "La pluie, l'invocation et les anges",
+   "places": {
+    "musulmans": [
+     226,
+     184
+    ],
+    "quraysh": [
+     238,
+     318
+    ]
+   },
+   "fleches": [],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Allah fait tomber la pluie, qui purifie les croyants et affermit leurs pas.",
+     "source": "Coran (8:11)"
+    },
+    {
+     "fiabilite": "AUTH",
+     "texte": "Ils sont trois cent dix-neuf face à mille hommes. Le Prophète ﷺ lève les mains et invoque Allah longuement. Allah répond et envoie des anges pour les aider.",
+     "source": "Coran (8:9) ; Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 8,
+     "debut": 9,
+     "fin": 11,
+     "texte": "La réponse d'Allah, puis la pluie."
+    }
+   ]
+  },
+  {
+   "court": "La victoire",
+   "titre": "Le petit groupe l'emporte",
+   "places": {
+    "musulmans": [
+     226,
+     184
+    ],
+    "quraysh": [
+     226,
+     344
+    ]
+   },
+   "fleches": [
+    {
+     "camp": "SIRA",
+     "d": "M226 250V296"
+    }
+   ],
+   "reperes": [],
+   "textes": [
+    {
+     "fiabilite": "AUTH",
+     "texte": "Quraysh est vaincu. Soixante-dix de ses hommes sont tués et soixante-dix sont faits prisonniers.",
+     "source": "Sahih Muslim (1763), d'après 'Umar ibn al-Khattâb et Ibn 'Abbas"
+    }
+   ],
+   "versets": [
+    {
+     "sourate": 3,
+     "debut": 123,
+     "fin": 123,
+     "texte": "Une victoire donnée à un groupe faible."
+    }
+   ],
+   "idee": "Caravane recherchée → caravane perdue → armée rencontrée → aide d'Allah → victoire. Rien ne s'est passé comme prévu, et la sourate 8 attribue la victoire à Allah, pas au nombre."
+  }
+ ]
+}
