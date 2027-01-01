@@ -5,38 +5,38 @@
  "ordre": 7,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate At-Takwîr est mecquoise et occupe la septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Aucun récit ne donne de circonstance de révélation pour l'ensemble de la sourate ; un seul verset, le dernier, est lié à un récit dont la chaîne est faible. Elle appartient aux débuts de la prédication, quand des notables de Quraysh rejetaient le message et accusaient le Prophète ﷺ d'être fou ou inspiré par un démon.\n\nElle comporte deux grandes parties. La première (81:1-14) décrit les bouleversements du Jour dernier : le soleil et les étoiles s'éteignent, les montagnes sont déplacées, les mers s'embrasent. Au milieu de ce tableau, elle dénonce une coutume de certains Arabes de la Jahiliyya : enterrer des petites filles vivantes (81:8-9). Ce jour-là, la victime sera interrogée, pour faire honte à celui qui l'a tuée. La seconde partie (81:15-29) répond aux accusations : le Coran a été transmis par un messager noble et puissant, l'ange Jibrîl, que le Prophète ﷺ a réellement vu à l'horizon. La sourate se termine en rappelant que ce message s'adresse à tous, et que la volonté de l'homme dépend de celle d'Allah.\n\nD'après Ibn 'Umar, le Prophète ﷺ a dit que celui qui veut voir le Jour de la Résurrection comme de ses propres yeux doit lire les sourates 81, 82 et 84. Ce hadith, rapporté par At-Tirmidhi, est jugé authentique par Al-Albani.",
-  "sources": "Jami' at-Tirmidhi (3333), d'après Ibn 'Umar ; Tafsir Ibn Kathir (sourate 81) ; At-Tabari (81:29)"
+  "texte": "At-Takwîr est la septième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), après la sourate 111. Elle compte 29 versets. Al-Qurtubi dit que tous les savants la considèrent comme mecquoise.\n\nLe Prophète ﷺ a dit que celui qui veut voir le Jour de la résurrection comme s'il l'avait sous les yeux peut lire trois sourates : celle-ci, la 82 et la 84.\n\nLa première partie décrit ce Jour : le soleil s'éteint, les étoiles tombent, les montagnes bougent. Au milieu, une petite fille enterrée vivante est interrogée. Chacun découvre alors ce qu'il a fait.\n\nLa seconde partie répond à ceux qui disaient que le Prophète ﷺ était fou. Le Coran lui a été apporté par l'ange Jibrîl, qu'il a vraiment vu. Son nom vient du premier verset, qui parle du soleil « enroulé ».",
+  "sources": "Sunan at-Tirmidhi (3333), d'après Ibn 'Umar, jugé authentique par Al-Albani ; Tafsir al-Qurtubi (81:1) ; Tafsir Ibn Kathir (81:1-29)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 14,
-   "titre": "Les bouleversements du Jour dernier"
+   "titre": "Quand le soleil s'éteindra"
   },
   {
    "debut": 15,
    "fin": 21,
-   "titre": "Les serments et la transmission du Coran par Jibrîl"
+   "titre": "L'ange qui a apporté le Coran"
   },
   {
    "debut": 22,
    "fin": 25,
-   "titre": "La défense du Prophète ﷺ face aux accusations"
+   "titre": "Votre compagnon n'est pas fou"
   },
   {
    "debut": 26,
    "fin": 29,
-   "titre": "Le Coran, un rappel pour tous"
+   "titre": "Où allez-vous donc ?"
   }
  ],
  "decales": [
   {
    "debut": 29,
    "fin": 29,
-   "contexte": "Il est rapporté, d'après Sulaymân ibn Mûsâ, qu'après la révélation du verset 28, Abû Jahl déclara que le choix de suivre la bonne voie n'appartenait qu'à eux ; ce verset serait descendu pour lui répondre. Ce rapporteur n'a pas connu le Prophète ﷺ : la chaîne est donc interrompue.",
+   "contexte": "Il est rapporté qu'après le verset 28, Abû Jahl dit : c'est à nous de décider, nous suivrons le droit chemin si nous le voulons. Ce verset serait descendu pour lui répondre.",
    "fiabilite": "FAIBLE",
-   "source": "At-Tabari (81:29) ; Tafsir Ibn Kathir (81:29)"
+   "source": "Tafsir Ibn Kathir (81:29), d'après Sulaymân ibn Mûsâ, qui n'a pas connu le Prophète ﷺ"
   }
  ],
  "versets": {
@@ -48,9 +48,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le soleil enroulé et privé de lumière",
-     "texte": "Le verbe arabe kuwwirat signifie « être enroulé », comme on enroule un turban autour de la tête. C'est de lui que vient le nom de la sourate. Appliqué au soleil, il annonce que l'astre sera replié et perdra sa lumière. Le Prophète ﷺ a employé le même mot dans un hadith rapporté par Abû Hurayra : le soleil et la lune seront enroulés au Jour de la Résurrection. Des savants y voient aussi une leçon pour ceux qui adoraient ces astres : ce jour-là, tous verront qu'ils ne sont que des créatures, incapables de se protéger elles-mêmes.",
-     "source": "Sahih al-Bukhari (3200), d'après Abû Hurayra ; Tafsir Ibn Kathir (81:1)."
+     "titre": "Un soleil enroulé comme un turban",
+     "texte": "Le verbe arabe s'emploie pour un turban que l'on enroule autour de la tête. At-Tabari explique : le soleil sera replié sur lui-même, puis jeté, et sa lumière disparaîtra.\n\nLe Prophète ﷺ a dit : « Le soleil et la lune seront enroulés le Jour de la résurrection. »",
+     "source": "Tafsir Ibn Kathir (81:1) ; Tafsir al-Baghawi (81:1) ; Sahih al-Bukhari (3200), d'après Abû Hurayra"
     }
    ],
    "noms": []
@@ -63,9 +63,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi parler de chamelles pleines ?",
-     "texte": "Le mot arabe al-'ishâr désigne les chamelles arrivées au dixième mois de leur grossesse. Pour les Arabes de l'époque, c'était l'un des biens les plus précieux : elles allaient bientôt donner un petit et du lait en abondance, et leur propriétaire les surveillait de près. Le verset choisit donc un exemple que chacun pouvait comprendre. Au Jour dernier, la peur sera telle que ces chamelles seront laissées à l'abandon : plus personne ne pensera à sa fortune, même à ce qu'il avait de plus cher. Aujourd'hui, on pourrait imaginer quelqu'un qui abandonne sa maison et ses économies sans se retourner.",
-     "source": "Tafsir Ibn Kathir (81:4) ; As-Sa'di (81:4)."
+     "titre": "Pourquoi parler de chamelles ?",
+     "texte": "Une chamelle pleine de dix mois était ce que les Arabes avaient de plus précieux. Al-Baghawi explique que leurs propriétaires ne les quittaient pas.\n\nCe Jour-là, ils les laisseront seules, sans berger. As-Sa'di ajoute que cela vaut pour tout ce qui a de la valeur : la peur fera oublier les biens les plus chers.",
+     "source": "Tafsir al-Baghawi (81:4) ; Tafsir Ibn Kathir (81:4) ; Tafsir As-Sa'di (81:4)"
     }
    ],
    "noms": []
@@ -76,9 +76,9 @@
      "theme": "AKHIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le rassemblement des bêtes sauvages",
-     "texte": "Le sens le plus direct du verset est que les bêtes seront rassemblées ; c'est celui que retient At-Tabari. Il est rapporté d'Ibn 'Abbas que tout sera rassemblé, même les mouches. D'autres avis existent : 'Ikrima comprend qu'elles mourront. Ce rassemblement montre la justice parfaite d'Allah. Dans un hadith authentique, le Prophète ﷺ annonce que chaque droit sera rendu à son propriétaire, au point que la brebis sans cornes obtiendra réparation de celle qui en avait. Si même les animaux obtiennent justice, les torts entre les humains ne seront pas oubliés.",
-     "source": "Sahih Muslim (2582), d'après Abû Hurayra ; Tafsir Ibn Kathir (81:5)."
+     "titre": "Même les animaux auront justice",
+     "texte": "Ibn 'Abbas dit que tout sera rassemblé, même les mouches. Un autre avis rapporté de lui comprend : les bêtes mourront. At-Tabari préfère le sens de « rassemblées ».\n\nLe Prophète ﷺ a dit que chaque droit sera rendu ce Jour-là. Même la brebis sans cornes aura justice contre celle qui avait des cornes. Les torts entre les humains ne seront donc pas oubliés.",
+     "source": "Tafsir Ibn Kathir (81:5) ; Sahih Muslim (2582), d'après Abû Hurayra"
     }
    ],
    "noms": []
@@ -91,9 +91,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les mers embrasées, débordantes ou asséchées ?",
-     "texte": "Le verbe arabe sujjirat a plusieurs sens, et les exégètes ne le comprennent pas tous de la même façon. Pour Ibn 'Abbas et Mujahid, les mers seront embrasées et deviendront un feu ardent ; c'est le sens suivi par la traduction, et on le rapproche du verset 52:6, qui emploie un mot de la même racine à propos de la mer. Pour Ar-Rabî' ibn Khuthaym, elles déborderont. Pour Al-Hasan et Qatada, au contraire, leur eau disparaîtra jusqu'à la dernière goutte. Tous ces avis décrivent la même réalité : la mer, qui paraît immense et immuable, perdra ce jour-là l'état que nous lui connaissons.",
-     "source": "Tafsir Ibn Kathir (81:6)."
+     "titre": "Des mers en feu, ou des mers vides ?",
+     "texte": "Le verbe arabe a plusieurs sens. Ibn 'Abbas et d'autres comprennent que les mers deviendront un grand feu. La traduction suit cet avis.\n\nPour Al-Hasan et Qatâda, leur eau disparaîtra jusqu'à la dernière goutte. Pour Ar-Rabî' ibn Khuthaym, elles déborderont. Un mot de la même famille se trouve à la sourate 52 (52:6).",
+     "source": "Tafsir Ibn Kathir (81:6) ; Tafsir al-Baghawi (81:6) ; Coran (52:6)"
     }
    ],
    "noms": []
@@ -106,9 +106,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Avec qui les âmes seront-elles « appareillées » ?",
-     "texte": "Le verbe arabe zuwwijat signifie « être mis par paires » ou « être réuni à son semblable ». Selon l'explication de 'Umar ibn al-Khattâb, chacun sera réuni à ceux qui agissaient comme lui : le vertueux avec les vertueux, le mauvais avec les mauvais. At-Tabari juge ce sens le plus juste. Un autre avis, rapporté d'Ibn 'Abbas et de 'Ikrima, est que les âmes rejoindront leurs corps au moment de la résurrection. 'Atâ' et Muqatil proposent un troisième sens : les croyants seront unis aux houris du Paradis, et les mécréants attachés aux démons. La première explication invite à bien choisir ses compagnons dès ce monde.",
-     "source": "Tafsir Ibn Kathir (81:7) ; Al-Baghawi (81:7)."
+     "titre": "Chacun avec ceux qui lui ressemblent",
+     "texte": "'Umar ibn al-Khattâb expliquait ce verset ainsi : l'homme bon sera mis avec les bons au Paradis, et l'homme mauvais avec les mauvais au Feu. Ibn Kathir trouve cette explication juste.\n\nUn autre avis, celui de 'Ikrima et d'Ash-Sha'bî, comprend : les âmes seront réunies avec leurs corps. L'avis de 'Umar invite à bien choisir à qui l'on ressemble.",
+     "source": "Tafsir Ibn Kathir (81:7) ; Tafsir al-Baghawi (81:7)"
     }
    ],
    "noms": []
@@ -119,19 +119,25 @@
      "theme": "CROY",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "L'enterrement des filles vivantes",
-     "texte": "Avant l'islam, certains Arabes enterraient vivantes leurs petites filles (al-wa'd). Deux raisons sont souvent citées : la peur de la pauvreté et la peur du déshonneur. Le Coran décrit ailleurs l'homme qui, à l'annonce d'une fille, se cache de honte et se demande s'il va l'enfouir dans la terre (16:58-59). Tous n'acceptaient pas cette pratique. Asmâ' bint Abî Bakr raconte que Zayd ibn 'Amr ibn Nufayl, à La Mecque, sauvait ces petites filles : il disait au père de ne pas tuer son enfant et proposait de la prendre en charge lui-même. L'islam a interdit cette coutume de façon absolue.",
-     "source": "Sahih al-Bukhari (3828), d'après Asmâ' ; Tafsir Ibn Kathir (81:8)."
+     "titre": "Des petites filles enterrées vivantes",
+     "texte": "Avant l'islam, des Arabes enterraient vivantes leurs petites filles. Al-Baghawi donne deux raisons : la peur de la honte et la peur de la pauvreté. Le Coran condamne aussi cette réaction à la sourate 16 (16:58-59).\n\nTous n'étaient pas d'accord. À La Mecque, Zayd ibn 'Amr disait au père : « Ne la tue pas, je m'occuperai d'elle. » Il l'élevait, puis proposait au père de la reprendre.",
+     "source": "Tafsir al-Baghawi (81:8) ; Sahih al-Bukhari (3828), d'après Asmâ' bint Abî Bakr ; Coran (16:58-59)"
     },
     {
      "theme": "AKHIRA",
-     "badges": [
-      "LANGUE"
-     ],
+     "badges": [],
      "fiabilite": "AUTH",
      "titre": "Pourquoi interroger la victime ?",
-     "texte": "On s'attendrait à ce que le meurtrier soit interrogé, et non l'enfant. Ibn Kathir explique que cette question est une menace pour celui qui l'a tuée : si la victime innocente est questionnée, que dire du coupable ? Sa seule réponse possible est qu'elle n'avait commis aucun péché, ce qui le condamne devant tous. Ibn 'Abbas donne un sens proche : ce jour-là, c'est elle qui demandera des comptes pour son sang. Une enfant sans défense, dont personne ne s'était soucié dans ce monde, verra donc sa cause examinée devant toute l'humanité.",
-     "source": "Tafsir Ibn Kathir (81:8-9)."
+     "texte": "La petite fille n'a rien fait de mal. Ibn Kathir explique que cette question menace celui qui l'a tuée : si l'on interroge la victime, que va-t-il arriver au coupable ?\n\nElle répondra, dit Al-Baghawi, qu'on l'a tuée sans aucune faute. Le Prophète ﷺ a dit que l'enfant enterré vivant est au Paradis.",
+     "source": "Tafsir Ibn Kathir (81:8-9) ; Tafsir al-Baghawi (81:9) ; Sunan Abî Dâwûd (2521), d'après l'oncle de Hasnâ' bint Mu'âwiya, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'islam interdit, et fait plus encore",
+     "texte": "Le Prophète ﷺ a dit qu'Allah a interdit d'enterrer les filles vivantes. Mais il ne s'est pas arrêté là.\n\nIl a aussi annoncé que celui qui élève deux filles jusqu'à l'âge adulte sera tout près de lui, le Jour de la résurrection. Il serra ses doigts les uns contre les autres pour le montrer.",
+     "source": "Sahih al-Bukhari (5975), d'après Al-Mughîra ibn Shu'ba ; Sahih Muslim (2631), d'après Anas ibn Mâlik"
     }
    ],
    "noms": []
@@ -144,9 +150,24 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les registres des actes déployés",
-     "texte": "Le mot arabe suhuf désigne des feuillets. Il s'agit ici des registres dans lesquels des anges écrivent les actes et les paroles de chaque être humain pendant sa vie. À la mort, ils sont refermés ; au Jour de la Résurrection, ils seront ouverts (nushirat) et remis à chacun. Le Coran précise ailleurs que certains recevront leur registre dans la main droite, en signe de réussite, et d'autres dans la main gauche ou derrière le dos (69:19-25, 84:7-12). Chacun y trouvera tout ce qu'il a fait, sans que rien n'ait été oublié (18:49).",
-     "source": "Coran (69:19-25, 84:7-12, 18:49) ; Tafsir Ibn Kathir (81:10)."
+     "titre": "Le livre que chacun remplit",
+     "texte": "Ces registres contiennent les actes de chaque personne. As-Sa'di rappelle que certains les recevront dans la main droite, et d'autres dans la main gauche ou derrière le dos.\n\nQatâda disait : fils d'Âdam, c'est toi qui dictes ton livre. On le ferme, puis on l'ouvrira devant toi le Jour de la résurrection. Regarde donc ce que tu y fais écrire.",
+     "source": "Tafsir Ibn Kathir (81:10) ; Tafsir As-Sa'di (81:10)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La réponse après treize versets",
+     "texte": "Depuis le début, chaque verset annonce une chose qui arrivera. On attend la suite. Ce verset la donne : à ce moment-là, chacun saura ce qu'il a apporté, en bien ou en mal.\n\nIbn Kathir rapporte qu'en arrivant à ce verset, 'Umar dit : c'est pour cela que tout le reste a été raconté.",
+     "source": "Tafsir al-Baghawi (81:14) ; Tafsir Ibn Kathir (81:14)"
     }
    ],
    "noms": []
@@ -159,19 +180,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "« Lâ uqsimu » : jurer ou ne pas jurer ?",
-     "texte": "Mot à mot, la formule arabe lâ uqsimu semble dire « je ne jure pas ». Pourtant, il s'agit bien d'un serment. Pour beaucoup de savants, le petit mot lâ sert à renforcer la phrase et à attirer l'attention. D'autres y voient un « non » qui rejette d'abord les mensonges des opposants, avant que le serment ne commence. C'est pourquoi les traductions rendent la formule par « J'en jure par… ». On la retrouve plusieurs fois dans le Coran, par exemple au début des sourates 75 et 90. Elle annonce toujours une affirmation importante : ici, l'origine du Coran (81:19).",
-     "source": "As-Sa'di (81:15) ; Al-Baghawi (75:1)."
-    },
-    {
-     "theme": null,
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Al-khunnas et al-kunnas : des astres ou des gazelles ?",
-     "texte": "Al-khunnas désigne ce qui se retire, et al-kunnas ce qui rentre dans son abri. Pour 'Ali ibn Abî Tâlib, Mujahid, Al-Hasan et Qatada, il s'agit des étoiles : elles sont invisibles le jour et apparaissent la nuit. C'est l'avis le plus répandu, et celui que suit la traduction. Pour Ibn Mas'ûd, il s'agit de bovins sauvages, qui fuient puis se réfugient dans leur gîte. Les deux explications sont rapportées d'Ibn 'Abbas, qui cite aussi les gazelles. At-Tabari n'a pas tranché : selon lui, le verset peut viser tout ce qui correspond à cette description.",
-     "source": "Tafsir Ibn Kathir (81:15-16) ; At-Tabari (81:15-16)."
+     "titre": "Des étoiles ou des gazelles ?",
+     "texte": "L'arabe dit seulement : « celles qui se retirent, qui courent et qui se cachent ». Pour 'Ali, Al-Hasan et Qatâda, ce sont les étoiles : on ne les voit pas le jour, et elles apparaissent la nuit. La traduction suit cet avis.\n\nIbn Mas'ûd pensait à des vaches sauvages, et d'autres à des gazelles qui rentrent dans leur abri. At-Tabari ne choisit pas : le verset peut parler de tout cela.",
+     "source": "Tafsir Ibn Kathir (81:15-16) ; Tafsir al-Baghawi (81:15-16)"
     }
    ],
    "noms": []
@@ -184,9 +195,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Un verbe aux deux sens opposés",
-     "texte": "Le verbe arabe 'as'asa fait partie des mots qui peuvent signifier une chose et son contraire : ici, la nuit qui arrive ou la nuit qui s'en va. Ibn 'Abbas, Qatada et Ad-Dahhâk comprennent « lorsqu'elle s'en va ». At-Tabari préfère ce sens, car le verset suivant parle de l'aube qui se lève. Al-Hasan al-Basri et Sa'îd ibn Jubayr comprennent « lorsqu'elle arrive ». Ibn Kathir penche pour cet avis : Allah jurerait par la nuit qui tombe, puis par le jour qui vient. La traduction réunit les deux sens : la nuit « étend son ombre avant de se retirer ».",
-     "source": "Tafsir Ibn Kathir (81:17)."
+     "titre": "La nuit arrive ou s'en va ?",
+     "texte": "Le verbe « 'as'asa » peut dire les deux. Pour Ibn 'Abbas et Qatâda, la nuit s'en va. At-Tabari choisit ce sens, car le verset suivant parle de l'aube. Pour Al-Hasan, la nuit arrive, et Ibn Kathir préfère cette explication.\n\nLa traduction garde les deux idées. 'Amr ibn Hurayth entendit le Prophète ﷺ réciter ce passage pendant la prière de l'aube.",
+     "source": "Tafsir Ibn Kathir (81:15-18) ; Sahih Muslim (456), d'après 'Amr ibn Hurayth"
     }
    ],
    "noms": []
@@ -195,11 +206,13 @@
    "interet": [
     {
      "theme": "GHAYB",
-     "badges": [],
+     "badges": [
+      "LANGUE"
+     ],
      "fiabilite": "AUTH",
-     "titre": "Le Coran, Parole d'Allah transmise par Jibrîl",
-     "texte": "Le « noble messager » de ce verset est l'ange Jibrîl, comme le montrent les versets suivants. Le texte arabe dit que le Coran est « la parole d'un noble messager ». Cela ne signifie pas que Jibrîl l'a composé. Pour les salaf, le Coran est la Parole d'Allah, révélée et non créée. Il est attribué ici à Jibrîl parce que c'est lui qui l'a transmis, et le mot « messager » le montre : un messager porte la parole d'un autre. Ailleurs, la même expression désigne le Prophète Muhammad ﷺ, pour la même raison (69:40).",
-     "source": "Tafsir Ibn Kathir (81:19) ; As-Sa'di (81:19) ; Ibn 'Uthaymin, Sharh al-'Aqida al-Wasitiyya."
+     "titre": "Qui est ce noble messager ?",
+     "texte": "C'est l'ange Jibrîl, disent Ibn 'Abbas, Al-Hasan, Qatâda et d'autres. L'arabe dit que le Coran est « la parole d'un noble messager ». Ibn Kathir explique : ce qu'il a transmis.\n\nUn messager porte les mots de celui qui l'envoie. Le Coran est la Parole d'Allah, et Jibrîl l'a fait descendre de Sa part. À la sourate 69, les mêmes mots désignent le Prophète ﷺ (69:40).",
+     "source": "Tafsir Ibn Kathir (81:19) ; Tafsir al-Baghawi (81:19) ; Coran (69:40)"
     }
    ],
    "noms": []
@@ -210,9 +223,9 @@
      "theme": "GHAYB",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Les qualités de l'ange Jibrîl",
-     "texte": "Les versets 19 à 21 donnent cinq qualités de Jibrîl. Il est noble. Il est fort : aucun démon ne peut lui arracher ce qu'il transporte. Il a un rang élevé auprès du Maître du Trône, c'est-à-dire d'Allah, qui est au-dessus de Son Trône et de toute la création. Il est obéi par les autres anges dans le ciel. Enfin, il est digne de confiance : il n'ajoute rien au message et n'en retire rien. Ces qualités répondent aux accusations de Quraysh : le Coran a été confié au plus sûr des messagers parmi les anges, puis transmis au Prophète ﷺ, que son peuple savait véridique.",
-     "source": "Tafsir Ibn Kathir (81:19-21) ; As-Sa'di (81:19-21)."
+     "titre": "Un ange fort et digne de confiance",
+     "texte": "Le Coran décrit Jibrîl par plusieurs qualités. Il est très fort. Il a une place élevée auprès d'Allah. Les anges du ciel lui obéissent. Et on peut lui faire confiance pour porter la révélation.\n\nIbn Kathir remarque un bel ordre : Allah fait d'abord l'éloge de Son messager parmi les anges, puis Il défend Son messager parmi les hommes, au verset 22.",
+     "source": "Tafsir Ibn Kathir (81:20-22) ; Tafsir al-Baghawi (81:20-21)"
     }
    ],
    "noms": []
@@ -221,11 +234,13 @@
    "interet": [
     {
      "theme": "OPP",
-     "badges": [],
+     "badges": [
+      "LANGUE"
+     ],
      "fiabilite": "AUTH",
-     "titre": "Pourquoi le Coran dit-il « votre compagnon » ?",
-     "texte": "Des notables de Quraysh traitaient le Prophète ﷺ de fou ou de possédé. Le verset leur répond en l'appelant « votre compagnon » (sâhibukum). Ce mot leur rappelle qu'ils le connaissent bien : il a grandi parmi eux et y a vécu quarante ans avant la révélation. Ils savaient sa raison et son honnêteté, et le surnommaient al-Amîn, « le digne de confiance ». Sur le mont As-Safâ, ils ont eux-mêmes reconnu qu'ils ne l'avaient jamais entendu mentir. L'accusation de folie ne reposait donc sur rien : elle servait à éviter de répondre au message.",
-     "source": "As-Sa'di (81:22) ; Sahih al-Bukhari (4770), d'après Ibn 'Abbas (l'appel d'As-Safâ) ; Le Nectar cacheté (chapitre sur la vie du Prophète ﷺ avant la révélation)."
+     "titre": "Pourquoi « votre compagnon » ?",
+     "texte": "Ce verset s'adresse aux gens de La Mecque. Ils disaient que le Prophète ﷺ était fou, ou qu'il inventait ses paroles.\n\nLe mot « compagnon » leur rappelle qu'ils le connaissaient bien. Il avait grandi parmi eux. Le jour d'As-Safâ, ils reconnurent eux-mêmes qu'ils ne l'avaient jamais entendu mentir. Ce récit est à la sourate 111 (111:1).",
+     "source": "Tafsir al-Baghawi (81:22) ; Sahih al-Bukhari (4770), d'après Ibn 'Abbas ; Coran (111:1)"
     }
    ],
    "noms": []
@@ -236,9 +251,9 @@
      "theme": "GHAYB",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Le Prophète ﷺ a vu Jibrîl sous sa vraie forme",
-     "texte": "D'habitude, Jibrîl venait au Prophète ﷺ sous l'apparence d'un homme, ou sans être vu des autres. 'Aïcha rapporte que le Prophète ﷺ ne l'a vu que deux fois sous la forme dans laquelle Allah l'a créé : celle dont parle ce verset, et celle que mentionne la sourate An-Najm (53:13). Il descendait du ciel, et sa grandeur remplissait l'espace entre le ciel et la terre. Ibn Mas'ûd précise que Jibrîl avait six cents ailes. Le verset insiste sur « l'horizon clair » : c'était une vision nette, et non un rêve ou une illusion.",
-     "source": "Sahih Muslim (177), d'après 'Aïcha ; Sahih al-Bukhari (4857), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (81:23)."
+     "titre": "Il a vu Jibrîl, l'ange aux six cents ailes",
+     "texte": "'Aïcha demanda au Prophète ﷺ qui il avait vu. Il répondit que c'était Jibrîl. Il ne l'avait vu que deux fois sous sa vraie forme : il descendait du ciel, et sa grandeur remplissait tout l'espace jusqu'à la terre.\n\nIbn Mas'ûd précise qu'il avait six cents ailes. L'autre vision est racontée à la sourate 53 (53:13).",
+     "source": "Sahih Muslim (177), d'après 'Aïcha ; Sahih al-Bukhari (4857), d'après Ibn Mas'ûd ; Coran (53:13)"
     }
    ],
    "noms": []
@@ -251,9 +266,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Deux lectures : « avare » et « suspect »",
-     "texte": "Ce verset a deux lectures authentiques, qui diffèrent d'une seule lettre. La première, bi-danîn, est celle de Hafs, suivie sur ce site. Elle signifie « avare » : le Prophète ﷺ ne garde rien pour lui de ce qui lui est révélé, il l'enseigne à tous. La seconde, bi-zanîn, signifie « suspect » : on ne peut pas l'accuser d'avoir inventé ou modifié la révélation. Les deux sens sont vrais et se complètent. Les devins de l'époque, eux, monnayaient ce qu'ils prétendaient savoir de l'invisible ; le Prophète ﷺ transmettait tout, sans demander de salaire.",
-     "source": "Tafsir Ibn Kathir (81:24) ; At-Tabari (81:24)."
+     "titre": "Il ne garde rien pour lui",
+     "texte": "Al-Baghawi compare avec les devins : ils cachaient ce qu'ils disaient savoir, pour se faire payer. Le Prophète ﷺ, lui, transmettait tout ce qu'il recevait.\n\nIl existe une autre lecture du verset, avec une seule lettre différente. Elle veut dire : on ne peut pas le soupçonner. Ibn Kathir dit que les deux lectures sont sûres et que les deux sens sont vrais.",
+     "source": "Tafsir al-Baghawi (81:24) ; Tafsir Ibn Kathir (81:24)"
     }
    ],
    "noms": []
@@ -264,9 +279,9 @@
      "theme": "CROY",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Les devins et les démons dans l'Arabie ancienne",
-     "texte": "Dans l'Arabie d'avant l'islam, on consultait des devins (kuhhân), qui disaient recevoir des nouvelles de l'invisible par des djinns. Un hadith explique ce qui se passait : des démons cherchaient à écouter les anges dans le ciel, saisissaient parfois une parole et la soufflaient au devin, qui y ajoutait beaucoup de mensonges. Des opposants rangeaient le Prophète ﷺ parmi ces devins. Le verset rejette cette accusation : le Coran n'est pas la parole d'un démon. Son contenu le montre aussi, car il appelle à adorer Allah seul et met en garde contre les démons eux-mêmes.",
-     "source": "Sahih al-Bukhari (4800), d'après Abû Hurayra ; Tafsir Ibn Kathir (81:25)."
+     "titre": "Les devins et leurs mensonges",
+     "texte": "Des Arabes allaient voir des devins pour connaître l'avenir. On interrogea le Prophète ﷺ à leur sujet, et il répondit : « Ils ne valent rien. » Mais parfois, ils disent vrai, lui fit-on remarquer.\n\nIl expliqua : un djinn attrape une parole vraie et la souffle au devin, qui y ajoute cent mensonges. Le verset dit que le Coran n'a rien à voir avec cela.",
+     "source": "Sahih al-Bukhari (6213), d'après 'Aïcha ; Tafsir al-Baghawi (81:25)"
     }
    ],
    "noms": []
@@ -279,24 +294,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de la question « Où donc allez-vous ? »",
-     "texte": "Mot à mot, le verset demande : « Où donc allez-vous ? » (fa-ayna tadhhabûn). La question n'attend pas de réponse : elle exprime l'étonnement et le reproche. La sourate vient de montrer que le Coran est transmis par un ange digne de confiance, à un homme que Quraysh connaissait bien, et qu'il n'a rien à voir avec les démons. Après cela, quel autre chemin pourrait-on choisir ? Ibn Kathir l'explique ainsi : où est passée votre raison, pour que vous rejetiez ce Coran alors que sa vérité est si claire ? La question reste posée à chaque lecteur.",
-     "source": "Tafsir Ibn Kathir (81:26) ; As-Sa'di (81:26)."
-    }
-   ],
-   "noms": []
-  },
-  "27": {
-   "interet": [
-    {
-     "theme": null,
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Un rappel adressé à tous les mondes",
-     "texte": "Le mot arabe al-'âlamîn signifie « les mondes ». Dans ce verset, il désigne tous ceux qui peuvent recevoir ce rappel : les humains de tous les peuples et de toutes les époques, et aussi les djinns. Le Coran raconte d'ailleurs qu'un groupe de djinns l'a écouté et y a cru (72:1-2). Cette annonce est remarquable à ce moment de la révélation : les musulmans n'étaient alors qu'un petit groupe à La Mecque, et le message était déjà présenté comme destiné au monde entier. Le verset suivant ajoute une condition : ce rappel profite à celui qui veut suivre la voie droite.",
-     "source": "Tafsir Ibn Kathir (81:27) ; Coran (72:1-2)."
+     "titre": "Une question qui fait réfléchir",
+     "texte": "En arabe, le verset dit : « Où allez-vous donc ? » Ibn Kathir explique : où est passée votre raison, pour refuser un message aussi clair ?\n\nAz-Zajjâj comprend : quel chemin plus clair que celui-ci pourriez-vous prendre ? Le verset suivant dit que ce message s'adresse à tous.",
+     "source": "Tafsir Ibn Kathir (81:26-27) ; Tafsir al-Baghawi (81:26)"
     }
    ],
    "noms": []
@@ -307,9 +307,9 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Vouloir la voie droite, et en remercier Allah",
-     "texte": "Le verset 28 affirme que l'homme peut vouloir suivre la voie droite. Le verset 29 ajoute que cette volonté dépend de celle d'Allah. Ces deux versets écartent deux erreurs. La première est de nier le choix de l'homme et d'accuser le destin pour excuser ses fautes : le verset 28 y répond. La seconde est de croire que l'on se guide par ses seules forces : le verset 29 y répond. Le croyant agit donc avec sérieux, demande à Allah de l'aider, et Le remercie quand il fait le bien. La même idée apparaît à la fin de la sourate 74 (74:55-56).",
-     "source": "Tafsir Ibn Kathir (81:28-29) ; As-Sa'di (81:28-29) ; Ibn 'Uthaymin, Sharh al-'Aqida al-Wasitiyya."
+     "titre": "Mon choix, et la volonté d'Allah",
+     "texte": "Le verset 28 parle de celui qui veut suivre le droit chemin : l'homme a donc un vrai choix. Le verset 29 ajoute que ce choix dépend de la volonté d'Allah. Les deux sont vrais en même temps.\n\nAs-Sa'di y voit une réponse à deux erreurs : dire que l'homme est forcé, ou dire qu'il agit sans la volonté d'Allah. On fait donc l'effort, et on demande Son aide. La fin de la sourate 74 en parle aussi (74:55-56).",
+     "source": "Tafsir As-Sa'di (81:29) ; Tafsir al-Baghawi (81:29) ; Coran (74:55-56)"
     }
    ],
    "noms": [
