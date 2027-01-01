@@ -5,60 +5,60 @@
  "ordre": 4,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate Al-Muddaththir (« Le Revêtu d'un manteau ») occupe le quatrième rang dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924). Son début a été révélé à La Mecque, tout au début de la mission prophétique, après une interruption de la révélation (fatrat al-wahy) qui a suivi les premiers versets de la sourate 96. La durée de cette pause est discutée ; l'auteur du Nectar cacheté retient quelques jours. Un jour, alors qu'il marchait, le Prophète ﷺ a levé les yeux et vu l'ange Jibrîl assis entre le ciel et la terre. Saisi de frayeur, il est rentré chez lui en demandant qu'on le couvre. Les versets 1 à 5 sont alors descendus. En raison de ce récit, plusieurs savants placent ce début juste après celui de la sourate 96, avant les sourates 68 et 73.\n\nLa sourate 96 avait fait de lui un prophète ; Al-Muddaththir lui ordonne de se lever pour avertir les gens. Cet appel reste d'abord discret : il ne deviendra public que quelques années plus tard. Les premiers versets lui demandent de glorifier son Seigneur, de se purifier, de s'écarter des idoles, de donner sans rien attendre en retour et de patienter.\n\nLa suite aborde de grands thèmes de la période mecquoise : la menace contre un notable qui rejette le Coran, Al-Walîd ibn al-Mughîra, la description de l'Enfer (Saqar) et de ses dix-neuf gardiens, la responsabilité de chaque âme et le dialogue entre les gens du Paradis et les criminels. Elle s'achève sur ceux qui fuient le rappel, et sur le fait que nul n'en tire profit sans la volonté d'Allah.",
-  "sources": "Sahih al-Bukhari (4922, 4925, 4926) et Sahih Muslim (161), d'après Jabir ibn 'Abdillah ; Le Nectar cacheté (chapitre sur l'interruption de la révélation) ; Tafsir Ibn Kathir (sourate 74)"
+  "texte": "Al-Muddaththir est la quatrième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), après la sourate 73. Elle compte 56 versets. Al-Qurtubi rapporte un accord des savants : elle est mecquoise.\n\nAprès les premiers versets de la sourate 96, la révélation s'était arrêtée quelque temps. Un jour, le Prophète ﷺ revit l'ange de la grotte de Hirâ, assis entre le ciel et la terre. Il rentra chez lui effrayé et demanda qu'on le couvre. Les premiers versets de cette sourate descendirent alors. Ibn Kathir explique : la sourate 96 avait fait de lui un prophète, celle-ci l'envoie prévenir les gens.\n\nLa suite est venue plus tard. Elle parle d'un homme très riche de La Mecque qui a traité le Coran de magie, puis de l'Enfer et de ses dix-neuf gardiens. Elle montre aussi les gens du Paradis qui demandent aux gens du Feu : qu'est-ce qui vous a conduits là ?\n\nSon nom vient du premier verset. Les sourates 73 et 74 commencent par un appel presque identique.",
+  "sources": "Sahih al-Bukhari (4925 et 4926) et Sahih Muslim (161), d'après Jâbir ; Tafsir Ibn Kathir (74:1-2) ; Tafsir al-Qurtubi (74:1)"
  },
  "passages": [
   {
    "debut": 1,
    "fin": 7,
-   "titre": "Ordre au Prophète ﷺ de se lever, d'avertir et de patienter"
+   "titre": "Lève-toi et préviens"
   },
   {
    "debut": 8,
    "fin": 10,
-   "titre": "Avertissement au sujet du Jour du Jugement"
+   "titre": "Quand on soufflera dans la Corne"
   },
   {
    "debut": 11,
    "fin": 26,
-   "titre": "Menace contre l'opposant orgueilleux (Al-Walîd ibn al-Mughîra)"
+   "titre": "L'homme qui avait tout reçu"
   },
   {
    "debut": 27,
    "fin": 31,
-   "titre": "Description de l'Enfer (Saqar) et de ses dix-neuf gardiens"
+   "titre": "Les dix-neuf gardiens"
   },
   {
    "debut": 32,
    "fin": 37,
-   "titre": "Serments divins et avertissement à l'humanité"
+   "titre": "Avancer ou reculer"
   },
   {
    "debut": 38,
    "fin": 48,
-   "titre": "Responsabilité de chaque âme et dialogue avec les criminels"
+   "titre": "Qu'est-ce qui vous a conduits là ?"
   },
   {
    "debut": 49,
    "fin": 56,
-   "titre": "Refus du rappel et guidée qui dépend d'Allah"
+   "titre": "Ceux qui s'enfuient"
   }
  ],
  "decales": [
   {
    "debut": 11,
    "fin": 26,
-   "contexte": "Il est rapporté, d'après Ibn 'Abbas, que ces versets sont descendus après qu'Al-Walîd ibn al-Mughîra, d'abord touché par le Coran, l'eut qualifié de magie sous la pression d'Abû Jahl. Les exégètes s'accordent à dire qu'Al-Walîd est visé, mais la chaîne de ce récit est discutée : Al-Hakim la juge authentique, d'autres savants la disent interrompue et Al-Wadi'i la classe faible.",
+   "contexte": "Il est rapporté, d'après Ibn 'Abbas, que ces versets sont descendus plus tard, quand Al-Walîd ibn al-Mughîra admira le Coran, puis le traita de magie pour plaire à Quraysh. Les détails changent selon les récits.",
    "fiabilite": "FAIBLE",
-   "source": "Al-Hakim, Al-Mustadrak (3872) ; Muqbil al-Wadi'i, Sahih Asbab an-Nuzul ; Tafsir Ibn Kathir (74:11)"
+   "source": "Tafsir Ibn Kathir (74:11-25) ; Tafsir al-Baghawi (74:18)"
   },
   {
    "debut": 31,
    "fin": 31,
-   "contexte": "Il est rapporté, d'après Qatada et Ibn Ishaq, que ce verset est descendu après le verset 30, en réponse à Abû Jahl qui se moquait du nombre des gardiens de l'Enfer. Muqatil le considère même comme médinois, mais la plupart des savants tiennent toute la sourate pour mecquoise.",
+   "contexte": "Il est rapporté que ce verset répond à des Mecquois qui se moquaient du nombre des gardiens, annoncé au verset 30. Il serait donc descendu après lui.",
    "fiabilite": "FAIBLE",
-   "source": "As-Suyuti, Ad-Durr al-Manthur (74:31) ; Ibn al-Jawzi, Zad al-Masir (avis de Muqatil)"
+   "source": "Tafsir Ibn Kathir (74:31) ; Tafsir al-Baghawi (74:30), d'après Ibn 'Abbas, Qatâda et Ad-Dahhâk"
   }
  ],
  "versets": {
@@ -70,9 +70,17 @@
       "SABAB"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le récit de la reprise de la révélation",
-     "texte": "Après la descente des premiers versets de la sourate 96, la révélation s'est interrompue pendant une période appelée fatrat al-wahy. D'après Jâbir ibn 'Abdillâh, le Prophète ﷺ a raconté qu'alors qu'il marchait un jour, il a entendu une voix venant du ciel. En levant les yeux, il a vu l'ange Jibrîl, le même qui était venu à lui dans la grotte de Hira, assis sur un siège entre le ciel et la terre. Saisi de frayeur, il est rentré chez lui en demandant à sa famille de le couvrir. C'est à ce moment qu'Allah a révélé les versets 1 à 5 de cette sourate. Ils marquent la fin de la pause et le début de sa mission d'avertir les gens, d'abord discrètement, puis en public quelques années plus tard.",
-     "source": "Sahih al-Bukhari (4925, 4926) et Sahih Muslim (161), d'après Jâbir ibn 'Abdillâh ; Le Nectar cacheté (chapitre sur l'interruption de la révélation)."
+     "titre": "L'ange, assis entre le ciel et la terre",
+     "texte": "Le Prophète ﷺ raconte qu'après un arrêt de la révélation, il marchait quand il entendit une voix venue du ciel. Il leva les yeux et vit l'ange de la grotte de Hirâ, assis sur un siège entre le ciel et la terre.\n\nIl eut si peur qu'il tomba à terre. Il rentra chez lui et dit : « Couvrez-moi ! » Les versets 1 à 5 descendirent alors. Après cela, la révélation continua régulièrement.",
+     "source": "Sahih al-Bukhari (4925 et 4926) et Sahih Muslim (161), d'après Jâbir ibn 'Abdillâh"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La première sourate révélée ?",
+     "texte": "Jâbir disait que cette sourate était la première de toutes. La plupart des savants pensent que c'est la sourate 96.\n\nIbn Kathir explique pourquoi les deux peuvent se comprendre. Dans le récit, le Prophète ﷺ reconnaît l'ange qu'il avait déjà vu à Hirâ. La sourate 96 était donc venue avant. La sourate 74 est la première descendue après l'arrêt de la révélation.",
+     "source": "Tafsir Ibn Kathir (74:1) ; Sahih al-Bukhari (4922), d'après Jâbir"
     }
    ],
    "noms": []
@@ -91,9 +99,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les sens de « purifie tes vêtements »",
-     "texte": "Les premiers exégètes donnent plusieurs sens à cet ordre. Le premier est le sens propre : garder ses vêtements exempts de toute impureté, comme l'expliquent Ibn Sîrîn et Ibn Zayd. Le second, très courant dans la langue arabe ancienne, est figuré : purifier son âme et son comportement du péché, de la trahison et de l'injustice. C'est l'explication rapportée d'Ibn 'Abbas, de Mujahid et de Qatada. Les Arabes disaient ainsi d'un homme loyal qu'il avait des « vêtements purs », et d'un traître qu'il avait des vêtements sales. Ces deux sens ne s'opposent pas : Ibn Kathir et As-Sa'di indiquent que le verset peut englober à la fois la propreté des habits et la pureté des actes.",
-     "source": "Tafsir Ibn Kathir (74:4) ; Al-Baghawi (74:4) ; As-Sa'di (74:4)."
+     "titre": "Des vêtements propres, ou un cœur propre ?",
+     "texte": "Pour Ibn Sîrîn et Ibn Zayd, le verset parle bien des vêtements : il faut les laver. Pour Qatâda et Mujâhid, il parle de la personne : éloigne-toi des péchés.\n\nLes Arabes disaient d'un homme qui tient parole que ses vêtements étaient purs, et d'un traître qu'ils étaient sales. Ibn Kathir pense que le verset peut contenir tous ces sens à la fois.",
+     "source": "Tafsir Ibn Kathir (74:4) ; Tafsir al-Baghawi (74:4)"
     }
    ],
    "noms": []
@@ -106,9 +114,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens du mot ar-rujz",
-     "texte": "Le mot arabe ar-rujz désigne ici les idoles. C'est l'explication d'Ibn 'Abbas, de Mujahid et de 'Ikrima, et elle figure aussi dans le Sahih al-Bukhari. À l'époque de la Jahiliyya, les Arabes vénéraient de nombreuses statues autour de la Kaaba et dans leurs foyers, et les considéraient comme des intermédiaires auprès d'Allah. D'autres savants donnent au mot un sens plus large : tout péché et toute forme d'associationnisme (shirk). Cet ordre ne signifie pas que le Prophète ﷺ adorait les idoles : il ne l'a jamais fait. Il lui est demandé de continuer à s'en écarter, et sa communauté est concernée à travers lui.",
-     "source": "Sahih al-Bukhari (4925, 4926) ; Tafsir Ibn Kathir (74:5) ; As-Sa'di (74:5)."
+     "titre": "Le mot « rujz » : les idoles",
+     "texte": "Ibn 'Abbas, Mujâhid et d'autres expliquent que ce mot désigne les idoles que l'on adorait à La Mecque. An-Nakha'î et Ad-Dahhâk comprennent plus largement : laisse les péchés.\n\nIbn Kathir précise que cet ordre ne veut pas dire que le Prophète ﷺ avait fait une de ces choses. Le Coran lui demande ailleurs de craindre Allah, alors qu'il Le craignait déjà.",
+     "source": "Tafsir Ibn Kathir (74:5) ; Sahih al-Bukhari (4926), parole d'Abû Salama"
     }
    ],
    "noms": []
@@ -121,9 +129,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Les différents sens de cet avertissement",
-     "texte": "Les exégètes expliquent cet ordre de plusieurs façons. Selon le premier avis, rapporté d'Ibn 'Abbas, de Mujahid, de 'Ikrima et de nombreux autres, il s'agit de ne pas faire un don dans l'espoir d'en recevoir un plus grand en retour. Ibn Kathir juge ce sens le plus probable : le Prophète ﷺ doit donner uniquement pour Allah. Un deuxième avis, celui d'Al-Hasan al-Basri, retenu par At-Tabari, invite à ne pas mettre en avant ses bonnes actions devant Allah en les trouvant nombreuses. Enfin, As-Sa'di y voit l'ordre de ne pas rappeler aux gens les bienfaits qu'on leur a accordés, comme s'ils avaient une dette.",
-     "source": "Tafsir Ibn Kathir (74:6) ; At-Tabari (74:6) ; As-Sa'di (74:6)."
+     "titre": "Donner sans attendre plus en retour",
+     "texte": "Ibn 'Abbas et beaucoup d'autres expliquent : ne donne pas une chose pour en recevoir une plus grande. Ibn Kathir trouve ce sens le plus clair. Ad-Dahhâk précise que cette règle était propre au Prophète ﷺ, car on lui demandait le meilleur comportement.\n\nAl-Hasan comprend autrement : ne trouve pas que tu en fais beaucoup pour ton Seigneur. As-Sa'di ajoute : fais du bien aux gens, puis oublie-le.",
+     "source": "Tafsir Ibn Kathir (74:6) ; Tafsir al-Qurtubi (74:6) ; Tafsir As-Sa'di (74:6)"
     }
    ],
    "noms": []
@@ -142,9 +150,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le mot an-nâqûr et le souffle dans la Trompe",
-     "texte": "Le mot arabe an-nâqûr est un autre nom de la Trompe (as-Sûr), dans laquelle un ange soufflera sur l'ordre d'Allah. Les savants le nomment couramment Isrâfîl. C'est l'explication d'Ibn 'Abbas, de Mujahid et de Qatada. Le mot vient d'une racine qui évoque un coup ou un son qui perce. D'après la Sunna authentique, un premier souffle fera mourir les créatures, puis un second les ramènera à la vie pour le rassemblement et le Jugement. Le verset rappelle ainsi que l'Heure est une réalité redoutable, et que ce jour sera sans aucune facilité pour ceux qui ont rejeté la vérité.",
-     "source": "Tafsir Ibn Kathir (74:8) ; At-Tabari (74:8) ; Sahih Muslim (2940), d'après 'Abdullah ibn 'Amr (les deux souffles)."
+     "titre": "Que dire en pensant à ce Jour ?",
+     "texte": "Le mot « nâqûr » désigne la Corne dans laquelle un ange soufflera. Le Prophète ﷺ a dit que cet ange l'a déjà portée à sa bouche et qu'il attend l'ordre.\n\nLes compagnons demandèrent ce qu'ils devaient dire. Il leur apprit ces mots : « Allah nous suffit, et Il est le meilleur protecteur. C'est à Allah que nous nous remettons. »",
+     "source": "Tafsir Ibn Kathir (74:8) ; Sunan at-Tirmidhi (3243), d'après Abû Sa'îd al-Khudrî, jugé authentique par Al-Albani"
     }
    ],
    "noms": []
@@ -154,13 +162,25 @@
     {
      "theme": "OPP",
      "badges": [
-      "SABAB",
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Al-Walîd ibn al-Mughîra et le sens de wahîdan",
-     "texte": "Selon les exégètes, ce passage vise Al-Walîd ibn al-Mughîra, l'un des chefs les plus riches et les plus influents de Quraysh. Il était le père de Khâlid ibn al-Walîd, qui deviendra plus tard un grand compagnon. Le mot arabe wahîdan signifie « seul ». Le sens le plus courant est qu'Allah l'a créé seul dans le ventre de sa mère, sans biens ni enfants, avant de le combler de richesses et de fils. Les exégètes rappellent aussi qu'Al-Walîd était surnommé « l'Unique » (al-Wahîd) parmi les siens : le mot peut donc être une réplique à son orgueil. La formule « laisse-Moi avec lui » est une menace sévère : Allah Se charge Lui-même de cet homme.",
-     "source": "Al-Baghawi (74:11) ; Tafsir Ibn Kathir (74:11)."
+     "titre": "De qui parle ce passage ?",
+     "texte": "Al-Qurtubi dit que les savants du tafsir y voient Al-Walîd ibn al-Mughîra, un chef de Quraysh. « Seul » veut dire qu'il est né sans argent et sans enfant. Puis Allah lui a tout donné.\n\nOn le surnommait « l'unique », et il en était fier. Le verset reprend peut-être ce mot pour lui répondre. La phrase « laisse-Moi avec lui » est une menace.",
+     "source": "Tafsir al-Qurtubi (74:11) ; Tafsir al-Baghawi (74:11) ; Tafsir Ibn Kathir (74:11)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ses fils, toujours près de lui",
+     "texte": "Mujâhid explique qu'ils restaient à La Mecque avec leur père. Ils n'avaient pas besoin de voyager pour le commerce : d'autres le faisaient pour eux. Ibn Kathir y voit un bienfait de plus.\n\nPlusieurs de ses fils devinrent musulmans, dont Khâlid ibn al-Walîd. L'histoire d'un père ne décide donc pas de celle de ses enfants.",
+     "source": "Tafsir Ibn Kathir (74:13) ; Tafsir al-Baghawi (74:13)"
     }
    ],
    "noms": []
@@ -173,17 +193,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens du mot sa'ûd",
-     "texte": "Le mot arabe sa'ûd vient d'une racine qui signifie « monter ». Il désigne au départ une pente très raide, pénible à gravir. Les Arabes l'emploient aussi pour toute épreuve qui dépasse les forces de l'homme. C'est ainsi que plusieurs exégètes des premières générations comprennent ce verset : Mujahid parle d'un châtiment très éprouvant, et Qatada d'un châtiment sans aucun répit. At-Tabari retient cette explication. L'image répond à la situation d'Al-Walîd : Allah lui avait tout facilité dans ce monde (74:14), et son orgueil lui vaudra dans l'au-delà une difficulté sans fin.",
-     "source": "Tafsir Ibn Kathir (74:17) ; At-Tabari (74:17)."
+     "titre": "Une montée sans repos",
+     "texte": "Le mot « sa'ûd » vient d'un verbe qui veut dire monter. Mujâhid comprend : un châtiment très pénible. Qatâda dit : un châtiment sans repos. At-Tabari choisit cette explication.\n\nCet homme avait eu une vie facile (verset 14). Ici, c'est le contraire qui lui est annoncé.",
+     "source": "Tafsir Ibn Kathir (74:17)"
     },
     {
      "theme": "AKHIRA",
      "badges": [],
      "fiabilite": "FAIBLE",
-     "titre": "Sa'ûd, une montagne de feu ?",
-     "texte": "Il est rapporté, d'après Abû Sa'îd al-Khudrî, que le Prophète ﷺ aurait décrit sa'ûd comme une montagne de feu : le mécréant la gravirait pendant soixante-dix ans, puis en serait précipité, et cela sans fin. At-Tirmidhi signale que ce hadith n'est connu comme parole du Prophète ﷺ que par une seule voie, celle d'Ibn Lahî'a. Al-Albani le juge faible, et Ibn Kathir trouve étrange une version proche. D'autres savants, comme Ibn Hajar, sont plus indulgents. On ne s'appuie donc pas sur ce récit pour décrire l'Enfer avec certitude : le sens général du verset, un châtiment écrasant, suffit.",
-     "source": "Jami' at-Tirmidhi (2576, 3326) ; Tafsir Ibn Kathir (74:17)."
+     "titre": "Une montagne de feu ?",
+     "texte": "Il est rapporté que le Prophète ﷺ aurait dit : « sa'ûd » est une montagne de feu que le mécréant montera pendant soixante-dix ans, avant d'en tomber, et cela sans fin.\n\nAl-Albani juge ce hadith faible, et Ibn Kathir le trouve étrange. On ne peut donc pas l'affirmer.",
+     "source": "Sunan at-Tirmidhi (3326), d'après Abû Sa'îd al-Khudrî, jugé faible par Al-Albani ; Tafsir Ibn Kathir (74:17)"
     }
    ],
    "noms": []
@@ -196,9 +216,9 @@
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "La réflexion d'Al-Walîd ibn al-Mughîra sur le Coran",
-     "texte": "Il est rapporté que, peu avant la saison du pèlerinage, des notables de Quraysh se sont réunis autour d'Al-Walîd ibn al-Mughîra pour s'accorder sur une seule accusation contre le Prophète ﷺ, afin d'éloigner de lui les tribus arabes. Al-Walîd aurait d'abord rejeté toutes leurs propositions : le Prophète ﷺ n'était ni un devin, ni un fou, ni un poète, ni un magicien. Pressé de trouver une formule, il aurait longuement réfléchi, puis choisi de parler de magie, capable de séparer un homme de son père, de son frère ou de son épouse. Les versets 18 à 25 décrivent cette hésitation, puis ce mensonge volontaire. Les versets eux-mêmes sont certains ; ce sont les détails du récit dont la chaîne est discutée.",
-     "source": "Ibn Ishaq, As-Sira an-Nabawiyya ; Le Nectar cacheté (chapitre sur l'appel public) ; Tafsir Ibn Kathir (74:18-25)."
+     "titre": "Il admirait le Coran, puis il a menti",
+     "texte": "Il est rapporté qu'Al-Walîd entendit le Coran et dit : ces paroles ont de la douceur, et rien ne les dépasse. Quraysh eut peur qu'il devienne musulman.\n\nAbû Jahl alla le voir et le piqua dans sa fierté : les gens disent que tu cherches à manger chez les compagnons de Muhammad. Vexé, Al-Walîd réfléchit longtemps, puis déclara que c'était de la magie. Ce récit a plusieurs versions, et sa chaîne est discutée.",
+     "source": "Tafsir Ibn Kathir (74:18-25) ; Tafsir al-Baghawi (74:18)"
     }
    ],
    "noms": []
@@ -211,24 +231,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le nom Saqar",
-     "texte": "Saqar est l'un des noms de l'Enfer dans le Coran. Il ne prend pas l'article « al- », car c'est un nom propre. Beaucoup de savants le rattachent à une racine arabe qui évoque une chaleur intense, qui brûle et fait fondre. La question posée dans le verset n'attend pas de réponse : elle sert à frapper l'auditeur et à souligner que la réalité de ce feu dépasse tout ce que l'on peut imaginer dans ce monde. Les versets suivants en donnent la description : Saqar ne laisse rien subsister et n'épargne rien de ceux qui y sont jetés. Le même nom revient plus loin, quand les gens du Paradis demandent aux criminels ce qui les y a conduits (74:42).",
-     "source": "Tafsir Ibn Kathir (74:27-28) ; As-Sa'di (74:27)."
-    }
-   ],
-   "noms": []
-  },
-  "29": {
-   "interet": [
-    {
-     "theme": "AKHIRA",
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Le sens du mot lawwâha",
-     "texte": "Le mot arabe lawwâha reçoit deux explications chez les savants du tafsir. La première, rapportée d'Ibn 'Abbas, de Mujahid et de Zayd ibn Aslam, est « qui brûle la peau » : le feu de l'Enfer altère l'apparence des condamnés, au point, dit Mujahid, de rendre leur peau plus noire que la nuit. La seconde, rapportée d'Al-Hasan al-Basri et d'Ibn Kaysân, est « qui apparaît clairement » : l'Enfer se montrera aux gens, qui le verront de leurs propres yeux. La différence vient du mot arabe, qui peut évoquer à la fois ce qui change la couleur et ce qui se laisse voir de loin.",
-     "source": "Al-Baghawi (74:29) ; Tafsir Ibn Kathir (74:29)."
+     "titre": "Saqar, un nom de l'Enfer",
+     "texte": "Le verset dit « Saqar » en arabe. Al-Baghawi explique que c'est un des noms de l'Enfer. La question du verset n'attend pas de réponse : elle montre que ce feu dépasse ce que l'on peut imaginer.\n\nAu verset 29, Ibn 'Abbas comprend que ce feu brûle la peau. Al-Hasan comprend autrement : il apparaîtra clairement aux gens, qui le verront de leurs yeux.",
+     "source": "Tafsir al-Baghawi (74:26-29) ; Tafsir Ibn Kathir (74:27-29)"
     }
    ],
    "noms": []
@@ -239,9 +244,9 @@
      "theme": "GHAYB",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Les dix-neuf anges gardiens de l'Enfer",
-     "texte": "Dix-neuf gardiens veillent sur l'Enfer. Le verset suivant précise que ce sont des anges. Ailleurs, le Coran les décrit comme rudes et puissants, ne désobéissant jamais à Allah (66:6), et il nomme l'un d'eux, Mâlik (43:77). Ce nombre ne limite pas les anges d'Allah : le verset suivant rappelle que Lui seul connaît Ses armées, et un hadith authentique décrit une multitude d'anges qui traîneront l'Enfer au Jour du Jugement. Les croyants acceptent ce nombre tel qu'il est révélé, sans lui inventer une symbolique cachée que les textes ne mentionnent pas.",
-     "source": "Tafsir Ibn Kathir (74:30-31) ; Al-Baghawi (74:30) ; Sahih Muslim (2842), d'après Ibn Mas'ûd (les anges qui traînent l'Enfer)."
+     "titre": "Dix-neuf anges",
+     "texte": "Ce sont les anges qui gardent l'Enfer. Al-Baghawi dit que l'un d'eux est Mâlik, et qu'il y en a dix-huit autres. Ibn Kathir pense à dix-neuf chefs. Pour la plupart des savants, rapporte Al-Qurtubi, ce sont dix-neuf anges précis.\n\nLe Coran donne ce nombre, et le verset suivant dit pourquoi. On n'a donc pas besoin de lui chercher un sens secret.",
+     "source": "Tafsir al-Baghawi (74:30) ; Tafsir Ibn Kathir (74:30) ; Tafsir al-Qurtubi (74:30)"
     }
    ],
    "noms": []
@@ -249,22 +254,22 @@
   "31": {
    "interet": [
     {
-     "theme": "GHAYB",
-     "badges": [],
-     "fiabilite": "AUTH",
-     "titre": "Une épreuve et les « armées » d'Allah",
-     "texte": "Allah a mentionné le nombre de dix-neuf gardiens comme une épreuve (fitna). Les mécréants s'en moquent. Les Gens du Livre, eux, y reconnaissent une information conforme à leurs Écritures, et la foi des croyants s'en trouve renforcée. Une même parole égare donc les uns et affermit les autres, selon l'état de leur cœur. Les « armées » de ton Seigneur désignent les anges, dont nul ne connaît le nombre en dehors d'Allah. Le Coran répond ainsi à ceux qui croyaient pouvoir vaincre dix-neuf gardiens : ce nombre n'est pas une faiblesse, et Allah n'a pas besoin d'aide.",
-     "source": "Tafsir Ibn Kathir (74:31) ; As-Sa'di (74:31)."
-    },
-    {
      "theme": "OPP",
      "badges": [
       "SABAB"
      ],
      "fiabilite": "FAIBLE",
-     "titre": "Les moqueries d'Abû Jahl sur le nombre dix-neuf",
-     "texte": "Il est rapporté que, lorsque le nombre des gardiens de l'Enfer fut révélé, Abû Jahl s'en moqua devant Quraysh : dix d'entre eux ne pourraient-ils pas venir à bout d'un seul gardien ? Un autre récit parle d'un homme de La Mecque réputé pour sa force, Abû al-Ashaddayn. Il se serait vanté de se charger à lui seul de dix-sept gardiens, en laissant les deux autres au reste de la tribu. Ces récits, souvent cités dans les tafsirs, montrent que les moqueurs imaginaient des gardiens semblables aux humains. Le verset leur répond que ce sont des anges. Leurs chaînes ne permettent pas de les considérer comme établis.",
-     "source": "Tafsir Ibn Kathir (74:31) ; As-Suyuti, Ad-Durr al-Manthur (74:31)."
+     "titre": "« Je m'occupe de dix-sept »",
+     "texte": "Il est rapporté qu'Abû Jahl se moqua de ce nombre : dix d'entre vous ne peuvent-ils pas battre un seul gardien ? Un homme connu pour sa force se vanta de s'occuper de dix-sept d'entre eux, et laissa les deux autres à Quraysh.\n\nLe verset leur répond que ces gardiens ne sont pas des hommes, mais des anges. Qui pourrait les vaincre ?",
+     "source": "Tafsir Ibn Kathir (74:31) ; Tafsir al-Baghawi (74:30-31)"
+    },
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah seul connaît Ses armées",
+     "texte": "Ce nombre est une épreuve : les uns s'en moquent, et la foi des autres augmente. Al-Baghawi explique que des gens du Livre le trouvaient aussi dans leurs Écritures.\n\nIbn Kathir précise qu'il ne faut pas croire qu'il n'y a que dix-neuf anges. Le Prophète ﷺ a dit que l'Enfer aura soixante-dix mille brides, et que soixante-dix mille anges tireront chacune d'elles.",
+     "source": "Tafsir Ibn Kathir (74:31) ; Tafsir al-Baghawi (74:31) ; Sahih Muslim (2842), d'après Ibn Mas'ûd"
     }
    ],
    "noms": [
@@ -272,21 +277,6 @@
     "al-irada",
     "al-hidayah"
    ]
-  },
-  "32": {
-   "interet": [
-    {
-     "theme": null,
-     "badges": [
-      "LANGUE"
-     ],
-     "fiabilite": "AUTH",
-     "titre": "Les serments par la lune, la nuit et l'aube",
-     "texte": "Dans le Coran, Allah jure par certaines de Ses créatures, ici la lune, la nuit qui s'en va et l'aube qui s'éclaire, pour attirer l'attention sur elles. Ces phénomènes, qui se succèdent avec une grande précision, sont des signes de la puissance du Créateur. Allah jure par ce qu'Il veut ; le musulman, lui, ne jure que par Allah, car le Prophète ﷺ a interdit de jurer par autre que Lui. Ce serment sert ici à confirmer la gravité de l'avertissement qui suit, au sujet de l'Enfer (Saqar).",
-     "source": "As-Sa'di (74:32-35) ; Sahih al-Bukhari (6646) et Sahih Muslim (1646), d'après Ibn 'Umar (interdiction de jurer par autre qu'Allah)."
-    }
-   ],
-   "noms": []
   },
   "35": {
    "interet": [
@@ -296,9 +286,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Ce que désigne « l'une des plus grandes »",
-     "texte": "En arabe, le verset dit seulement « l'une des plus grandes » (al-kubar), sans préciser de quoi il s'agit. Selon Ibn 'Abbas, Mujahid et Qatada, l'expression renvoie à l'Enfer (Saqar), décrit dans les versets précédents : il est l'une des plus grandes calamités. Le verset suivant va dans ce sens, puisqu'il parle d'un avertissement destiné à tous les humains. Cette formule répond aussi aux moqueries évoquées plus haut : rire du nombre des gardiens ne diminue en rien la gravité de ce qui est annoncé.",
-     "source": "Tafsir Ibn Kathir (74:35) ; At-Tabari (74:35)."
+     "titre": "Une des plus grandes choses",
+     "texte": "Allah jure par la lune, par la nuit qui s'en va et par le matin qui s'éclaire. Ces serments annoncent une chose grave. En arabe, le verset dit seulement : « c'est l'une des plus grandes ».\n\nIbn 'Abbas, Mujâhid et Qatâda expliquent qu'il s'agit de l'Enfer. Al-Hasan disait qu'Allah n'a jamais averti les gens d'une chose plus terrible.",
+     "source": "Tafsir Ibn Kathir (74:32-35) ; Tafsir al-Baghawi (74:35-36)"
     }
    ],
    "noms": []
@@ -311,9 +301,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le sens de « avancer ou reculer »",
-     "texte": "Cette expression décrit les deux voies qui s'offrent à chacun face au rappel du Coran. « Avancer », c'est accepter la foi, obéir à Allah et se rapprocher de Lui par les bonnes œuvres. « Reculer », c'est se détourner de la vérité et persister dans la mécréance et les péchés. Le verset montre que l'être humain a une volonté et un choix réels : il n'est pas contraint, et il répond de ce qu'il fait. Ce choix ne sort pourtant pas de la volonté d'Allah, comme le rappelle la fin de la sourate (74:56). Le ton est aussi celui d'une mise en garde : chacun trouvera le résultat de la voie qu'il a prise.",
-     "source": "Tafsir Ibn Kathir (74:37) ; As-Sa'di (74:37)."
+     "titre": "Que veut dire avancer ?",
+     "texte": "Al-Baghawi explique : avancer, c'est aller vers le bien et l'obéissance. Reculer, c'est s'en éloigner. Ibn Kathir comprend de la même façon : accepter l'avertissement, ou lui tourner le dos.\n\nLe verset s'adresse à tout le monde, et chacun choisit sa direction.",
+     "source": "Tafsir al-Baghawi (74:37) ; Tafsir Ibn Kathir (74:37)"
     }
    ],
    "noms": []
@@ -326,9 +316,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'image de l'âme « otage »",
-     "texte": "En arabe, le mot rahîna désigne un gage, c'est-à-dire un bien retenu jusqu'au paiement d'une dette. Le verset emploie cette image pour montrer que chaque être humain est lié à ses propres actes : au Jour du Jugement, il sera retenu à cause d'eux ou libéré. Personne ne portera le fardeau d'un autre, et ni la famille ni la richesse ne permettront de racheter son âme. Le verset suivant fait une exception pour les gens de la droite : ils seront libérés de cette retenue grâce à leur foi, à leurs bonnes œuvres et au pardon d'Allah.",
-     "source": "Tafsir Ibn Kathir (74:38-39) ; As-Sa'di (74:38-39)."
+     "titre": "Retenu par ses actes",
+     "texte": "Le mot « rahîna » désigne une chose laissée en gage, que l'on garde jusqu'à ce que la dette soit payée. Ibn 'Abbas explique que chacun sera retenu par ce qu'il a fait, le Jour de la résurrection.\n\nLe verset suivant annonce une exception : les gens de la droite.",
+     "source": "Tafsir Ibn Kathir (74:38-39)"
     }
    ],
    "noms": []
@@ -342,8 +332,21 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Qui sont les gens de la droite ?",
-     "texte": "Les « gens de la droite » (ashâb al-yamîn) sont, selon l'explication la plus courante, les croyants. Al-Hasan al-Basri parle des musulmans sincères. Leur nom est souvent rapproché du registre des actes, que les gens sauvés recevront dans la main droite, en signe de réussite (69:19). D'autres avis sont rapportés : pour 'Ali, il s'agit des enfants des musulmans, morts sans avoir de péchés à payer ; pour Ibn 'Abbas, ce sont les anges. Dans les versets suivants, ce sont eux qui, installés dans les jardins du Paradis, interrogent les criminels sur ce qui les a conduits en Enfer.",
-     "source": "Al-Baghawi (74:39) ; Tafsir Ibn Kathir (74:39)."
+     "texte": "Al-Baghawi rapporte plusieurs avis. Al-Hasan parle des musulmans sincères. Un avis de Muqâtil parle de ceux qui recevront leur livre dans la main droite. 'Ali pensait aux enfants des musulmans, et Ibn 'Abbas aux anges.\n\nAl-Baghawi explique pourquoi ils ne seront pas retenus : Allah leur pardonnera leurs péchés.",
+     "source": "Tafsir al-Baghawi (74:39)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quatre réponses",
+     "texte": "Les gens du Paradis posent une question à ceux du Feu : qu'est-ce qui vous a conduits là ? Ils donnent quatre réponses. Ils ne priaient pas. Ils ne nourrissaient pas les pauvres. Ils parlaient de ce qu'ils ne savaient pas. Et ils niaient le Jour du Jugement.\n\nIbn Kathir résume les deux premières : ils n'ont ni adoré leur Seigneur ni fait du bien aux autres. Qatâda dit de la troisième : dès que quelqu'un s'égarait, ils le suivaient.",
+     "source": "Tafsir Ibn Kathir (74:40-46)"
     }
    ],
    "noms": []
@@ -356,9 +359,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Le mot al-yaqîn au sens de la mort",
-     "texte": "Le mot arabe al-yaqîn signifie « la certitude ». Dans ce verset, comme dans le verset 15:99, il désigne la mort. Elle est appelée ainsi parce qu'elle est certaine pour tous, et parce qu'elle fait voir à l'homme la vérité de ce qu'il niait. Le Prophète ﷺ a employé le même mot à la mort de son compagnon 'Uthmân ibn Maz'ûn, en disant que « la certitude » lui était venue. Une fois la mort arrivée, le temps de l'action est terminé : les regrets des criminels, qui avouent avoir délaissé la prière et les pauvres et nié le Jour du Jugement, ne les sauveront plus.",
-     "source": "Tafsir Ibn Kathir (74:47) ; Sahih al-Bukhari (1243), d'après Umm al-'Alâ' (mort de 'Uthmân ibn Maz'ûn)."
+     "titre": "La mort, appelée « la certitude »",
+     "texte": "Le mot « yaqîn » veut dire la certitude. Ici, il désigne la mort, comme dans la sourate 15 (15:99).\n\nLe Prophète ﷺ employa le même mot à la mort de 'Uthmân ibn Maz'ûn : « La certitude lui est venue. » Il ajouta qu'il espérait le bien pour lui.",
+     "source": "Tafsir Ibn Kathir (74:47) ; Sahih al-Bukhari (1243), d'après Umm al-'Alâ' ; Coran (15:99)"
     }
    ],
    "noms": []
@@ -369,14 +372,14 @@
      "theme": "AKHIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "L'intercession et ses conditions",
-     "texte": "L'intercession (ash-shafâ'a) consiste à demander à Allah un bien pour quelqu'un, comme le pardon ou un rang plus élevé. Elle appartient entièrement à Allah et n'a lieu qu'à deux conditions : qu'Il donne Sa permission à celui qui intercède, et qu'Il agrée celui pour qui l'on intercède (21:28, 53:26). Le Prophète ﷺ, les anges et les croyants pourront ainsi intercéder pour des croyants. Mais Allah n'agrée pas ceux qui sont morts dans la mécréance. C'est pourquoi ce verset affirme qu'aucune intercession ne fera sortir ces criminels de l'Enfer.",
-     "source": "Tafsir Ibn Kathir (74:48) ; As-Sa'di (74:48) ; Ibn 'Uthaymin, Sharh al-'Aqida al-Wasitiyya."
+     "titre": "Qui profitera de l'intercession ?",
+     "texte": "L'intercession, c'est demander à Allah un bien pour quelqu'un. Elle existera ce Jour-là, mais seulement si Allah donne Sa permission et s'Il accepte la personne (53:26). Ceux qui sont morts en refusant de croire n'en profiteront pas.\n\nAbû Hurayra demanda au Prophète ﷺ qui serait le plus heureux d'en profiter. Il répondit : celui qui dit sincèrement, du fond de son cœur, qu'il n'y a pas d'autre dieu qu'Allah.",
+     "source": "Tafsir Ibn Kathir (74:48) ; Tafsir As-Sa'di (74:48) ; Sahih al-Bukhari (99), d'après Abû Hurayra ; Coran (53:26)"
     }
    ],
    "noms": []
   },
-  "50": {
+  "51": {
    "interet": [
     {
      "theme": "OPP",
@@ -384,9 +387,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "L'image des ânes sauvages et le mot qaswara",
-     "texte": "Pour décrire la fuite des associateurs devant le Coran, Allah les compare à des ânes sauvages effrayés, qui s'enfuient devant une qaswara (74:51). Ce mot arabe reçoit deux explications principales. Selon Abû Hurayra, et dans une version rapportée d'Ibn 'Abbas, il désigne le lion. Selon une autre version d'Ibn 'Abbas, suivie par Mujahid et Qatada, il désigne des archers ou des chasseurs ; Ibn Kathir l'attribue à la majorité des savants. L'image reste la même dans les deux cas : une fuite paniquée. Elle montre à quel point ce refus est irréfléchi, car le Coran qu'ils fuient est un rappel qui leur serait utile.",
-     "source": "Tafsir Ibn Kathir (74:50-51) ; Al-Baghawi (74:51)."
+     "titre": "Un lion ou des chasseurs ?",
+     "texte": "Le verset compare ceux qui fuient le Coran à des ânes sauvages pris de panique. Ils fuient devant une « qaswara ».\n\nAbû Hurayra explique que c'est le lion. Mujâhid, Qatâda et d'autres parlent de chasseurs qui tirent des flèches. Ibn Kathir dit que c'est l'avis de la majorité. Les deux avis sont aussi rapportés d'Ibn 'Abbas. Le sens reste le même : ils courent sans réfléchir.",
+     "source": "Tafsir Ibn Kathir (74:50-51) ; Tafsir al-Baghawi (74:51)"
     }
    ],
    "noms": []
@@ -399,9 +402,9 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "La demande de « feuilles déployées »",
-     "texte": "Ce verset dénonce l'arrogance de notables de La Mecque. Chacun aurait voulu recevoir des « feuilles déployées » (suhuf munashshara), c'est-à-dire un écrit ouvert, venu du ciel et adressé à lui personnellement, avant d'accepter de croire. D'autres versets rapportent des exigences semblables, comme celle de recevoir la même chose que les messagers d'Allah (6:124) ou de voir descendre un livre à lire (17:93). Le verset suivant donne la vraie raison de leur refus : ils ne manquent pas de preuves, mais ils ne craignent pas l'au-delà.",
-     "source": "Tafsir Ibn Kathir (74:52-53) ; As-Sa'di (74:52-53)."
+     "titre": "Une lettre du ciel pour chacun",
+     "texte": "Al-Baghawi rapporte que des Mecquois voulaient trouver chacun, à son réveil, une lettre d'Allah près de sa tête, disant que Muhammad est bien Son messager.\n\nLe verset 53 répond qu'ils ne craignent pas l'au-delà. S'ils le craignaient, explique Al-Baghawi, ils ne demanderaient pas cela après toutes les preuves déjà venues.",
+     "source": "Tafsir al-Baghawi (74:52-53) ; Tafsir Ibn Kathir (74:52-53)"
     }
    ],
    "noms": []
@@ -412,15 +415,26 @@
      "theme": null,
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "La volonté de l'homme et la volonté d'Allah",
-     "texte": "Les versets 55 et 56 se complètent et posent une règle importante de la croyance au destin (al-qadar). D'une part, l'être humain a une volonté réelle : celui qui veut tirer une leçon du Coran le peut, et il est responsable de son choix. D'autre part, cette volonté dépend de celle d'Allah : personne ne se rappelle ni n'est guidé sans qu'Il le veuille. Les salaf affirment ces deux réalités ensemble. Ils ne disent pas que l'homme est contraint, et ils ne disent pas non plus qu'il agit en dehors de la volonté d'Allah. Le croyant fait donc l'effort de se rappeler, tout en demandant à Allah de le guider.",
-     "source": "As-Sa'di (74:55-56) ; Ibn 'Uthaymin, Sharh al-'Aqida al-Wasitiyya."
+     "titre": "Je veux, mais Allah veut aussi",
+     "texte": "Le verset 55 dit que chacun peut se rappeler s'il le veut. Le verset 56 dit que cela dépend de la volonté d'Allah. As-Sa'di explique qu'il faut garder les deux.\n\nL'homme a un vrai choix et de vrais actes : il n'est pas forcé. Mais rien ne se passe en dehors de la volonté d'Allah. On peut donc faire l'effort de se rappeler, et demander à Allah de nous guider.",
+     "source": "Tafsir As-Sa'di (74:56)"
     }
    ],
    "noms": []
   },
   "56": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une fin qui donne de l'espoir",
+     "texte": "Cette sourate parle beaucoup du Feu, mais son dernier mot est le pardon. Qatâda explique la phrase ainsi : Allah mérite qu'on Le craigne, et c'est Lui qui pardonne les péchés de celui qui revient vers Lui.",
+     "source": "Tafsir Ibn Kathir (74:56)"
+    }
+   ],
    "noms": [
     "al-irada",
     "al-ghafur"
