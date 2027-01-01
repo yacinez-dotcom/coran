@@ -1,0 +1,507 @@
+{
+ "numero": 76,
+ "nom": "Al-Insân",
+ "sens": "L'Homme",
+ "ordre": 98,
+ "type": "MED",
+ "intro": {
+  "texte": "Al-Insân est la quatre-vingt-dix-huitième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Ar-Rahmân. Elle compte 31 versets.\n\nLes savants ne sont pas d'accord sur le lieu de sa révélation. Mujâhid et Qatâda la disent médinoise, et Al-Qurtubi attribue cet avis à la plupart des savants. Ibn 'Abbas et Ibn Kathir la disent mecquoise, et Al-Âlûsî attribue au contraire cet avis à la plupart des savants. Un troisième avis sépare la sourate en deux : les versets 23 à 31 seraient mecquois. Le site suit le Mushaf égyptien, qui la classe comme médinoise.\n\nSon nom vient du premier verset, qui parle de l'homme avant son existence. Elle s'appelle aussi Ad-Dahr, « le temps », un mot du même verset.\n\nLe Prophète ﷺ la récitait le vendredi, pendant la prière de l'aube, avec la sourate As-Sajda (32).\n\nLa sourate rappelle d'abord d'où vient l'homme et le choix qui lui est donné (1 à 3). Elle décrit ensuite des croyants qui nourrissent les autres sans rien attendre (4 à 12), puis leur récompense (13 à 22). La fin demande au Prophète ﷺ la patience et la prière, et rappelle que la guidée vient d'Allah (23 à 31).",
+  "sources": "Sahih al-Bukhari (891) et Sahih Muslim (880), d'après Abû Hurayra ; Tafsir al-Baghawi (76:1) ; Tafsir al-Qurtubi (76:1) ; Tafsir al-Âlûsî (introduction de la sourate 76) ; Tafsir Ibn Kathir (76:1-31) ; Coran (76:1-31)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "De rien du tout au choix"
+  },
+  {
+   "debut": 4,
+   "fin": 12,
+   "titre": "Donner sans rien attendre"
+  },
+  {
+   "debut": 13,
+   "fin": 22,
+   "titre": "La récompense des croyants"
+  },
+  {
+   "debut": 23,
+   "fin": 26,
+   "titre": "Patience et prière"
+  },
+  {
+   "debut": 27,
+   "fin": 31,
+   "titre": "Choisir un chemin"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Avant que l'on parle de nous",
+     "texte": "La phrase a la forme d'une question, mais elle affirme une chose vraie. Des savants de la langue arabe, comme Al-Kisâ'î et Al-Farrâ', l'expliquent ainsi : oui, ce temps a existé.\n\nQui est cet homme ? Pour Qatâda et 'Ikrima, c'est Âdam (Adam), avant qu'il reçoive son âme. Un avis rapporté d'Ibn 'Abbas parle de tous les hommes.\n\nIbn Kathir retient une leçon : l'homme n'était rien, et Allah lui a donné l'existence.",
+     "source": "Tafsir al-Qurtubi (76:1) ; Tafsir al-Âlûsî (76:1) ; Tafsir Ibn Kathir (76:1)"
+    }
+   ],
+   "noms": []
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mélange",
+     "texte": "Le mot « amshâj » veut dire mélangé. Pour Ibn 'Abbas, Mujâhid et Al-Hasan, il s'agit du liquide de l'homme et de celui de la femme, quand ils se mêlent. L'enfant vient donc de ses deux parents.\n\nLe verset cite ensuite l'ouïe et la vue. Ibn Kathir explique qu'elles permettent à l'homme d'agir, en bien ou en mal. Une personne sourde ou aveugle n'a pas moins de valeur : le verset parle de ce que les hommes reçoivent en général.\n\nLes étapes dans le ventre de la mère sont expliquées à la sourate 80 (80:19).",
+     "source": "Tafsir Ibn Kathir (76:2) ; Tafsir al-Baghawi (76:2) ; Coran (80:19)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un chemin montré, pas imposé",
+     "texte": "Ibn Kathir explique que « guider » veut dire ici montrer : Allah a rendu clairs le chemin du bien et celui du mal. Le verset 90:10 dit la même chose, comme l'explique la sourate 90.\n\nLe Prophète ﷺ a dit que chacun sort le matin et vend son âme : il la libère, ou il la perd. Chaque journée est donc un nouveau choix.",
+     "source": "Tafsir Ibn Kathir (76:3) ; Sahih Muslim (223), d'après Abû Mâlik al-Ash'arî ; Coran (90:10)"
+    }
+   ],
+   "noms": [
+    "al-hidayah"
+   ]
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Du camphre dans une boisson ?",
+     "texte": "Le camphre est une matière blanche et parfumée, qui donne une sensation de fraîcheur. Dans ce monde, on ne le boit pas. Al-Baghawi rapporte que la boisson du Paradis lui ressemble par sa blancheur, son parfum et sa fraîcheur. Pour 'Atâ', c'est le nom d'une source du Paradis.\n\nCes mots ne sont pas une recette : le camphre est dangereux si on l'avale.",
+     "source": "Tafsir al-Baghawi (76:5) ; Tafsir Ibn Kathir (76:5)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une source qui suit ses amis",
+     "texte": "Mujâhid explique que les gens du Paradis conduiront cette source où ils voudront. Ibn Kathir précise : dans leurs palais, leurs maisons et leurs salons.\n\nIl remarque aussi une différence de rang. Les croyants du verset 5 boivent un mélange. Ceux qui sont les plus proches d'Allah boivent cette source pure.",
+     "source": "Tafsir Ibn Kathir (76:6) ; Coran (76:5)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Tenir un vœu, mais pas n'importe lequel",
+     "texte": "Un vœu (nadhr) est une promesse faite à Allah. Mujâhid et 'Ikrima pensent à ce sens. Qatâda l'élargit à toutes les obligations, comme la prière et le jeûne.\n\nLe Prophète ﷺ a fixé une limite : celui qui fait le vœu d'obéir à Allah doit le tenir, et celui qui fait le vœu de Lui désobéir ne doit pas le tenir.",
+     "source": "Tafsir al-Baghawi (76:7) ; Sahih al-Bukhari (6696), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Donner ce que l'on aime",
+     "texte": "Mot à mot, le verset dit « malgré son amour ». Mujâhid comprend : ils aiment cette nourriture et ils en ont envie, mais ils la donnent. At-Tabari et Ibn Kathir retiennent ce sens. D'autres comprennent : par amour pour Allah.\n\nOn demanda au Prophète ﷺ quelle est la meilleure aumône. Il répondit : celle que l'on donne en bonne santé, quand on tient à son argent et que l'on craint la pauvreté.",
+     "source": "Tafsir Ibn Kathir (76:8) ; Sahih al-Bukhari (1419) et Sahih Muslim (1032), d'après Abû Hurayra"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Nourrir un prisonnier",
+     "texte": "Qui est ce captif ? Ibn 'Abbas dit qu'à cette époque, les prisonniers étaient des polythéistes, donc des adversaires. Mujâhid parle d'une personne en prison, et une version de sa parole précise qu'elle est musulmane. Pour 'Ikrima, ce sont les esclaves.\n\nAl-Baghawi en tire une règle : nourrir un prisonnier est une bonne action, même s'il n'est pas musulman.\n\nLe Prophète ﷺ a demandé de libérer les captifs, de nourrir ceux qui ont faim et de rendre visite aux malades.",
+     "source": "Tafsir Ibn Kathir (76:8) ; Tafsir al-Baghawi (76:8) ; Sahih al-Bukhari (3046), d'après Abû Mûsâ"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Trois repas donnés",
+     "texte": "Il est rapporté que ce verset parle de 'Ali. Il avait travaillé pour gagner un peu d'orge. À trois reprises, le repas était prêt, et quelqu'un vint demander : un pauvre, puis un orphelin, puis un captif. À chaque fois, 'Ali et les siens donnèrent tout.\n\nUne version plus longue cite aussi Fâtima. Al-Qurtubi dit qu'elle n'est pas authentique. Pour lui, le verset parle de tous ceux qui agissent ainsi.",
+     "source": "Tafsir al-Baghawi (76:8), d'après Ibn 'Abbas ; Tafsir al-Qurtubi (76:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une phrase qu'ils n'ont pas dite",
+     "texte": "Mujâhid et Sa'îd ibn Jubayr expliquent que ces croyants n'ont pas prononcé ces mots. Allah a vu cette intention dans leur cœur, et Il les a félicités.\n\nCelui qui donne n'attend donc pas de merci. Mais celui qui reçoit doit remercier : le Prophète ﷺ a dit que celui qui ne remercie pas les gens ne remercie pas Allah.\n\nMot à mot, le verset dit « pour le Visage d'Allah ». Cette expression est expliquée à la sourate 92 (92:20).",
+     "source": "Tafsir Ibn Kathir (76:9) ; Sunan At-Tirmidhi (1954), d'après Abû Hurayra, jugé authentique par Al-Albani ; Coran (92:20)"
+    }
+   ],
+   "noms": [
+    "al-wajh"
+   ]
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un jour au visage fermé",
+     "texte": "Mot à mot, le verset parle d'un jour « qui fronce les sourcils ». Al-Baghawi explique l'image : ce sont les visages qui se ferment, tant ce jour est terrible.\n\nLe mot « qamtarîr » est rare. Qatâda et Mujâhid l'expliquent par un front qui se plisse. Ibn 'Abbas dit : un jour long. Ibn Kathir préfère son explication.",
+     "source": "Tafsir al-Baghawi (76:10) ; Tafsir Ibn Kathir (76:10)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le visage et le cœur",
+     "texte": "Al-Hasan et Qatâda distinguent deux cadeaux : l'éclat est sur les visages, et la joie est dans les cœurs. Ibn Kathir fait le lien : quand le cœur est heureux, le visage s'éclaire.\n\nIls avaient craint ce Jour (76:10). Ils en sont maintenant protégés.",
+     "source": "Tafsir Ibn Kathir (76:11) ; Coran (76:10)"
+    }
+   ],
+   "noms": []
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Patients face à quoi ?",
+     "texte": "Al-Baghawi répond d'abord : patients pour obéir à Allah et pour éviter le péché. D'autres donnent un exemple précis. Ad-Dahhâk pense à la pauvreté, et 'Atâ' à la faim. Abû Sulaymân ad-Dârânî pense aux désirs auxquels on résiste.\n\nÊtre patient n'oblige pas à tout supporter en silence. On peut chercher un travail, demander de l'aide ou se soigner.",
+     "source": "Tafsir al-Baghawi (76:12) ; Tafsir Ibn Kathir (76:12)"
+    }
+   ],
+   "noms": []
+  },
+  "13": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ni trop chaud, ni trop froid",
+     "texte": "Le mot « zamharîr » désigne un froid très fort. Muqâtil explique que le soleil et le froid peuvent faire souffrir dans ce monde, mais pas au Paradis.\n\nIbn Kathir ajoute que ce climat agréable ne changera jamais, et que personne n'aura envie d'en changer.",
+     "source": "Tafsir al-Baghawi (76:13) ; Tafsir Ibn Kathir (76:13)"
+    }
+   ],
+   "noms": []
+  },
+  "14": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des branches qui suivent le mouvement",
+     "texte": "Mujâhid décrit ces fruits : si la personne se lève, ils montent avec elle. Si elle s'assoit ou s'allonge, ils descendent vers elle. Chacun pourra donc les cueillir sans effort.\n\nUn verset semblable est expliqué à la sourate 55 (55:54).",
+     "source": "Tafsir Ibn Kathir (76:14) ; Coran (55:54)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De l'argent transparent",
+     "texte": "Le verset réunit deux matières : du cristal et de l'argent. Ibn 'Abbas, Mujâhid et Al-Hasan expliquent que ces coupes ont la blancheur de l'argent et la clarté du verre. Ibn Kathir précise que rien de tel n'existe dans ce monde.\n\nChaque coupe contient juste ce qu'il faut pour celui qui boit, ni plus ni moins.",
+     "source": "Tafsir Ibn Kathir (76:16)"
+    }
+   ],
+   "noms": []
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le goût du gingembre",
+     "texte": "Al-Baghawi rappelle que les Arabes aimaient beaucoup le gingembre. Le verset leur parle donc d'un goût qu'ils connaissent. Muqâtil précise que celui du Paradis ne ressemble pas à celui d'ici.\n\nIbn Kathir remarque un équilibre : tantôt du camphre, qui est frais, tantôt du gingembre, qui réchauffe.",
+     "source": "Tafsir al-Baghawi (76:17) ; Tafsir Ibn Kathir (76:17)"
+    }
+   ],
+   "noms": []
+  },
+  "18": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veut dire Salsabîl ?",
+     "texte": "Pour 'Ikrima, c'est le nom d'une source. Az-Zajjâj, un savant de la langue arabe, pense plutôt à une description : une eau qui glisse facilement dans la gorge. Mujâhid pense à la force de son courant.\n\nAt-Tabari y voit aussi une description, et non un nom : cette eau est facile à boire, elle coule bien et elle va où les gens du Paradis le veulent. Al-Baghawi rapporte que c'est l'avis de la plupart des savants.",
+     "source": "Tafsir at-Tabari (76:18) ; Tafsir Ibn Kathir (76:18) ; Tafsir al-Baghawi (76:18)"
+    }
+   ],
+   "noms": []
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi des perles éparpillées ?",
+     "texte": "Ces jeunes serviteurs appartiennent au Paradis. Ibn Kathir explique qu'ils ne vieillissent jamais.\n\nAl-Baghawi rapporte une explication de l'image. S'ils étaient en rang, on les comparerait à des perles sur un fil. Ils vont et viennent pour servir, alors ils ressemblent à des perles éparpillées.\n\nIbn Kathir cite aussi leur grand nombre et leur beauté. Leur rôle est de servir.",
+     "source": "Tafsir Ibn Kathir (76:19) ; Tafsir al-Baghawi (76:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La part du dernier arrivé",
+     "texte": "Le Prophète ﷺ a parlé du dernier homme qui sortira du Feu et entrera au Paradis. Il croira qu'il n'y a plus de place. Allah lui donnera l'équivalent de ce monde, et dix fois plus. L'homme pensera d'abord que l'on se moque de lui.\n\nIbn Kathir pose alors une question : si le dernier reçoit cela, que recevront les autres ?",
+     "source": "Sahih al-Bukhari (6571), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (76:20)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une boisson qui purifie le cœur",
+     "texte": "Le verset décrit d'abord les vêtements et les bijoux. Ibn Kathir explique que la boisson s'occupe ensuite de l'intérieur : elle enlève la jalousie, la rancune et la haine.\n\nUne autre explication est plus simple : cette boisson est propre, sans aucune des saletés du vin de ce monde.",
+     "source": "Tafsir Ibn Kathir (76:21) ; Tafsir al-Baghawi (76:21)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah remercie ?",
+     "texte": "Mot à mot, le verset dit que leur effort est « remercié ». Ibn Kathir explique : Allah leur donne beaucoup pour peu de chose.\n\nAu verset 9, ils disaient n'attendre aucun merci des gens. Ils en reçoivent un ici, et il vient de leur Seigneur.",
+     "source": "Tafsir Ibn Kathir (76:22) ; Coran (76:9)"
+    }
+   ],
+   "noms": [
+    "ash-shakur"
+   ]
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Verset après verset",
+     "texte": "Ibn 'Abbas explique que le Coran est descendu peu à peu, un verset après l'autre, et non en une seule fois.\n\nCette descente soutenait le Prophète ﷺ, comme l'explique la sourate 25 (25:32).",
+     "source": "Tafsir al-Baghawi (76:23) ; Coran (25:32)"
+    }
+   ],
+   "noms": []
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "À qui ne faut-il pas obéir ?",
+     "texte": "Le verset cite deux mots. Ibn Kathir les distingue : « âthim » désigne celui qui fait le mal dans ses actes, et « kafûr » celui qui refuse la foi dans son cœur. Le Prophète ﷺ ne doit pas les écouter s'ils veulent l'empêcher de transmettre le message.\n\nLe verset demande de ne pas les suivre dans le mal. Il ne demande pas de leur faire du tort.",
+     "source": "Tafsir Ibn Kathir (76:24)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une offre pour le faire taire",
+     "texte": "Il est rapporté, d'après Muqâtil, que deux notables de Quraysh firent une offre au Prophète ﷺ. 'Utba ibn Rabî'a lui proposa sa fille en mariage. Al-Walîd ibn al-Mughîra lui proposa de l'argent. En échange, il devait arrêter. Ce verset fut alors révélé.\n\nQatâda pense plutôt à Abû Jahl, qui voulait l'empêcher de prier. Cette histoire est racontée à la sourate 96 (96:9).",
+     "source": "Tafsir al-Baghawi (76:24) ; Coran (96:9)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un appui au début et à la fin du jour",
+     "texte": "Juste après avoir demandé la patience, Allah donne un moyen pour la garder : se souvenir de Lui. Ibn Kathir explique les deux moments : le début et la fin de la journée.\n\nLe Résumé de l'Exégèse y voit les prières de l'aube, de midi et de l'après-midi.",
+     "source": "Tafsir Ibn Kathir (76:25) ; Résumé de l'Exégèse (76:25)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faut-il prier longtemps la nuit ?",
+     "texte": "Al-Baghawi distingue deux parties. La prosternation désigne les prières du coucher du soleil et du soir. La longue glorification désigne des prières en plus, après les obligatoires.\n\nCes longues prières de nuit ne sont pas une obligation pour tous. Cette règle est expliquée à la sourate 73 (73:20). Celui qui est malade, qui travaille tôt ou qui s'occupe d'un enfant fait ce qu'il peut.",
+     "source": "Tafsir al-Baghawi (76:26) ; Coran (73:20)"
+    }
+   ],
+   "noms": []
+  },
+  "27": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le monde qui passe vite",
+     "texte": "Le verset appelle ce monde « al-'âjila », ce qui arrive vite. Al-Baghawi explique qu'il parle des opposants de La Mecque. Ils laissaient de côté le Jour dernier : ils n'y croyaient pas et ne s'y préparaient pas.\n\nAimer la vie, sa famille ou son travail n'est pas un mal. Le reproche est d'oublier ce qui vient après. Ce sujet est aussi expliqué à la sourate 75 (75:20).",
+     "source": "Tafsir al-Baghawi (76:27) ; Coran (75:20)"
+    }
+   ],
+   "noms": []
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ce qui tient notre corps",
+     "texte": "Mot à mot, le verset dit : « Nous avons serré leurs liens ». Ibn 'Abbas et Mujâhid comprennent : leur création. Al-Hasan pense aux articulations, attachées par des nerfs et des veines.\n\nIbn Kathir donne deux sens à la suite : Allah peut faire venir d'autres hommes, ou les recréer le Jour de la résurrection. Celui qui a créé une fois peut recommencer.",
+     "source": "Tafsir Ibn Kathir (76:28) ; Tafsir al-Baghawi (76:28)"
+    }
+   ],
+   "noms": [
+    "al-khaliq"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Celui qui le veut »",
+     "texte": "Ibn Kathir explique que cette sourate est un rappel. Celui qui veut être guidé par le Coran prend le chemin vers son Seigneur.\n\nLe verset invite, il ne force pas. Il rejoint le verset 3 : le chemin est montré, et l'homme choisit.",
+     "source": "Tafsir Ibn Kathir (76:29) ; Coran (76:3)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "30": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Notre volonté et celle d'Allah",
+     "texte": "Le verset 29 parle du choix de l'homme. Celui-ci rappelle que ce choix dépend de la volonté d'Allah. Les deux sont vrais en même temps, comme l'explique la sourate 81 (81:29).\n\nIbn Kathir explique qu'Allah sait qui mérite la guidée, et qu'Il la lui rend facile. Personne ne sait ce qui est décidé pour lui. On peut donc toujours demander à être guidé.",
+     "source": "Tafsir Ibn Kathir (76:30) ; Coran (76:29 ; 81:29)"
+    }
+   ],
+   "noms": [
+    "al-irada",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui sont les injustes ?",
+     "texte": "Le mot « zâlimîn » désigne les injustes. Al-Baghawi explique qu'il s'agit ici des polythéistes. Le Résumé de l'Exégèse parle de ceux qui sont injustes envers eux-mêmes, par leur refus et leurs péchés.\n\nLa sourate cite pourtant la miséricorde en premier. Tant qu'une personne vit, le retour vers Allah reste possible, comme l'explique la sourate 39 (39:53).",
+     "source": "Tafsir al-Baghawi (76:31) ; Résumé de l'Exégèse (76:31) ; Coran (39:53)"
+    }
+   ],
+   "noms": [
+    "ar-rahim",
+    "al-irada"
+   ]
+  }
+ }
+}
