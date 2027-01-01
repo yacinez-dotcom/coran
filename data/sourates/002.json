@@ -1902,6 +1902,19 @@
    ],
    "noms": []
   },
+  "122": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi répéter ces versets ?",
+     "texte": "Les versets 122 et 123 ressemblent beaucoup aux versets 47 et 48. Ibn Kathir explique que cette répétition insiste sur un conseil : se souvenir des bienfaits d'Allah et suivre Son Prophète ﷺ, sans jalousie.\n\nLes mots « Mon peuple élu » sont expliqués plus haut (2:47), et le Jour où rien ne s'achète aussi (2:48).",
+     "source": "Tafsir Ibn Kathir (2:122) ; Coran (2:47 ; 2:48)"
+    }
+   ],
+   "noms": []
+  },
   "124": {
    "interet": [
     {
@@ -1910,9 +1923,17 @@
       "LANGUE"
      ],
      "fiabilite": "AUTH",
-     "titre": "Un modèle pour les hommes",
-     "texte": "Le verset dit qu'Allah éprouva Ibrâhîm (Abraham) par des « paroles ». Ibn 'Abbas pense aux règles de propreté ou aux rites du pèlerinage. Al-Hasan al-Basrî cite son départ loin de son pays et l'épreuve de son fils.\n\nIbn Kathir préfère un sens large : tous les ordres qu'Ibrâhîm a accomplis. Le mot « imâm » veut dire ici « modèle à suivre ».\n\nSa fidélité est aussi citée à la sourate 53 (53:37).",
-     "source": "Tafsir Ibn Kathir (2:124) ; Coran (53:37)"
+     "titre": "Quelles épreuves pour Ibrâhîm ?",
+     "texte": "Le texte arabe parle de « paroles ». Ibn 'Abbas pense aux rites du pèlerinage ou aux règles de propreté. Al-Hasan al-Basrî cite des épreuves : le feu, le départ loin de son pays, et l'ordre de sacrifier son fils.\n\nIbn Kathir préfère un sens large : tout ce qu'Allah lui a demandé. Ibrâhîm (Abraham) a tout fait, et Allah l'a choisi comme « imâm », c'est-à-dire comme modèle. Sa fidélité est aussi citée à la sourate 53 (53:37).",
+     "source": "Tafsir Ibn Kathir (2:124) ; Tafsir al-Baghawi (2:124) ; Coran (53:37)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être de la famille ne suffit pas",
+     "texte": "Ibrâhîm demande le même honneur pour ses descendants. Allah accepte, avec une condition. Mujâhid l'explique : un homme injuste ne sera pas un modèle à suivre.\n\nIbn Kathir ajoute que tous les prophètes venus après Ibrâhîm sont de sa descendance. Mais ce rang ne s'hérite pas comme un bien. Même le fils d'un prophète doit choisir le bien lui-même.",
+     "source": "Tafsir Ibn Kathir (2:124)"
     }
    ],
    "noms": [
@@ -1925,12 +1946,31 @@
      "theme": "PROPH",
      "badges": [
       "LIEU",
-      "LANGUE"
+      "SABAB"
      ],
      "fiabilite": "AUTH",
      "titre": "La station d'Ibrâhîm",
-     "texte": "Pour Sa'îd ibn Jubayr, la station d'Ibrâhîm est la pierre sur laquelle il se tenait pour construire la Ka'ba, pendant qu'Ismâ'îl (Ismaël) lui apportait les pierres. Ibn Kathir retient cet avis.\n\n'Umar proposa un jour au Prophète ﷺ d'en faire un lieu de prière, et ce verset fut révélé.\n\nLe mot « mathâba », au début du verset, désigne un lieu où l'on revient sans cesse : Ibn 'Abbas explique que les gens repartent de la Ka'ba, puis y reviennent.",
-     "source": "Tafsir Ibn Kathir (2:125) ; Sahih al-Bukhari (402), d'après Anas"
+     "texte": "Pour Ibn Kathir et Al-Baghawi, c'est la pierre sur laquelle Ibrâhîm se tenait pour construire la Ka'ba. Ismâ'îl (Ismaël) lui passait les pierres.\n\n'Umar dit au Prophète ﷺ : et si nous en faisions un lieu de prière ? Ce verset fut alors révélé. Pendant son pèlerinage, le Prophète ﷺ tourna autour de la Ka'ba, récita ce verset et pria à cet endroit. Qatâda précise que l'on demande d'y prier, pas de toucher la pierre.",
+     "source": "Sahih al-Bukhari (402), d'après Anas ibn Mâlik ; Sahih Muslim (1218), d'après Jâbir ibn 'Abd Allâh ; Tafsir Ibn Kathir (2:125) ; Tafsir al-Baghawi (2:125)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LIEU",
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un lieu où l'on veut revenir",
+     "texte": "Le mot arabe est « mathâba ». Ibn 'Abbas explique : les gens viennent à la Ka'ba, rentrent chez eux, puis reviennent. Ils n'en ont jamais assez.\n\nIbn Kathir y voit la réponse à une invocation d'Ibrâhîm, qui avait demandé que des cœurs se tournent vers ce lieu (14:37). C'est aussi un lieu de paix : autrefois, un homme pouvait y croiser le meurtrier de son père sans lui faire de mal.",
+     "source": "Tafsir Ibn Kathir (2:125) ; Coran (14:37)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Purifier la maison d'Allah",
+     "texte": "Purifier de quoi ? D'abord des idoles, répondent Ibn 'Abbas et d'autres. Mujâhid et Sa'îd ibn Jubayr ajoutent les paroles fausses et les mauvaises paroles. Al-Hasan parle aussi de la saleté.\n\nIbn Kathir en tire une règle pour toutes les mosquées : les garder propres, et n'y adorer qu'Allah.",
+     "source": "Tafsir Ibn Kathir (2:125) ; Tafsir al-Baghawi (2:125)"
     }
    ],
    "noms": []
@@ -1944,8 +1984,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Des fruits pour tous",
-     "texte": "Ibrâhîm demanda des fruits pour les habitants croyants. Ibn 'Abbas explique qu'Allah étendit ce don à tous, croyants ou non, pendant leur vie sur terre.\n\nIbrâhîm fit une autre invocation pour La Mecque, à la sourate 14 (14:35). La réponse d'Allah est expliquée à la sourate 106 (106:4).",
-     "source": "Tafsir Ibn Kathir (2:126) ; Coran (14:35 ; 106:4)"
+     "texte": "Ibrâhîm demanda des fruits pour les habitants croyants. Allah répondit qu'Il nourrirait aussi les autres, pendant leur vie. Ibn 'Abbas explique cette réponse ainsi : comment créer des êtres et ne pas les nourrir ?\n\nAvoir beaucoup de biens ne prouve donc pas qu'Allah est content de nous. La réponse à cette invocation est expliquée à la sourate 106 (106:4), et l'autre invocation d'Ibrâhîm pour La Mecque à la sourate 14 (14:35).",
+     "source": "Tafsir Ibn Kathir (2:126) ; Tafsir al-Baghawi (2:126) ; Coran (14:35 ; 106:4)"
     }
    ],
    "noms": [
@@ -1961,7 +2001,7 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un père et son fils au travail",
-     "texte": "Ibn 'Abbas raconte qu'Ibrâhîm avait laissé Ismâ'îl, encore bébé, et sa mère Hâjar (Agar) dans cette vallée, sur l'ordre d'Allah.\n\nDes années plus tard, il revint et dit à son fils qu'Allah lui ordonnait de construire une maison à cet endroit. Ismâ'îl accepta de l'aider. Il apportait les pierres et son père construisait. Tous deux répétaient l'invocation de ce verset.",
+     "texte": "Ibn 'Abbas raconte. Ibrâhîm avait laissé Ismâ'îl, encore bébé, et sa mère Hâjar (Agar) dans cette vallée vide, sur l'ordre d'Allah.\n\nDes années plus tard, il revint. Il trouva son fils qui taillait des flèches, et ils se retrouvèrent avec joie. Il lui dit : Allah m'ordonne de construire une maison ici. M'aideras-tu ? Ismâ'îl accepta. Il apportait les pierres, son père construisait, et ils répétaient l'invocation de ce verset.",
      "source": "Sahih al-Bukhari (3364), d'après Ibn 'Abbas"
     },
     {
@@ -1969,8 +2009,26 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Faire le bien et rester humble",
-     "texte": "Ibrâhîm et Ismâ'îl construisaient la maison d'Allah, et ils Lui demandaient quand même d'accepter leur travail.\n\nUn homme pieux, Wuhayb ibn al-Ward, pleurait en lisant ce verset. Ibn Kathir le rapproche d'un verset de la sourate 23 sur les croyants qui donnent avec un cœur inquiet (23:60).\n\nCette humilité va avec l'espoir, car Allah entend celui qui L'invoque.",
+     "texte": "Ils construisaient la maison d'Allah, et ils Lui demandaient quand même d'accepter leur travail. Wuhayb ibn al-Ward, un homme pieux, pleurait en lisant ce verset.\n\nIbn Kathir le rapproche des croyants qui donnent avec un cœur inquiet, à la sourate 23 (23:60). On fait le bien, puis on demande à Allah de l'accepter.",
      "source": "Tafsir Ibn Kathir (2:127) ; Coran (23:60)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une Ka'ba plus petite qu'avant",
+     "texte": "Avant la mission du Prophète ﷺ, Quraysh reconstruisit la Ka'ba. Le Prophète ﷺ dit à 'Aïcha qu'ils ne l'avaient pas bâtie sur toutes les fondations d'Ibrâhîm.\n\nElle demanda pourquoi il ne la refaisait pas. Il répondit que son peuple venait à peine de quitter l'incroyance. Il laissa donc une chose qu'il aurait aimé changer, pour ne pas troubler les nouveaux musulmans.",
+     "source": "Sahih al-Bukhari (4484), d'après 'Aïcha ; Tafsir Ibn Kathir (2:127)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Y avait-il une maison avant Ibrâhîm ?",
+     "texte": "Il est rapporté qu'Âdam (Adam), ou les anges, avaient déjà construit un lieu d'adoration à cet endroit. Ibrâhîm en aurait retrouvé les fondations.\n\nIbn Kathir explique que ces récits viennent surtout des livres des Gens du Livre. On ne les dit ni vrais ni faux, et on ne s'appuie pas sur eux. Le Coran parle clairement du travail d'Ibrâhîm et d'Ismâ'îl.",
+     "source": "Tafsir Ibn Kathir (2:125 ; 2:127) ; Tafsir al-Baghawi (2:127)"
     }
    ],
    "noms": [
@@ -1980,7 +2038,16 @@
    ]
   },
   "128": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Demander ce que l'on a déjà ?",
+     "texte": "Ibrâhîm et Ismâ'îl étaient déjà soumis à Allah. Un savant ancien, cité par Ibn Kathir, explique qu'ils demandaient à le rester. Même un prophète demande à Allah de garder son cœur ferme.\n\nIls prièrent aussi pour leurs descendants. Le Prophète ﷺ a dit que les actes d'une personne s'arrêtent à sa mort, sauf trois : une aumône qui dure, un savoir utile, ou un enfant pieux qui prie pour elle.",
+     "source": "Tafsir Ibn Kathir (2:128) ; Sahih Muslim (1631), d'après Abû Hurayra"
+    }
+   ],
    "noms": [
     "ar-rabb",
     "at-tawwab",
@@ -1994,8 +2061,18 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Une invocation exaucée bien plus tard",
-     "texte": "Ibrâhîm demanda un messager parmi ses descendants. Le Prophète ﷺ a dit que sa venue répondait à l'invocation de son père Ibrâhîm et à l'annonce de 'Îsâ (Jésus).\n\nPour Al-Hasan et Qatâda, le mot « sagesse » désigne ici la Sunna, c'est-à-dire l'enseignement du Prophète ﷺ. D'autres parlent de la compréhension de la religion. Ibn Kathir dit que les deux sens vont ensemble.",
-     "source": "Tafsir Ibn Kathir (2:129) ; Musnad Ahmad (17163), d'après Al-'Irbâd ibn Sâriya, jugé authentique par Al-Albani"
+     "texte": "Ibrâhîm demanda un messager parmi ses descendants. Le Prophète ﷺ a dit qu'il était la réponse à l'invocation de son père Ibrâhîm et à l'annonce de 'Îsâ (Jésus).\n\nBeaucoup de siècles séparent cette demande et sa réponse. Une invocation peut donc être exaucée très longtemps après, et aider des gens que l'on ne connaîtra jamais.",
+     "source": "Musnad Ahmad (17163), d'après Al-'Irbâd ibn Sâriya, jugé authentique grâce à d'autres chaînes par Al-Arna'ût ; Tafsir Ibn Kathir (2:129)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Livre et la Sagesse",
+     "texte": "Le Livre est le Coran. Pour Al-Hasan et Qatâda, la Sagesse est la Sunna, c'est-à-dire l'enseignement du Prophète ﷺ. D'autres parlent de bien comprendre la religion. Ibn Kathir dit que les deux sens vont ensemble.\n\nLe verset cite aussi la purification. Ibn 'Abbas l'explique par l'obéissance à Allah et la sincérité.",
+     "source": "Tafsir Ibn Kathir (2:129) ; Tafsir al-Baghawi (2:129)"
     }
    ],
    "noms": [
@@ -2004,6 +2081,21 @@
     "al-hakim"
    ]
   },
+  "130": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas se connaître soi-même",
+     "texte": "L'arabe « safiha nafsah » a plusieurs explications. Pour Ibn 'Abbas, cet homme se perd lui-même. Pour Az-Zajjâj, un savant de la langue, il ne se connaît pas lui-même.\n\nAl-Baghawi explique cette idée : celui qui adore autre chose qu'Allah oublie qui l'a créé. Il se trompe donc aussi sur lui-même.",
+     "source": "Tafsir al-Baghawi (2:130) ; Tafsir Ibn Kathir (2:130)"
+    }
+   ],
+   "noms": []
+  },
   "132": {
    "interet": [
     {
@@ -2011,8 +2103,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Peut-on choisir sa façon de mourir ?",
-     "texte": "Ibrâhîm (Abraham) et Ya'qûb (Jacob) demandent à leurs fils de mourir soumis à Allah. Or personne ne choisit l'heure de sa mort.\n\nIbn Kathir explique que l'on meurt en général comme on a vécu. Le conseil porte donc sur la vie de tous les jours. Il ajoute qu'Allah aide celui qui cherche le bien.",
-     "source": "Tafsir Ibn Kathir (2:132)"
+     "texte": "Ibrâhîm (Abraham) et Ya'qûb (Jacob) demandent à leurs fils de mourir soumis à Allah. Pourtant, personne ne choisit l'heure de sa mort.\n\nAl-Baghawi répond : restez fidèles toute votre vie, et la mort vous trouvera ainsi. Ibn Kathir ajoute que l'on meurt le plus souvent comme on a vécu, et qu'Allah aide celui qui cherche le bien.",
+     "source": "Tafsir Ibn Kathir (2:132) ; Tafsir al-Baghawi (2:132)"
     }
    ],
    "noms": []
@@ -2026,15 +2118,15 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un oncle appelé père",
-     "texte": "Les fils de Ya'qûb citent Ismâ'îl (Ismaël) parmi ses pères. Ismâ'îl était pourtant son oncle, car Ya'qûb est le fils d'Ishâq (Isaac).\n\nIbn Kathir explique que les Arabes appelaient aussi l'oncle « père ». C'est une marque de respect et de proximité.",
-     "source": "Tafsir Ibn Kathir (2:133)"
+     "texte": "Au moment de mourir, Ya'qûb ne parle pas de ses biens. Il demande à ses fils ce qu'ils adoreront après lui.\n\nIls citent Ismâ'îl (Ismaël) parmi ses pères. Il était pourtant son oncle, car Ya'qûb est le fils d'Ishâq (Isaac). Al-Baghawi et Ibn Kathir expliquent que les Arabes appelaient aussi l'oncle « père ».",
+     "source": "Tafsir Ibn Kathir (2:133) ; Tafsir al-Baghawi (2:133)"
     },
     {
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Les prophètes, une même famille",
-     "texte": "Le Prophète ﷺ a comparé les prophètes à des frères qui ont le même père et des mères différentes : leur religion est une.\n\nIbn Kathir explique cette image. Ce qu'ils ont en commun, c'est d'adorer Allah seul. Ce qui change, ce sont certaines règles données à chaque peuple.",
+     "texte": "Le Prophète ﷺ a comparé les prophètes à des frères qui ont le même père et des mères différentes. Leur religion est une.\n\nIbn Kathir explique cette idée. Tous demandent d'adorer Allah seul. Ce qui change, ce sont certaines règles données à chaque peuple.",
      "source": "Sahih al-Bukhari (3443), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:133)"
     }
    ],
@@ -2050,8 +2142,24 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La famille ne remplace pas les actes",
-     "texte": "Avoir des ancêtres pieux est un honneur, mais chacun est jugé sur ce qu'il fait. Le Prophète ﷺ a dit que la famille d'une personne ne la fait pas avancer si ses actes la retardent.\n\nCe verset donne aussi de l'espoir : une personne dont les ancêtres ont mal agi ne porte pas leurs fautes.",
-     "source": "Sahih Muslim (2699), d'après Abû Hurayra ; Coran (2:134)"
+     "texte": "Abû al-'Âliya et Qatâda précisent que « cette génération » désigne Ibrâhîm et sa famille. Les avoir pour ancêtres ne suffit pas, dit Ibn Kathir : chacun est jugé sur ce qu'il fait.\n\nLe Prophète ﷺ a dit que celui que ses actes retardent, sa famille ne le fera pas avancer. Ce verset donne aussi de l'espoir : on ne porte pas les fautes de ses ancêtres.",
+     "source": "Tafsir Ibn Kathir (2:134) ; Sahih Muslim (2699), d'après Abû Hurayra"
+    }
+   ],
+   "noms": []
+  },
+  "135": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "SABAB",
+      "LANGUE"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "« Suis-nous, et tu seras guidé »",
+     "texte": "Il est rapporté qu'un savant juif de Médine, Ibn Sûriyâ, dit au Prophète ﷺ : la bonne voie, c'est la nôtre. Des chrétiens dirent la même chose. Ce verset répondit : nous suivons la religion d'Ibrâhîm.\n\nLe mot arabe « hanîf », que la traduction rend par « monothéiste pur et sincère », est expliqué à la sourate 6 (6:161).",
+     "source": "Tafsir Ibn Kathir (2:135) ; Tafsir al-Baghawi (2:135) ; Coran (6:161)"
     }
    ],
    "noms": []
@@ -2063,8 +2171,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Ni confirmer, ni démentir",
-     "texte": "Abû Hurayra raconte que des gens du Livre lisaient la Torah en hébreu et l'expliquaient en arabe aux musulmans. Le Prophète ﷺ dit aux musulmans de ne pas confirmer ces paroles et de ne pas les démentir, mais de répondre : nous croyons en Allah et en ce qui nous a été révélé. C'est le début de ce verset.\n\nQuand on ne sait pas si une parole est vraie, on peut donc rester prudent et respectueux.",
-     "source": "Sahih al-Bukhari (4485), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:136)"
+     "texte": "Abû Hurayra raconte que des gens du Livre lisaient la Torah en hébreu et l'expliquaient en arabe aux musulmans. Le Prophète ﷺ dit : ne les croyez pas et ne les démentez pas. Dites : nous croyons en Allah et en ce qui nous a été révélé.\n\nQuand on ne sait pas si une parole est vraie, on reste prudent et respectueux.",
+     "source": "Sahih al-Bukhari (4485), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:136) ; Tafsir al-Baghawi (2:136)"
     },
     {
      "theme": "SIRA",
@@ -2073,7 +2181,7 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un verset récité à l'aube",
-     "texte": "Ibn 'Abbas raconte que le Prophète ﷺ récitait souvent ce verset dans la courte prière qui précède celle de l'aube.\n\nLe mot « asbât » désigne les tribus issues des douze fils de Ya'qûb (Jacob), selon Abû al-'Âliya et Qatâda.\n\nLa question de savoir si ces fils étaient prophètes est expliquée à la sourate 12 (12:8).",
+     "texte": "Ibn 'Abbas raconte que le Prophète ﷺ récitait ce verset dans la courte prière faite avant celle de l'aube.\n\nLe mot « asbât » est traduit par « fils d'Israël ». Abû al-'Âliya et Qatâda disent que ce sont les douze fils de Ya'qûb (Jacob), dont chacun eut une grande descendance. Pour Al-Bukhari, ce sont les tribus nées d'eux. La question de savoir si ces fils étaient prophètes est expliquée à la sourate 12 (12:8).",
      "source": "Sahih Muslim (727), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (2:136) ; Coran (12:8)"
     }
    ],
@@ -2097,8 +2205,59 @@
      ],
      "fiabilite": "AUTH",
      "titre": "La couleur d'Allah",
-     "texte": "Le mot arabe « sibgha » veut dire mot à mot « teinture ». Ibn 'Abbas, Mujâhid et Qatâda expliquent qu'il s'agit ici de la religion d'Allah.\n\nL'image est simple : une teinture pénètre le tissu et se voit de l'extérieur. De la même façon, la foi entre dans le cœur et se voit dans les actes.",
-     "source": "Tafsir Ibn Kathir (2:138)"
+     "texte": "Le texte arabe dit « sibgha », qui veut dire « teinture ». Ibn 'Abbas, Mujâhid et Qatâda expliquent : c'est la religion d'Allah.\n\nAl-Baghawi éclaire l'image. Une teinture se voit sur le tissu et ne le quitte plus. De même, la foi se voit dans les actes et reste avec le croyant.",
+     "source": "Tafsir Ibn Kathir (2:138) ; Tafsir al-Baghawi (2:138)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une réponse au baptême ?",
+     "texte": "Il est rapporté, d'après Ibn 'Abbas, que des chrétiens plongeaient leurs enfants dans une eau colorée, sept jours après la naissance, pour les purifier. Le verset dirait alors : la vraie purification, c'est la religion d'Allah.\n\nLa note de la traduction suit cette explication. Al-Baghawi cite ce récit sans sa chaîne.",
+     "source": "Tafsir al-Baghawi (2:138) ; note de la traduction (2:138)"
+    }
+   ],
+   "noms": []
+  },
+  "139": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qu'est-ce que la sincérité ?",
+     "texte": "Sa'îd ibn Jubayr répond : n'adorer qu'Allah, et ne pas agir pour être vu des gens.\n\nAl-Fudayl ibn 'Iyâd ajoute un point étonnant : arrêter une bonne action à cause du regard des gens n'est pas bon non plus. Dans les deux cas, on pense aux gens plutôt qu'à Allah. On continue donc, et on corrige son intention.",
+     "source": "Tafsir al-Baghawi (2:139)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "140": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ibrâhîm était-il juif ou chrétien ?",
+     "texte": "Ni l'un ni l'autre : le Coran le dit à la sourate 3 (3:67). La Torah et l'Évangile sont venus après lui (3:65).\n\nAl-Hasan al-Basrî explique la « vérité » cachée : certains lisaient dans leur Livre que ces prophètes étaient soumis à Allah seul, et ils ne le disaient pas. Le reproche vise donc ceux qui savaient et se taisaient.",
+     "source": "Tafsir Ibn Kathir (2:140) ; Tafsir al-Baghawi (2:140) ; Coran (3:65 ; 3:67)"
+    }
+   ],
+   "noms": []
+  },
+  "141": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La même phrase, une seconde fois",
+     "texte": "Ce verset répète le verset 134. Al-Baghawi y voit une façon d'insister.\n\nIbn Kathir explique : être fier d'un prophète ne suffit pas, il faut faire comme lui.",
+     "source": "Tafsir al-Baghawi (2:141) ; Tafsir Ibn Kathir (2:141) ; Coran (2:134)"
     }
    ],
    "noms": []
@@ -4198,12 +4357,6 @@
    ]
   },
   "131": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "139": {
    "interet": [],
    "noms": [
     "ar-rabb"
