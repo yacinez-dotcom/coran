@@ -63,6 +63,7 @@ Site.module('sira', {
             <summary class="tete">${tete}<span class="resume">${e(f.resume)}</span></summary>
             <div class="corps">
               ${f.lieu ? `<p class="lieu"><b>Lieu :</b> ${e(f.lieu)}</p>` : ''}
+              ${f.plan ? Site.rendre('plan', f.plan) : ''}
               ${f.recits.map(recit).join('')}
               ${f.contextes.map(contexte).join('')}
               ${f.coran.length ? `<h4>Dans le Coran</h4><ul class="liens-coran">${f.coran.map(l => lien(l, noms)).join('')}</ul>` : ''}

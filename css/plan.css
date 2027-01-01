@@ -1,0 +1,71 @@
+/* Plans animés des batailles (js/plan.js). */
+.plan { border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-2); padding: 14px; }
+.plan h4, .plan h5 { margin: 0; line-height: 1.25; }
+.plan h4 { font-size: 19px; }
+.plan h5 { font-size: 18px; margin-bottom: 8px; }
+.plan-intro { margin: 4px 0 12px; }
+.plan-masque { display: none; margin: 0; font-size: 15px; }
+.masquer-faibles .plan-contenu { display: none; }
+.masquer-faibles .plan-masque { display: block; }
+
+.plan-etapes { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.plan-etapes button, .plan-nav button {
+  width: 100%; min-height: 44px; cursor: pointer; border: 1px solid var(--line); border-radius: 8px; background: var(--bg);
+}
+.plan-etapes button { height: 100%; padding: 6px 4px; font-size: 13px; line-height: 1.25; }
+.plan-etapes b { display: block; font-size: 15px; }
+.plan-etapes button:hover, .plan-nav button:hover:enabled { border-color: var(--ink-2); }
+.plan-etapes [aria-current] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+.plan-corps { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 10fr); gap: 16px; align-items: start; }
+.plan-carte svg { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: color-mix(in srgb, var(--MEC) 11%, var(--bg)); }
+.plan-carte text { font: 600 12.5px var(--f-latin); fill: var(--ink); paint-order: stroke; stroke: color-mix(in srgb, var(--MEC) 11%, var(--bg)); stroke-width: 3px; stroke-linejoin: round; }
+.plan-carte .mont { fill: color-mix(in srgb, var(--CROY) 38%, var(--bg)); stroke: var(--CROY); stroke-width: 1.5; }
+.plan-carte .mont ~ .lieu-nom:not(.doux, .passage-nom) { stroke: none; }
+.plan-carte .crete { fill: none; stroke: color-mix(in srgb, var(--CROY) 55%, var(--bg)); stroke-width: 1.5; stroke-linejoin: round; }
+.plan-carte .colline { fill: color-mix(in srgb, var(--CROY) 38%, var(--bg)); stroke: var(--CROY); stroke-width: 1.5; }
+.plan-carte .oued { fill: none; stroke: color-mix(in srgb, var(--GHAYB) 32%, var(--bg)); stroke-width: 9; stroke-linecap: round; }
+.plan-carte .doux { font-weight: 400; fill: var(--ink-2); }
+.plan-carte .nord path { fill: var(--ink-2); }
+.plan-carte .passage { fill: none; stroke: var(--ink-2); stroke-width: 4; stroke-dasharray: 3 6; stroke-linecap: round; transition: stroke .4s; }
+.plan-carte [data-passage=garde] .passage { stroke: var(--SIRA); stroke-width: 6; stroke-dasharray: none; }
+.plan-carte [data-passage=ouvert] .passage, .plan-carte [data-passage=force] .passage { stroke: var(--OPP); }
+.plan-carte [data-passage=garde] .passage-nom { fill: var(--SIRA); }
+.plan-carte [data-passage=ouvert] .passage-nom, .plan-carte [data-passage=force] .passage-nom { fill: var(--OPP); }
+
+.plan-carte .unite { fill: var(--c); stroke: var(--bg); stroke-width: 1; transition: opacity .4s; }
+.plan-carte .fleche path { fill: none; stroke: var(--c); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 7 6; animation: plan-avance 1s linear infinite; }
+.plan-carte .fleche .croix { stroke-dasharray: none; stroke-width: 4; animation: none; }
+.plan-carte marker path { fill: var(--c); }
+@keyframes plan-avance { to { stroke-dashoffset: -13; } }
+.plan-carte .repere { font-style: italic; }
+
+.plan-legende { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }
+.plan-legende li { display: inline-flex; align-items: center; gap: 6px; }
+.plan-legende i { width: 11px; height: 11px; background: var(--c); border-radius: 2px; flex: none; }
+.plan-legende .rond { width: 7px; height: 7px; border-radius: 50%; }
+.plan-legende .triangle { border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+
+.plan-num { margin: 0; font-size: 13px; color: var(--ink-2); }
+.plan-recit { display: grid; gap: 10px; }
+.plan-recit h5 { margin: -8px 0 0; }
+.plan-texte p { margin: 4px 0 0; font-size: 16px; line-height: 1.5; }
+.plan-texte .src { font-size: 13px; color: var(--ink-2); }
+.plan-question, .plan-idee { margin: 0; padding: 10px 12px; border-radius: 8px; font-size: 16px; line-height: 1.5; }
+.plan-question { background: color-mix(in srgb, var(--AKHIRA) 16%, var(--bg)); }
+.plan-idee { background: color-mix(in srgb, var(--p) 16%, var(--bg)); }
+.plan-idee b { display: block; }
+.plan-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; order: -1; }
+.plan-cote { display: flex; flex-direction: column; gap: 12px; }
+.plan .vers-coran { display: block; font-size: 16px; }
+.plan-nav button { font-weight: 600; font-size: 15px; }
+.plan-nav button:disabled { opacity: .4; cursor: default; }
+.plan-note { margin: 12px 0 0; font-size: 13px; color: var(--ink-2); }
+
+@media (max-width: 700px) {
+  .plan { padding: 12px 10px; }
+  .plan-etapes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .plan-corps { grid-template-columns: minmax(0, 1fr); }
+  .plan-carte svg { max-width: 460px; margin: 0 auto; }
+  .plan-carte text { font-size: 14.5px; }
+}
