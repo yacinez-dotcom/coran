@@ -4552,7 +4552,15 @@
      "badges": [],
      "fiabilite": "ISRA",
      "titre": "Qui était ce prophète ?",
-     "texte": "Il est rapporté que ce prophète s'appelait Shamwîl (Samuel), selon Mujâhid et Wahb ibn Munabbih.\n\nQatâda cite un autre nom : Yûsha' ibn Nûn (Josué). Ibn Kathir trouve cet avis peu probable, car Yûsha' a vécu juste après Mûsâ (Moïse), alors que ce récit se passe bien plus tard, au temps de Dâwûd (David). Le Coran ne donne pas le nom de ce prophète.",
+     "texte": "Il est rapporté que ce prophète s'appelait Shamwîl (Samuel), selon Mujâhid et Wahb ibn Munabbih.\n\nQatâda cite un autre nom : Yûsha' ibn Nûn (Josué). Ibn Kathir trouve cet avis peu probable, car ce récit se passe bien après Mûsâ (Moïse), au temps de Dâwûd (David). Le Coran ne donne pas le nom de ce prophète.",
+     "source": "Tafsir Ibn Kathir (2:246)"
+    },
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Promettre est plus facile que faire",
+     "texte": "Ces chefs demandent eux-mêmes à combattre. On les a chassés de chez eux et séparés de leurs enfants. Leur prophète les prévient pourtant : tiendrez-vous votre promesse ?\n\nIbn Kathir explique la suite : quand l'ordre arriva, la plupart reculèrent. Le verset précise qu'un petit groupe resta fidèle. Le reproche ne vise donc pas tout un peuple, mais ceux qui n'ont pas tenu parole.",
      "source": "Tafsir Ibn Kathir (2:246)"
     }
    ],
@@ -4567,7 +4575,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Qu'est-ce qui fait un bon chef ?",
-     "texte": "Ibn Kathir explique que Tâlût (Saül) n'était pas d'une famille de rois. On lui reprochait aussi de ne pas être riche.\n\nLe prophète de ce peuple répond en citant d'autres qualités : le savoir et la force. Ibn Kathir en tire une leçon : celui qui dirige a besoin de savoir et de solidité. L'argent et la naissance ne suffisent donc pas.",
+     "texte": "Ibn Kathir explique que Tâlût (Saül) n'était pas d'une famille de rois. On lui reprochait aussi de ne pas être riche.\n\nLe prophète de ce peuple répond en citant d'autres qualités : le savoir et la force. Ibn Kathir en tire une leçon : un roi a besoin de savoir, et de solidité dans son corps et dans son caractère. L'argent et la naissance ne suffisent donc pas.",
      "source": "Tafsir Ibn Kathir (2:247)"
     }
    ],
@@ -4585,8 +4593,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "La « sakîna », un calme venu d'Allah",
-     "texte": "Le mot « tâbût » désigne ici un coffre. Le mot « sakîna » a plusieurs explications. 'Atâ' parle de signes d'Allah qui apaisent les cœurs. Pour Ar-Rabî' ibn Anas, c'est une miséricorde.\n\nIbn Kathir cite aussi des descriptions étonnantes, venues de récits anciens. Le Coran, lui, ne décrit pas la « sakîna ».",
-     "source": "Tafsir Ibn Kathir (2:248)"
+     "texte": "Le mot « tâbût » désigne ici un coffre. Il contenait une « sakîna ». Pour Qatâda, ce mot vient du calme : les cœurs s'apaisaient près du coffre. 'Atâ' parle de signes d'Allah qui rassurent. Pour Ar-Rabî' ibn Anas, c'est une miséricorde.\n\nIbn Kathir cite aussi des descriptions étonnantes, venues de récits anciens. Le Coran, lui, ne décrit pas la « sakîna ». Ce mot est aussi expliqué à la sourate 48 (48:4).",
+     "source": "Tafsir Ibn Kathir (2:248) ; Tafsir al-Baghawi (2:248) ; Coran (48:4)"
     },
     {
      "theme": "RECIT",
@@ -4604,16 +4612,41 @@
   "249": {
    "interet": [
     {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une gorgée, pas plus",
+     "texte": "L'armée a soif, et l'eau est là. Tâlût permet seulement ce que l'on prend dans le creux de la main. La plupart boivent sans se retenir.\n\nSelon Ibn 'Abbas, ceux qui prirent une seule gorgée n'eurent plus soif. Ceux qui burent beaucoup restèrent assoiffés. Il situe cette rivière entre la Jordanie et la Palestine. Cette épreuve montrait qui savait se maîtriser avant un moment difficile.",
+     "source": "Tafsir Ibn Kathir (2:249)"
+    },
+    {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le même nombre qu'à Badr",
-     "texte": "Al-Barâ' ibn 'Âzib raconte que les Compagnons faisaient un rapprochement. Les croyants qui traversèrent la rivière avec Tâlût étaient aussi nombreux que les musulmans présents à Badr : un peu plus de trois cent dix.\n\nLes deux groupes étaient petits face à leurs ennemis. L'épreuve de la rivière demandait de la maîtrise de soi : boire peu, alors que l'on a soif.",
+     "texte": "Al-Barâ' ibn 'Âzib raconte que les Compagnons faisaient un rapprochement. Les croyants qui traversèrent la rivière avec Tâlût étaient aussi nombreux que les musulmans présents à Badr : un peu plus de trois cent dix.\n\nIbn Kathir explique que les plus savants redonnèrent du courage aux autres : la victoire vient d'Allah, et non du nombre.",
      "source": "Sahih al-Bukhari (3958), d'après Al-Barâ' ibn 'Âzib ; Tafsir Ibn Kathir (2:249)"
     }
    ],
    "noms": [
     "al-maiyya"
+   ]
+  },
+  "250": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "D'abord la patience",
+     "texte": "Face à une grande armée, ce petit groupe fait une invocation. Il demande trois choses : la patience, des pas solides, puis la victoire.\n\nLe verbe « afrigh » veut dire « verse sur nous ». Al-Baghawi l'explique ainsi : fais descendre la patience sur nous. On peut reprendre ces mots dans une épreuve, comme une maladie ou un examen.",
+     "source": "Tafsir al-Baghawi (2:250) ; Tafsir Ibn Kathir (2:250)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
    ]
   },
   "251": {
@@ -4630,9 +4663,30 @@
      "theme": "PROPH",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "Un roi et un prophète",
-     "texte": "Ibn Kathir explique que la « sagesse » donnée à Dâwûd désigne ici la prophétie. Dâwûd reçut donc deux choses : le pouvoir de Tâlût et la mission de prophète, après Samuel.\n\nLe Coran ajoute qu'Allah lui enseigna ce qu'Il voulut. Dâwûd est aussi le père de Sulaymân (Salomon).",
-     "source": "Tafsir Ibn Kathir (2:251) ; Coran (38:30)"
+     "titre": "Un roi qui travaillait de ses mains",
+     "texte": "Ibn Kathir explique que la « sagesse » donnée à Dâwûd désigne ici la prophétie. Dâwûd reçut donc le pouvoir de Tâlût et la mission de prophète. Al-Baghawi remarque qu'avant lui, chez les Enfants d'Israël, le roi et le prophète étaient deux personnes différentes.\n\nCe roi ne vivait pas du travail des autres. Le Prophète ﷺ a dit que Dâwûd mangeait ce qu'il gagnait de ses propres mains.",
+     "source": "Tafsir Ibn Kathir (2:251) ; Tafsir al-Baghawi (2:251) ; Sahih al-Bukhari (2072), d'après Al-Miqdâm"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Arrêter celui qui détruit",
+     "texte": "Le verset donne une règle générale : Allah repousse des hommes par d'autres. Ibn Kathir explique que, sans Tâlût et Dâwûd, leur peuple aurait péri. Personne n'est donc assez fort pour tout écraser toujours.\n\nUn verset de la sourate 22 reprend cette idée. Il cite des lieux qui auraient été détruits : des monastères, des églises, des synagogues et des mosquées (22:40).",
+     "source": "Tafsir Ibn Kathir (2:251) ; Coran (22:40)"
+    }
+   ],
+   "noms": []
+  },
+  "252": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un récit vrai",
+     "texte": "Ce verset s'adresse au Prophète ﷺ. Ibn Kathir explique que ce récit dit ce qui s'est vraiment passé. Il s'accorde avec ce que les savants des Enfants d'Israël avaient gardé de vrai.\n\nLe verset se termine par une affirmation : tu es bien l'un des Messagers. Le récit sert donc aussi à confirmer sa mission.",
+     "source": "Tafsir Ibn Kathir (2:252)"
     }
    ],
    "noms": []
@@ -4644,15 +4698,15 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "À qui Allah a-t-Il parlé ?",
-     "texte": "Le verset dit qu'Allah a parlé à certains messagers. Ibn Kathir cite Mûsâ (Moïse) et le Prophète ﷺ. Il cite aussi Âdam (Adam), d'après un hadith. Les rangs élevés se voient aussi dans le récit du Voyage nocturne : le Prophète ﷺ y rencontra des prophètes dans différents cieux.\n\nL'Esprit saint, cité avec 'Îsâ (Jésus), est présenté au verset 87 (2:87).",
+     "texte": "Le verset dit qu'Allah a parlé à certains messagers. Ibn Kathir cite Mûsâ (Moïse), le Prophète ﷺ et Âdam (Adam).\n\nLes rangs élevés se voient aussi dans le récit du Voyage nocturne : le Prophète ﷺ y rencontra des prophètes dans différents cieux. L'Esprit saint, cité avec 'Îsâ (Jésus), est l'ange Jibrîl : il est présenté au verset 87 (2:87).",
      "source": "Tafsir Ibn Kathir (2:253) ; Coran (2:87)"
     },
     {
      "theme": "SIRA",
      "badges": [],
      "fiabilite": "AUTH",
-     "titre": "« Ne me placez pas au-dessus de Mûsâ »",
-     "texte": "Un musulman et un Juif de Médine se disputèrent pour savoir qui était le meilleur, le Prophète ﷺ ou Mûsâ (Moïse). Le musulman frappa l'homme, qui alla se plaindre au Prophète ﷺ.\n\nLe Prophète ﷺ demanda de ne pas le placer au-dessus de Mûsâ, et il rappela l'honneur de Mûsâ le Jour du Jugement. Le verset 253 dit pourtant que les messagers ont des rangs différents.\n\nIbn Kathir donne plusieurs explications : le Prophète ﷺ parlait par modestie, ou il interdisait ces comparaisons pendant une dispute. C'est Allah qui fixe ces rangs, et non les hommes.",
+     "titre": "Une gifle, et une plainte",
+     "texte": "Un musulman et un juif se disputèrent : qui était le meilleur, le Prophète ﷺ ou Mûsâ (Moïse) ? Le musulman gifla l'homme, qui alla se plaindre au Prophète ﷺ. Le Prophète ﷺ demanda de ne pas le placer au-dessus de Mûsâ, et il rappela l'honneur de Mûsâ le Jour de la résurrection.\n\nLe verset 253 dit pourtant que les messagers ont des rangs différents. Ibn Kathir donne plusieurs explications : le Prophète ﷺ parlait par modestie, ou il interdisait ces comparaisons pendant une dispute. C'est Allah qui fixe ces rangs, et non les hommes.",
      "source": "Sahih al-Bukhari (3408) et Sahih Muslim (2373), d'après Abû Hurayra ; Tafsir Ibn Kathir (2:253)"
     }
    ],
@@ -4668,7 +4722,17 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Donner tant qu'il est temps",
-     "texte": "Ibn Kathir explique que le bien donné aujourd'hui est gardé auprès d'Allah. Le Jour du Jugement, personne ne pourra se racheter, même avec de l'or plein la terre.\n\n'Atâ' ibn Dînâr remarquait l'ordre des mots à la fin du verset. Il remerciait Allah d'avoir dit que les mécréants sont injustes, et non que les injustes sont tous mécréants.",
+     "texte": "Ibn Kathir explique que le bien donné aujourd'hui est gardé auprès d'Allah. Le Jour de la résurrection, personne ne pourra se racheter, même avec assez d'or pour remplir la terre. As-Suddî pense que le verset parle de la zakât, l'aumône obligatoire. D'autres y mettent tous les dons.\n\nAl-Baghawi précise qu'il n'y aura pas d'intercession sans la permission d'Allah. Ce sujet est expliqué plus haut (2:48).",
+     "source": "Tafsir Ibn Kathir (2:254) ; Tafsir al-Baghawi (2:254) ; Coran (2:48)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'ordre des mots compte",
+     "texte": "Le verset finit par ces mots : les mécréants sont les injustes. 'Atâ' ibn Dînâr remerciait Allah de ne pas avoir dit l'inverse, « les injustes sont les mécréants ».\n\nLa différence est grande. Un croyant peut être injuste et faire du tort. Il doit réparer sa faute, mais il n'est pas sorti de l'islam pour cela.",
      "source": "Tafsir Ibn Kathir (2:254)"
     }
    ],
@@ -4681,7 +4745,7 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le plus grand verset du Coran",
-     "texte": "Le Prophète ﷺ demanda à Ubayy ibn Ka'b quel était le plus grand verset du Livre d'Allah. Ubayy répondit d'abord qu'Allah et Son Messager le savaient mieux.\n\nLe Prophète ﷺ reposa la question, et Ubayy cita ce verset. Le Prophète ﷺ le félicita pour son savoir. Ce verset s'appelle « le verset du Trône », ou « âyat al-Kursî ».",
+     "texte": "Le Prophète ﷺ demanda à Ubayy ibn Ka'b quel était le plus grand verset du Livre d'Allah. Ubayy répondit d'abord qu'Allah et Son Messager le savaient mieux. Le Prophète ﷺ reposa la question, et Ubayy cita ce verset. Le Prophète ﷺ le félicita pour son savoir.\n\nOn l'appelle « âyat al-Kursî », le verset du Kursî. En français, on dit souvent « le verset du Trône ».",
      "source": "Sahih Muslim (810), d'après Ubayy ibn Ka'b"
     },
     {
@@ -4699,7 +4763,15 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Le Vivant, Celui qui fait tout subsister",
-     "texte": "Ibn Kathir explique les deux noms du début. « Al-Hayy » est le Vivant, qui ne meurt jamais. « Al-Qayyûm » n'a besoin de personne, et tout a besoin de Lui.\n\nLe mot « sina » désigne la somnolence, qui vient avant le sommeil. Allah n'est jamais distrait : Il veille sur Sa création à chaque instant.",
+     "texte": "Ibn Kathir explique les deux noms du début. « Al-Hayy » est le Vivant, qui ne meurt jamais. « Al-Qayyûm » n'a besoin de personne, et tout a besoin de Lui.\n\nLe mot « sina » désigne la somnolence, qui vient avant le sommeil. Le Prophète ﷺ a dit qu'Allah ne dort pas, et qu'il ne Lui convient pas de dormir. Rien ne Lui échappe, à aucun moment.",
+     "source": "Tafsir Ibn Kathir (2:255) ; Sahih Muslim (179), d'après Abû Mûsâ al-Ash'arî"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Qui peut parler pour un autre ?",
+     "texte": "Intercéder, c'est demander le pardon ou un bien pour quelqu'un. Le verset dit que personne ne le fait auprès d'Allah sans Sa permission.\n\nIbn Kathir cite l'exemple du Prophète ﷺ. Le Jour de la résurrection, il se prosternera d'abord. Puis on lui dira : relève la tête, demande, et l'on t'écoutera. Même lui attendra donc cette permission.",
      "source": "Tafsir Ibn Kathir (2:255)"
     },
     {
@@ -4709,7 +4781,7 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Qu'est-ce que le « Kursî » ?",
-     "texte": "Ibn 'Abbas a dit que le « Kursî » est l'endroit des deux pieds, et que personne ne peut mesurer la grandeur du Trône, « al-'Arsh ».\n\nIbn Kathir précise que le Kursî et le Trône sont deux choses différentes, et que le Trône est plus grand. Il rappelle la voie des premiers musulmans : croire à ces textes comme ils sont venus, sans demander comment et sans comparer Allah à Ses créatures.",
+     "texte": "Ibn 'Abbas a dit que le « Kursî » est l'endroit des deux pieds, et que personne ne peut mesurer la grandeur du Trône, « al-'Arsh ». On rapporte aussi de lui un autre sens : le savoir d'Allah. Pour Al-Hasan al-Basrî, c'est le Trône lui-même.\n\nIbn Kathir conclut que le Kursî n'est pas le Trône, et que le Trône est plus grand. Il rappelle la voie des premiers musulmans : accepter ces textes comme ils sont venus, sans demander comment et sans comparer Allah à Ses créatures.",
      "source": "Tafsir Ibn Kathir (2:255)"
     }
    ],
@@ -4729,8 +4801,24 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Pas de contrainte, même pour ses enfants",
-     "texte": "Ibn 'Abbas raconte qu'avant l'islam, à Médine, une femme dont les enfants mouraient jeunes faisait parfois une promesse : si l'un d'eux vivait, elle l'élèverait dans la religion juive.\n\nPlus tard, la tribu juive des Banû an-Nadîr quitta Médine. Des enfants des Ansâr, les musulmans de Médine, vivaient avec cette tribu. Leurs familles voulurent les retenir, et ce verset fut révélé. Ibn Kathir en explique le sens : ne forcez personne à entrer dans l'islam.\n\nCette idée est aussi présentée à la sourate 10 (10:99).",
-     "source": "Sunan Abû Dâwûd (2682), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (2:256) ; Coran (10:99)"
+     "texte": "Ibn 'Abbas raconte qu'avant l'islam, une femme dont les enfants mouraient jeunes faisait parfois une promesse : si l'un d'eux vivait, elle l'élèverait dans la religion juive.\n\nPlus tard, la tribu juive des Banû an-Nadîr dut quitter Médine. Des enfants des Ansâr, les musulmans de Médine, vivaient avec cette tribu. Leurs familles voulurent les retenir, et ce verset fut révélé. Ibn Kathir en explique le sens : ne forcez personne à entrer dans l'islam.\n\nCette idée est aussi présentée à la sourate 10 (10:99).",
+     "source": "Sunan Abî Dâwûd (2682), d'après Ibn 'Abbas (jugé authentique par Al-Albani) ; Tafsir Ibn Kathir (2:256) ; Coran (10:99)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui s'applique cette règle ?",
+     "texte": "Ibn Kathir dit que la règle est générale, même si le verset fut révélé pour quelques familles. La foi est claire, et une foi imposée ne sert à rien à celui qui la subit.\n\nIl rapporte aussi d'autres avis. Pour beaucoup de savants, la règle concerne les juifs, les chrétiens et ceux qui avaient rejoint leur religion. Pour d'autres, les versets sur le combat l'ont remplacée. Ces avis parlent des guerres conduites par un chef d'État. Ils ne permettent à personne de forcer un voisin, un conjoint ou un collègue à croire. Le verset 9:5 est expliqué à la sourate 9 (9:5).",
+     "source": "Tafsir Ibn Kathir (2:256) ; Coran (9:5)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "'Umar et le chrétien qui disait non",
+     "texte": "Il est rapporté que le calife 'Umar avait à son service un esclave chrétien. Cet homme raconte que 'Umar lui proposait l'islam, et qu'il refusait.\n\n'Umar récitait alors ce verset : pas de contrainte en religion. Il ajoutait que, s'il devenait musulman, il lui confierait des affaires des musulmans. 'Umar l'invitait donc, mais il acceptait son refus.",
+     "source": "Tafsir Ibn Kathir (2:256)"
     },
     {
      "theme": "SIRA",
@@ -4739,8 +4827,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Le rêve de l'anse solide",
-     "texte": "L'expression « al-'urwa al-wuthqâ » veut dire « l'anse la plus solide », celle à laquelle on s'accroche.\n\n'Abd Allâh ibn Salâm, un savant juif de Médine devenu musulman, rêva d'une colonne avec une anse au sommet. Il monta et saisit l'anse. Le Prophète ﷺ lui expliqua ce rêve : la colonne est l'islam, et 'Abd Allâh resterait musulman jusqu'à sa mort.",
-     "source": "Sahih al-Bukhari (3813) et Sahih Muslim (2484), d'après 'Abd Allâh ibn Salâm"
+     "texte": "L'expression « al-'urwa al-wuthqâ » veut dire « l'anse la plus solide », celle à laquelle on s'accroche. On l'explique par la foi, l'islam ou le Coran. Ibn Kathir dit que tous ces sens sont justes.\n\n'Abd Allâh ibn Salâm, un savant juif de Médine devenu musulman, rêva d'une colonne avec une anse au sommet. Il monta et saisit l'anse. Le Prophète ﷺ lui expliqua ce rêve : la colonne est celle de l'islam, et il resterait musulman jusqu'à sa mort.",
+     "source": "Sahih al-Bukhari (3813) et Sahih Muslim (2484), d'après 'Abd Allâh ibn Salâm ; Tafsir Ibn Kathir (2:256)"
     }
    ],
    "noms": [
@@ -4757,8 +4845,18 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Une lumière, plusieurs ténèbres",
-     "texte": "En arabe, le mot « lumière » est ici au singulier, et le mot « ténèbres » est au pluriel. Ibn Kathir l'explique : la vérité est une, alors que les façons de se perdre sont nombreuses.\n\nLe verset dit qu'Allah Lui-même guide les croyants vers cette lumière.",
-     "source": "Tafsir Ibn Kathir (2:257)"
+     "texte": "En arabe, le mot « lumière » est ici au singulier, et le mot « ténèbres » est au pluriel. Ibn Kathir l'explique : la vérité est une, alors que les façons de se perdre sont nombreuses.\n\nLe mot « walî » désigne celui qui aide et protège. Al-Baghawi cite aussi ce sens : Allah prend en charge les croyants et ne les confie à personne d'autre.",
+     "source": "Tafsir Ibn Kathir (2:257) ; Tafsir al-Baghawi (2:257)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Sortir d'une lumière où l'on n'est pas entré",
+     "texte": "Le verset parle de gens que l'on fait sortir de la lumière. Mais certains n'y sont jamais entrés. Al-Baghawi répond que les empêcher d'entrer, c'est déjà les en faire sortir.\n\nIl compare avec une phrase courante en arabe. Un fils dit à son père : « Tu m'as sorti de tes biens », alors qu'il n'en avait encore rien reçu.",
+     "source": "Tafsir al-Baghawi (2:257)"
     }
    ],
    "noms": [
@@ -5225,12 +5323,6 @@
    ]
   },
   "149": {
-   "interet": [],
-   "noms": [
-    "ar-rabb"
-   ]
-  },
-  "250": {
    "interet": [],
    "noms": [
     "ar-rabb"
