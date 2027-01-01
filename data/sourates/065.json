@@ -1,0 +1,350 @@
+{
+ "numero": 65,
+ "nom": "At-Talâq",
+ "sens": "Le Divorce",
+ "ordre": 99,
+ "type": "MED",
+ "intro": {
+  "texte": "At-Talâq est la quatre-vingt-dix-neuvième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Insân. Elle compte 12 versets. Al-Qurtubi rapporte que tous les savants la disent médinoise.\n\nSon nom vient de son sujet principal : le divorce. Ibn Mas'ûd l'appelait aussi « la petite sourate des femmes ». Il disait qu'elle fut révélée après la longue, c'est-à-dire la sourate 2, selon l'explication d'Ibn Kathir.\n\nLa sourate 2 avait déjà donné des règles sur le divorce (2:228 à 2:232). Celle-ci ajoute des précisions : le bon moment, le délai, le logement et l'argent.\n\nElle encadre d'abord la séparation (1 à 3), puis donne la durée du délai (4 et 5). Elle parle ensuite du logement, de la pension et de l'enfant (6 et 7). La fin rappelle le sort de peuples qui ont désobéi, la lumière de la révélation et la puissance d'Allah (8 à 12).",
+  "sources": "Sahih al-Bukhari (4532 ; 4910), paroles d'Ibn Mas'ûd ; Tafsir al-Qurtubi (65:1) ; Tafsir al-Âlûsî (introduction de la sourate 65) ; Tafsir Ibn Kathir (65:1-12) ; Coran (2:228-232 ; 65:1-12)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 3,
+   "titre": "Se séparer sans se faire de mal"
+  },
+  {
+   "debut": 4,
+   "fin": 5,
+   "titre": "Combien de temps attendre ?"
+  },
+  {
+   "debut": 6,
+   "fin": 7,
+   "titre": "Le logement, l'argent et l'enfant"
+  },
+  {
+   "debut": 8,
+   "fin": 11,
+   "titre": "Des ténèbres vers la lumière"
+  },
+  {
+   "debut": 12,
+   "fin": 12,
+   "titre": "Sept cieux et autant de terres"
+  }
+ ],
+ "decales": [],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Pas à n'importe quel moment",
+     "texte": "Ibn 'Umar avait divorcé alors que sa femme avait ses règles. Le Prophète ﷺ se mit en colère. Il lui fit dire de la reprendre et d'attendre le cycle suivant. S'il voulait encore divorcer, il devait le faire après les règles, et avant tout rapport avec elle.\n\nLa « 'idda » est le délai qui suit le divorce. Ibn Kathir explique pourquoi il faut en connaître le début et la fin : il ne doit pas durer trop longtemps pour la femme, car elle ne peut pas se remarier avant.",
+     "source": "Sahih al-Bukhari (4908), d'après Ibn 'Umar ; Tafsir Ibn Kathir (65:1)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi rester dans la même maison ?",
+     "texte": "Pendant ce délai, le mari n'a pas le droit de mettre sa femme dehors. Ibn Kathir explique la sagesse de cette règle : le mari peut regretter sa décision, et les deux époux se retrouvent alors plus facilement. C'est le sens de la fin du verset, pour Ash-Sha'bî, 'Atâ' et Qatâda.\n\nCette règle protège aussi la femme : elle garde un toit.",
+     "source": "Tafsir Ibn Kathir (65:1)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si la femme est en danger ?",
+     "texte": "Rester à la maison n'est pas une prison. Al-Baghawi explique que la femme peut aller vivre ailleurs en cas de nécessité, par exemple si la maison menace de tomber. Elle peut aussi sortir le jour pour ses besoins.\n\nLa tante de Jâbir, divorcée, voulait cueillir ses dattes. Un homme le lui reprocha. Le Prophète ﷺ lui donna raison : elle pouvait y aller.\n\n'Aïcha raconte aussi que Fâtima bint Qays vivait dans un lieu isolé, et que l'on craignait pour elle. Le Prophète ﷺ lui permit donc de partir. Une femme menacée ou frappée peut se mettre à l'abri et demander de l'aide.",
+     "source": "Tafsir al-Baghawi (65:1) ; Sahih Muslim (1483), d'après Jâbir ; Sahih al-Bukhari (5325), d'après 'Aïcha"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quel est ce péché évident ?",
+     "texte": "Le verset donne une exception : une « fâhisha » évidente, un acte grave. Pour Ibn Mas'ûd et beaucoup d'autres, il s'agit de l'adultère. Une autre explication parle d'une femme qui insulte la famille de son mari et lui fait du mal.\n\nLe mot « évidente » compte. Un simple soupçon ne suffit donc pas.",
+     "source": "Tafsir Ibn Kathir (65:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Hafsa est reprise",
+     "texte": "Il est rapporté que le Prophète ﷺ avait divorcé de Hafsa, et qu'elle était rentrée dans sa famille. Ce verset fut alors révélé. On lui dit de la reprendre, car elle jeûnait et priait beaucoup.\n\nAl-Qurtubi cite Ibn al-'Arabî, pour qui les récits sur l'origine de ce verset ne sont pas authentiques. Un fait est mieux établi : 'Umar, le père de Hafsa, raconte que le Prophète ﷺ avait divorcé d'elle, puis l'avait reprise.",
+     "source": "Tafsir Ibn Kathir (65:1), d'après Anas ; Tafsir al-Qurtubi (65:1) ; Sunan Abû Dâwûd (2283), d'après 'Umar, jugé authentique par Al-Albani"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Rester bien, ou partir bien",
+     "texte": "Quand le délai se termine, le mari doit choisir. S'il reprend la vie commune, il traite bien sa femme. S'il la quitte, Ibn Kathir précise comment : sans grossièreté, sans insulte et sans reproches durs.\n\nReprendre une femme pour lui nuire est interdit, comme l'explique la sourate 2 (2:231).",
+     "source": "Tafsir Ibn Kathir (65:2) ; Coran (2:231)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi deux témoins ?",
+     "texte": "Le Compagnon 'Imrân ibn Husayn fut interrogé sur un homme qui avait divorcé, puis repris sa femme, sans aucun témoin. Il répondit que ce n'était pas la bonne façon de faire, et qu'il fallait des témoins dans les deux cas.\n\nLe Résumé de l'Exégèse en donne la raison : éviter les disputes. Chacun sait ainsi si le couple est encore marié.",
+     "source": "Sunan Abû Dâwûd (2186), jugé authentique par Al-Albani ; Tafsir Ibn Kathir (65:2) ; Résumé de l'Exégèse (65:2)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une issue",
+     "texte": "Ibn Mas'ûd disait que ce verset est celui qui annonce le plus de soulagement dans le Coran. Ar-Rabî' ibn Khuthaym l'explique ainsi : une issue face à tout ce qui pèse sur les gens.\n\nPour 'Ikrima, le sens est lié au divorce : celui qui divorce comme Allah l'a demandé aura une issue. Al-Baghawi précise que c'est le retour possible vers sa femme.",
+     "source": "Tafsir Ibn Kathir (65:2) ; Tafsir al-Baghawi (65:2)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Le fils prisonnier",
+     "texte": "Il est rapporté que le fils de 'Awf ibn Mâlik al-Ashja'î fut capturé par des ennemis. Son père était pauvre et inquiet. Le Prophète ﷺ lui conseilla la patience, et de répéter : « Il n'y a de force et de puissance que par Allah. »\n\nLe fils profita d'un moment où ses gardiens ne faisaient pas attention. Il s'échappa et revint chez son père avec des bêtes prises à l'ennemi. Ce verset fut alors révélé.",
+     "source": "Tafsir al-Baghawi (65:2) ; Tafsir Ibn Kathir (65:2)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Compter sur Allah, comme les oiseaux",
+     "texte": "S'en remettre à Allah se dit « tawakkul ». Le Prophète ﷺ en a donné une image. Si les gens comptaient vraiment sur Allah, Il les nourrirait comme les oiseaux : ils partent le matin le ventre vide, et reviennent le soir le ventre plein.\n\nL'oiseau quitte pourtant son nid. Travailler et compter sur Allah vont donc ensemble, comme l'explique la sourate 67 (67:15).",
+     "source": "Sunan At-Tirmidhi (2344), d'après 'Umar, jugé authentique par Al-Albani ; Tafsir al-Baghawi (65:3) ; Coran (67:15)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Chaque chose a une fin",
+     "texte": "Le mot « qadr » désigne ici une mesure. Al-Baghawi l'explique ainsi : Allah a donné à la difficulté, comme à l'aisance, un terme où elle s'arrête.\n\nCe rappel s'adresse à des gens qui vivent une séparation : leur peine ne durera pas toujours.",
+     "source": "Tafsir al-Baghawi (65:3)"
+    }
+   ],
+   "noms": [
+    "al-hasib",
+    "al-wakil",
+    "ar-razzaq"
+   ]
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Des femmes oubliées ?",
+     "texte": "Il est rapporté qu'après la révélation du délai de la sourate 2, Ubayy ibn Ka'b parla au Prophète ﷺ. Des gens de Médine disaient que certaines femmes n'étaient pas citées : les plus jeunes, les plus âgées et les femmes enceintes. Ce verset fut alors révélé.",
+     "source": "Tafsir Ibn Kathir (65:4) ; Coran (2:228)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois mois au lieu de trois cycles",
+     "texte": "À la sourate 2, le délai se compte avec les règles de la femme (2:228). Certaines femmes n'en ont pas. Le verset compte donc en mois : trois mois pour la femme âgée qui n'a plus ses règles, et trois mois pour celle qui ne les a pas eues.\n\nAt-Tabari, Al-Baghawi et Ibn Kathir expliquent que ce second groupe désigne des filles mariées jeunes, des mariages admis à leur époque. Le verset fixe une attente après un divorce. Il ne demande à personne de marier une enfant.\n\nLe Prophète ﷺ a dit : « Pas de tort, ni de tort en retour. » On connaît aujourd'hui le mal qu'un tel mariage fait à une enfant, et de nombreux pays l'interdisent. Une enfant doit être protégée.",
+     "source": "Tafsir at-Tabari (65:4) ; Tafsir al-Baghawi (65:4) ; Tafsir Ibn Kathir (65:4) ; Sunan Ibn Mâjah (2340), d'après 'Ubâda ibn as-Sâmit, jugé authentique par Al-Albani ; Coran (2:228)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Subay'a pose la question elle-même",
+     "texte": "Subay'a était enceinte quand son mari mourut. Elle accoucha peu de temps après. Un homme, Abû as-Sanâbil, lui dit qu'elle devait encore attendre quatre mois et dix jours avant de se remarier.\n\nElle alla voir le Prophète ﷺ. Il lui répondit que son délai était fini depuis l'accouchement, et qu'elle pouvait se remarier si elle le voulait. Ibn Kathir dit que la plupart des savants suivent cette règle, après un divorce comme après un décès.",
+     "source": "Sahih al-Bukhari (5319 ; 5320) ; Tafsir Ibn Kathir (65:4) ; Tafsir al-Baghawi (65:4)"
+    }
+   ],
+   "noms": []
+  },
+  "5": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une promesse après chaque règle",
+     "texte": "Au milieu de règles précises, la sourate répète plusieurs fois les mots « celui qui craint Allah ». À chaque fois, une promesse suit : une issue (65:2), une facilité (65:4), puis ici le pardon et une grande récompense.\n\nIbn Kathir ajoute qu'Allah donne beaucoup, même pour une action facile. Se conduire correctement pendant un divorce est donc aussi une façon d'obéir à Allah.",
+     "source": "Tafsir Ibn Kathir (65:5) ; Coran (65:2 ; 65:4)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ne pas lui rendre la vie impossible",
+     "texte": "Le mari doit loger sa femme pendant le délai, selon ses moyens. Qatâda donne un exemple : s'il n'a qu'un coin de sa maison, il l'y loge.\n\nLe verset interdit ensuite de lui nuire. Muqâtil ibn Hayyân décrit cette injustice : le mari la harcèle pour qu'elle lui donne de l'argent contre sa liberté, ou pour qu'elle parte.",
+     "source": "Tafsir Ibn Kathir (65:6)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand le divorce est définitif",
+     "texte": "Si le mari peut encore reprendre sa femme, il doit la loger et la nourrir pendant tout le délai.\n\nSi le divorce est définitif, les savants ont plusieurs avis. Al-Baghawi rapporte que la plupart lui donnent droit au logement. D'autres, comme Ahmad, ne le lui donnent pas. Ils s'appuient sur l'histoire de Fâtima bint Qays : le Prophète ﷺ lui dit que son ancien mari ne lui devait ni argent ni logement.\n\nSi elle est enceinte, il doit payer jusqu'à l'accouchement, comme le dit ce verset.",
+     "source": "Tafsir al-Baghawi (65:6) ; Tafsir Ibn Kathir (65:1 ; 65:6) ; Sahih Muslim (1480), d'après Fâtima bint Qays"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allaiter mérite un salaire",
+     "texte": "Après un divorce, la mère qui allaite son bébé a droit à un paiement du père. Ibn Kathir explique qu'ils se mettent d'accord sur la somme. Al-Baghawi ajoute que le père ne peut pas l'obliger à allaiter.\n\nS'ils ne trouvent pas d'accord, une autre femme peut allaiter l'enfant. Mais si la mère accepte la même somme que cette femme, elle est prioritaire.\n\nL'enfant ne doit pas servir d'arme entre ses parents, comme l'explique la sourate 2 (2:233).",
+     "source": "Tafsir Ibn Kathir (65:6) ; Tafsir al-Baghawi (65:6) ; Coran (2:233)"
+    }
+   ],
+   "noms": []
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Chacun selon ses moyens",
+     "texte": "Ibn Kathir explique que le père paie pour son enfant selon ce qu'il peut. Celui qui a beaucoup donne plus. Celui qui a peu donne moins, mais il donne.\n\nLe verset protège donc les deux côtés. L'enfant reçoit ce dont il a besoin, et on ne demande pas au père ce qu'il n'a pas.",
+     "source": "Tafsir Ibn Kathir (65:7)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Après la gêne, l'aisance",
+     "texte": "La fin du verset est une promesse, et Ibn Kathir rappelle qu'Allah tient toujours les Siennes. Al-Baghawi l'explique par l'argent : après le manque vient l'aisance.\n\nUne promesse semblable est expliquée à la sourate 94 (94:5).",
+     "source": "Tafsir Ibn Kathir (65:7) ; Tafsir al-Baghawi (65:7) ; Coran (94:5)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi parler de cités détruites ici ?",
+     "texte": "Le sujet semble changer d'un coup. Ibn Kathir fait le lien : après les règles, Allah avertit ceux qui les refusent, en rappelant ce qui est arrivé à d'anciens peuples. Ils s'étaient révoltés par orgueil contre Allah et Ses messagers.\n\nLes règles sur le divorce ne sont donc pas de simples conseils. Être injuste dans sa propre maison est une chose grave.",
+     "source": "Tafsir Ibn Kathir (65:8)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Goûter le résultat de ses actes",
+     "texte": "Mot à mot, ces cités ont « goûté » le résultat de leur conduite. Ibn Kathir explique qu'elles ont regretté, mais à un moment où le regret ne servait plus.\n\nLe verset suivant parle d'un autre châtiment, dans l'au-delà.",
+     "source": "Tafsir Ibn Kathir (65:9) ; Coran (65:10)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Utiliser sa raison",
+     "texte": "Le verset s'adresse aux « ulû al-albâb », ceux qui ont une raison saine. Ibn Kathir explique l'appel : ne faites pas comme ces peuples, pour ne pas finir comme eux.\n\nLe « dhikr », le rappel, désigne ici le Coran. Ce mot est expliqué à la sourate 15 (15:9).",
+     "source": "Tafsir Ibn Kathir (65:10) ; Coran (15:9)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un rappel, un Messager",
+     "texte": "Le verset 10 parle d'un rappel, et celui-ci d'un Messager. Comment les relier ? Pour At-Tabari, le Messager explique le rappel. Al-Baghawi rapporte un autre sens : Allah a fait descendre le Coran, et Il a envoyé un Messager.\n\nIbn Kathir explique les ténèbres par le refus de croire et l'ignorance, et la lumière par la foi et le savoir. Cette image est aussi expliquée à la sourate 2 (2:257).",
+     "source": "Tafsir Ibn Kathir (65:11) ; Tafsir al-Baghawi (65:11) ; Coran (2:257 ; 65:10)"
+    }
+   ],
+   "noms": [
+    "al-hidayah",
+    "ar-razzaq"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Sept terres ?",
+     "texte": "Ibn Kathir comprend : sept terres, comme il y a sept cieux. Il cite une parole du Prophète ﷺ : celui qui prend injustement un morceau de terrain, même petit, le portera autour du cou, jusqu'à sept terres.\n\nAl-Qurtubi rapporte que, pour la plupart des savants, ces terres sont les unes au-dessus des autres. D'autres ont pensé à sept régions du monde, mais Ibn Kathir refuse cette explication.\n\nLe Coran ne donne pas plus de détails. On croit à ce qu'il dit, sans inventer le reste.",
+     "source": "Tafsir Ibn Kathir (65:12) ; Sahih al-Bukhari (2453) et Sahih Muslim (1612), d'après 'Aïcha ; Tafsir al-Qurtubi (65:12)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'ordre qui descend",
+     "texte": "Al-Baghawi rapporte deux explications. Cet ordre est la révélation, qui descend du ciel vers la terre. Ou bien c'est la façon dont Allah dirige tout : la pluie, les plantes, la nuit et le jour, l'été et l'hiver.\n\nLa sourate finit donc loin du sujet du début. Ibn Kathir fait le lien : connaître la puissance d'Allah aide à respecter les règles qu'Il a données.",
+     "source": "Tafsir al-Baghawi (65:12) ; Tafsir Ibn Kathir (65:12)"
+    }
+   ],
+   "noms": [
+    "al-khaliq",
+    "at-tadbir",
+    "al-qadir",
+    "al-muhit",
+    "al-alim"
+   ]
+  }
+ }
+}
