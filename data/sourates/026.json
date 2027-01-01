@@ -5,7 +5,7 @@
  "ordre": 47,
  "type": "MEC",
  "intro": {
-  "texte": "La sourate Ash-Shu'arâ' occupe la quarante-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Wâqi'a. Al-Qurtubi dit que la majorité des savants la classent comme mecquoise. Certains exceptent quelques versets.\n\nSon nom veut dire « Les Poètes ». Il vient du verset 224.\n\nDes Mecquois refusaient de croire, et le Prophète ﷺ en était attristé (26:3). La sourate raconte l'histoire de sept prophètes, dont les peuples ont souvent refusé le message.\n\nDeux versets reviennent huit fois, presque comme un refrain. Ils disent qu'il y a là un signe, et que le Seigneur est le Tout-Puissant, le Très Miséricordieux (la première fois : 26:8-9).\n\nQuand le verset 214 demanda au Prophète ﷺ d'avertir ses proches, il monta sur la colline d'As-Safâ, à La Mecque, et appela les clans de Quraysh.\n\nLa sourate s'ouvre sur le refus des Mecquois et le signe de la terre (1 à 9). Viennent ensuite les récits de Mûsâ, de Pharaon et de la mer (10 à 68), puis d'Ibrâhîm et de son peuple (69 à 104). Les récits de Nûh, Hûd, Sâlih, Lût et Shu'ayb suivent (105 à 191). La fin parle du Coran apporté par l'ange Jibrîl (192 à 212), de l'ordre d'avertir les proches (213 à 220), puis des démons et des poètes (221 à 227).",
+  "texte": "La sourate Ash-Shu'arâ' occupe la quarante-septième place dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Wâqi'a. Al-Qurtubi dit que la majorité des savants la classent comme mecquoise. Certains exceptent quelques versets.\n\nSon nom veut dire « Les Poètes ». Il vient du verset 224.\n\nDes Mecquois refusaient de croire, et le Prophète ﷺ en était attristé (26:3). La sourate raconte l'histoire de sept prophètes, dont les peuples ont souvent refusé le message.\n\nDeux versets reviennent huit fois, presque comme un refrain. Ils disent qu'il y a là un signe, et que le Seigneur est le Tout-Puissant, le Très Miséricordieux (la première fois : 26:8-9).\n\nQuand le verset 214 demanda au Prophète ﷺ d'avertir ses proches, il monta sur la colline d'As-Safâ, à La Mecque, et appela les clans de Quraysh.\n\nLa sourate commence par le refus des Mecquois et le signe de la terre (1 à 9). Viennent ensuite les récits de Mûsâ, de Pharaon et de la mer (10 à 68), puis d'Ibrâhîm et de son peuple (69 à 104). Les récits de Nûh, Hûd, Sâlih, Lût et Shu'ayb suivent (105 à 191). La fin parle du Coran apporté par l'ange Jibrîl (192 à 212), de l'ordre d'avertir les proches (213 à 220), puis des démons et des poètes (221 à 227).",
   "sources": "Tafsir al-Qurtubi (26:1) ; Sahih al-Bukhari (4770) et Sahih Muslim (208), d'après Ibn 'Abbas ; Coran (26:1-227)"
  },
  "passages": [
@@ -97,17 +97,46 @@
   }
  ],
  "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Trois lettres au début",
+     "texte": "Tâ, Sîn, Mîm : ce sont des lettres de l'alphabet arabe. On rapporte qu'Ibn 'Abbas disait que les savants n'ont pas pu expliquer celles-ci. Qatâda y voit un nom du Coran, et Mujâhid un nom de la sourate.\n\nLa sourate porte aussi un autre nom. Ibn Kathir indique qu'on l'appelle « Al-Jâmi'a », celle qui rassemble, dans un commentaire rapporté de l'imam Mâlik.",
+     "source": "Tafsir al-Baghawi (26:1) ; Tafsir Ibn Kathir (26:1)"
+    }
+   ],
+   "noms": []
+  },
   "3": {
    "interet": [
     {
      "theme": "SIRA",
      "badges": [
+      "SABAB",
       "LANGUE"
      ],
      "fiabilite": "AUTH",
      "titre": "Une tristesse que le Coran apaise",
-     "texte": "Le verset emploie le mot arabe « bâkhi' ». Mujâhid, Qatâda, Al-Hasan et d'autres savants expliquent cette expression par le fait de se tuer de chagrin.\n\nIbn Kathir dit qu'Allah console ici le Prophète ﷺ, attristé de voir des gens refuser la foi. Il rapproche ce passage de deux autres versets qui le consolent de la même façon (35:8 ; 18:6).\n\nSon rôle est de transmettre le message, pas de forcer les cœurs.",
-     "source": "Tafsir Ibn Kathir (26:3) ; Coran (35:8 ; 18:6)"
+     "texte": "Les gens de La Mecque refusaient de croire le Prophète ﷺ, et il en souffrait beaucoup. Al-Baghawi dit que ce verset fut révélé à ce moment. Le mot « bâkhi' » est très fort : il parle d'une personne que le chagrin détruit.\n\nIbn Kathir explique qu'Allah console ici le Prophète ﷺ. Son rôle est de transmettre le message. Il n'est pas responsable du choix des autres. Un verset presque semblable est expliqué à la sourate 18 (18:6).",
+     "source": "Tafsir al-Baghawi (26:3) ; Tafsir Ibn Kathir (26:3) ; Coran (18:6)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi pas un signe qui oblige ?",
+     "texte": "Allah pourrait envoyer un signe si fort que tout le monde se soumettrait. Ibn Kathir explique pourquoi Il ne le fait pas : Il veut une foi que l'on choisit, et non une foi arrachée de force.\n\nIl a donc envoyé des messagers et des Livres, pour que chacun puisse comprendre et décider. La même idée se trouve à la sourate 10 (10:99).",
+     "source": "Tafsir Ibn Kathir (26:4) ; Coran (10:99)"
     }
    ],
    "noms": []
@@ -127,14 +156,25 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Un signe sous leurs pieds",
-     "texte": "Le verset utilise les mots « zawj karîm », qui désignent une espèce belle et utile. Ibn Kathir cite les plantes, les fruits et les animaux.\n\nIl rapporte aussi une parole d'Ash-Sha'bî, un ancien savant : les hommes viennent eux aussi de la terre, et celui qui entre au Paradis est noble.\n\nLe verset 4 parle d'un signe qui descendrait du ciel. Or la terre en montre déjà un.",
-     "source": "Tafsir Ibn Kathir (26:7) ; Coran (26:4)"
+     "texte": "Le verset 4 parlait d'un signe venu du ciel. Or la terre en montre déjà un. Les mots « zawj karîm » désignent une espèce belle et utile. Ibn Kathir cite les cultures, les fruits et les animaux.\n\nAsh-Sha'bî, un ancien savant, pensait aussi aux hommes : eux aussi viennent de la terre. Celui qui entre au Paradis est « karîm », c'est-à-dire noble.",
+     "source": "Tafsir Ibn Kathir (26:7) ; Tafsir al-Baghawi (26:7) ; Coran (26:4)"
     }
    ],
    "noms": []
   },
   "9": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le refrain de la sourate",
+     "texte": "Ce verset revient huit fois dans la sourate, à la fin de chaque partie (la dernière fois : 26:191). Il réunit deux noms d'Allah : « Al-'Azîz », le Tout-Puissant, et « Ar-Rahîm », le Très Miséricordieux.\n\nIbn Kathir explique ce lien. Allah est assez fort pour punir tout de suite. Mais Il est miséricordieux : Il laisse du temps. Sa'îd ibn Jubayr ajoute : miséricordieux envers celui qui revient vers Lui.",
+     "source": "Tafsir Ibn Kathir (26:9) ; Coran (26:191)"
+    }
+   ],
    "noms": [
     "ar-rabb",
     "al-aziz",
@@ -148,11 +188,46 @@
     "an-nida"
    ]
   },
+  "13": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dire ses peurs à Allah",
+     "texte": "Mûsâ (Moïse) est choisi pour une très grande mission. Il dit pourtant ce qui l'inquiète : on le traitera de menteur, il parle avec difficulté, et il risque d'être tué.\n\nIbn Kathir explique qu'il demande à Allah de lever ces obstacles. Il ne refuse donc pas la mission. Il demande même l'aide de son frère Hârûn (Aaron). Sa difficulté à parler est expliquée à la sourate 20 (20:27).",
+     "source": "Tafsir Ibn Kathir (26:13) ; Coran (26:12-14 ; 20:27)"
+    }
+   ],
+   "noms": []
+  },
   "15": {
-   "interet": [],
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Nous sommes avec vous »",
+     "texte": "Allah répond d'abord par un seul mot : « kallâ », non. Al-Baghawi l'explique : ils ne te tueront pas.\n\nPuis Il dit qu'Il est avec eux et qu'Il entend. Ibn Kathir précise le sens de cette présence : Allah les protège, les aide et les soutient. Mûsâ n'ira donc pas seul devant Pharaon.",
+     "source": "Tafsir Ibn Kathir (26:15) ; Tafsir al-Baghawi (26:15)"
+    }
+   ],
    "noms": [
     "al-maiyya"
    ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Libérer un peuple esclave",
+     "texte": "Mûsâ ne demande ni pouvoir ni argent. Il demande à Pharaon de laisser partir les Enfants d'Israël.\n\nIbn Kathir explique ces mots : libère-les de ta prison, de ta force et de tes mauvais traitements. Al-Baghawi ajoute : ne fais plus d'eux tes esclaves. Appeler à Allah et aider des opprimés vont donc ensemble dans la même mission.",
+     "source": "Tafsir Ibn Kathir (26:17) ; Tafsir al-Baghawi (26:17)"
+    }
+   ],
+   "noms": []
   },
   "20": {
    "interet": [
@@ -163,8 +238,8 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Avant d'être prophète",
-     "texte": "Pharaon rappelle à Mûsâ l'homme qu'il a tué et le traite d'ingrat (26:19). Mûsâ reconnaît l'acte.\n\nIbn 'Abbas, Mujâhid, Qatâda et d'autres expliquent le mot de sa réponse, « dâllîn » : il était alors parmi ceux qui ne savaient pas. Ibn Kathir précise que cela se passa avant qu'il ne reçoive la révélation et la prophétie.\n\nMûsâ n'avait pas voulu tuer cet homme. Cet épisode est présenté à la sourate 20 (20:40).",
-     "source": "Tafsir Ibn Kathir (26:19-20) ; Coran (20:40)"
+     "texte": "Pharaon rappelle à Mûsâ l'homme qu'il a tué, et il le traite d'ingrat (26:19). Mûsâ ne nie pas son geste.\n\nIl se décrit alors par le mot « dâllîn ». Ibn 'Abbas, Mujâhid, Qatâda et d'autres l'expliquent : il ne savait pas encore. Ibn Kathir précise que cela se passa avant qu'il ne reçoive la révélation.\n\nMûsâ n'avait pas voulu tuer cet homme. Cet épisode est présenté à la sourate 28 (28:15).",
+     "source": "Tafsir Ibn Kathir (26:19-20) ; Coran (26:19 ; 28:15)"
     }
    ],
    "noms": []
@@ -173,13 +248,11 @@
    "interet": [
     {
      "theme": "PROPH",
-     "badges": [
-      "LANGUE"
-     ],
+     "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un bienfait qui n'efface pas l'injustice",
-     "texte": "Pharaon rappelle à Mûsâ qu'il l'a élevé chez lui.\n\nIbn Kathir explique la réponse de Mûsâ : ce bienfait fait à un seul homme ne pèse rien à côté du mal fait à tout son peuple, réduit en esclavage. La traduction du site suit ce sens.\n\nLe Résumé de l'Exégèse comprend ce verset autrement : Mûsâ reconnaît ce bienfait, mais dit qu'il ne l'empêche pas de transmettre le message.",
-     "source": "Tafsir Ibn Kathir (26:22) ; Résumé de l'Exégèse (26:22)"
+     "texte": "Pharaon rappelle à Mûsâ qu'il l'a élevé chez lui. Ibn Kathir explique la réponse : ce bien fait à un seul homme ne pèse rien à côté du mal fait à tout son peuple, réduit en esclavage.\n\nAl-Baghawi cite un autre sens : si tu n'avais pas tué nos enfants, ma propre famille m'aurait élevé. D'autres savants pensent que Mûsâ reconnaît ce bienfait. Mais il ne se tait pas pour autant.",
+     "source": "Tafsir Ibn Kathir (26:22) ; Tafsir al-Baghawi (26:22) ; Résumé de l'Exégèse (26:22)"
     }
    ],
    "noms": []
@@ -199,6 +272,19 @@
     "ar-rabb"
    ]
   },
+  "27": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Il ne répond pas à l'insulte",
+     "texte": "Pharaon se moque de Mûsâ, puis il dit devant toute la cour qu'il est fou. Al-Baghawi explique que, pour ces gens, quelqu'un qui ne pensait pas comme eux n'avait pas toute sa raison.\n\nMûsâ ne rend pas l'insulte. Il continue son explication et donne un nouvel argument. Chaque réponse est plus proche d'eux : les cieux et la terre, puis leurs propres ancêtres, puis le soleil qu'ils voient chaque jour.",
+     "source": "Tafsir al-Baghawi (26:27) ; Tafsir Ibn Kathir (26:25-28) ; Coran (26:24-28)"
+    }
+   ],
+   "noms": []
+  },
   "28": {
    "interet": [
     {
@@ -206,13 +292,65 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Le soleil n'obéit pas à Pharaon",
-     "texte": "Ibn Kathir explique l'argument de Mûsâ : Allah fait lever les astres d'un côté et les fait coucher de l'autre. Si Pharaon est vraiment un dieu, qu'il inverse cet ordre.\n\nIbrâhîm avait utilisé un argument semblable face à un homme qui discutait au sujet de son Seigneur (2:258).\n\nÀ court de réponse, Pharaon menace Mûsâ de la prison (26:29).",
-     "source": "Tafsir Ibn Kathir (26:28) ; Coran (2:258 ; 26:29)"
+     "texte": "Ibn Kathir explique l'argument de Mûsâ : Allah fait lever les astres d'un côté et les fait coucher de l'autre. Si Pharaon est vraiment un dieu, qu'il inverse cet ordre.\n\nIbrâhîm (Abraham) avait utilisé un argument semblable face à un roi qui discutait au sujet de son Seigneur (2:258).",
+     "source": "Tafsir Ibn Kathir (26:28) ; Coran (2:258)"
     }
    ],
    "noms": [
     "ar-rabb"
    ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand on n'a plus d'arguments",
+     "texte": "Pharaon n'a plus rien à répondre. Alors il menace : la prison. Ibn Kathir remarque ce passage de la parole à la force. Pharaon croyait que cela suffirait.\n\nMûsâ reste calme et propose une preuve. Al-Baghawi y voit une sagesse : les gens acceptent souvent mieux la vérité quand on la leur montre clairement.",
+     "source": "Tafsir Ibn Kathir (26:29) ; Tafsir al-Baghawi (26:30)"
+    }
+   ],
+   "noms": []
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux signes devant tous",
+     "texte": "Le bâton devient un serpent, puis la main de Mûsâ apparaît toute blanche. Ibn Kathir la décrit : elle brillait comme un morceau de lune.\n\nCes deux signes font partie des neuf que Pharaon a vus. Leur liste est présentée à la sourate 17 (17:101).",
+     "source": "Tafsir Ibn Kathir (26:32-33) ; Coran (17:101)"
+    }
+   ],
+   "noms": []
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Faire peur pour garder le pouvoir",
+     "texte": "Pharaon a vu le signe. Il dit pourtant à ses proches : c'est un magicien, et il veut vous chasser de votre pays.\n\nOr Mûsâ demandait seulement à partir avec son peuple (26:17). Ibn Kathir explique que Pharaon trompe les siens : il fait passer le signe pour de la magie, puis il les excite contre Mûsâ.",
+     "source": "Tafsir Ibn Kathir (26:34-35) ; Coran (26:17)"
+    }
+   ],
+   "noms": []
+  },
+  "38": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un piège qui se retourne",
+     "texte": "Pharaon fait venir les meilleurs magiciens du pays, un jour de fête, devant tout le monde. Il veut vaincre Mûsâ.\n\nIbn Kathir y voit un effet de la volonté d'Allah. Grâce à cette réunion, la foule entière put voir le signe, en plein jour. Les savants anciens donnent des nombres très différents pour ces magiciens, de douze mille à quatre-vingt mille. Ibn Kathir conclut qu'Allah sait mieux combien ils étaient.",
+     "source": "Tafsir Ibn Kathir (26:37-38) ; Tafsir al-Baghawi (26:38)"
+    }
+   ],
+   "noms": []
   },
   "40": {
    "interet": [
@@ -221,8 +359,47 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Un choix fait d'avance",
-     "texte": "Avant l'épreuve, les gens disent qu'ils suivront les magiciens si ceux-ci gagnent.\n\nIbn Kathir remarque ce qu'ils ne disent pas : qu'ils suivront la vérité, qu'elle vienne des magiciens ou de Mûsâ. Il l'explique ainsi : un peuple suit la religion de son roi.\n\nLes magiciens, eux, changèrent d'avis quand ils virent le signe de Mûsâ, et ils crurent en Allah (26:45-48).",
+     "texte": "Avant l'épreuve, les gens disent qu'ils suivront les magiciens si ceux-ci gagnent.\n\nIbn Kathir remarque ce qu'ils ne disent pas : qu'ils suivront la vérité, qu'elle vienne des magiciens ou de Mûsâ. Il l'explique ainsi : un peuple suit souvent la religion de son roi.\n\nLes magiciens, eux, changèrent d'avis quand ils virent le signe de Mûsâ (26:45-48).",
      "source": "Tafsir Ibn Kathir (26:40) ; Coran (26:45-48)"
+    }
+   ],
+   "noms": []
+  },
+  "44": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Jurer par Pharaon",
+     "texte": "Les magiciens lancent leurs bâtons en disant : « Par la puissance de Pharaon ! » Ils comptent sur lui pour gagner. Quelques instants plus tard, cette puissance ne leur sert à rien.\n\nUn musulman, lui, ne jure que par Allah. Le Prophète ﷺ entendit un jour 'Umar jurer par son père. Il lui dit de jurer par Allah ou de se taire.",
+     "source": "Sahih al-Bukhari (6646) et Sahih Muslim (1646), d'après Ibn 'Umar ; Tafsir Ibn Kathir (26:44)"
+    }
+   ],
+   "noms": []
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui devaient le faire gagner",
+     "texte": "Pharaon comptait sur les magiciens. Ce sont eux qui se prosternent devant Allah, devant tout le monde. Ibn Kathir dit qu'on n'avait jamais vu une telle défaite.\n\nIls connaissaient la magie mieux que personne. Ils comprirent donc les premiers que ce signe n'en était pas. Leur ruse est expliquée à la sourate 7 (7:116).",
+     "source": "Tafsir Ibn Kathir (26:45-50) ; Coran (7:116)"
+    }
+   ],
+   "noms": []
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une accusation impossible",
+     "texte": "Pharaon dit que Mûsâ est le maître qui leur a appris la magie. Ibn Kathir répond que personne de sensé ne peut le croire : ils n'avaient jamais rencontré Mûsâ avant ce jour.\n\nPharaon leur reproche aussi d'avoir cru sans sa permission. Il pensait donc commander même aux cœurs.",
+     "source": "Tafsir Ibn Kathir (26:49)"
     }
    ],
    "noms": []
@@ -234,13 +411,56 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "Les premiers de leur peuple à croire",
-     "texte": "Ibn Kathir explique l'espoir des magiciens : qu'Allah leur pardonne leurs fautes et la magie que Pharaon les avait forcés à pratiquer (20:73). Ils sont les premiers de leur peuple, les Coptes, c'est-à-dire les habitants de l'Égypte, à avoir cru.\n\nLeur ruse est expliquée à la sourate 7 (7:116), ainsi que ce que les anciens savants disent de leur mort (7:126).",
-     "source": "Tafsir Ibn Kathir (26:51) ; Coran (20:73 ; 7:116 ; 7:126)"
+     "texte": "Le matin, ces hommes demandaient un salaire à Pharaon (26:41). Maintenant, ils ne craignent plus sa menace. Ils espèrent seulement le pardon d'Allah.\n\nIbn Kathir explique cet espoir. Ils sont les premiers de leur peuple, les Coptes, c'est-à-dire les habitants de l'Égypte, à avoir cru. Ce que les anciens savants disent de leur mort est présenté à la sourate 7 (7:126).",
+     "source": "Tafsir Ibn Kathir (26:51) ; Coran (26:41 ; 7:126)"
     }
    ],
    "noms": [
     "ar-rabb"
    ]
+  },
+  "52": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "La vieille femme et la tombe de Yûsuf",
+     "texte": "Il est rapporté que Yûsuf (Joseph) avait demandé une promesse aux Enfants d'Israël : emporter son corps le jour où ils quitteraient l'Égypte. Une seule personne savait où il était enterré, une vieille femme.\n\nElle accepta de le dire à une condition : être avec Mûsâ au Paradis. Elle ne demanda ni or ni argent. Ibn Kathir trouve ce récit très étrange. Il pense que ces mots ne remontent pas jusqu'au Prophète ﷺ.",
+     "source": "Tafsir Ibn Kathir (26:52)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un « petit groupe » qui fait peur",
+     "texte": "Le mot « shirdhima » désigne un petit groupe de gens. Pharaon veut montrer qu'il méprise Mûsâ et les siens. Pourtant, il lève une armée dans tout le pays, et il reconnaît que ces gens l'inquiètent.\n\nDes récits donnent des nombres énormes pour son armée, plus d'un million d'hommes. Ibn Kathir les rejette : il y voit des exagérations. Le Coran ne donne pas de nombre, car cela ne sert à rien.",
+     "source": "Tafsir Ibn Kathir (26:54 ; 26:60) ; Tafsir al-Baghawi (26:54)"
+    }
+   ],
+   "noms": []
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui a hérité, et où ?",
+     "texte": "Pharaon et les siens laissèrent derrière eux leurs jardins et leurs trésors. Ils voulaient détruire un peuple, et c'est eux qui perdirent tout.\n\nOù les Enfants d'Israël reçurent-ils ces bienfaits ? Al-Baghawi pense qu'ils revinrent en Égypte. La note de la traduction parle de la Palestine. La terre promise à ce peuple opprimé est expliquée à la sourate 7 (7:137).",
+     "source": "Tafsir Ibn Kathir (26:57-59) ; Tafsir al-Baghawi (26:59) ; note de la traduction (26:59) ; Coran (7:137)"
+    }
+   ],
+   "noms": []
   },
   "62": {
    "interet": [
@@ -249,8 +469,8 @@
      "badges": [],
      "fiabilite": "AUTH",
      "titre": "La mer devant, l'armée derrière",
-     "texte": "Mûsâ et son peuple sont arrivés au bord de la mer, et l'armée de Pharaon approche. Ses compagnons se croient perdus (26:61). Ibn Kathir explique la réponse de Mûsâ : rien de ce qu'ils craignent n'arrivera, car c'est Allah qui lui a ordonné de les conduire là, et Allah ne manque pas à Sa promesse.\n\nCette réponse fait penser à une parole du Prophète ﷺ. Dans la grotte, pendant l'Hégire (son départ de La Mecque vers Médine), il dit à son compagnon de ne pas s'attrister, car Allah était avec eux (9:40).",
-     "source": "Tafsir Ibn Kathir (26:62) ; Coran (26:61 ; 9:40)"
+     "texte": "Mûsâ et son peuple sont arrivés au bord de la mer, et l'armée de Pharaon approche. Ses compagnons se croient perdus (26:61). Ibn Kathir explique la réponse de Mûsâ : Allah lui a ordonné de venir ici, et Allah ne manque pas à Sa promesse. Mûsâ ne savait pourtant pas encore comment ils seraient sauvés.\n\nCette réponse fait penser à une parole du Prophète ﷺ. Dans la grotte, pendant l'Hégire, il rassura Abû Bakr en lui disant qu'Allah était avec eux (9:40).",
+     "source": "Tafsir Ibn Kathir (26:61-62) ; Tafsir al-Baghawi (26:62-63) ; Coran (26:61 ; 9:40)"
     }
    ],
    "noms": [
@@ -267,8 +487,21 @@
      ],
      "fiabilite": "AUTH",
      "titre": "Des chemins au milieu de la mer",
-     "texte": "Le mot arabe « tawd » veut dire « grande montagne », selon Ibn Mas'ûd, Ibn 'Abbas, Qatâda et d'autres. L'eau se dressait de chaque côté du passage.\n\nIbn 'Abbas dit qu'il y avait douze chemins, un pour chaque tribu des Enfants d'Israël. Le Résumé de l'Exégèse le dit aussi. Le verset, lui, ne donne pas de nombre.\n\nLe jour de 'Âshûrâ', où le Prophète ﷺ jeûna en souvenir de cette délivrance, est présenté à la sourate 20 (20:77).",
-     "source": "Tafsir Ibn Kathir (26:63) ; Résumé de l'Exégèse (26:63) ; Coran (20:77)"
+     "texte": "Le mot arabe « tawd » veut dire « grande montagne », selon Ibn Mas'ûd, Ibn 'Abbas, Qatâda et d'autres. L'eau se dressait de chaque côté du passage.\n\nIbn 'Abbas dit qu'il y avait douze chemins, un pour chaque tribu des Enfants d'Israël. Le verset, lui, ne donne pas de nombre.\n\nLe jour de 'Âshûrâ', où le Prophète ﷺ jeûna en souvenir de cette délivrance, est présenté à la sourate 20 (20:77).",
+     "source": "Tafsir Ibn Kathir (26:63) ; Coran (20:77)"
+    }
+   ],
+   "noms": []
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Tous sauvés d'un côté",
+     "texte": "Ibn Kathir explique que personne ne périt parmi ceux qui étaient avec Mûsâ. Pharaon et son armée entrèrent dans le passage, et la mer se referma sur eux.\n\nSelon Ibn Mas'ûd, l'eau revint quand le dernier compagnon de Mûsâ fut sorti et que toute l'armée fut entrée. Les derniers mots de Pharaon sont expliqués à la sourate 10 (10:91).",
+     "source": "Tafsir Ibn Kathir (26:65-66) ; Coran (10:91)"
     }
    ],
    "noms": []
