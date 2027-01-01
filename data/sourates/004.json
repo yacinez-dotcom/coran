@@ -1,0 +1,2461 @@
+{
+ "numero": 4,
+ "nom": "An-Nisâ'",
+ "sens": "Les Femmes",
+ "ordre": 92,
+ "type": "MED",
+ "intro": {
+  "texte": "An-Nisâ' est la quatre-vingt-douzième sourate dans l'ordre de révélation du Mushaf égyptien d'Al-Azhar (1924), juste après la sourate Al-Mumtahana (60). Elle compte 176 versets.\n\nAl-Marâghî explique qu'elle est entièrement médinoise. 'Aïcha raconte qu'Al-Baqara et An-Nisâ' furent révélées alors qu'elle vivait avec le Prophète ﷺ, donc à Médine (Sahih al-Bukhari).\n\nSon nom signifie « Les femmes ». Beaucoup de ses versets parlent de leurs droits : le mariage, le don que le mari doit à son épouse et l'héritage. La sourate protège aussi les orphelins.\n\nIbn Mas'ûd rapporte que le Prophète ﷺ lui demanda de lui réciter le Coran, car il aimait l'entendre d'une autre personne. Ibn Mas'ûd récita An-Nisâ' jusqu'au verset 41. Le Prophète ﷺ lui demanda alors de s'arrêter, et ses yeux étaient pleins de larmes (Sahih al-Bukhari).\n\nDans l'ordre du Mushaf, An-Nisâ' se trouve après Âl 'Imrân (3). Al-Marâghî explique le lien entre les deux sourates : Âl 'Imrân se termine par l'ordre de craindre Allah, et An-Nisâ' commence par ce même ordre. An-Nisâ' revient aussi sur la bataille d'Uhud, déjà racontée dans Âl 'Imrân.\n\nDu verset 1 au verset 35, la sourate parle de la famille, des orphelins, de l'héritage et du mariage. De 36 à 43, elle enseigne la bonté envers les autres et la prière. De 44 à 57, elle parle de certains gens du Livre qui détournaient des paroles. De 58 à 70, elle rappelle la confiance, la justice et l'obéissance au Prophète ﷺ.\n\nLa suite, de 71 à 104, parle de la défense des faibles, de la paix, de la valeur de la vie humaine et de l'émigration. De 105 à 134, elle parle de la justice, du pardon et des droits des femmes. De 135 à 152, elle distingue la foi sincère de l'hypocrisie.\n\nDe 153 à 175, la sourate parle de 'Îsâ (Jésus) et des autres prophètes. Le verset 176 pose une dernière règle d'héritage.",
+  "sources": "Tafsir al-Marâghî (introduction de la sourate 4) ; Sahih al-Bukhari (4993), d'après 'Aïcha ; Sahih al-Bukhari (4582), d'après Ibn Mas'ûd ; Coran (4:1-176)"
+ },
+ "passages": [
+  {
+   "debut": 1,
+   "fin": 6,
+   "titre": "Une même origine, des droits pour les orphelins"
+  },
+  {
+   "debut": 7,
+   "fin": 10,
+   "titre": "Une part pour les hommes et pour les femmes"
+  },
+  {
+   "debut": 11,
+   "fin": 14,
+   "titre": "Le partage de l'héritage"
+  },
+  {
+   "debut": 15,
+   "fin": 18,
+   "titre": "La porte du repentir"
+  },
+  {
+   "debut": 19,
+   "fin": 21,
+   "titre": "Vivre avec son épouse dans le respect"
+  },
+  {
+   "debut": 22,
+   "fin": 25,
+   "titre": "Avec qui peut-on se marier ?"
+  },
+  {
+   "debut": 26,
+   "fin": 28,
+   "titre": "Allah veut alléger"
+  },
+  {
+   "debut": 29,
+   "fin": 33,
+   "titre": "Respecter les biens et la vie"
+  },
+  {
+   "debut": 34,
+   "fin": 35,
+   "titre": "Réconcilier les époux"
+  },
+  {
+   "debut": 36,
+   "fin": 40,
+   "titre": "La bonté envers tous"
+  },
+  {
+   "debut": 41,
+   "fin": 43,
+   "titre": "Un témoin pour chaque communauté"
+  },
+  {
+   "debut": 44,
+   "fin": 50,
+   "titre": "Des paroles détournées"
+  },
+  {
+   "debut": 51,
+   "fin": 57,
+   "titre": "La jalousie et l'injustice"
+  },
+  {
+   "debut": 58,
+   "fin": 59,
+   "titre": "Rendre ce qui est confié"
+  },
+  {
+   "debut": 60,
+   "fin": 65,
+   "titre": "Accepter le jugement du Prophète ﷺ"
+  },
+  {
+   "debut": 66,
+   "fin": 70,
+   "titre": "En compagnie des prophètes"
+  },
+  {
+   "debut": 71,
+   "fin": 76,
+   "titre": "Défendre les plus faibles"
+  },
+  {
+   "debut": 77,
+   "fin": 80,
+   "titre": "Ce qui nous arrive"
+  },
+  {
+   "debut": 81,
+   "fin": 84,
+   "titre": "Réfléchir et vérifier"
+  },
+  {
+   "debut": 85,
+   "fin": 87,
+   "titre": "Répondre au salut"
+  },
+  {
+   "debut": 88,
+   "fin": 91,
+   "titre": "Respecter la paix et les accords"
+  },
+  {
+   "debut": 92,
+   "fin": 94,
+   "titre": "La vie humaine est sacrée"
+  },
+  {
+   "debut": 95,
+   "fin": 100,
+   "titre": "Partir pour sa foi"
+  },
+  {
+   "debut": 101,
+   "fin": 104,
+   "titre": "Prier en voyage et dans le danger"
+  },
+  {
+   "debut": 105,
+   "fin": 113,
+   "titre": "Ne pas accuser un innocent"
+  },
+  {
+   "debut": 114,
+   "fin": 115,
+   "titre": "Réconcilier les gens"
+  },
+  {
+   "debut": 116,
+   "fin": 122,
+   "titre": "Les fausses promesses de Satan"
+  },
+  {
+   "debut": 123,
+   "fin": 126,
+   "titre": "La foi et les actes"
+  },
+  {
+   "debut": 127,
+   "fin": 130,
+   "titre": "Les droits des épouses et des orphelines"
+  },
+  {
+   "debut": 131,
+   "fin": 134,
+   "titre": "Tout appartient à Allah"
+  },
+  {
+   "debut": 135,
+   "fin": 136,
+   "titre": "Être juste, même contre soi-même"
+  },
+  {
+   "debut": 137,
+   "fin": 143,
+   "titre": "Une foi qui hésite"
+  },
+  {
+   "debut": 144,
+   "fin": 147,
+   "titre": "Revenir et se corriger"
+  },
+  {
+   "debut": 148,
+   "fin": 149,
+   "titre": "Retenir ses paroles et pardonner"
+  },
+  {
+   "debut": 150,
+   "fin": 152,
+   "titre": "Croire en tous les messagers"
+  },
+  {
+   "debut": 153,
+   "fin": 159,
+   "titre": "'Îsâ n'a pas été tué"
+  },
+  {
+   "debut": 160,
+   "fin": 162,
+   "titre": "Des savants sincères"
+  },
+  {
+   "debut": 163,
+   "fin": 166,
+   "titre": "La même révélation pour les prophètes"
+  },
+  {
+   "debut": 167,
+   "fin": 170,
+   "titre": "Un appel à tous les gens"
+  },
+  {
+   "debut": 171,
+   "fin": 173,
+   "titre": "'Îsâ, serviteur d'Allah"
+  },
+  {
+   "debut": 174,
+   "fin": 176,
+   "titre": "Une lumière claire et une dernière règle"
+  }
+ ],
+ "decales": [
+  {
+   "debut": 58,
+   "fin": 58,
+   "contexte": "Il est rapporté que ce verset fut révélé à La Mecque, l'année où elle fut conquise, au sujet de la clé de la Ka'ba et de 'Uthmân ibn Talha. Al-Marâghî considère que toute la sourate est médinoise.",
+   "fiabilite": "FAIBLE",
+   "source": "Tafsir as-Sam'ânî (introduction de la sourate 4) ; Tafsir al-Marâghî (introduction de la sourate 4)"
+  },
+  {
+   "debut": 176,
+   "fin": 176,
+   "contexte": "Selon le Compagnon Al-Barâ', ce verset sur l'héritage est le dernier verset révélé du Coran.",
+   "fiabilite": "AUTH",
+   "source": "Sahih al-Bukhari (4605), d'après Al-Barâ' ibn 'Âzib"
+  }
+ ],
+ "versets": {
+  "1": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un verset récité pour aider des pauvres",
+     "texte": "Des hommes de la tribu de Mudar arrivèrent à Médine. Ils étaient très pauvres et mal vêtus. Le visage du Prophète ﷺ changea en les voyant.\n\nAprès la prière, il récita ce verset aux gens. Il les encouragea ensuite à donner.\n\nIbn Kathir explique que tous les humains ont le même père et la même mère. Ce rappel pousse à avoir de la compassion les uns pour les autres.",
+     "source": "Sahih Muslim (1017), d'après Jarîr ibn 'Abd Allâh ; Tafsir Ibn Kathir (4:1)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot proche de la miséricorde",
+     "texte": "En arabe, les liens du sang se disent « arhâm », et au singulier « rahim ».\n\nLe Prophète ﷺ a expliqué que ce mot vient d'Ar-Rahmân, le Tout Miséricordieux. Il rapporte qu'Allah garde le lien avec celui qui garde le lien avec sa famille.\n\nPrendre des nouvelles d'un proche est donc une bonne action.",
+     "source": "Sahih al-Bukhari (5988), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "ar-raqib"
+   ]
+  },
+  "2": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Un mouton pour un mouton »",
+     "texte": "As-Suddî décrit une ruse utilisée autrefois contre les orphelins.\n\nUn homme gardait les biens d'un enfant orphelin. Il prenait le mouton gras de l'enfant et le remplaçait par son propre mouton maigre. Il disait alors : « Un mouton pour un mouton ».\n\nLe nombre d'animaux restait le même, mais l'orphelin était volé. Ce verset interdit cet échange injuste.",
+     "source": "Tafsir Ibn Kathir (4:2)"
+    }
+   ],
+   "noms": []
+  },
+  "3": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "D'abord protéger les orphelines",
+     "texte": "'Urwa demanda à sa tante 'Aïcha le sens de ce verset. Elle lui parla de l'orpheline qui vit chez un tuteur, c'est-à-dire un adulte chargé d'elle et de ses biens.\n\nIl arrivait que le tuteur veuille l'épouser pour sa richesse et sa beauté, sans lui verser une dot juste. La dot est le don que le mari doit à sa femme.\n\nCe verset interdit cette injustice. Si le tuteur craint de ne pas être juste envers l'orpheline, il doit épouser une autre femme.",
+     "source": "Sahih al-Bukhari (4574), d'après 'Aïcha"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une limite et une condition",
+     "texte": "Avant la révélation de ce verset, un homme pouvait avoir beaucoup d'épouses. Ghaylân ibn Salama en avait dix quand il devint musulman. Le Prophète ﷺ lui demanda d'en garder quatre.\n\nCe verset fixe donc une limite. Il pose aussi une condition : l'homme qui craint de ne pas être juste n'épouse qu'une seule femme. Avoir plusieurs épouses n'est pas une obligation.\n\nLe verset 129 de cette sourate revient sur la difficulté d'être juste.",
+     "source": "Sunan Ibn Mâjah (1953), d'après Ibn 'Umar, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:3) ; Coran (4:129)"
+    }
+   ],
+   "noms": []
+  },
+  "4": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La dot appartient à la femme",
+     "texte": "Ce verset emploie le mot arabe « nihla ». 'Aïcha l'explique par « une obligation ». Ibn Kathir ajoute que le mari doit donner la dot de bon cœur, comme on offre un cadeau.\n\nCette dot appartient entièrement à la femme. Elle peut choisir d'en laisser une partie à son mari, mais seulement si elle le veut vraiment.",
+     "source": "Tafsir Ibn Kathir (4:4)"
+    }
+   ],
+   "noms": []
+  },
+  "6": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on être payé pour s'occuper d'un orphelin ?",
+     "texte": "'Aïcha explique que ce verset concerne la personne qui gère les biens d'un orphelin. Si ce responsable est pauvre, il peut prendre une part raisonnable, selon le travail fourni. S'il est riche, il ne prend rien.\n\nIbn Kathir explique aussi pourquoi il faut des témoins quand on rend les biens. Ainsi, personne ne pourra nier ensuite les avoir reçus.",
+     "source": "Sahih al-Bukhari (4575), d'après 'Aïcha ; Tafsir Ibn Kathir (4:6)"
+    }
+   ],
+   "noms": [
+    "al-hasib"
+   ]
+  },
+  "7": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les femmes et les enfants n'avaient rien",
+     "texte": "Sa'îd ibn Jubayr et Qatâda expliquent qu'avant l'islam, les polythéistes réservaient l'héritage aux hommes adultes. Les femmes et les enfants ne recevaient rien.\n\nCe verset fut révélé pour mettre fin à cette habitude. Il précise que la part de chacun existe, même si l'héritage est petit.\n\nCette injustice est aussi décrite à la sourate 89 (89:19).",
+     "source": "Tafsir Ibn Kathir (4:7) ; Coran (89:19)"
+    }
+   ],
+   "noms": []
+  },
+  "8": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Penser à ceux qui regardent le partage",
+     "texte": "Des proches pauvres ou des orphelins sont parfois présents au moment du partage d'un héritage. Ils n'ont pas de part fixée.\n\nIbn Kathir explique qu'ils voient chaque héritier recevoir quelque chose, alors qu'eux n'ont rien. Allah demande donc de leur donner aussi quelque chose.\n\nDes savants ont pensé que cette règle avait été supprimée. Ibn 'Abbas affirmait qu'elle est toujours valable.",
+     "source": "Sahih al-Bukhari (4576), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:8)"
+    }
+   ],
+   "noms": []
+  },
+  "9": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si c'étaient mes enfants ?",
+     "texte": "Une explication rapportée d'Ibn 'Abbas relie ce verset aux biens de l'orphelin. Ibn Kathir la résume ainsi : traite les enfants des autres comme tu voudrais que l'on traite les tiens après toi.\n\nUne autre explication, aussi rapportée d'Ibn 'Abbas, concerne une personne proche de la mort qui prépare un testament injuste. Celui qui l'entend doit la conseiller, pour protéger ses héritiers.",
+     "source": "Tafsir Ibn Kathir (4:9)"
+    }
+   ],
+   "noms": []
+  },
+  "10": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un des sept grands péchés",
+     "texte": "Le Prophète ﷺ a cité sept péchés très graves. Prendre les biens d'un orphelin en fait partie. L'enfant ne peut pas se défendre, et il ne sait pas toujours ce qu'on lui prend.\n\nCes péchés sont présentés à la sourate 53 (53:32).",
+     "source": "Sahih al-Bukhari (2766), d'après Abû Hurayra ; Coran (53:32)"
+    }
+   ],
+   "noms": []
+  },
+  "11": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les deux filles de Sa'd",
+     "texte": "Sa'd ibn Ar-Rabî' mourut à la bataille d'Uhud. Sa femme vint voir le Prophète ﷺ avec ses deux filles. Leur oncle avait pris tous les biens et ne leur avait rien laissé.\n\nLe Prophète ﷺ dit qu'Allah allait décider de cette affaire. Le verset sur l'héritage fut alors révélé.\n\nLe Prophète ﷺ fit donner les deux tiers aux deux filles et un huitième à leur mère. L'oncle reçut seulement le reste.",
+     "source": "Sunan At-Tirmidhi (2092), d'après Jâbir, jugé bon (hasan) par Al-Albani"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi le fils reçoit-il une part double ?",
+     "texte": "Ibn Kathir rappelle qu'avant l'islam, les garçons héritaient et les filles n'avaient rien. Ce verset donne une part à chacun.\n\nIbn Kathir explique cette différence par les dépenses de l'homme. Il doit nourrir sa famille et payer ses obligations.\n\nCette règle ne s'applique pas à tous les héritiers. Dans ce même verset, le père et la mère reçoivent chacun un sixième si le défunt a des enfants. La différence de part ne mesure donc pas la valeur d'une personne.",
+     "source": "Tafsir Ibn Kathir (4:11) ; Coran (4:11)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "D'abord rembourser les dettes",
+     "texte": "Ce verset cite le testament avant les dettes. Ibn Kathir précise que les savants sont d'accord sur l'ordre à suivre : on rembourse les dettes, puis on applique le testament, puis on partage le reste.\n\nLa limite du testament, un tiers des biens, est expliquée à la sourate 2 (2:180). Chaque famille est différente : pour un vrai partage, il faut demander à une personne qui connaît ces règles.",
+     "source": "Tafsir Ibn Kathir (4:11) ; Coran (2:180)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "12": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Abû Bakr et le mot « kalâla »",
+     "texte": "Le texte arabe utilise le mot « kalâla ». Il désigne une personne qui meurt sans laisser ni parents ni enfants. On demanda son sens à Abû Bakr.\n\nIl répondit qu'il allait donner son avis. S'il avait raison, cela venait d'Allah. S'il se trompait, l'erreur venait de lui.\n\n'Umar suivit ensuite son explication. Abû Bakr montra ainsi sa prudence quand il parlait du Coran.",
+     "source": "Tafsir Ibn Kathir (4:12)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un testament qui ne fait de tort à personne",
+     "texte": "Ce verset demande que le testament ne nuise à personne.\n\nIbn Kathir donne des exemples de tort : priver un héritier de sa part, la diminuer, ou donner à un autre plus que ce qu'Allah a fixé.\n\nUn testament ne sert donc pas à punir un membre de sa famille.",
+     "source": "Tafsir Ibn Kathir (4:12)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-halim"
+   ]
+  },
+  "15": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une règle qui ne dura pas",
+     "texte": "Ce verset parle des relations interdites hors du mariage. La fin du verset annonce qu'Allah pourrait donner une autre issue.\n\nIbn 'Abbas explique que la sourate An-Nûr (24) remplaça ensuite cette règle. Ibn Kathir précise que les savants sont d'accord sur ce point. Le verset demande quatre témoins : on n'accuse donc pas une personne sur un simple soupçon.\n\nJuger appartient à la justice, et jamais à un particulier ni à la famille.",
+     "source": "Tafsir Ibn Kathir (4:15) ; Coran (4:15)"
+    }
+   ],
+   "noms": []
+  },
+  "16": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne plus rappeler une faute passée",
+     "texte": "Ce verset demande de laisser tranquilles ceux qui se repentent et se corrigent. Ibn Kathir explique qu'on ne doit plus les blesser par des paroles.\n\nCelui qui se repent vraiment est comme celui qui n'a pas de péché. Rappeler sans cesse à une personne son passé est donc contraire à ce verset.",
+     "source": "Tafsir Ibn Kathir (4:16)"
+    }
+   ],
+   "noms": [
+    "at-tawwab",
+    "ar-rahim"
+   ]
+  },
+  "17": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Et si je savais que c'était mal ?",
+     "texte": "Ce verset parle du mal fait « par ignorance ». Certains peuvent croire que le pardon ne concerne pas celui qui savait.\n\nAbû Al-'Âliya rapporte que les Compagnons disaient le contraire : toute faute vient d'une forme d'ignorance, même si elle est volontaire. Mujâhid disait la même chose. La personne qui savait peut donc aussi se repentir.",
+     "source": "Tafsir Ibn Kathir (4:17)"
+    },
+    {
+     "theme": "MORT",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Est-ce trop tard ?",
+     "texte": "Ce verset parle de se repentir bientôt, « min qarîb » en arabe. Cela ne veut pas dire le jour même.\n\nAd-Dahhâk explique que tout ce qui vient avant la mort est « bientôt ». 'Ikrima dit que toute la vie ici-bas est « bientôt ». Celui qui a attendu des années peut donc revenir à Allah.\n\nLe hadith sur ce sujet est cité à la sourate 40 (40:85).",
+     "source": "Tafsir Ibn Kathir (4:17) ; Coran (40:85)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "19": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une veuve n'est pas un héritage",
+     "texte": "Ibn 'Abbas explique qu'avant ce verset, quand un homme mourait, ses proches décidaient du sort de sa femme. L'un d'eux pouvait l'épouser, la marier à un autre, ou l'empêcher de se remarier. Ce verset mit fin à cette habitude.\n\nKhansâ' bint Khidâm, une femme de Médine qui avait déjà été mariée, fut mariée par son père alors qu'elle ne le voulait pas. Elle alla voir le Prophète ﷺ, et il annula ce mariage.",
+     "source": "Sahih al-Bukhari (4579), d'après Ibn 'Abbas ; Sahih al-Bukhari (5138), d'après Khansâ' bint Khidâm"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La course avec 'Aïcha",
+     "texte": "Ibn Kathir explique que bien vivre avec son épouse, c'est lui parler gentiment, bien agir avec elle et soigner son apparence pour elle.\n\nLe Prophète ﷺ jouait avec sa famille. 'Aïcha raconte qu'elle fit une course à pied avec lui et qu'elle gagna. Plus tard, il gagna à son tour et lui dit que cette victoire répondait à la première.\n\nIl aidait aussi sa famille à la maison. Il a dit à ses Compagnons que le meilleur d'entre eux est le meilleur avec sa famille.",
+     "source": "Sunan Abû Dâwûd (2578), d'après 'Aïcha, jugé authentique par Al-Albani ; Sahih al-Bukhari (676), d'après 'Aïcha ; Sunan At-Tirmidhi (3895), d'après 'Aïcha, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:19)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Voir aussi les qualités",
+     "texte": "Le Prophète ﷺ a dit qu'un croyant ne doit pas détester une croyante : si un trait de son caractère lui déplaît, un autre lui plaira. Ibn Kathir cite ce hadith pour ce verset. Un défaut ne résume donc pas une personne.\n\nCe conseil parle des défauts ordinaires. Il ne demande pas de supporter des violences.",
+     "source": "Sahih Muslim (1469), d'après Abû Hurayra ; Tafsir Ibn Kathir (4:19)"
+    }
+   ],
+   "noms": []
+  },
+  "20": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Une femme corrige 'Umar",
+     "texte": "Il est rapporté que 'Umar voulut limiter le montant des dots. Il l'annonça devant tout le monde. Une femme de Quraysh lui rappela ce verset, qui parle d'une très grande somme. 'Umar demanda pardon à Allah et annonça aux gens qu'il changeait d'avis.\n\nIbn Kathir juge la chaîne de ce récit bonne, mais d'autres savants la jugent faible. Le mot « qintâr », qui désigne cette somme, est expliqué à la sourate 3 (3:14).",
+     "source": "Tafsir Ibn Kathir (4:20) ; Coran (3:14)"
+    }
+   ],
+   "noms": []
+  },
+  "21": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un engagement solennel",
+     "texte": "Pour Ibn 'Abbas et Mujâhid, l'engagement dont parle ce verset est le contrat de mariage. Le mariage n'est donc pas un simple accord d'argent.\n\nPendant le pèlerinage d'adieu, le Prophète ﷺ demanda aux hommes de craindre Allah dans leur façon de traiter les femmes.",
+     "source": "Tafsir Ibn Kathir (4:21) ; Sahih Muslim (1218), d'après Jâbir"
+    }
+   ],
+   "noms": []
+  },
+  "22": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Deux mariages permis avant l'islam",
+     "texte": "Ibn 'Abbas explique qu'avant l'islam, les Arabes interdisaient déjà le mariage entre proches parents, sauf dans deux cas. Un fils pouvait épouser la femme de son père après lui. Un homme pouvait aussi être marié à deux sœurs en même temps.\n\nLes versets 22 et 23 interdirent ces deux mariages. Ibn Kathir explique que la première interdiction protège le respect dû au père.",
+     "source": "Tafsir Ibn Kathir (4:22)"
+    }
+   ],
+   "noms": []
+  },
+  "23": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La famille par le lait",
+     "texte": "Ce verset cite la femme qui a allaité un enfant, et les sœurs de lait de cet enfant. Le Prophète ﷺ a dit que l'allaitement interdit les mêmes mariages que la naissance.\n\nLa nourrice devient donc comme une mère pour l'enfant. Ses enfants deviennent pour lui comme des frères et sœurs. Ibn Kathir précise que cela concerne l'allaitement avant l'âge de deux ans.\n\nCe lien compte pour le mariage. Il ne change rien à l'héritage.",
+     "source": "Sahih al-Bukhari (2646), d'après 'Aïcha ; Tafsir Ibn Kathir (4:23)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "24": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un verset lié aux guerres de l'époque",
+     "texte": "Abû Sa'îd al-Khudrî raconte que des femmes mariées furent capturées à Awtâs, après la bataille de Hunayn. Des Compagnons hésitèrent à s'unir à elles, car elles avaient des maris dans l'autre camp. Une partie de ce verset fut révélée à ce sujet et le permit.\n\nIbn Kathir explique qu'il fallait d'abord attendre et vérifier qu'elles n'étaient pas enceintes. Cette règle est liée à la captivité et à l'esclavage, qui existaient dans les guerres de cette époque.\n\nLe Coran encourage à libérer les esclaves. Cela est expliqué à la sourate 90 (90:13).",
+     "source": "Sunan Abû Dâwûd (2155), d'après Abû Sa'îd al-Khudrî, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:24) ; Coran (90:13)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "25": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Vous venez les uns des autres »",
+     "texte": "Une femme esclave pouvait être méprisée à cause de sa condition. Ce verset rappelle qu'elle peut avoir une foi plus grande que d'autres, car Allah seul connaît les cœurs.\n\nIbn Kathir explique que son mari doit lui donner sa dot de bon cœur, sans la diminuer parce qu'elle est esclave. Le Résumé de l'Exégèse dit que ces hommes et ces femmes sont égaux en religion et en humanité.",
+     "source": "Tafsir Ibn Kathir (4:25) ; Résumé de l'Exégèse (4:25)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "26": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le chemin de ceux d'avant",
+     "texte": "Ce verset parle des voies suivies par ceux qui vécurent avant. Le Résumé de l'Exégèse explique qu'il s'agit du chemin des prophètes, de leurs qualités et de leurs bonnes habitudes.\n\nCes règles ne sont donc pas là pour compliquer la vie. Elles placent les croyants sur la même route que les prophètes.",
+     "source": "Résumé de l'Exégèse (4:26)"
+    }
+   ],
+   "noms": [
+    "al-irada",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "27": {
+   "interet": [],
+   "noms": [
+    "al-irada"
+   ]
+  },
+  "28": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être faible n'est pas une honte",
+     "texte": "Ibn Kathir explique que l'être humain est faible, et qu'il lui convient d'avoir des règles allégées.\n\nLe Prophète ﷺ a dit que la religion est facile. Celui qui veut en faire trop finit par ne plus tenir. Le Prophète ﷺ a conseillé de rester modéré et d'avancer peu à peu.\n\nUne personne fatiguée, malade ou qui débute peut donc avancer à son rythme, sans se décourager.",
+     "source": "Tafsir Ibn Kathir (4:28) ; Sahih al-Bukhari (39), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-irada"
+   ]
+  },
+  "29": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Vendre et acheter sans forcer",
+     "texte": "Le Prophète ﷺ a dit qu'une vente se fait seulement par accord mutuel. Il a aussi dit que le vendeur et l'acheteur peuvent changer d'avis tant qu'ils ne se sont pas séparés.\n\nIbn Kathir explique que cette possibilité fait partie du vrai accord. Ce verset interdit aussi les moyens malhonnêtes : Ibn Kathir cite l'usure et les jeux d'argent.",
+     "source": "Sunan Ibn Mâjah (2185), d'après Abû Sa'îd al-Khudrî, jugé authentique par Al-Albani ; Sahih al-Bukhari (2109), d'après Ibn 'Umar ; Tafsir Ibn Kathir (4:29)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Amr protège sa santé",
+     "texte": "Pendant une expédition, 'Amr ibn al-'Âs devait se laver entièrement avant la prière. La nuit était très froide, et il eut peur d'en mourir.\n\nIl se purifia donc avec de la terre, puis il pria. Le Prophète ﷺ lui demanda pourquoi. 'Amr cita ce verset. Le Prophète ﷺ rit et ne lui fit aucun reproche. Protéger sa santé fait donc partie de la religion.",
+     "source": "Sunan Abû Dâwûd (334), d'après 'Amr ibn al-'Âs, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Allah est miséricordieux envers vous »",
+     "texte": "Ce verset protège la vie des autres, et aussi notre propre vie. Il se termine par la miséricorde d'Allah.\n\nUne personne qui souffre au point de penser à mourir n'est pas une mauvaise croyante. Elle a besoin d'aide et de douceur. Elle peut en parler à un proche ou à un médecin.\n\nEn France, le 3114 répond gratuitement, jour et nuit. En cas de danger immédiat, il faut appeler le 15 ou le 112.",
+     "source": "Coran (4:29) ; Résumé de l'Exégèse (4:29)"
+    }
+   ],
+   "noms": [
+    "ar-rahim"
+   ]
+  },
+  "31": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Un verset aimé d'Ibn Mas'ûd",
+     "texte": "Il est rapporté qu'Ibn Mas'ûd préférait cinq versets de cette sourate à tout ce que contient ce monde. Celui-ci en fait partie. Les autres parlent aussi de la justice d'Allah ou de Son pardon (4:40, 4:48, 4:64 et 4:110).\n\nLes grands et les petits péchés sont expliqués à la sourate 53 (53:32).",
+     "source": "Tafsir Ibn Kathir (introduction de la sourate 4) ; Coran (53:32)"
+    }
+   ],
+   "noms": []
+  },
+  "32": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La remarque d'Umm Salama",
+     "texte": "Umm Salama, une épouse du Prophète ﷺ, lui fit remarquer que les hommes partaient au combat et pas les femmes. Elle nota aussi que les femmes recevaient en héritage la moitié de la part des hommes.\n\nCe verset fut révélé. Il rappelle que chacun reçoit la récompense de ses propres actions, homme ou femme. Il invite ensuite à demander à Allah, au lieu de regarder ce que les autres ont reçu.",
+     "source": "Sunan At-Tirmidhi (3022), d'après Umm Salama, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:32)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on envier quelqu'un ?",
+     "texte": "Le Prophète ﷺ a cité deux personnes que l'on peut envier : celle qui récite le Coran jour et nuit, et celle qui dépense son argent pour le bien. On souhaite alors faire la même bonne action, sans vouloir que l'autre perde ce qu'il a.\n\nCe verset interdit une autre envie : celle qui rend amer et mécontent.",
+     "source": "Sahih al-Bukhari (5026), d'après Abû Hurayra ; Résumé de l'Exégèse (4:32)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "33": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Quand des amis héritaient les uns des autres",
+     "texte": "Ibn 'Abbas parle des émigrés de La Mecque qui arrivèrent à Médine. Le Prophète ﷺ avait créé un lien de fraternité entre eux et les habitants de Médine.\n\nAu début, l'émigré héritait de son frère de Médine, à la place des proches de celui-ci. Ce verset rendit l'héritage aux proches parents. L'aide, les conseils et le testament restèrent possibles entre ces frères.",
+     "source": "Sahih al-Bukhari (4580), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:33)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "34": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une responsabilité, pas une supériorité de valeur",
+     "texte": "Ce verset emploie le mot « qawwâmûn ». Le Résumé de l'Exégèse l'explique ainsi : les hommes prennent soin des femmes et s'occupent de leurs affaires. Ibn Kathir le relie entre autres aux dépenses du mari : la dot et les frais de la famille.\n\nCette charge ne donne pas le droit d'être injuste. Le verset 32 rappelle que chacun est récompensé pour ses actions, homme ou femme.\n\nLes droits de l'épouse sont expliqués à la sourate 2 (2:228).",
+     "source": "Résumé de l'Exégèse (4:34) ; Tafsir Ibn Kathir (4:34) ; Coran (4:32 ; 2:228)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce que les savants disent de ce verset",
+     "texte": "Ce verset parle d'un conflit grave dans le couple, et il suit un ordre : d'abord parler, ensuite faire lit à part. La troisième étape est de frapper.\n\nIbn 'Abbas et Al-Hasan al-Basrî précisent que ce geste ne doit pas être violent. Le Prophète ﷺ a interdit de frapper le visage et d'insulter. Ibn Kathir explique la fin du verset comme un avertissement : Allah est plus haut et plus grand que le mari, et Il défend les femmes contre ceux qui sont injustes.\n\nCe verset ne permet donc pas de battre, de blesser ou de terroriser une épouse. Une femme qui subit des violences peut demander de l'aide. En France, le 3919 l'écoute gratuitement. En cas de danger, il faut appeler le 17 ou le 112.",
+     "source": "Tafsir Ibn Kathir (4:34) ; Sunan Abû Dâwûd (2142), d'après Mu'âwiya al-Qushayrî, jugé authentique par Al-Albani"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ ne frappa jamais une femme",
+     "texte": "'Aïcha dit que le Prophète ﷺ ne frappa jamais personne de sa main, ni une femme ni un serviteur, sauf au combat.\n\nIl avait d'abord dit de ne pas frapper les servantes d'Allah, c'est-à-dire les femmes. Il le permit ensuite, après une plainte de 'Umar. Beaucoup de femmes vinrent alors dire à ses épouses que leurs maris les frappaient. Le Prophète ﷺ dit de ces hommes qu'ils n'étaient pas les meilleurs.\n\nSon exemple montre donc le meilleur comportement.",
+     "source": "Sahih Muslim (2328), d'après 'Aïcha ; Sunan Abû Dâwûd (2146), d'après Iyâs ibn 'Abd Allâh, jugé authentique par Al-Albani"
+    }
+   ],
+   "noms": [
+    "al-ali",
+    "al-kabir"
+   ]
+  },
+  "35": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une personne de chaque famille",
+     "texte": "Quand le couple ne s'entend plus, ce verset propose une aide extérieure : une personne de la famille du mari et une de la famille de la femme.\n\nIbn Kathir explique qu'elles étudient la situation et cherchent qui est en tort. Elles voient ensuite s'il vaut mieux rester ensemble ou se séparer. La réconciliation est préférée, mais la séparation reste possible.\n\nChacun des deux époux est donc entendu. Demander de l'aide pour son couple n'est pas une honte.",
+     "source": "Tafsir Ibn Kathir (4:35)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-khabir"
+   ]
+  },
+  "36": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Qui est le voisin proche ?",
+     "texte": "Ibn 'Abbas explique que le premier voisin du verset est aussi un membre de la famille. Le second n'a pas de lien de famille. Les deux ont droit à la bonté.\n\nLe Prophète ﷺ a dit que Jibrîl (Gabriel) lui avait tant recommandé le voisin qu'il pensa que celui-ci allait devenir un héritier.\n\n'Aïcha avait deux voisins et demanda à qui offrir un cadeau. Le Prophète ﷺ répondit : à celui dont la porte est la plus proche.",
+     "source": "Tafsir Ibn Kathir (4:36) ; Sahih al-Bukhari (6014 ; 2259), d'après 'Aïcha"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le même vêtement que son esclave",
+     "texte": "Abû Dharr portait un manteau, et son esclave portait le même. On lui demanda pourquoi. Il raconta qu'il avait un jour insulté un homme à cause de sa mère.\n\nLe Prophète ﷺ le lui reprocha. Il dit que les esclaves sont des frères : il faut les nourrir et les habiller comme soi-même, et ne pas leur donner un travail trop dur.\n\nLibérer un esclave est une grande bonne action. Cela est expliqué à la sourate 90 (90:13).",
+     "source": "Sahih al-Bukhari (30), d'après Abû Dharr ; Coran (90:13)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Les parents, juste après Allah",
+     "texte": "Ce verset cite les parents juste après l'adoration d'Allah. Ibn Kathir explique qu'Allah a fait d'eux la cause de notre venue au monde.\n\nLa bonté envers les parents est expliquée à la sourate 17 (17:23).",
+     "source": "Tafsir Ibn Kathir (4:36) ; Coran (17:23)"
+    }
+   ],
+   "noms": []
+  },
+  "37": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "On peut aussi être avare de son savoir",
+     "texte": "Ibn Kathir explique que ce verset parle d'abord de l'argent. Il ajoute que l'on peut aussi être avare de son savoir, en le cachant.\n\nL'avare cache donc ce qu'Allah lui a donné. Partager une connaissance utile est aussi une forme de générosité.",
+     "source": "Tafsir Ibn Kathir (4:37)"
+    }
+   ],
+   "noms": []
+  },
+  "39": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "40": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le poids d'une toute petite chose",
+     "texte": "Le texte arabe dit qu'Allah n'est pas injuste, même du poids d'une « dharra ». Le Résumé de l'Exégèse explique que ce mot désigne une toute petite fourmi.\n\nAbû Sa'îd al-Khudrî récitait ce verset en racontant un long hadith : au Jour dernier, Allah fera sortir de l'Enfer ceux qui ont dans le cœur une foi très petite. Aucune bonne action, même minuscule, n'est donc perdue pour le croyant.",
+     "source": "Résumé de l'Exégèse (4:40) ; Sahih al-Bukhari (7439), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": [
+    "al-adl"
+   ]
+  },
+  "41": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset qui fit pleurer le Prophète ﷺ",
+     "texte": "C'est à ce verset que le Prophète ﷺ demanda à Ibn Mas'ûd d'arrêter sa récitation. Les yeux du Prophète ﷺ étaient pleins de larmes. Ce récit est présenté dans l'introduction de la sourate.\n\nIbn Kathir explique que chaque prophète témoignera au sujet de sa communauté. Les témoins de ce Jour sont présentés à la sourate 39 (39:69).",
+     "source": "Sahih al-Bukhari (4582), d'après Ibn Mas'ûd ; Tafsir Ibn Kathir (4:41) ; Coran (39:69)"
+    }
+   ],
+   "noms": []
+  },
+  "43": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une erreur de récitation",
+     "texte": "Le vin n'était pas encore interdit. 'Abd Ar-Rahmân ibn 'Awf invita des Compagnons et leur servit à boire. L'heure de la prière arriva.\n\nCelui qui dirigea la prière se trompa en récitant la sourate Al-Kâfirûn (109), et le sens fut changé. Ce verset fut révélé : pour prier, il faut savoir ce que l'on dit.\n\nCe n'était qu'une étape. Le vin fut ensuite totalement interdit, comme expliqué à la sourate 2 (2:219).",
+     "source": "Sunan At-Tirmidhi (3026), d'après 'Alî, jugé authentique par Al-Albani ; Coran (2:219)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le collier perdu de 'Aïcha",
+     "texte": "Pendant un voyage, 'Aïcha perdit un collier. Le Prophète ﷺ et ses compagnons de route s'arrêtèrent pour le chercher. Il n'y avait pas d'eau à cet endroit, et certains se plaignirent.\n\nAu matin, la règle de la purification avec la terre, le « tayammum », fut révélée. Usayd ibn Hudayr dit que ce n'était pas le premier bienfait venu de la famille d'Abû Bakr. Le collier fut retrouvé sous le chameau de 'Aïcha.",
+     "source": "Sahih al-Bukhari (334), d'après 'Aïcha ; Tafsir Ibn Kathir (4:43)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un geste simple, aussi pour les malades",
+     "texte": "'Ammâr ibn Yâsir n'avait pas d'eau. Il se roula dans la terre pour se purifier. Le Prophète ﷺ lui montra un geste plus simple : toucher la terre avec les mains, souffler dessus, puis les passer sur le visage et les mains.\n\nUne autre fois, un homme blessé à la tête devait se laver. Ses compagnons lui dirent, sans savoir, qu'il n'avait pas d'autre choix. Il se lava et mourut. Le Prophète ﷺ leur fit un grand reproche : ils auraient dû demander.\n\nUn malade pour qui l'eau est dangereuse peut donc utiliser cette facilité.",
+     "source": "Sahih al-Bukhari (338), d'après 'Ammâr ibn Yâsir ; Sunan Abû Dâwûd (336), d'après Jâbir, jugé bon (hasan) par Al-Albani"
+    }
+   ],
+   "noms": [
+    "al-afuww",
+    "al-ghafur"
+   ]
+  },
+  "45": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-wali",
+    "an-nasir"
+   ]
+  },
+  "46": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un mot à double sens",
+     "texte": "Ce verset parle de certains juifs de Médine, et non de tous. Ibn Kathir explique qu'ils faisaient semblant de dire « écoute-nous », alors qu'ils voulaient insulter le Prophète ﷺ. Le verset leur propose une parole respectueuse à la place.\n\nCe mot, « râ'inâ », est expliqué à la sourate 2 (2:104).",
+     "source": "Tafsir Ibn Kathir (4:46) ; Coran (2:104)"
+    }
+   ],
+   "noms": []
+  },
+  "47": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Ka'b entend ce verset",
+     "texte": "Il est rapporté que Ka'b al-Ahbâr, un savant juif du Yémen, entendit un homme réciter ce verset à Hims, en Syrie, à l'époque de 'Umar. Il en fut très touché et devint musulman. Il retourna au Yémen et revint avec sa famille, devenue musulmane elle aussi.\n\nLes gens du samedi, cités à la fin du verset, sont présentés à la sourate 7 (7:163).",
+     "source": "Tafsir Ibn Kathir (4:47) ; Coran (7:163)"
+    }
+   ],
+   "noms": []
+  },
+  "48": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un péché peut-il être trop grand ?",
+     "texte": "Ibn Kathir explique que ce verset parle de celui qui meurt en associant quelqu'un à Allah. Pendant sa vie, une personne peut se repentir de tout, même de cela. Pour les autres péchés, le pardon reste possible si Allah le veut.\n\nLe Prophète ﷺ rapporte qu'Allah promet un pardon presque aussi grand que la terre à celui qui viendrait à Lui avec autant de péchés, mais sans rien Lui associer.\n\nLe pardon de tous les péchés par le repentir est expliqué à la sourate 39 (39:53).",
+     "source": "Tafsir Ibn Kathir (4:48) ; Sunan At-Tirmidhi (3540), d'après Anas, jugé authentique par Al-Albani ; Coran (39:53)"
+    }
+   ],
+   "noms": [
+    "al-irada"
+   ]
+  },
+  "49": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un fil dans un noyau de datte",
+     "texte": "Le texte arabe dit que personne ne sera lésé, même d'un « fatîl ». Ibn 'Abbas et d'autres expliquent que ce mot désigne le petit fil qui se trouve dans la fente d'un noyau de datte. La justice d'Allah ne laisse donc rien de côté.\n\nLe verset reproche à des gens de se déclarer purs. Ne pas vanter sa propre piété est expliqué à la sourate 53 (53:32).",
+     "source": "Tafsir Ibn Kathir (4:49) ; Coran (53:32)"
+    }
+   ],
+   "noms": []
+  },
+  "51": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Une question posée à La Mecque",
+     "texte": "Il est rapporté que deux chefs juifs de Médine, Huyayy ibn Akhtab et Ka'b ibn al-Ashraf, allèrent à La Mecque.\n\nLes polythéistes leur demandèrent qui était le mieux guidé, eux ou le Prophète ﷺ. Les deux chefs répondirent que les polythéistes étaient mieux guidés. Ils croyaient pourtant à un Livre qui interdit les idoles.\n\nCe verset fut révélé. Il parle de ces chefs, et non de tous les juifs.",
+     "source": "Tafsir Ibn Kathir (4:51)"
+    },
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Que veulent dire « jibt » et « tâghût » ?",
+     "texte": "Ces deux mots se trouvent dans le texte arabe.\n\nPour 'Umar ibn al-Khattâb, « jibt » désigne la sorcellerie, et « tâghût » désigne Satan. L'imam Mâlik donne au second mot un sens plus large : tout ce que l'on adore à la place d'Allah.",
+     "source": "Tafsir Ibn Kathir (4:51)"
+    }
+   ],
+   "noms": []
+  },
+  "54": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi cette jalousie ?",
+     "texte": "Ibn Kathir explique que certains enviaient le Prophète ﷺ, car il était arabe et ne venait pas des Enfants d'Israël. Ce verset rappelle qu'Allah avait déjà donné des prophètes et des rois à la famille d'Ibrâhîm (Abraham). Il donne à qui Il veut.\n\nLa différence entre l'envie et le souhait d'un même bien est expliquée à la sourate 113 (113:5).",
+     "source": "Tafsir Ibn Kathir (4:54) ; Coran (113:5)"
+    }
+   ],
+   "noms": []
+  },
+  "56": {
+   "interet": [],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "57": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un arbre au Paradis",
+     "texte": "Ce verset parle d'une ombre épaisse. Le Prophète ﷺ a dit qu'il y a au Paradis un arbre si grand qu'un cavalier pourrait avancer cent ans sous son ombre.\n\nDans un pays très chaud comme l'Arabie, l'ombre est un grand repos.",
+     "source": "Sahih al-Bukhari (3252) et Sahih Muslim (2826), d'après Abû Hurayra ; Tafsir Ibn Kathir (4:57)"
+    }
+   ],
+   "noms": []
+  },
+  "58": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "La clé de la Ka'ba",
+     "texte": "Il est rapporté que, le jour de la conquête de La Mecque, le Prophète ﷺ prit la clé de la Ka'ba à 'Uthmân ibn Talha, dont la famille la gardait.\n\nLe Prophète ﷺ entra dans la Ka'ba. Il en sortit en récitant ce verset. Il appela ensuite 'Uthmân et lui rendit la clé. Il était vainqueur, et il rendit pourtant ce qui avait été confié à cette famille.\n\nIbn Kathir précise que ce verset concerne tout le monde.",
+     "source": "Tafsir Ibn Kathir (4:58)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'autre m'a trahi ?",
+     "texte": "Le Prophète ﷺ a dit de rendre ce qui a été confié. Il a aussi demandé de ne pas trahir celui qui nous a trahis.\n\nIbn Kathir explique qu'il faut rendre le bien même s'il n'y a ni écrit ni témoin. L'honnêteté ne dépend donc pas du comportement de l'autre.\n\nDemander ses droits devant la justice reste possible.",
+     "source": "Sunan Abû Dâwûd (3535), d'après Abû Hurayra, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:58)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "59": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un ordre qu'il ne fallait pas suivre",
+     "texte": "Le Prophète ﷺ envoya un groupe d'hommes avec un chef. Un jour, ce chef se mit en colère. Il fit allumer un feu et leur ordonna d'y entrer.\n\nLes hommes hésitèrent et n'y entrèrent pas. La colère du chef passa, et le feu s'éteignit.\n\nLe Prophète ﷺ l'apprit. Il dit que l'obéissance ne vaut que pour ce qui est bien. Obéir à un responsable a donc une limite : on n'obéit à personne pour faire le mal.",
+     "source": "Sahih al-Bukhari (4340), d'après 'Alî ; Tafsir Ibn Kathir (4:59)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire en cas de désaccord ?",
+     "texte": "Mujâhid explique que revenir à Allah et au Messager veut dire revenir au Coran et à la Sunna. La Sunna est l'enseignement du Prophète ﷺ.\n\nCe verset reconnaît donc que les croyants peuvent être en désaccord. Il leur donne un moyen de chercher la réponse ensemble. Une personne qui ne connaît pas ces textes peut demander à un savant.",
+     "source": "Tafsir Ibn Kathir (4:59)"
+    }
+   ],
+   "noms": []
+  },
+  "60": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Choisir un autre juge",
+     "texte": "Il est rapporté qu'un homme de Médine qui se disait musulman avait un désaccord avec un juif. Le juif proposa de demander au Prophète ﷺ de juger. L'autre homme préféra un autre juge. Ibn Kathir signale que d'autres récits existent, et que le verset a un sens général.\n\nCe verset parle d'hypocrites de cette époque, et Allah seul connaît les cœurs. Il ne permet pas à une personne d'accuser une autre de ne pas être croyante.",
+     "source": "Tafsir Ibn Kathir (4:60) ; Coran (4:63)"
+    }
+   ],
+   "noms": []
+  },
+  "63": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Conseiller en privé",
+     "texte": "Allah connaissait ce que ces hypocrites cachaient. Il ne demanda pourtant pas au Prophète ﷺ de les punir, mais de leur parler.\n\nIbn Kathir explique qu'il devait les conseiller seul à seul, avec des mots qui touchent le cœur. Un conseil donné en privé est donc plus respectueux qu'un reproche devant tout le monde.",
+     "source": "Tafsir Ibn Kathir (4:63)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "64": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui demander pardon aujourd'hui ?",
+     "texte": "Le Résumé de l'Exégèse précise que ce verset parle de venir voir le Prophète ﷺ de son vivant. Ces hommes pouvaient regretter leur faute devant lui, et il aurait demandé à Allah de leur pardonner.\n\nAujourd'hui, le croyant demande pardon directement à Allah, où qu'il soit. Il n'a besoin d'aucun intermédiaire.",
+     "source": "Résumé de l'Exégèse (4:64) ; Coran (39:53)"
+    }
+   ],
+   "noms": [
+    "at-tawwab",
+    "ar-rahim"
+   ]
+  },
+  "65": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "L'eau du jardin d'Az-Zubayr",
+     "texte": "Az-Zubayr et un homme de Médine partageaient l'eau d'un même ruisseau. Ils se disputèrent. Le Prophète ﷺ demanda à Az-Zubayr d'arroser, puis de laisser passer l'eau vers son voisin. C'était une solution généreuse pour les deux.\n\nL'homme se fâcha et dit que le Prophète ﷺ favorisait son cousin. Le visage du Prophète ﷺ changea de couleur. Il donna alors à Az-Zubayr tout son droit. Az-Zubayr pensait que ce verset fut révélé à ce sujet.",
+     "source": "Sahih al-Bukhari (4585), d'après 'Urwa ibn Az-Zubayr"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "66": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un ordre qui ne fut pas donné",
+     "texte": "Ce verset parle d'un ordre très dur avec le mot « si ». Allah ne l'a donc pas imposé à ces gens.\n\nLe Résumé de l'Exégèse invite à Le remercier de ne pas avoir demandé ce qui est trop pénible. Ce qui est demandé au croyant est plus facile. Le verset dit que l'appliquer rend la foi plus ferme.",
+     "source": "Résumé de l'Exégèse (4:66)"
+    }
+   ],
+   "noms": []
+  },
+  "69": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Un homme triste de perdre le Prophète ﷺ",
+     "texte": "Il est rapporté qu'un homme de Médine vint voir le Prophète ﷺ, l'air triste. Le Prophète ﷺ lui demanda pourquoi.\n\nL'homme expliqua qu'il aimait s'asseoir près de lui et le voir chaque jour. Il craignait de ne plus le voir dans l'au-delà, car le Prophète ﷺ serait avec les prophètes.\n\nLe Prophète ﷺ ne répondit pas tout de suite. Ce verset fut révélé, et il envoya la bonne nouvelle à cet homme.",
+     "source": "Tafsir Ibn Kathir (4:69)"
+    },
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Tu seras avec ceux que tu aimes »",
+     "texte": "Un homme demanda au Prophète ﷺ quand viendrait l'Heure. Le Prophète ﷺ lui demanda ce qu'il avait préparé. L'homme répondit : rien, sauf que j'aime Allah et Son Messager. Le Prophète ﷺ lui dit qu'il serait avec ceux qu'il aime.\n\nAnas raconte que rien n'avait rendu les Compagnons aussi heureux. Il espérait être avec le Prophète ﷺ, Abû Bakr et 'Umar, même si ses actions n'étaient pas comme les leurs.",
+     "source": "Sahih al-Bukhari (3688), d'après Anas"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des mots dits pendant sa dernière maladie",
+     "texte": "Le Prophète ﷺ avait dit que tout prophète malade reçoit un choix entre ce monde et l'au-delà.\n\nPendant sa dernière maladie, sa voix était devenue faible. 'Aïcha l'entendit réciter une partie de ce verset : en compagnie des prophètes, des véridiques, des martyrs et des vertueux. Elle comprit que ce choix lui était donné.",
+     "source": "Sahih al-Bukhari (4586), d'après 'Aïcha"
+    }
+   ],
+   "noms": []
+  },
+  "70": {
+   "interet": [],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "71": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La prudence n'est pas un manque de foi",
+     "texte": "Ibn Kathir explique qu'Allah ordonne ici aux croyants de prendre leurs précautions et de bien se préparer face à l'ennemi. À cette époque, les musulmans de Médine étaient menacés.\n\nFaire confiance à Allah ne dispense donc pas d'être prudent.",
+     "source": "Tafsir Ibn Kathir (4:71)"
+    }
+   ],
+   "noms": []
+  },
+  "72": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Content d'être absent, puis jaloux",
+     "texte": "Mujâhid explique que ce passage parle d'hypocrites. Si les musulmans souffraient, ils se réjouissaient d'être restés chez eux. Si les musulmans gagnaient, ils regrettaient seulement leur part des biens.\n\nIls ne partageaient donc ni la peine ni la joie des autres. Une personne malade ou qui a une vraie raison d'être absente n'est pas concernée.",
+     "source": "Tafsir Ibn Kathir (4:72-73)"
+    }
+   ],
+   "noms": []
+  },
+  "75": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ibn 'Abbas et sa mère",
+     "texte": "Des musulmans étaient restés bloqués à La Mecque, où ils étaient maltraités. Parmi eux, il y avait des femmes et des enfants.\n\nIbn 'Abbas racontait que sa mère et lui faisaient partie de ces opprimés : elle parmi les femmes, et lui parmi les enfants. La ville injuste dont parle ce verset est donc La Mecque de cette époque. Le but était de protéger des personnes sans défense.\n\nLes limites à respecter dans un combat sont expliquées à la sourate 2 (2:190).",
+     "source": "Sahih al-Bukhari (4587 ; 1357), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:75) ; Coran (2:190)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "77": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« On m'a ordonné de pardonner »",
+     "texte": "À La Mecque, les musulmans étaient persécutés. 'Abd Ar-Rahmân ibn 'Awf et d'autres Compagnons dirent au Prophète ﷺ qu'ils étaient respectés avant l'islam, et qu'ils étaient humiliés depuis. Il leur répondit qu'il avait reçu l'ordre de pardonner, et il leur demanda de ne pas combattre.\n\nPlus tard, à Médine, le combat fut ordonné, et certains eurent peur. Ce verset fut révélé. Ibn Kathir explique cette peur : la guerre fait couler le sang et laisse des orphelins et des veuves.",
+     "source": "Sunan An-Nasâ'î (3086), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:77)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "78": {
+   "interet": [
+    {
+     "theme": "MORT",
+     "badges": [],
+     "fiabilite": "FAIBLE",
+     "titre": "Khâlid mourut dans son lit",
+     "texte": "Il est rapporté que Khâlid ibn al-Walîd, malade et couché dans son lit, parla de sa vie avant de mourir. Il avait participé à de nombreuses batailles et portait des blessures partout sur le corps. Il s'étonnait donc de mourir dans son lit.\n\nIbn Kathir cite son exemple pour ce verset : chaque personne a un terme fixé par Allah. Cela n'empêche pas de se soigner et d'être prudent, comme le demande le verset 71.",
+     "source": "Tafsir Ibn Kathir (4:78) ; Coran (4:71)"
+    },
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Accuser le Prophète ﷺ des malheurs",
+     "texte": "Quand il y avait une sécheresse ou un décès, des hypocrites disaient que cela venait du Prophète ﷺ. Ibn Kathir rappelle que le peuple de Pharaon disait la même chose de Mûsâ (Moïse).\n\nLe verset répond que tout arrive par la volonté d'Allah. Une personne ne porte donc pas malheur.",
+     "source": "Tafsir Ibn Kathir (4:78) ; Coran (7:131)"
+    }
+   ],
+   "noms": []
+  },
+  "79": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce verset accuse-t-il celui qui souffre ?",
+     "texte": "Le verset 78 dit que tout vient d'Allah, et le verset 79 relie le malheur à nos actes. Les deux vont ensemble : Ibn Kathir explique que tout arrive par le décret d'Allah, et que nos fautes peuvent être la cause d'un malheur.\n\nLe Prophète ﷺ a aussi dit que la fatigue, la maladie, la tristesse et même la piqûre d'une épine effacent des fautes du croyant.\n\nCe verset ne permet pas de dire à une personne pourquoi elle souffre. Cela est expliqué à la sourate 42 (42:30).",
+     "source": "Tafsir Ibn Kathir (4:78-79) ; Sahih al-Bukhari (5641), d'après Abû Sa'îd al-Khudrî et Abû Hurayra ; Coran (42:30)"
+    }
+   ],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "81": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Oui le jour, non la nuit",
+     "texte": "Des hypocrites disaient au Prophète ﷺ qu'ils obéissaient. La nuit, ils préparaient entre eux autre chose.\n\nIbn Kathir explique qu'Allah demande au Prophète ﷺ de leur pardonner, d'être patient et de ne pas révéler leurs noms aux gens. Il lui demande aussi de compter sur Lui.",
+     "source": "Tafsir Ibn Kathir (4:81)"
+    }
+   ],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "82": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Que faire d'un verset que l'on ne comprend pas ?",
+     "texte": "Ibn Kathir explique que les versets du Coran ne se contredisent pas : les passages clairs aident à comprendre les autres. Il cite une parole du Prophète ﷺ : appliquer ce que l'on connaît, et confier ce que l'on ne connaît pas à ceux qui le savent.\n\nNe pas comprendre un verset n'est donc pas une faute. On peut poser la question.\n\nLes versets clairs et les autres sont expliqués à la sourate 3 (3:7).",
+     "source": "Tafsir Ibn Kathir (4:82) ; Coran (3:7)"
+    }
+   ],
+   "noms": []
+  },
+  "83": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "'Umar va vérifier la rumeur",
+     "texte": "Un jour, les gens disaient à la mosquée que le Prophète ﷺ avait divorcé de ses épouses. 'Umar ne répéta pas cette nouvelle. Il alla voir le Prophète ﷺ et lui posa la question.\n\nLe Prophète ﷺ répondit que non. 'Umar se mit alors à la porte de la mosquée et annonça à voix haute que c'était faux. Il raconte que ce verset fut révélé, et qu'il fut de ceux qui cherchèrent la vérité.",
+     "source": "Sahih Muslim (1479), d'après 'Umar ibn al-Khattâb ; Tafsir Ibn Kathir (4:83)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Répéter tout ce que l'on entend",
+     "texte": "Le Prophète ﷺ a dit que raconter tout ce que l'on entend suffit pour être menteur. Une personne peut donc répandre un mensonge sans l'avoir inventé.\n\nAvant de partager une nouvelle, il faut la vérifier, surtout si elle peut faire peur ou blesser quelqu'un.",
+     "source": "Sunan Abû Dâwûd (4992), d'après Abû Hurayra, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:83)"
+    }
+   ],
+   "noms": []
+  },
+  "85": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Parler en faveur de quelqu'un",
+     "texte": "Le texte arabe emploie le mot « shafâ'a », qui veut dire intervenir pour une autre personne. Mujâhid explique que ce verset parle des gens qui interviennent les uns pour les autres.\n\nQuand une personne venait demander de l'aide, le Prophète ﷺ disait à ses Compagnons de parler en sa faveur, car ils seraient récompensés. Dire un mot pour aider quelqu'un est donc une bonne action, même si la demande est refusée.",
+     "source": "Tafsir Ibn Kathir (4:85) ; Sahih al-Bukhari (1432), d'après Abû Mûsâ"
+    }
+   ],
+   "noms": [
+    "al-muqit"
+   ]
+  },
+  "86": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dix, vingt, trente",
+     "texte": "Un homme salua le Prophète ﷺ en disant : que la paix soit sur vous. Le Prophète ﷺ lui répondit, puis dit : dix. Un deuxième ajouta la miséricorde d'Allah, et le Prophète ﷺ dit : vingt. Un troisième ajouta aussi Ses bénédictions, et le Prophète ﷺ dit : trente.\n\nCes nombres désignent des récompenses. Ibn Kathir explique que rendre le même salut à un musulman est obligatoire, et que répondre mieux est recommandé.",
+     "source": "Sunan Abû Dâwûd (5195), d'après 'Imrân ibn Husayn, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:86)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Saluer aussi ceux que l'on ne connaît pas",
+     "texte": "Un homme demanda au Prophète ﷺ quelle était la meilleure pratique en islam. Il répondit : donner à manger, et saluer ceux que l'on connaît et ceux que l'on ne connaît pas. Un simple salut peut faire du bien à une personne seule.\n\nLa belle réponse d'Ibrâhîm (Abraham) à un salut est expliquée à la sourate 11 (11:69).",
+     "source": "Sahih al-Bukhari (12), d'après 'Abd Allâh ibn 'Amr ; Coran (11:69)"
+    }
+   ],
+   "noms": [
+    "al-hasib"
+   ]
+  },
+  "88": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Les Compagnons n'étaient pas d'accord",
+     "texte": "Zayd ibn Thâbit raconte que des hommes partirent avec le Prophète ﷺ vers Uhud, puis firent demi-tour. Les Compagnons se divisèrent en deux groupes à leur sujet. Les uns voulaient les combattre, les autres non. Ce verset fut révélé.\n\nIbn Kathir cite aussi un autre récit, qui parle de gens de La Mecque : ils se disaient musulmans et aidaient les polythéistes.",
+     "source": "Sahih al-Bukhari (4050), d'après Zayd ibn Thâbit ; Tafsir Ibn Kathir (4:88)"
+    }
+   ],
+   "noms": []
+  },
+  "89": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "À qui s'adressait cet ordre ?",
+     "texte": "Lu seul, ce verset peut choquer. Il parle d'une guerre de cette époque, et de gens qui faisaient semblant d'être musulmans tout en aidant l'ennemi. L'ordre s'adressait au Prophète ﷺ, qui dirigeait Médine, et à son armée. Le verset suivant protège aussitôt ceux qui ne combattent pas.\n\nAucune personne ne peut appliquer ce verset elle-même, ni accuser quelqu'un d'hypocrisie. Les limites à respecter dans un combat sont expliquées à la sourate 2 (2:190).",
+     "source": "Tafsir Ibn Kathir (4:88-91) ; Coran (4:90 ; 2:190)"
+    }
+   ],
+   "noms": []
+  },
+  "90": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui ne veulent pas se battre",
+     "texte": "Ibn Kathir explique que deux groupes sont protégés. Le premier rejoint un peuple qui a un accord de paix avec les musulmans. Le second ne veut combattre ni les musulmans ni son propre peuple. S'ils proposent la paix, il est interdit de les attaquer.\n\nIbn Kathir donne l'exemple d'Al-'Abbâs, l'oncle du Prophète ﷺ. Il était venu à Badr sans vouloir se battre, et le Prophète ﷺ demanda de ne pas le tuer.\n\nUn avis rapporté d'Ibn 'Abbas dit que cette règle fut remplacée plus tard.",
+     "source": "Tafsir Ibn Kathir (4:90)"
+    }
+   ],
+   "noms": []
+  },
+  "92": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "'Ayyâsh ne savait pas",
+     "texte": "Il est rapporté qu'un homme avait torturé 'Ayyâsh ibn Abî Rabî'a à cause de sa foi. Plus tard, cet homme devint musulman et émigra. 'Ayyâsh ne le savait pas.\n\nLe jour de la conquête de La Mecque, 'Ayyâsh le vit. Il le prit encore pour un ennemi et le tua. Ce verset fut révélé à ce sujet.\n\nIbn Kathir signale que d'autres causes sont aussi rapportées.",
+     "source": "Tafsir Ibn Kathir (4:92)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une erreur n'est pas un crime",
+     "texte": "Le Coran sépare clairement l'accident (verset 92) et le meurtre (verset 93). Celui qui tue par erreur doit réparer : une compensation pour la famille, et un acte envers Allah.\n\nIbn Kathir explique que la compensation était payée par les proches du responsable, et non par lui seul. Elle est due aussi quand la famille de la victime appartient à un peuple non musulman lié par un accord de paix.\n\nUne personne qui a causé la mort de quelqu'un sans le vouloir peut porter un poids très lourd. Elle peut demander conseil à un savant, et de l'aide à un professionnel.",
+     "source": "Tafsir Ibn Kathir (4:92) ; Coran (4:92-93)"
+    }
+   ],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "93": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un meurtrier peut-il se repentir ?",
+     "texte": "Le Prophète ﷺ a dit que la disparition de ce monde est moins grave pour Allah que le meurtre d'un musulman. La vie de tout innocent est sacrée.\n\nIbn 'Abbas pensait que le repentir du meurtrier n'est pas accepté. Ibn Kathir explique que la majorité des savants pense le contraire : Allah accepte le repentir sincère, même pour ce péché, et Il dédommagera la victime. Se repentir ne supprime pas la justice sur terre.\n\nL'histoire de l'homme qui avait tué cent personnes est racontée à la sourate 39 (39:53).",
+     "source": "Sunan An-Nasâ'î (3987), d'après 'Abd Allâh ibn 'Amr, jugé authentique par Al-Albani ; Sahih al-Bukhari (4590), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:93) ; Coran (39:53)"
+    }
+   ],
+   "noms": [
+    "al-ghadab"
+   ]
+  },
+  "94": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le berger qui avait dit « salâm »",
+     "texte": "Ibn 'Abbas raconte que des musulmans rencontrèrent un homme avec ses moutons. Il les salua avec le salut de l'islam. Ils le tuèrent pourtant et prirent ses moutons.\n\nCe verset leur fit un grand reproche. Sa'îd ibn Jubayr explique qu'ils avaient eux-mêmes caché leur foi à La Mecque, comme ce berger.\n\nOn doit donc accepter ce qu'une personne dit de sa foi.",
+     "source": "Sahih al-Bukhari (4591), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:94)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le regret d'Usâma",
+     "texte": "Usâma ibn Zayd raconte qu'au cours d'un combat, un homme prononça l'attestation de foi, et qu'il le tua.\n\nLe Prophète ﷺ lui demanda : « L'as-tu tué après qu'il a dit cela ? » Usâma répondit que l'homme voulait seulement se protéger. Le Prophète ﷺ répéta sa question encore et encore.\n\nUsâma en eut un immense regret. Personne ne peut donc juger ce qu'il y a dans le cœur d'un autre.",
+     "source": "Sahih al-Bukhari (4269), d'après Usâma ibn Zayd"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "95": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Une réponse pour un homme aveugle",
+     "texte": "Le Prophète ﷺ dictait ce verset à Zayd ibn Thâbit, qui l'écrivait. Ibn Umm Maktûm arriva alors. Il était aveugle. Il dit qu'il partirait au combat s'il le pouvait.\n\nLa révélation reprit aussitôt. Les mots qui dispensent les malades et les infirmes furent ajoutés. Sa remarque reçut donc une réponse dans le Coran.\n\nUn autre récit sur Ibn Umm Maktûm est présenté à la sourate 80 (80:1).",
+     "source": "Sahih al-Bukhari (4592), d'après Zayd ibn Thâbit ; Coran (80:1)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Absents, mais avec eux",
+     "texte": "En revenant de Tabûk, le Prophète ﷺ dit à ses Compagnons que des gens restés à Médine avaient été avec eux à chaque étape du chemin.\n\nLes Compagnons s'étonnèrent de cette parole. Il leur expliqua que ces gens avaient une vraie raison de ne pas venir. Une personne malade ou empêchée garde donc la valeur de son intention.",
+     "source": "Sahih al-Bukhari (4423), d'après Anas"
+    }
+   ],
+   "noms": []
+  },
+  "96": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "97": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "De qui parle ce verset ?",
+     "texte": "Ibn 'Abbas explique que des musulmans étaient restés à La Mecque. Ils sortaient avec l'armée des polythéistes contre le Prophète ﷺ, et certains furent tués.\n\nIbn Kathir précise que ce verset vise ceux qui ne pouvaient pas pratiquer leur foi, qui avaient la possibilité de partir, et qui restaient.\n\nCe verset ne reproche rien à une personne qui peut pratiquer sa religion là où elle vit, ni à celle qui n'a pas les moyens de partir.",
+     "source": "Sahih al-Bukhari (4596), d'après Ibn 'Abbas ; Tafsir Ibn Kathir (4:97-98)"
+    }
+   ],
+   "noms": []
+  },
+  "98": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ceux qui ne pouvaient pas partir",
+     "texte": "Ibn 'Abbas disait que sa mère et lui faisaient partie de ceux qu'Allah a excusés. Il était enfant, et elle n'avait pas de moyen de partir. Allah ne demande donc pas l'impossible.\n\nLeur situation à La Mecque est présentée plus haut (4:75).",
+     "source": "Sahih al-Bukhari (4588), d'après Ibn 'Abbas ; Coran (4:75)"
+    }
+   ],
+   "noms": []
+  },
+  "99": {
+   "interet": [],
+   "noms": [
+    "al-afuww",
+    "al-ghafur"
+   ]
+  },
+  "100": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si l'on meurt avant d'arriver ?",
+     "texte": "Ibn Kathir explique que celui qui émigre pour Allah et meurt en route reçoit la récompense de l'émigration. Il cite la parole du Prophète ﷺ : les actions ne valent que par les intentions, et chacun aura selon son intention. Un projet sincère compte donc, même s'il n'est pas terminé.\n\nL'émigration vers l'Abyssinie est présentée à la sourate 29 (29:56).",
+     "source": "Tafsir Ibn Kathir (4:100) ; Sahih al-Bukhari (1), d'après 'Umar ibn al-Khattâb ; Coran (29:56)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "101": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Un cadeau d'Allah »",
+     "texte": "Ce verset permet de raccourcir la prière en voyage quand on craint l'ennemi. Ya'lâ ibn Umayya demanda à 'Umar si cela restait permis en temps de paix. 'Umar répondit qu'il s'était posé la même question et l'avait demandé au Prophète ﷺ. Le Prophète ﷺ avait répondu que c'est un cadeau d'Allah, et qu'il faut l'accepter.\n\nIbn Kathir explique que les prières de quatre unités passent à deux. Le verset parle de la peur, car les voyages étaient souvent dangereux à cette époque.",
+     "source": "Sahih Muslim (686) et Sunan At-Tirmidhi (3034), d'après 'Umar ibn al-Khattâb ; Tafsir Ibn Kathir (4:101)"
+    }
+   ],
+   "noms": []
+  },
+  "102": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB",
+      "LIEU"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le piège de 'Usfân",
+     "texte": "'Usfân est un lieu proche de La Mecque. Khâlid ibn al-Walîd n'était pas encore musulman et commandait les polythéistes.\n\nIls virent les musulmans prier ensemble à midi et pensèrent qu'ils auraient pu les attaquer à ce moment. Ils voulurent le faire pendant la prière suivante. Ce verset fut révélé entre les deux prières. Les musulmans prièrent donc avec le Prophète ﷺ en montant la garde à tour de rôle.",
+     "source": "Sunan Abû Dâwûd (1236), d'après Abû 'Ayyâsh az-Zuraqî, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:102)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La prière ne s'arrête pas, elle s'adapte",
+     "texte": "Ibn 'Abbas explique que la facilité donnée aux malades dans ce verset concernait 'Abd Ar-Rahmân ibn 'Awf, qui était blessé. Même dans le danger, la prière ne fut pas supprimée, mais elle fut adaptée. Une personne malade peut aussi prier selon ce qu'elle peut faire.\n\nLa prière dans une très grande peur est expliquée à la sourate 2 (2:239), et la prière du malade à la sourate 3 (3:191).",
+     "source": "Sahih al-Bukhari (4599), d'après Ibn 'Abbas ; Coran (2:239 ; 3:191)"
+    }
+   ],
+   "noms": []
+  },
+  "103": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un rendez-vous à heure fixe",
+     "texte": "Le mot « kitâb » veut souvent dire « livre ». Ibn 'Abbas explique qu'il veut dire ici « une obligation ». Il ajoute que la prière a un temps fixé, comme le pèlerinage.\n\nLes prières sont donc réparties dans la journée, comme des rendez-vous réguliers. Ce verset invite aussi à se souvenir d'Allah après la prière, dans toutes les positions.",
+     "source": "Tafsir Ibn Kathir (4:103)"
+    }
+   ],
+   "noms": []
+  },
+  "104": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "105": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Un vol de farine à Médine",
+     "texte": "Qatâda ibn an-Nu'mân raconte que l'on vola de la farine et des armes chez son oncle Rifâ'a. Les voleurs appartenaient à une famille de Médine, les Banû Ubayriq. Ils accusèrent un homme pieux, Labîd ibn Sahl.\n\nDes gens de leur entourage allèrent ensuite dire au Prophète ﷺ qu'on les accusait sans preuve. Le Prophète ﷺ jugeait d'après ce qu'il entendait. Il reprocha donc à Qatâda d'accuser cette famille sans preuve.\n\nCes versets furent alors révélés. Ils firent connaître la vérité et innocentèrent Labîd. Les armes furent rendues à Rifâ'a, qui les donna pour la cause d'Allah.",
+     "source": "Sunan At-Tirmidhi (3036), d'après Qatâda ibn an-Nu'mân, jugé bon (hasan) par Al-Albani"
+    }
+   ],
+   "noms": []
+  },
+  "106": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "107": {
+   "interet": [],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "108": {
+   "interet": [],
+   "noms": [
+    "al-maiyya",
+    "al-muhit"
+   ]
+  },
+  "110": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux unités de prière après une faute",
+     "texte": "Même dans ce passage sévère, une porte reste ouverte. Abû Bakr rapporte une parole du Prophète ﷺ : celui qui commet un péché, fait ses ablutions, prie deux unités et demande pardon à Allah est pardonné.\n\nIbn Kathir explique que ce verset concerne les petites et les grandes fautes. Celui qui a pris le bien d'un autre doit aussi le rendre.",
+     "source": "Sunan Abû Dâwûd (1521), d'après Abû Bakr, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:110)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "111": {
+   "interet": [],
+   "noms": [
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "112": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Deux fautes au lieu d'une",
+     "texte": "Les Banû Ubayriq avaient volé, puis ils avaient accusé Labîd. Ce verset vise cette seconde faute : faire porter son acte par un innocent.\n\nMentir pour se protéger aggrave donc la situation. Une personne accusée à tort peut trouver dans ce passage un soutien : Allah connaît la vérité.",
+     "source": "Sunan At-Tirmidhi (3036), d'après Qatâda ibn an-Nu'mân, jugé bon (hasan) par Al-Albani ; Coran (4:112)"
+    }
+   ],
+   "noms": []
+  },
+  "113": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le Livre et la Sagesse",
+     "texte": "Le Résumé de l'Exégèse explique que le Livre désigne le Coran. La Sagesse, « al-hikma », désigne la Sunna, l'enseignement du Prophète ﷺ.\n\nIl ajoute qu'Allah a protégé le Prophète ﷺ de l'erreur. On avait essayé de le tromper, et la révélation lui montra la vérité.",
+     "source": "Résumé de l'Exégèse (4:113)"
+    }
+   ],
+   "noms": []
+  },
+  "114": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Mieux que le jeûne et l'aumône ?",
+     "texte": "Le Prophète ﷺ demanda un jour à ses Compagnons s'ils voulaient connaître une action d'un rang plus élevé que le jeûne, la prière et l'aumône. Il répondit : réconcilier les gens. Il ajouta que gâcher les relations est destructeur.\n\nCe hadith montre l'importance de la paix entre les gens. La réconciliation ne remplace pas les prières obligatoires ni le jeûne du Ramadan.",
+     "source": "Sunan Abû Dâwûd (4919), d'après Abû Ad-Dardâ', jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:114)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ne rapporter que le bien",
+     "texte": "Umm Kulthûm bint 'Uqba rapporte une parole du Prophète ﷺ : celui qui réconcilie les gens en disant du bien n'est pas un menteur. Pour calmer une dispute, on peut donc rapporter les bonnes paroles de chacun et laisser de côté ce qui blesse.\n\nRéconcilier ne veut pas dire cacher une violence ou une injustice.",
+     "source": "Sahih al-Bukhari (2692), d'après Umm Kulthûm bint 'Uqba"
+    }
+   ],
+   "noms": []
+  },
+  "115": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quand la vérité est devenue claire",
+     "texte": "Ibn Kathir explique que ce verset vise celui qui s'oppose au Prophète ﷺ volontairement, après avoir bien reconnu la vérité. Le verset ne parle donc pas d'une personne qui cherche, qui doute ou qui ne sait pas encore.\n\nIbn Kathir voit aussi dans « la voie des croyants » un signe que les musulmans ne se trompent pas quand ils sont tous d'accord.",
+     "source": "Tafsir Ibn Kathir (4:115)"
+    }
+   ],
+   "noms": []
+  },
+  "116": {
+   "interet": [],
+   "noms": [
+    "al-irada"
+   ]
+  },
+  "117": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Des idoles aux noms de femmes",
+     "texte": "Ad-Dahhâk explique que les polythéistes prenaient les anges pour des filles d'Allah. Ils fabriquèrent donc des statues en forme de jeunes filles et les adorèrent, en disant que cela les rapprochait d'Allah.\n\nDeux de ces idoles, Al-Lât et Al-'Uzzâ, sont présentées à la sourate 53 (53:19). Le pardon de ce péché est expliqué plus haut (4:48).",
+     "source": "Tafsir Ibn Kathir (4:117) ; Coran (53:19 ; 4:48)"
+    }
+   ],
+   "noms": []
+  },
+  "119": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi fendre les oreilles des bêtes ?",
+     "texte": "Qatâda et As-Suddî expliquent cette coutume d'avant l'islam. Des gens fendaient l'oreille de certaines bêtes pour les marquer. Le Résumé de l'Exégèse précise qu'ils s'interdisaient ainsi ce qu'Allah avait permis.\n\nLes noms de ces bêtes sont expliqués à la sourate 10 (10:59).",
+     "source": "Tafsir Ibn Kathir (4:119) ; Résumé de l'Exégèse (4:119) ; Coran (10:59)"
+    },
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Modifier la création d'Allah »",
+     "texte": "Al-Hasan al-Basrî donne l'exemple du tatouage. Ibn Mas'ûd citait aussi des changements faits pour la beauté. D'autres savants, à propos d'un verset proche, expliquent le mot « création » par la religion d'Allah. Cela est présenté à la sourate 30 (30:30).\n\nCes exemples ne parlent pas des soins médicaux ni de la réparation d'une blessure. Une personne tatouée n'est pas rejetée : la porte du pardon reste ouverte, et personne ne doit se moquer d'elle.",
+     "source": "Tafsir Ibn Kathir (4:119) ; Coran (30:30)"
+    }
+   ],
+   "noms": []
+  },
+  "120": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Plus tard, tu as le temps »",
+     "texte": "Ibn Kathir explique une des ruses de Satan : il donne de faux espoirs et pousse à remettre les bonnes actions à plus tard. Il fait croire à ses alliés qu'ils sont gagnants. Commencer par une petite bonne action aujourd'hui est donc une façon de lui résister.\n\nSatan reconnaîtra lui-même qu'il n'a pas tenu ses promesses. Cela est expliqué à la sourate 14 (14:22).",
+     "source": "Tafsir Ibn Kathir (4:119-120) ; Coran (14:22)"
+    }
+   ],
+   "noms": []
+  },
+  "123": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Qui est le plus proche d'Allah ?",
+     "texte": "Il est rapporté que des musulmans et des gens du Livre se vantaient chacun de leur prophète et de leur livre. Qatâda rapporte ce récit. Ce verset répondit aux uns et aux autres.\n\nIbn Kathir en tire une leçon : la foi n'est pas un souhait. Elle se trouve dans le cœur, et les actes la confirment.",
+     "source": "Tafsir Ibn Kathir (4:123)"
+    },
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le verset qui inquiéta les Compagnons",
+     "texte": "Abû Hurayra raconte que ce verset fut très dur pour les musulmans, car chacun fait des fautes.\n\nLe Prophète ﷺ les rassura : tout ce qui touche un musulman efface des fautes, même une épine qui le pique. Ibn 'Abbas ajoutait que celui qui se repent est pardonné.\n\nCe verset ne permet pas de dire à une personne que sa maladie est une punition.",
+     "source": "Sahih Muslim (2574), d'après Abû Hurayra ; Tafsir Ibn Kathir (4:123)"
+    }
+   ],
+   "noms": []
+  },
+  "124": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le creux d'un noyau de datte",
+     "texte": "Le texte arabe emploie le mot « naqîr », le petit creux au dos d'un noyau de datte. Pas même cela ne sera retiré à celui qui croit et fait le bien. Ce verset cite l'homme et la femme.\n\nUne image proche, le fil du noyau, est expliquée plus haut (4:49).",
+     "source": "Tafsir Ibn Kathir (4:124) ; Coran (4:49)"
+    }
+   ],
+   "noms": []
+  },
+  "125": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ibrâhîm, l'ami intime d'Allah",
+     "texte": "Le texte arabe appelle Ibrâhîm (Abraham) « khalîl ». Ibn Kathir explique que ce mot désigne le plus haut degré de l'amour. Ibrâhîm l'atteignit en obéissant à son Seigneur.\n\nDans un de ses derniers discours, le Prophète ﷺ dit que s'il avait dû prendre un ami intime parmi les gens, il aurait choisi Abû Bakr. Mais il était lui-même l'ami intime d'Allah.",
+     "source": "Tafsir Ibn Kathir (4:125) ; Sahih al-Bukhari (3654) et Sahih Muslim (2382), d'après Abû Sa'îd al-Khudrî"
+    }
+   ],
+   "noms": [
+    "al-mahabba"
+   ]
+  },
+  "126": {
+   "interet": [],
+   "noms": [
+    "al-muhit"
+   ]
+  },
+  "127": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Empêchée de se marier à cause de son argent",
+     "texte": "'Aïcha explique que ce verset parle d'une orpheline riche qui vit chez son tuteur. Il ne veut pas l'épouser. Il refuse aussi de la marier à un autre, car ce mari aurait une part des biens. Elle reste donc bloquée.\n\nIbn 'Abbas raconte qu'avant l'islam, le tuteur jetait son vêtement sur elle, et plus personne n'osait l'épouser. Allah interdit cela.\n\nLe début de cette question est expliqué plus haut (4:3).",
+     "source": "Sahih al-Bukhari (4600), d'après 'Aïcha ; Tafsir Ibn Kathir (4:127) ; Coran (4:3)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  },
+  "128": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Le choix de Sawda",
+     "texte": "Sawda, une épouse du Prophète ﷺ, avait vieilli et craignait un divorce. Elle proposa elle-même de rester mariée et de donner son jour à 'Aïcha. Le Prophète ﷺ accepta. Ibn 'Abbas relie ce verset à cet accord. Il ajoute que tout accord accepté par les deux époux est permis.\n\nC'est une possibilité, et non un devoir. Une femme n'est jamais obligée de renoncer à ses droits, et un mari n'a pas le droit de l'y forcer (4:19).",
+     "source": "Sunan At-Tirmidhi (3040), d'après Ibn 'Abbas, jugé authentique par Al-Albani ; Coran (4:19)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "129": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Ni mariée, ni libre",
+     "texte": "Ibn 'Abbas et d'autres expliquent que l'égalité impossible est celle de l'amour, car on ne commande pas son cœur. Le mari doit rester juste dans ce qu'il peut contrôler, comme le temps et les dépenses.\n\nLe mot « mu'allaqa » désigne une femme « suspendue » : ni vraiment mariée, ni divorcée. Ce verset interdit de laisser une épouse dans cette situation.\n\nLa condition de justice pour avoir plusieurs épouses est expliquée plus haut (4:3).",
+     "source": "Tafsir Ibn Kathir (4:129) ; Coran (4:3)"
+    }
+   ],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "130": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Après une séparation",
+     "texte": "Ces versets encouragent d'abord la réconciliation. Le verset 130 parle ensuite de la séparation, sans reproche.\n\nIbn Kathir explique qu'Allah peut donner à chacun un meilleur conjoint. Le divorce n'est donc pas la fin d'une vie. Une personne séparée peut garder l'espoir, car les faveurs d'Allah sont vastes.",
+     "source": "Tafsir Ibn Kathir (4:130)"
+    }
+   ],
+   "noms": [
+    "al-wasi",
+    "al-hakim"
+   ]
+  },
+  "131": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le même conseil depuis toujours",
+     "texte": "Ibn Kathir explique qu'Allah donna le même conseil aux gens du Livre et aux musulmans : Le craindre et L'adorer seul. Il rappelle que Mûsâ (Moïse) dit à son peuple qu'Allah n'a besoin de personne.\n\nNos prières ne Lui apportent donc rien : c'est nous qui en avons besoin.",
+     "source": "Tafsir Ibn Kathir (4:131) ; Coran (14:8)"
+    }
+   ],
+   "noms": [
+    "al-ghani",
+    "al-hamid"
+   ]
+  },
+  "132": {
+   "interet": [],
+   "noms": [
+    "al-wakil"
+   ]
+  },
+  "133": {
+   "interet": [],
+   "noms": [
+    "al-irada",
+    "al-qadir"
+   ]
+  },
+  "134": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "A-t-on le droit de demander pour ce monde ?",
+     "texte": "Oui. Ibn Kathir explique qu'Allah possède la récompense de ce monde et celle de l'au-delà. On peut donc Lui demander les deux. Il cite l'invocation de la sourate 2, qui demande un bien ici-bas et un bien dans l'au-delà (2:201).\n\nDemander un travail, la santé ou un logement n'est donc pas un manque de foi. Ce verset conseille seulement de ne pas s'arrêter là.",
+     "source": "Tafsir Ibn Kathir (4:134) ; Coran (2:201)"
+    }
+   ],
+   "noms": [
+    "as-sami",
+    "al-basir"
+   ]
+  },
+  "135": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ni pour le riche, ni pour le pauvre",
+     "texte": "Ibn Kathir explique que le témoin ne doit pas favoriser une personne parce qu'elle est riche. Il ne doit pas non plus changer la vérité par pitié pour une personne pauvre.\n\nAllah sait mieux que nous ce qui est bon pour chacun. On peut aider un pauvre avec son argent ou son temps, mais pas avec un faux témoignage.",
+     "source": "Tafsir Ibn Kathir (4:135)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Abd Allâh ibn Rawâha refuse un cadeau",
+     "texte": "Le Prophète ﷺ envoya 'Abd Allâh ibn Rawâha évaluer les récoltes de Khaybar, où vivaient des juifs. On lui proposa un cadeau pour qu'il les avantage. Il refusa.\n\nIl expliqua que ni son amour pour le Prophète ﷺ ni son hostilité envers eux ne l'empêcheraient d'être juste. Ils répondirent que c'est sur cette justice que reposent les cieux et la terre.",
+     "source": "Tafsir Ibn Kathir (4:135)"
+    }
+   ],
+   "noms": [
+    "al-khabir"
+   ]
+  },
+  "136": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Dire « croyez » à des croyants ?",
+     "texte": "Ce verset demande de croire à des gens qui croient déjà. Ibn Kathir explique qu'il s'agit de compléter sa foi et de la garder.\n\nIl compare cela à la Fâtiha : le croyant y demande chaque jour d'être guidé, alors qu'il est déjà musulman. La foi a donc besoin d'être entretenue.",
+     "source": "Tafsir Ibn Kathir (4:136) ; Coran (1:6)"
+    }
+   ],
+   "noms": []
+  },
+  "137": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Et si je suis déjà parti et revenu ?",
+     "texte": "Ce verset peut faire peur à une personne qui a quitté la foi, puis qui y revient. Ibn 'Abbas et Mujâhid expliquent qu'il parle de ceux qui restent dans le refus jusqu'à leur mort.\n\nTant qu'une personne est en vie, elle peut donc revenir à Allah, même après plusieurs départs. Le verset 146 parle aussi de ce retour.",
+     "source": "Tafsir Ibn Kathir (4:137) ; Coran (4:146)"
+    }
+   ],
+   "noms": []
+  },
+  "140": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Se lever et partir",
+     "texte": "Ce verset rappelle une règle déjà révélée à La Mecque, à la sourate 6. Quand des gens se moquent des versets d'Allah, le croyant quitte le groupe. Le verset ne lui demande pas de les insulter ni de les frapper. Il peut revenir quand le sujet change.\n\nCette règle est expliquée à la sourate 6 (6:68).",
+     "source": "Tafsir Ibn Kathir (4:140) ; Coran (6:68)"
+    }
+   ],
+   "noms": []
+  },
+  "142": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Prier pour être vu",
+     "texte": "Ibn Kathir explique que ces hypocrites priaient sans y croire, pour que les gens les voient. Le Prophète ﷺ a dit que les prières les plus lourdes pour eux étaient celles de la nuit et de l'aube. Il faisait sombre, et on remarquait moins leur absence.\n\nUne personne fatiguée, malade ou triste, qui prie avec difficulté, n'est pas une hypocrite. Son effort montre au contraire qu'elle y tient.",
+     "source": "Sahih al-Bukhari (657), d'après Abû Hurayra ; Tafsir Ibn Kathir (4:142)"
+    }
+   ],
+   "noms": []
+  },
+  "143": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Un mouton entre deux troupeaux",
+     "texte": "Le Prophète ﷺ compara l'hypocrite à un mouton qui hésite entre deux troupeaux. Il suit l'un, puis l'autre, sans savoir lequel choisir.\n\nIbn Kathir explique que ces gens étaient avec les croyants en apparence, et avec les autres dans leur cœur. Se poser des questions sur sa foi n'est pas de l'hypocrisie.",
+     "source": "Sunan An-Nasâ'î (5037), d'après Ibn 'Umar, jugé authentique par Al-Albani ; Tafsir Ibn Kathir (4:143)"
+    }
+   ],
+   "noms": []
+  },
+  "144": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "De quelle alliance s'agit-il ?",
+     "texte": "Ibn Kathir explique que ce verset interdit de s'allier à des ennemis contre les croyants, et de leur révéler les secrets de la communauté. À Médine, des hypocrites le faisaient. Ce verset ne parle pas de la bonté envers un voisin, un collègue ou un membre de sa famille qui n'est pas musulman.\n\nCe sujet est expliqué à la sourate 3 (3:28).",
+     "source": "Tafsir Ibn Kathir (4:144) ; Coran (3:28)"
+    }
+   ],
+   "noms": []
+  },
+  "146": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Une porte ouverte, même pour les hypocrites",
+     "texte": "Le verset 145 est très sévère envers les hypocrites. Le verset 146 ouvre aussitôt une porte.\n\nIbn Kathir explique que si un hypocrite se repent sincèrement pendant sa vie, Allah l'accepte. Il remplace l'envie d'être vu par la sincérité, et même une petite bonne action lui est alors utile. Le verset ajoute qu'il sera avec les croyants.",
+     "source": "Tafsir Ibn Kathir (4:146)"
+    }
+   ],
+   "noms": []
+  },
+  "147": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Allah est reconnaissant",
+     "texte": "Ce verset pose une question : pourquoi Allah punirait-Il ceux qui sont reconnaissants et qui croient ? Ibn Kathir explique qu'Il n'a besoin de rien ni de personne.\n\nLe nom « Shâkir » veut dire qu'Allah est reconnaissant : Il apprécie le bien que l'on fait et le récompense. Ce passage sévère se termine donc par des mots rassurants.",
+     "source": "Tafsir Ibn Kathir (4:147)"
+    }
+   ],
+   "noms": [
+    "ash-shakir",
+    "al-alim"
+   ]
+  },
+  "148": {
+   "interet": [
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "La victime a le droit de parler",
+     "texte": "Allah n'aime pas que l'on dise du mal des autres. Ce verset fait une exception pour celui qui a subi une injustice. Le Résumé de l'Exégèse précise qu'il peut se plaindre.\n\nIbn 'Abbas explique qu'il peut aussi invoquer Allah contre celui qui lui a fait du tort. Al-Hasan al-Basrî conseille de dire : ô Allah, aide-moi et rends-moi mon droit. La victime ne doit pas mentir ni aller trop loin.\n\nUne personne qui subit des violences ou une injustice peut donc en parler et demander de l'aide. Ce n'est pas de la médisance.",
+     "source": "Résumé de l'Exégèse (4:148) ; Tafsir Ibn Kathir (4:148)"
+    }
+   ],
+   "noms": [
+    "al-mahabba",
+    "as-sami",
+    "al-alim"
+   ]
+  },
+  "149": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pardonner quand on pourrait punir",
+     "texte": "Ibn Kathir remarque que ce verset se termine par deux noms : Allah pardonne, et Il est capable de tout. Il pardonne donc alors qu'Il pourrait punir.\n\nLe Prophète ﷺ a dit qu'Allah augmente l'honneur de celui qui pardonne. Pardonner n'est donc pas une faiblesse. Le verset y encourage sans l'imposer, et pardonner ne veut pas dire rester en danger.",
+     "source": "Tafsir Ibn Kathir (4:149) ; Sahih Muslim (2588), d'après Abû Hurayra"
+    }
+   ],
+   "noms": [
+    "al-afuww",
+    "al-qadir"
+   ]
+  },
+  "150": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Peut-on choisir ses prophètes ?",
+     "texte": "Ibn Kathir explique que celui qui refuse un seul prophète les refuse tous, car ils sont envoyés par le même Dieu. Il rappelle que des gens acceptaient certains prophètes et en rejetaient d'autres, par habitude ou par préférence.\n\nUn musulman croit donc en Mûsâ (Moïse), en 'Îsâ (Jésus) et au Prophète ﷺ. Il les aime et les respecte tous.\n\nUn verset qui demande de croire en tous les prophètes est expliqué à la sourate 2 (2:136).",
+     "source": "Tafsir Ibn Kathir (4:150-152) ; Coran (2:136)"
+    }
+   ],
+   "noms": []
+  },
+  "152": {
+   "interet": [],
+   "noms": [
+    "al-ghafur",
+    "ar-rahim"
+   ]
+  },
+  "153": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "« Fais descendre un livre du ciel »",
+     "texte": "Il est rapporté que des juifs de Médine demandèrent au Prophète ﷺ de faire descendre un livre du ciel en une seule fois, comme la Torah. As-Suddî et Qatâda rapportent ce récit.\n\nIbn Kathir remarque que Quraysh fit des demandes du même genre à La Mecque (17:90). Ce type de demande ne vient donc pas d'un seul peuple.\n\nLa demande de voir Allah est expliquée à la sourate 7 (7:143).",
+     "source": "Tafsir Ibn Kathir (4:153) ; Coran (17:90 ; 7:143)"
+    }
+   ],
+   "noms": []
+  },
+  "154": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Trois événements racontés ailleurs",
+     "texte": "Ce verset résume trois événements anciens. La montagne élevée au-dessus d'eux est expliquée à la sourate 7 (7:171). L'entrée par la porte est expliquée à la sourate 2 (2:58). L'interdiction du samedi est expliquée à la sourate 7 (7:163).\n\nCes versets parlent de personnes de ces époques, et non d'un peuple entier.",
+     "source": "Coran (7:171 ; 2:58 ; 7:163)"
+    }
+   ],
+   "noms": []
+  },
+  "156": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "L'honneur de Maryam défendu",
+     "texte": "Ibn 'Abbas explique que des gens accusèrent Maryam (Marie) d'avoir eu un enfant hors du mariage. Le Coran appelle cela une immense calomnie. Maryam est donc défendue par Allah Lui-même. Les musulmans la respectent beaucoup.\n\n'Îsâ (Jésus) la défendit aussi quand il était bébé, comme expliqué à la sourate 19 (19:30).",
+     "source": "Tafsir Ibn Kathir (4:156) ; Coran (19:30)"
+    }
+   ],
+   "noms": []
+  },
+  "157": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "ISRA",
+     "titre": "Qui fut crucifié à sa place ?",
+     "texte": "Le Coran dit que 'Îsâ (Jésus) n'a été ni tué ni crucifié, mais que des gens l'ont cru. Le Coran ne donne pas de détails.\n\nUn récit d'Ibn 'Abbas raconte que 'Îsâ se trouvait dans une maison avec ses compagnons. Il demanda qui accepterait de prendre son apparence, et promit à cet homme d'être avec lui au Paradis. Un jeune homme accepta. 'Îsâ fut élevé au ciel, et le jeune homme fut pris à sa place.\n\nIbn Kathir juge la chaîne bonne jusqu'à Ibn 'Abbas. Ces détails ne sont pas attribués au Prophète ﷺ : ils ont pu être transmis par des gens du Livre.",
+     "source": "Tafsir Ibn Kathir (4:157)"
+    }
+   ],
+   "noms": []
+  },
+  "158": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Élevé vers Allah",
+     "texte": "Le Résumé de l'Exégèse précise qu'Allah éleva 'Îsâ avec son corps et son esprit. Il est donc vivant, et sa mort viendra plus tard.\n\nCe sujet est expliqué à la sourate 3 (3:55).",
+     "source": "Résumé de l'Exégèse (4:158) ; Coran (3:55)"
+    }
+   ],
+   "noms": [
+    "al-uluw",
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "159": {
+   "interet": [
+    {
+     "theme": "GHAYB",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Avant sa mort » : la mort de qui ?",
+     "texte": "Pour Ibn 'Abbas et Abû Mâlik, il s'agit de la mort de 'Îsâ. Il reviendra avant la fin du monde, et les gens du Livre croiront alors en lui comme prophète. Abû Hurayra récitait ce verset en rapportant que le fils de Maryam descendra et jugera avec justice.\n\nD'autres savants comprennent : avant la mort de chaque juif et de chaque chrétien. La note de la traduction signale ces deux avis.\n\nLe retour de 'Îsâ est présenté à la sourate 43 (43:61).",
+     "source": "Tafsir Ibn Kathir (4:159) ; Sahih al-Bukhari (3448), d'après Abû Hurayra ; Coran (43:61)"
+    }
+   ],
+   "noms": []
+  },
+  "160": {
+   "interet": [
+    {
+     "theme": "RECIT",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Quels aliments furent interdits ?",
+     "texte": "Ce verset parle d'aliments bons, permis avant, puis interdits à des fils d'Israël. Ibn Kathir relie cette interdiction à des fautes de cette époque. Ce verset ne permet pas de mépriser un peuple.\n\nCes aliments sont présentés à la sourate 6 (6:146).",
+     "source": "Tafsir Ibn Kathir (4:160) ; Coran (6:146)"
+    }
+   ],
+   "noms": []
+  },
+  "162": {
+   "interet": [
+    {
+     "theme": "OPP",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Ceux que ce verset félicite",
+     "texte": "Il est rapporté que ce verset fut révélé au sujet de savants juifs de Médine qui crurent au Prophète ﷺ, comme 'Abd Allâh ibn Salâm, Tha'laba ibn Sa'ya et Asad ibn 'Ubayd. Ibn 'Abbas rapporte cela.\n\nLe Coran vient de critiquer certains, et il félicite aussitôt les autres. Il ne met donc pas tout le monde ensemble.\n\nL'histoire de 'Abd Allâh ibn Salâm est racontée à la sourate 2 (2:97).",
+     "source": "Tafsir Ibn Kathir (4:162) ; Coran (2:97)"
+    }
+   ],
+   "noms": []
+  },
+  "163": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "FAIBLE",
+     "titre": "Plus rien après Mûsâ ?",
+     "texte": "Il est rapporté que deux hommes de Médine, Sukayn et 'Adî ibn Zayd, dirent au Prophète ﷺ qu'ils ne connaissaient aucune révélation après Mûsâ (Moïse). Ibn 'Abbas rapporte ce récit.\n\nCe verset répondit en citant des prophètes venus avant et après Mûsâ. Le Prophète ﷺ n'apporte donc pas une chose nouvelle : il continue leur mission.\n\nLe « Zabûr », le livre de Dâwûd (David), est présenté à la sourate 17 (17:55).",
+     "source": "Tafsir Ibn Kathir (4:163) ; Coran (17:55)"
+    }
+   ],
+   "noms": []
+  },
+  "164": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Combien de prophètes portent un nom dans le Coran ?",
+     "texte": "Ibn Kathir en cite vingt-quatre, d'Âdam (Adam) au Prophète ﷺ. Il ajoute que plusieurs savants comptent aussi Dhû al-Kifl, ce qui fait vingt-cinq.\n\nLes prophètes dont l'histoire n'est pas racontée sont expliqués à la sourate 40 (40:78).",
+     "source": "Tafsir Ibn Kathir (4:164) ; Coran (40:78)"
+    },
+    {
+     "theme": "PROPH",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "Celui à qui Allah a parlé",
+     "texte": "Mûsâ est surnommé « Kalîm Allâh », celui à qui Allah a parlé. Le Résumé de l'Exégèse précise que cela se fit sans intermédiaire. Ce verset insiste : Allah lui a vraiment parlé. Les musulmans l'affirment comme le Coran le dit, sans comparer la parole d'Allah à celle des créatures.\n\nLes façons de recevoir la parole d'Allah sont expliquées à la sourate 42 (42:51).",
+     "source": "Tafsir Ibn Kathir (4:164) ; Résumé de l'Exégèse (4:164) ; Coran (42:51)"
+    }
+   ],
+   "noms": [
+    "al-kalam"
+   ]
+  },
+  "165": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Allah aime accepter les excuses",
+     "texte": "Ibn Kathir cite un hadith pour ce verset : personne n'aime plus qu'Allah accepter une excuse, et c'est pour cela qu'Il a envoyé les prophètes. Ils annoncent une bonne nouvelle et ils avertissent.\n\nLes gens sont donc prévenus avant d'être jugés. L'envoi des prophètes est une marque de justice et de bonté.",
+     "source": "Tafsir Ibn Kathir (4:165)"
+    }
+   ],
+   "noms": [
+    "al-aziz",
+    "al-hakim"
+   ]
+  },
+  "166": {
+   "interet": [],
+   "noms": [
+    "ash-shahid"
+   ]
+  },
+  "168": {
+   "interet": [
+    {
+     "theme": "AKHIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Ce refus est-il définitif ?",
+     "texte": "Le Résumé de l'Exégèse explique que ce verset parle de ceux qui persistent dans leur refus. Il ne ferme donc pas la porte à une personne encore en vie. Le verset 170 appelle ensuite tous les gens à croire.\n\nLe pardon ouvert à tous ceux qui se repentent est expliqué à la sourate 39 (39:53).",
+     "source": "Résumé de l'Exégèse (4:168) ; Coran (4:170 ; 39:53)"
+    }
+   ],
+   "noms": []
+  },
+  "170": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "« Ô gens »",
+     "texte": "La sourate commence par « Ô gens » (4:1), et cet appel revient ici. Il s'adresse à tous, et pas seulement aux musulmans ou aux Arabes.\n\nIbn Kathir explique que croire est un bien pour les gens eux-mêmes. Allah n'y gagne rien, et rien ne peut Lui nuire.",
+     "source": "Tafsir Ibn Kathir (4:170) ; Coran (4:1)"
+    }
+   ],
+   "noms": [
+    "ar-rabb",
+    "al-alim",
+    "al-hakim"
+   ]
+  },
+  "171": {
+   "interet": [
+    {
+     "theme": "CROY",
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "« Sa parole » et « un esprit venant de Lui »",
+     "texte": "Ces deux expressions parlent de 'Îsâ (Jésus). Qatâda explique la première : Allah a dit « Sois », et 'Îsâ exista, sans père. Il fut créé par cette parole.\n\nPour la seconde, Ibn Kathir explique que cet esprit est créé par Allah et n'est pas une partie de Lui. Il est rattaché à Allah pour être honoré, comme on dit « la maison d'Allah ».\n\nLes musulmans aiment 'Îsâ comme prophète. Ils ne le considèrent pas comme un dieu ni comme un fils d'Allah. La comparaison avec Âdam (Adam) est expliquée à la sourate 3 (3:59).",
+     "source": "Tafsir Ibn Kathir (4:171) ; Coran (3:59)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Le Prophète ﷺ ne voulait pas d'excès pour lui",
+     "texte": "Ce verset demande de ne pas exagérer dans la religion. 'Umar rapporte que le Prophète ﷺ appliquait cette règle à lui-même.\n\nIl demanda de ne pas exagérer en faisant son éloge, comme des chrétiens l'avaient fait avec le fils de Maryam (Marie). Il ajouta : dites « le serviteur d'Allah et Son messager ».",
+     "source": "Sahih al-Bukhari (3445), d'après 'Umar ibn al-Khattâb"
+    }
+   ],
+   "noms": [
+    "al-wahid",
+    "al-wakil"
+   ]
+  },
+  "172": {
+   "interet": [
+    {
+     "theme": "PROPH",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Être serviteur d'Allah est un honneur",
+     "texte": "Ibn Kathir explique que ni le Messie ni les anges les plus proches ne sont trop fiers pour adorer Allah. Être Son serviteur n'est donc pas une humiliation, mais un honneur.\n\nLes premiers mots de 'Îsâ, encore bébé, furent pour dire qu'il est le serviteur d'Allah. Ces mots sont expliqués à la sourate 19 (19:30).",
+     "source": "Tafsir Ibn Kathir (4:172) ; Coran (19:30)"
+    }
+   ],
+   "noms": []
+  },
+  "174": {
+   "interet": [
+    {
+     "theme": null,
+     "badges": [
+      "LANGUE"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La preuve et la lumière",
+     "texte": "Le Résumé de l'Exégèse explique que la preuve, « burhân », est le Prophète ﷺ. La lumière est le Coran. Ibn Jurayj dit la même chose pour la lumière.\n\nUne lumière permet de voir où l'on marche : le Coran aide donc à trouver son chemin.",
+     "source": "Résumé de l'Exégèse (4:174) ; Tafsir Ibn Kathir (4:174)"
+    }
+   ],
+   "noms": [
+    "ar-rabb"
+   ]
+  },
+  "176": {
+   "interet": [
+    {
+     "theme": "SIRA",
+     "badges": [
+      "SABAB"
+     ],
+     "fiabilite": "AUTH",
+     "titre": "La question de Jâbir, malade",
+     "texte": "Jâbir était si malade qu'il avait perdu connaissance. Le Prophète ﷺ et Abû Bakr vinrent à pied lui rendre visite. Le Prophète ﷺ fit ses ablutions et versa de cette eau sur lui. Jâbir se réveilla. Il avait des sœurs et demanda que faire de ses biens. Ce verset fut révélé.\n\nLe père de Jâbir était mort à Uhud, comme raconté à la sourate 3 (3:169).",
+     "source": "Sunan Abû Dâwûd (2886), d'après Jâbir, jugé authentique par Al-Albani ; Coran (3:169)"
+    },
+    {
+     "theme": "REGLE",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "Pourquoi deux versets sur le même cas ?",
+     "texte": "Le verset 12 parlait déjà de la « kalâla », une personne qui meurt sans parents ni enfants. Ibn Kathir explique que le verset 12 concerne les frères et sœurs du côté de la mère. Le verset 176 concerne les autres frères et sœurs. Les deux versets ne se contredisent donc pas.\n\nPour un vrai partage, il faut demander à une personne qui connaît ces règles.",
+     "source": "Tafsir Ibn Kathir (4:12 ; 4:176)"
+    },
+    {
+     "theme": "SIRA",
+     "badges": [],
+     "fiabilite": "AUTH",
+     "titre": "'Umar posait encore la question",
+     "texte": "'Umar disait qu'il n'avait interrogé le Prophète ﷺ sur aucun sujet autant que sur la « kalâla ». Le Prophète ﷺ le renvoya à ce verset, à la fin d'An-Nisâ'.\n\nMême un grand savant comme 'Umar trouvait donc ce sujet difficile. Ne pas comprendre tout de suite n'est pas une honte.",
+     "source": "Sahih Muslim (1617), d'après 'Umar ibn al-Khattâb ; Tafsir Ibn Kathir (4:176)"
+    }
+   ],
+   "noms": [
+    "al-alim"
+   ]
+  }
+ }
+}
